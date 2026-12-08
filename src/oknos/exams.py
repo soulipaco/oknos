@@ -136,6 +136,9 @@ class Blueprint(Strict):
     beyond_b1: list[Beyond] = []
     # a level test only: the curriculum stage it closes, and the real exam whose rule its result also shows
     after_stage: str | None = None
+    # the stage it closes in a course whose stages differ ({"oknos-b1": "b1-13"}: the B1 test closes
+    # the Oknos B1 course too); any other course uses after_stage (stage_in)
+    after_stages: dict[str, str] = {}
     exam: str | None = None
     note: Text | None = None
 
@@ -187,6 +190,10 @@ class Blueprint(Strict):
 
     def pass_line(self, unit: UnitSpec) -> float:
         return round(unit.points * self.pass_rule.unit_min_share, 4)
+
+    def stage_in(self, curriculum_id: str | None) -> str | None:
+        """The curriculum stage this level test closes in that course."""
+        return self.after_stages.get(curriculum_id or "", self.after_stage)
 
 
 def passes(bp: Blueprint, unit_points: dict[str, float]) -> bool:
@@ -252,7 +259,7 @@ def tracked(profile: dict | None = None) -> dict[str, Blueprint]:
 
 
 def level_blueprints(folder: Path | None = None) -> dict[str, Blueprint]:
-    """The level tests, in the order of their level (A1, A2, B1)."""
+    """The level tests, in the order of their level (A1, A2, B1, B2)."""
     out = [bp for bp in load_blueprints(folder, levels=True).values() if bp.kind == "level"]
     return {bp.id: bp for bp in sorted(out, key=lambda b: LEVELS.index(b.level))}
 

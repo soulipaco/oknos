@@ -1,0 +1,865 @@
+[
+  {
+    "id": "b2f2-read-teacher-1",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "technology",
+      "volunteering"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Όταν βγήκε στη σύνταξη, η Αγγελική Παπαδάκη, πρώην δασκάλα δημοτικού σχολείου στην Πάτρα, νόμιζε ότι θα της έλειπε μόνο η τάξη. Της έλειπε όμως και κάτι άλλο: το να εξηγεί. Πριν από τρία χρόνια η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της, που ζούσαν στη Γερμανία. Η Αγγελική κάθισε δίπλα της και της έδειξε τα βήματα ένα ένα. Η είδηση διαδόθηκε στη γειτονιά και σύντομα τη ρωτούσαν όλοι.\nΣήμερα η ομάδα της, που λέγεται «Ο καφές της Τετάρτης», έχει δεκαοχτώ εθελοντές και συναντιέται κάθε Τετάρτη απόγευμα στο πνευματικό κέντρο της πόλης. Οι περισσότεροι είναι φοιτητές. Κάθε νέος κάθεται με έναν ηλικιωμένο και δουλεύουν πάνω σε ένα πρόβλημα που έχει φέρει ο ίδιος ο ηλικιωμένος: πώς θα στείλει φωτογραφίες, πώς θα κλείσει ραντεβού με τον γιατρό ή πώς θα καταλάβει αν ένα μήνυμα είναι απάτη.\nΗ Αγγελική έχει έναν βασικό κανόνα: ο εθελοντής δεν αγγίζει ποτέ το τηλέφωνο του μαθητή. «Αν το κάνει εκείνος, ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα», λέει. Οι πρώτες συναντήσεις ήταν δύσκολες, γιατί πολλοί ηλικιωμένοι φοβούνταν ότι θα χαλάσουν κάτι και θα φανούν γελοίοι μπροστά σε νέους.\nΗ μεγάλη έκπληξη ήρθε πέρυσι τον Νοέμβριο. Ένα απόγευμα ο κύριος Στέλιος, ένας πρώην ναυτικός εβδομήντα οκτώ ετών, πρόσεξε ότι ο νεαρός Θάνος, που τον βοηθούσε, προσπαθούσε μάταια να ράψει ένα κουμπί στο μπουφάν του. Του πρότεινε να του δείξει πώς γίνεται, όπως το είχε μάθει στα καράβια. Την επόμενη εβδομάδα μια πρώην μοδίστρα δίδαξε σε δύο φοιτητές πώς κόβεται ένα ύφασμα και ένας πρώην μάγειρας πώς φτιάχνεται το ζυμάρι.\nΗ Αγγελική στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους. Όταν όμως είδε τους νέους να ρωτούν και τους ηλικιωμένους να γελούν χωρίς να φοβούνται μήπως κάνουν λάθος, άλλαξε γνώμη. Σήμερα κάθε συνάντηση έχει δύο μέρη: μία ώρα για τα τηλέφωνα και μία ώρα για «ό,τι ξέρει ο καθένας»."
+    },
+    "prompt": {
+      "el": "Η Αγγελική άρχισε να βοηθά ηλικιωμένους, όταν…",
+      "en": "Angeliki started helping older people after…",
+      "tr": "Angeliki yaşlılara yardım etmeye şundan sonra başladı:"
+    },
+    "options": [
+      "ο δήμος της ζήτησε να οργανώσει μαθήματα για τους συνταξιούχους.",
+      "μια γειτόνισσα δεν ήξερε πώς να μιλήσει με συγγενείς της μέσω του κινητού.",
+      "τα δικά της εγγόνια μετακόμισαν στο εξωτερικό και ήθελε να τα βλέπει.",
+      "ένας φοιτητής της ζήτησε να τον βοηθήσει με το κινητό του."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της»: it was a neighbour who could not call her relatives (B). The grandchildren abroad are the neighbour's, not Angeliki's; no municipality or student asking is mentioned.",
+      "tr": "«η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της»: akrabalarını arayamayan bir komşudur (B). Yurt dışındaki torunlar komşunundur, Angeliki'nin değil; belediyenin ya da bir öğrencinin isteği metinde geçmez."
+    }
+  },
+  {
+    "id": "b2f2-read-teacher-2",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "technology",
+      "teaching"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Όταν βγήκε στη σύνταξη, η Αγγελική Παπαδάκη, πρώην δασκάλα δημοτικού σχολείου στην Πάτρα, νόμιζε ότι θα της έλειπε μόνο η τάξη. Της έλειπε όμως και κάτι άλλο: το να εξηγεί. Πριν από τρία χρόνια η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της, που ζούσαν στη Γερμανία. Η Αγγελική κάθισε δίπλα της και της έδειξε τα βήματα ένα ένα. Η είδηση διαδόθηκε στη γειτονιά και σύντομα τη ρωτούσαν όλοι.\nΣήμερα η ομάδα της, που λέγεται «Ο καφές της Τετάρτης», έχει δεκαοχτώ εθελοντές και συναντιέται κάθε Τετάρτη απόγευμα στο πνευματικό κέντρο της πόλης. Οι περισσότεροι είναι φοιτητές. Κάθε νέος κάθεται με έναν ηλικιωμένο και δουλεύουν πάνω σε ένα πρόβλημα που έχει φέρει ο ίδιος ο ηλικιωμένος: πώς θα στείλει φωτογραφίες, πώς θα κλείσει ραντεβού με τον γιατρό ή πώς θα καταλάβει αν ένα μήνυμα είναι απάτη.\nΗ Αγγελική έχει έναν βασικό κανόνα: ο εθελοντής δεν αγγίζει ποτέ το τηλέφωνο του μαθητή. «Αν το κάνει εκείνος, ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα», λέει. Οι πρώτες συναντήσεις ήταν δύσκολες, γιατί πολλοί ηλικιωμένοι φοβούνταν ότι θα χαλάσουν κάτι και θα φανούν γελοίοι μπροστά σε νέους.\nΗ μεγάλη έκπληξη ήρθε πέρυσι τον Νοέμβριο. Ένα απόγευμα ο κύριος Στέλιος, ένας πρώην ναυτικός εβδομήντα οκτώ ετών, πρόσεξε ότι ο νεαρός Θάνος, που τον βοηθούσε, προσπαθούσε μάταια να ράψει ένα κουμπί στο μπουφάν του. Του πρότεινε να του δείξει πώς γίνεται, όπως το είχε μάθει στα καράβια. Την επόμενη εβδομάδα μια πρώην μοδίστρα δίδαξε σε δύο φοιτητές πώς κόβεται ένα ύφασμα και ένας πρώην μάγειρας πώς φτιάχνεται το ζυμάρι.\nΗ Αγγελική στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους. Όταν όμως είδε τους νέους να ρωτούν και τους ηλικιωμένους να γελούν χωρίς να φοβούνται μήπως κάνουν λάθος, άλλαξε γνώμη. Σήμερα κάθε συνάντηση έχει δύο μέρη: μία ώρα για τα τηλέφωνα και μία ώρα για «ό,τι ξέρει ο καθένας»."
+    },
+    "prompt": {
+      "el": "Ο εθελοντής δεν αγγίζει το τηλέφωνο του μαθητή, επειδή…",
+      "en": "The volunteer never touches the learner's phone, because…",
+      "tr": "Gönüllü öğrencinin telefonuna asla dokunmaz, çünkü…"
+    },
+    "options": [
+      "τα μηνύματα των ηλικιωμένων είναι προσωπικά.",
+      "οι ηλικιωμένοι φοβούνται ότι ο νέος θα χαλάσει τη συσκευή τους.",
+      "αλλιώς ο μαθητής θα έφευγε χωρίς να έχει αποκτήσει καμία δεξιότητα.",
+      "οι νέοι δεν γνωρίζουν όλες τις εφαρμογές που χρησιμοποιούν οι μεγαλύτεροι."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "«ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα»: the rule exists so that the learner learns (C). The fear of breaking something is the elderly learners' own fear at the start, not the volunteer's; privacy and unknown apps are not mentioned.",
+      "tr": "«ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα»: kural, öğrencinin öğrenmesi içindir (C). Bir şeyi bozma korkusu başta yaşlı öğrencilerin kendi korkusudur, gönüllünün değil; gizlilikten ve bilinmeyen uygulamalardan söz edilmez."
+    }
+  },
+  {
+    "id": "b2f2-read-teacher-3",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "generations",
+      "volunteering"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Όταν βγήκε στη σύνταξη, η Αγγελική Παπαδάκη, πρώην δασκάλα δημοτικού σχολείου στην Πάτρα, νόμιζε ότι θα της έλειπε μόνο η τάξη. Της έλειπε όμως και κάτι άλλο: το να εξηγεί. Πριν από τρία χρόνια η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της, που ζούσαν στη Γερμανία. Η Αγγελική κάθισε δίπλα της και της έδειξε τα βήματα ένα ένα. Η είδηση διαδόθηκε στη γειτονιά και σύντομα τη ρωτούσαν όλοι.\nΣήμερα η ομάδα της, που λέγεται «Ο καφές της Τετάρτης», έχει δεκαοχτώ εθελοντές και συναντιέται κάθε Τετάρτη απόγευμα στο πνευματικό κέντρο της πόλης. Οι περισσότεροι είναι φοιτητές. Κάθε νέος κάθεται με έναν ηλικιωμένο και δουλεύουν πάνω σε ένα πρόβλημα που έχει φέρει ο ίδιος ο ηλικιωμένος: πώς θα στείλει φωτογραφίες, πώς θα κλείσει ραντεβού με τον γιατρό ή πώς θα καταλάβει αν ένα μήνυμα είναι απάτη.\nΗ Αγγελική έχει έναν βασικό κανόνα: ο εθελοντής δεν αγγίζει ποτέ το τηλέφωνο του μαθητή. «Αν το κάνει εκείνος, ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα», λέει. Οι πρώτες συναντήσεις ήταν δύσκολες, γιατί πολλοί ηλικιωμένοι φοβούνταν ότι θα χαλάσουν κάτι και θα φανούν γελοίοι μπροστά σε νέους.\nΗ μεγάλη έκπληξη ήρθε πέρυσι τον Νοέμβριο. Ένα απόγευμα ο κύριος Στέλιος, ένας πρώην ναυτικός εβδομήντα οκτώ ετών, πρόσεξε ότι ο νεαρός Θάνος, που τον βοηθούσε, προσπαθούσε μάταια να ράψει ένα κουμπί στο μπουφάν του. Του πρότεινε να του δείξει πώς γίνεται, όπως το είχε μάθει στα καράβια. Την επόμενη εβδομάδα μια πρώην μοδίστρα δίδαξε σε δύο φοιτητές πώς κόβεται ένα ύφασμα και ένας πρώην μάγειρας πώς φτιάχνεται το ζυμάρι.\nΗ Αγγελική στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους. Όταν όμως είδε τους νέους να ρωτούν και τους ηλικιωμένους να γελούν χωρίς να φοβούνται μήπως κάνουν λάθος, άλλαξε γνώμη. Σήμερα κάθε συνάντηση έχει δύο μέρη: μία ώρα για τα τηλέφωνα και μία ώρα για «ό,τι ξέρει ο καθένας»."
+    },
+    "prompt": {
+      "el": "Η ανταλλαγή γνώσεων ξεκίνησε, όταν…",
+      "en": "The exchange of knowledge began when…",
+      "tr": "Bilgi alışverişi şu olduğunda başladı:"
+    },
+    "options": [
+      "η Αγγελική ζήτησε από τους ηλικιωμένους να διδάξουν τους νέους.",
+      "οι φοιτητές ζήτησαν από τους ηλικιωμένους μαθήματα μαγειρικής.",
+      "μια πρώην μοδίστρα έφερε ύφασμα στο πνευματικό κέντρο.",
+      "ένας ηλικιωμένος προσφέρθηκε να βοηθήσει έναν νέο σε μια πρακτική δουλειά."
+    ],
+    "answer": 3,
+    "explain": {
+      "en": "«ο κύριος Στέλιος … πρόσεξε ότι ο νεαρός Θάνος … προσπαθούσε μάταια να ράψει ένα κουμπί … Του πρότεινε να του δείξει»: an older man offered his help with a practical job (D). Angeliki did not ask for it, the students did not ask for cooking lessons, and the seamstress came a week later.",
+      "tr": "«ο κύριος Στέλιος … πρόσεξε ότι ο νεαρός Θάνος … προσπαθούσε μάταια να ράψει ένα κουμπί … Του πρότεινε να του δείξει»: yaşlı bir adam pratik bir işte yardım önerdi (D). Bunu Angeliki istemedi, öğrenciler yemek dersi istemedi ve terzi bir hafta sonra geldi."
+    }
+  },
+  {
+    "id": "b2f2-read-teacher-4",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "generations",
+      "attitudes"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Όταν βγήκε στη σύνταξη, η Αγγελική Παπαδάκη, πρώην δασκάλα δημοτικού σχολείου στην Πάτρα, νόμιζε ότι θα της έλειπε μόνο η τάξη. Της έλειπε όμως και κάτι άλλο: το να εξηγεί. Πριν από τρία χρόνια η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της, που ζούσαν στη Γερμανία. Η Αγγελική κάθισε δίπλα της και της έδειξε τα βήματα ένα ένα. Η είδηση διαδόθηκε στη γειτονιά και σύντομα τη ρωτούσαν όλοι.\nΣήμερα η ομάδα της, που λέγεται «Ο καφές της Τετάρτης», έχει δεκαοχτώ εθελοντές και συναντιέται κάθε Τετάρτη απόγευμα στο πνευματικό κέντρο της πόλης. Οι περισσότεροι είναι φοιτητές. Κάθε νέος κάθεται με έναν ηλικιωμένο και δουλεύουν πάνω σε ένα πρόβλημα που έχει φέρει ο ίδιος ο ηλικιωμένος: πώς θα στείλει φωτογραφίες, πώς θα κλείσει ραντεβού με τον γιατρό ή πώς θα καταλάβει αν ένα μήνυμα είναι απάτη.\nΗ Αγγελική έχει έναν βασικό κανόνα: ο εθελοντής δεν αγγίζει ποτέ το τηλέφωνο του μαθητή. «Αν το κάνει εκείνος, ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα», λέει. Οι πρώτες συναντήσεις ήταν δύσκολες, γιατί πολλοί ηλικιωμένοι φοβούνταν ότι θα χαλάσουν κάτι και θα φανούν γελοίοι μπροστά σε νέους.\nΗ μεγάλη έκπληξη ήρθε πέρυσι τον Νοέμβριο. Ένα απόγευμα ο κύριος Στέλιος, ένας πρώην ναυτικός εβδομήντα οκτώ ετών, πρόσεξε ότι ο νεαρός Θάνος, που τον βοηθούσε, προσπαθούσε μάταια να ράψει ένα κουμπί στο μπουφάν του. Του πρότεινε να του δείξει πώς γίνεται, όπως το είχε μάθει στα καράβια. Την επόμενη εβδομάδα μια πρώην μοδίστρα δίδαξε σε δύο φοιτητές πώς κόβεται ένα ύφασμα και ένας πρώην μάγειρας πώς φτιάχνεται το ζυμάρι.\nΗ Αγγελική στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους. Όταν όμως είδε τους νέους να ρωτούν και τους ηλικιωμένους να γελούν χωρίς να φοβούνται μήπως κάνουν λάθος, άλλαξε γνώμη. Σήμερα κάθε συνάντηση έχει δύο μέρη: μία ώρα για τα τηλέφωνα και μία ώρα για «ό,τι ξέρει ο καθένας»."
+    },
+    "prompt": {
+      "el": "Πώς αντέδρασε η Αγγελική στην αλλαγή στις συναντήσεις;",
+      "en": "How did Angeliki react to the change in the meetings?",
+      "tr": "Angeliki buluşmalardaki değişikliğe nasıl tepki verdi?"
+    },
+    "options": [
+      "Την αποδέχτηκε αμέσως, γιατί την είχε σκεφτεί και η ίδια.",
+      "Ανησύχησε στην αρχή, αλλά άλλαξε γνώμη όταν είδε πόσο άνετα ένιωθαν όλοι.",
+      "Αρνήθηκε μέχρι το τέλος, χωρίς όμως να την απαγορεύσει.",
+      "Την απαγόρευσε, επειδή ένας καθηγητής της ζήτησε να σταματήσει."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε … Όταν όμως είδε … άλλαξε γνώμη»: first worry, then a change of mind (B). A is the opposite of «δεν ενθουσιάστηκε»; C contradicts «άλλαξε γνώμη»; no teacher is mentioned.",
+      "tr": "«στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε … Όταν όμως είδε … άλλαξε γνώμη»: önce kaygı, sonra fikir değişikliği (B). A, «δεν ενθουσιάστηκε»nin tersidir; C «άλλαξε γνώμη» ile çelişir; metinde bir öğretmen geçmez."
+    }
+  },
+  {
+    "id": "b2f2-read-summary-teacher",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.summary",
+    "level": "B2",
+    "topics": [
+      "technology",
+      "volunteering"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και συμπληρώστε την περίληψη. Τρεις λέξεις περισσεύουν.",
+      "en": "Read the text and complete the summary. Three words are not needed.",
+      "tr": "Metni okuyun ve özeti tamamlayın. Üç kelime fazladır."
+    },
+    "stimulus": {
+      "text": "Όταν βγήκε στη σύνταξη, η Αγγελική Παπαδάκη, πρώην δασκάλα δημοτικού σχολείου στην Πάτρα, νόμιζε ότι θα της έλειπε μόνο η τάξη. Της έλειπε όμως και κάτι άλλο: το να εξηγεί. Πριν από τρία χρόνια η γειτόνισσά της δεν κατάφερνε να κάνει βιντεοκλήση με τα εγγόνια της, που ζούσαν στη Γερμανία. Η Αγγελική κάθισε δίπλα της και της έδειξε τα βήματα ένα ένα. Η είδηση διαδόθηκε στη γειτονιά και σύντομα τη ρωτούσαν όλοι.\nΣήμερα η ομάδα της, που λέγεται «Ο καφές της Τετάρτης», έχει δεκαοχτώ εθελοντές και συναντιέται κάθε Τετάρτη απόγευμα στο πνευματικό κέντρο της πόλης. Οι περισσότεροι είναι φοιτητές. Κάθε νέος κάθεται με έναν ηλικιωμένο και δουλεύουν πάνω σε ένα πρόβλημα που έχει φέρει ο ίδιος ο ηλικιωμένος: πώς θα στείλει φωτογραφίες, πώς θα κλείσει ραντεβού με τον γιατρό ή πώς θα καταλάβει αν ένα μήνυμα είναι απάτη.\nΗ Αγγελική έχει έναν βασικό κανόνα: ο εθελοντής δεν αγγίζει ποτέ το τηλέφωνο του μαθητή. «Αν το κάνει εκείνος, ο μαθητής θα φύγει με το πρόβλημα λυμένο, αλλά χωρίς να έχει μάθει τίποτα», λέει. Οι πρώτες συναντήσεις ήταν δύσκολες, γιατί πολλοί ηλικιωμένοι φοβούνταν ότι θα χαλάσουν κάτι και θα φανούν γελοίοι μπροστά σε νέους.\nΗ μεγάλη έκπληξη ήρθε πέρυσι τον Νοέμβριο. Ένα απόγευμα ο κύριος Στέλιος, ένας πρώην ναυτικός εβδομήντα οκτώ ετών, πρόσεξε ότι ο νεαρός Θάνος, που τον βοηθούσε, προσπαθούσε μάταια να ράψει ένα κουμπί στο μπουφάν του. Του πρότεινε να του δείξει πώς γίνεται, όπως το είχε μάθει στα καράβια. Την επόμενη εβδομάδα μια πρώην μοδίστρα δίδαξε σε δύο φοιτητές πώς κόβεται ένα ύφασμα και ένας πρώην μάγειρας πώς φτιάχνεται το ζυμάρι.\nΗ Αγγελική στην αρχή δεν ενθουσιάστηκε, επειδή φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους. Όταν όμως είδε τους νέους να ρωτούν και τους ηλικιωμένους να γελούν χωρίς να φοβούνται μήπως κάνουν λάθος, άλλαξε γνώμη. Σήμερα κάθε συνάντηση έχει δύο μέρη: μία ώρα για τα τηλέφωνα και μία ώρα για «ό,τι ξέρει ο καθένας»."
+    },
+    "text": "Μια συνταξιούχος δασκάλα δημιούργησε μια ομάδα εθελοντών, οι οποίοι {1} ηλικιωμένους να χρησιμοποιούν το κινητό τους. Κάθε νέος συνεργάζεται με έναν μαθητή, αλλά δεν αγγίζει ποτέ τη συσκευή του, ώστε εκείνος να μάθει να {2} τα προβλήματά του μόνος του. Όταν ένας ηλικιωμένος πρότεινε να {3} σε έναν εθελοντή πώς ράβεται ένα κουμπί, άλλοι ακολούθησαν το παράδειγμά του. Στην αρχή η Αγγελική φοβόταν μήπως η ομάδα {4} από τον στόχο της, αλλά τελικά άλλαξε γνώμη.",
+    "bank": [
+      "λύνει",
+      "βοηθούν",
+      "δείξουν",
+      "ξεφύγει",
+      "εξηγούν",
+      "κρύβει",
+      "δείξει"
+    ],
+    "answer": {
+      "1": "βοηθούν",
+      "2": "λύνει",
+      "3": "δείξει",
+      "4": "ξεφύγει"
+    },
+    "translation": {
+      "en": "A retired teacher created a group of volunteers who help older people to use their phones. Each young person works with one learner but never touches his device, so that the learner learns to solve his problems himself. When an older man offered to show a volunteer how a button is sewn on, others followed his example. At first Angeliki was afraid that the group might stray from its aim, but in the end she changed her mind.",
+      "tr": "Emekli bir öğretmen, yaşlılara cep telefonlarını kullanmada yardım eden bir gönüllü grubu kurdu. Her genç bir öğrenciyle çalışır ama cihazına asla dokunmaz; böylece öğrenci sorunlarını kendi başına çözmeyi öğrenir. Yaşlı bir adam bir gönüllüye bir düğmenin nasıl dikildiğini göstermeyi önerince başkaları da onu örnek aldı. Angeliki başta grubun amacından sapmasından korkuyordu ama sonunda fikrini değiştirdi."
+    },
+    "explain": {
+      "en": "{1}: the subject is plural («οι οποίοι») and the verb takes an object plus «να»: «βοηθούν», not «εξηγούν» (that needs «σε»). {2}: «να μάθει να … τα προβλήματά του μόνος του» = solve them: «λύνει» («με το πρόβλημα λυμένο»); «κρύβει» does not fit the aim. {3}: «πρότεινε να … σε έναν εθελοντή πώς ράβεται»: one man, one offer, so «δείξει», not the plural «δείξουν» (and «Του πρότεινε να του δείξει»). {4}: «φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους»; after «φοβόταν μήπως», a perfective subjunctive: «ξεφύγει».",
+      "tr": "{1}: özne çoğuldur («οι οποίοι») ve fiil bir nesne artı «να» alır: «βοηθούν»; «εξηγούν» «σε» ister. {2}: «να μάθει να … τα προβλήματά του μόνος του» = çözmek: «λύνει» («με το πρόβλημα λυμένο»); «κρύβει» amaca uymaz. {3}: «πρότεινε να … σε έναν εθελοντή πώς ράβεται»: tek adam, tek öneri, bu yüzden «δείξει», çoğul «δείξουν» değil («Του πρότεινε να του δείξει»). {4}: «φοβήθηκε ότι οι συναντήσεις θα ξέφευγαν από τον στόχο τους»; «φοβόταν μήπως» sonrası tamamlanmış dilek kipi: «ξεφύγει»."
+    }
+  },
+  {
+    "id": "b2f2-read-gap-lab",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.gap_phrases",
+    "level": "B2",
+    "topics": [
+      "science",
+      "research",
+      "announcement"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις φράσεις του πίνακα. Τρεις φράσεις περισσεύουν.",
+      "en": "Fill the gaps with phrases from the box. Three phrases are not needed.",
+      "tr": "Boşlukları kutudaki ifadelerle doldurun. Üç ifade fazladır."
+    },
+    "text": "Το Εργαστήριο Ψυχολογίας του Πανεπιστημίου Κρήτης ανακοινώνει ότι {1} μια μελέτη για τη σχέση του ύπνου με τη μνήμη και καλεί εθελοντές να συμμετάσχουν. Η έρευνα απευθύνεται σε άτομα ηλικίας εξήντα έως εβδομήντα πέντε ετών, {2} δεν παίρνουν φάρμακα για τον ύπνο. Οι συμμετέχοντες θα επισκεφθούν το εργαστήριο τρεις φορές μέσα σε έναν μήνα, {3} θα κάνουν απλά τεστ μνήμης. Η μελέτη είναι ανώνυμη και τα αποτελέσματά της θα χρησιμοποιηθούν μόνο για επιστημονικούς σκοπούς. Η συμμετοχή είναι δωρεάν και κάθε εθελοντής θα λάβει ένα μικρό δώρο για τον χρόνο του. {4}, οι συμμετέχοντες θα λάβουν πλήρη ενημέρωση για τα συμπεράσματα της έρευνας. {5} ενδιαφέρεται να λάβει μέρος καλείται να επικοινωνήσει με τη γραμματεία του εργαστηρίου έως τις 20 Ιανουαρίου. Το Εργαστήριο, {6} να διευκολύνει όλους, θα προσφέρει και μεταφορά με λεωφορείο από το κέντρο της πόλης.",
+    "bank": [
+      "όπου",
+      "θα πραγματοποιηθεί",
+      "Πριν από την έναρξη της μελέτης",
+      "υπό την προϋπόθεση ότι",
+      "πραγματοποιήθηκε",
+      "προκειμένου",
+      "Όποιος",
+      "παρόλο που",
+      "Μετά το τέλος της μελέτης"
+    ],
+    "answer": {
+      "1": "θα πραγματοποιηθεί",
+      "2": "υπό την προϋπόθεση ότι",
+      "3": "όπου",
+      "4": "Μετά το τέλος της μελέτης",
+      "5": "Όποιος",
+      "6": "προκειμένου"
+    },
+    "translation": {
+      "en": "The Psychology Laboratory of the University of Crete announces that a study on the relation between sleep and memory will take place and invites volunteers to take part. The research is addressed to people aged sixty to seventy-five, provided that they do not take medicines for sleep. The participants will visit the laboratory three times within a month, where they will do simple memory tests. The study is anonymous and its results will be used only for scientific purposes. Participation is free and each volunteer will receive a small gift for his or her time. After the end of the study, the participants will receive full information about the conclusions of the research. Whoever is interested in taking part is asked to contact the laboratory's secretariat by 20 January. The Laboratory, in order to make things easier for everyone, will also offer transport by bus from the city centre.",
+      "tr": "Girit Üniversitesi Psikoloji Laboratuvarı, uyku ile bellek arasındaki ilişki üzerine bir çalışma yapılacağını duyurur ve gönüllüleri katılmaya çağırır. Araştırma, uyku için ilaç kullanmamaları koşuluyla altmış ile yetmiş beş yaş arasındaki kişilere yöneliktir. Katılımcılar bir ay içinde laboratuvarı üç kez ziyaret edecek ve orada basit bellek testleri yapacak. Çalışma isimsizdir ve sonuçları yalnızca bilimsel amaçlarla kullanılacaktır. Katılım ücretsizdir ve her gönüllü zamanı için küçük bir hediye alacaktır. Çalışmanın bitiminden sonra katılımcılar araştırmanın sonuçları hakkında tam bilgi alacaklardır. Katılmak isteyen herkesin 20 Ocak'a kadar laboratuvarın sekreterliğiyle iletişime geçmesi rica olunur. Laboratuvar, herkesin işini kolaylaştırmak için kent merkezinden otobüsle ulaşım da sağlayacaktır."
+    },
+    "explain": {
+      "en": "1: the call for volunteers means the study is still to come: «θα πραγματοποιηθεί», not the past «πραγματοποιήθηκε». 2: a condition on who may take part: «υπό την προϋπόθεση ότι»; «παρόλο που» would be an odd concession. 3: a place clause for «το εργαστήριο»: «όπου». 4: conclusions are given when the study is over: «Μετά το τέλος της μελέτης», not «Πριν από την έναρξη». 5: the verbs «ενδιαφέρεται … καλείται» are singular: «Όποιος». 6: «προκειμένου» is followed by «να διευκολύνει» (in order to).",
+      "tr": "1: gönüllü çağrısı çalışmanın henüz yapılmadığını gösterir: «θα πραγματοποιηθεί», geçmiş «πραγματοποιήθηκε» değil. 2: kimin katılabileceğine koşul: «υπό την προϋπόθεση ότι»; «παρόλο που» tuhaf bir ödünleme olurdu. 3: «το εργαστήριο» için yer cümleciği: «όπου». 4: sonuçlar çalışma bittiğinde verilir: «Μετά το τέλος της μελέτης», «Πριν από την έναρξη» değil. 5: «ενδιαφέρεται … καλείται» fiilleri tekildir: «Όποιος». 6: «προκειμένου» ardından «να διευκολύνει» gelir (amacıyla)."
+    }
+  },
+  {
+    "id": "b2f2-use-deriv-1",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "family_history",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Τα γράμματα της προγιαγιάς μου ήταν τόσο _____, που ούτε οι συγγενείς μου δεν κατάφεραν να τα διαβάσουν.",
+      "en": "My great-grandmother's letters were so _____ that not even my relatives managed to read them.",
+      "tr": "Büyük ninemin mektupları öyle _____ ki akrabalarım bile onları okuyamadı."
+    },
+    "options": [
+      "ευανάγνωστα",
+      "δυσανάγνωστα",
+      "αναγνώστες",
+      "ανάγνωση"
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«Τόσο … που ούτε … δεν κατάφεραν να τα διαβάσουν» needs a neuter plural adjective with the sense «hard to read»: «δυσανάγνωστα». «Ευανάγνωστα» (easy to read) fits the grammar but contradicts «δεν κατάφεραν»; «αναγνώστες» (readers) and «ανάγνωση» (reading) are nouns.",
+      "tr": "«Τόσο … που ούτε … δεν κατάφεραν να τα διαβάσουν» «okunması zor» anlamında çoğul nötr bir sıfat ister: «δυσανάγνωστα». «Ευανάγνωστα» (kolay okunur) dil bilgisine uyar ama «δεν κατάφεραν» ile çelişir; «αναγνώστες» (okurlar) ve «ανάγνωση» (okuma) addır."
+    }
+  },
+  {
+    "id": "b2f2-use-deriv-2",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "science",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Τα αποτελέσματα της πρώτης δοκιμής ήταν _____, γι' αυτό οι ερευνητές την επανέλαβαν.",
+      "en": "The results of the first test were _____, so the researchers repeated it.",
+      "tr": "İlk denemenin sonuçları _____ idi, bu yüzden araştırmacılar onu yineledi."
+    },
+    "options": [
+      "βέβαια",
+      "αβεβαιότητα",
+      "αβέβαια",
+      "βεβαιώνω"
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "After «ήταν» the gap needs a neuter plural adjective for «τα αποτελέσματα», and the repeat of the test shows the results were not trusted: «αβέβαια» (uncertain). «Βέβαια» (certain) has the right form but would give no reason to repeat; «αβεβαιότητα» is a noun and «βεβαιώνω» a verb.",
+      "tr": "«ήταν» sonrasında «τα αποτελέσματα» için çoğul nötr bir sıfat gerekir ve testin yinelenmesi sonuçlara güvenilmediğini gösterir: «αβέβαια» (belirsiz). «Βέβαια» (kesin) biçimce uyar ama yineleme için neden vermez; «αβεβαιότητα» ad, «βεβαιώνω» fiildir."
+    }
+  },
+  {
+    "id": "b2f2-use-deriv-3",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "volunteering",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Οι εθελοντές φροντίζουν ώστε οι ηλικιωμένοι να παραμένουν _____ και να μη ζητούν πάντα βοήθεια από τα παιδιά τους.",
+      "en": "The volunteers make sure that the older people stay _____ and do not always ask their children for help.",
+      "tr": "Gönüllüler, yaşlıların _____ kalmasına ve çocuklarından her zaman yardım istememesine dikkat ederler."
+    },
+    "options": [
+      "εξαρτημένοι",
+      "ανεξαρτησία",
+      "ανεξάρτητοι",
+      "εξάρτηση"
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "After «να παραμένουν» the gap needs a masculine plural adjective, and «να μη ζητούν πάντα βοήθεια» gives the sense: «ανεξάρτητοι» (independent). «Εξαρτημένοι» (dependent) fits the grammar but contradicts the sense; «ανεξαρτησία» and «εξάρτηση» are nouns.",
+      "tr": "«να παραμένουν» sonrasında eril çoğul bir sıfat gerekir ve anlamı «να μη ζητούν πάντα βοήθεια» verir: «ανεξάρτητοι» (bağımsız). «Εξαρτημένοι» (bağımlı) dil bilgisine uyar ama anlamla çelişir; «ανεξαρτησία» ve «εξάρτηση» addır."
+    }
+  },
+  {
+    "id": "b2f2-use-deriv-4",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "technology",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Η _____ των παλιών φωτογραφιών της οικογένειας θα κρατήσει δύο χρόνια, γιατί είναι πάνω από χίλιες.",
+      "en": "The _____ of the family's old photographs will take two years, because there are more than a thousand of them.",
+      "tr": "Ailenin eski fotoğraflarının _____ iki yıl sürecek, çünkü bin taneden fazlalar."
+    },
+    "options": [
+      "ψηφιακός",
+      "ψηφιοποίηση",
+      "ψηφιοποιώ",
+      "ψηφιοποιημένες"
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "After «Η» and before «των … φωτογραφιών» the gap needs a feminine noun for the work: «ψηφιοποίηση». «Ψηφιακός» is a masculine adjective, «ψηφιοποιώ» a verb and «ψηφιοποιημένες» a feminine plural participle that does not agree with «Η».",
+      "tr": "«Η» sonrasında ve «των … φωτογραφιών» öncesinde boşluk, işi anlatan dişil bir ad ister: «ψηφιοποίηση». «Ψηφιακός» eril bir sıfat, «ψηφιοποιώ» bir fiil, «ψηφιοποιημένες» ise «Η» ile uyuşmayan dişil çoğul bir ortaçtır."
+    }
+  },
+  {
+    "id": "b2f2-use-gap-forum",
+    "type": "gap_bank",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.gap_fill",
+    "level": "B2",
+    "topics": [
+      "volunteering",
+      "friendly_message"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Τρεις λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Three words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldurun. Üç kelime fazladır."
+    },
+    "text": "Γεια σου, Λάκη!\nΕυχαριστώ πολύ για την πρόσκληση στο εθελοντικό Σαββατοκύριακο στη Λέσβο. Θα ήθελα πάρα πολύ να έρθω, {1} δεν ξέρω ακόμη αν θα πάρω άδεια από τη δουλειά. Αν μπορούσα, θα {2} εισιτήριο από σήμερα, αλλά ο προϊστάμενός μου θέλει απάντηση {3} την Παρασκευή. Μόλις μάθω, θα σου γράψω αμέσως. Αν δεν πάρω άδεια, θα στείλω τουλάχιστον λίγα χρήματα για τα υλικά και θα σε παρακαλέσω να με ενημερώνεις με φωτογραφίες. Φέρε, παρακαλώ, γάντια και σακούλες, {4} ο δήμος δεν δίνει αρκετά σε όλους. Εγώ θα αναλάβω το φαγητό.\nΦιλιά,\nΆννα",
+    "bank": [
+      "αλλά",
+      "έκλεινα",
+      "μέχρι",
+      "επειδή",
+      "έκλεισα",
+      "ώσπου",
+      "ούτε"
+    ],
+    "answer": {
+      "1": "αλλά",
+      "2": "έκλεινα",
+      "3": "μέχρι",
+      "4": "επειδή"
+    },
+    "translation": {
+      "en": "Hi Lakis! Thank you very much for the invitation to the volunteer weekend on Lesvos. I would very much like to come, but I do not yet know whether I will get leave from work. If I could, I would book a ticket from today, but my boss wants an answer by Friday. As soon as I know, I will write to you at once. If I do not get leave, I will at least send some money for the materials and ask you to keep me informed with photographs. Please bring gloves and bags, because the municipality does not give enough to everyone. I will take care of the food. Love, Anna",
+      "tr": "Selam Lakis! Midilli'deki gönüllü hafta sonuna davetin için çok teşekkürler. Çok isterdim gelmeyi ama işten izin alıp alamayacağımı henüz bilmiyorum. Yapabilseydim bugünden bilet alırdım ama müdürüm cuma gününe kadar yanıt istiyor. Öğrenir öğrenmez hemen sana yazacağım. İzin alamazsam en azından malzemeler için biraz para gönderirim ve fotoğraflarla beni bilgilendirmeni rica ederim. Lütfen eldiven ve poşet getir, çünkü belediye herkese yetecek kadar vermiyor. Yemeği ben üstleneceğim. Sevgiler, Anna"
+    },
+    "explain": {
+      "en": "{1}: a wish followed by a doubt: «Θα ήθελα … να έρθω, αλλά δεν ξέρω». {2}: «Αν μπορούσα, θα …» is an unreal present, so the imperfect «έκλεινα», not the aorist «έκλεισα». {3}: before the noun phrase «την Παρασκευή» the preposition «μέχρι» (a deadline); «ώσπου» needs a verb. {4}: the reason for bringing gloves: «επειδή ο δήμος δεν δίνει αρκετά»; «αλλά» would contradict it.",
+      "tr": "{1}: bir istek ve ardından bir kuşku: «Θα ήθελα … να έρθω, αλλά δεν ξέρω». {2}: «Αν μπορούσα, θα …» gerçek dışı bir şimdiki durumdur, bu yüzden aorist «έκλεισα» değil, imperfect «έκλεινα». {3}: «την Παρασκευή» adından önce son tarih edatı «μέχρι»; «ώσπου» fiil ister. {4}: eldiven getirmenin nedeni: «επειδή ο δήμος δεν δίνει αρκετά»; «αλλά» buna ters düşerdi."
+    }
+  },
+  {
+    "id": "b2f2-use-extra-notice",
+    "type": "odd_word",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.extra_word",
+    "level": "B2",
+    "topics": [
+      "library",
+      "formal_notice"
+    ],
+    "rubric": {
+      "el": "Σε κάθε γραμμή υπάρχει μία λέξη που περισσεύει. Τη βρίσκω.",
+      "en": "Each line has one extra word. Find it.",
+      "tr": "Her satırda fazladan bir sözcük var. Onu bul."
+    },
+    "lines": [
+      {
+        "el": "Η βιβλιοθήκη του συλλόγου θα παραμείνει κλειστή από τις 5 έως τις 9 Ιανουαρίου λόγω της των εργασιών ανακαίνισης.",
+        "answer": "της"
+      },
+      {
+        "el": "Παρόλο που ο σύλλογος δεν έχει ακόμη δική του αίθουσα, όμως οι συναντήσεις θα γίνονται κανονικά κάθε Τετάρτη.",
+        "answer": "όμως"
+      },
+      {
+        "el": "Ο σύλλογος ελπίζει ότι να βρει μια μεγαλύτερη αίθουσα μέχρι τον Μάρτιο.",
+        "answer": "ότι"
+      },
+      {
+        "el": "Τα μέλη, των οποίων οι συνδρομές τους έχουν λήξει, θα ενημερωθούν με μήνυμα.",
+        "answer": "τους"
+      },
+      {
+        "el": "Κάθε μέλος μπορεί να δανείζεται έως και σε τρία βιβλία τον μήνα.",
+        "answer": "σε"
+      }
+    ],
+    "translation": {
+      "en": "The association's library will stay closed from 5 to 9 January because of the renovation work. Although the association does not yet have its own hall, the meetings will go on as usual every Wednesday. The association hopes to find a bigger hall by March. Members whose subscriptions have expired will be informed by message. Each member may borrow up to three books a month.",
+      "tr": "Derneğin kütüphanesi yenileme çalışmaları nedeniyle 5 ile 9 Ocak arasında kapalı kalacak. Derneğin henüz kendi salonu olmamasına rağmen toplantılar her çarşamba her zamanki gibi sürecek. Dernek, Mart'a kadar daha büyük bir salon bulmayı umuyor. Üyelikleri sona eren üyeler bir mesajla bilgilendirilecek. Her üye ayda en fazla üç kitap ödünç alabilir."
+    },
+    "explain": {
+      "en": "1: «λόγω» takes the genitive directly: «λόγω των εργασιών», so «της» is extra. 2: «Παρόλο που …» already marks the contrast; «όμως» doubles it. 3: «ελπίζει» takes «να» or «ότι θα», and here «να βρει» is used, so «ότι» is extra. 4: «των οποίων» already says «whose», so «τους» repeats the possessive. 5: «δανείζεται» takes its object directly: «έως και τρία βιβλία», so «σε» is extra.",
+      "tr": "1: «λόγω» doğrudan tamlayan alır: «λόγω των εργασιών», bu yüzden «της» fazladır. 2: «Παρόλο που …» zaten karşıtlığı belirtir; «όμως» onu ikiler. 3: «ελπίζει» «να» ya da «ότι θα» alır, burada «να βρει» kullanılmış, bu yüzden «ότι» fazladır. 4: «των οποίων» zaten «hangilerinin» demektir, «τους» iyelik ekini tekrarlar. 5: «δανείζεται» nesnesini doğrudan alır: «έως και τρία βιβλία», bu yüzden «σε» fazladır."
+    }
+  },
+  {
+    "id": "b2f2-listen-notes-stars",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b2keg.listening.notes",
+    "level": "B2",
+    "topics": [
+      "science",
+      "astronomy"
+    ],
+    "rubric": {
+      "el": "Ακούστε την ομιλία δύο φορές και συμπληρώστε τις σημειώσεις. Γράψτε μία έως τρεις λέξεις ή έναν αριθμό.",
+      "en": "Listen to the talk twice and complete the notes. Write one to three words or a number.",
+      "tr": "Konuşmayı iki kez dinleyin ve notları tamamlayın. Bir ila üç kelime veya bir sayı yazın."
+    },
+    "stimulus": {
+      "tts": "Καλησπέρα σας. Με λένε Μαρίνα Κατσαρού, είμαι ερευνήτρια αστροφυσικής στο πανεπιστήμιο και σήμερα θα σας μιλήσω για τη βραδιά αστρονομίας που οργανώνουμε για το κοινό. Ο στόχος μας είναι απλός: να δείτε τον Κρόνο και τα δαχτυλίδια του μέσα από ένα πραγματικό τηλεσκόπιο και όχι σε μια φωτογραφία. Θα μας βοηθήσουν και δύο φοιτητές του μεταπτυχιακού, που θα απαντούν στις ερωτήσεις σας.\n\nΗ βραδιά θα γίνει την Παρασκευή. Όχι, συγγνώμη, κάνω λάθος: η πρόγνωση δείχνει σύννεφα για την Παρασκευή και γι' αυτό την αλλάξαμε. Θα γίνει το Σάββατο. Είχαμε σκεφτεί να τη διοργανώσουμε στην αυλή του πανεπιστημίου, αλλά εκεί υπάρχουν πολλά φώτα και τα αστέρια δεν φαίνονται καλά. Έτσι θα πάμε στο παλιό αστεροσκοπείο, στον λόφο έξω από την πόλη. Θα υπάρχει και δωρεάν λεωφορείο από την κεντρική πλατεία, που θα φεύγει μία ώρα πριν από την ξενάγηση, για να προλάβετε να ανεβείτε στον λόφο με την ησυχία σας.\n\nΗ ξενάγηση αρχίζει στις εννιά το βράδυ. Στην πρόσκληση που στείλαμε στα σχολεία έγραφε οκτώ και μισή, αλλά αυτή την εποχή νυχτώνει αργά, οπότε η ώρα άλλαξε. Η βραδιά θα κρατήσει περίπου τρεις ώρες.\n\nΓια το κόστος: το εισιτήριο για έναν ενήλικα είναι έξι ευρώ. Οι φοιτητές πληρώνουν τρία ευρώ και τα παιδιά κάτω των δώδεκα ετών δεν πληρώνουν τίποτα. Με τα χρήματα αυτά θα αγοράσουμε έναν νέο φακό για το μεγάλο τηλεσκόπιο.\n\nΤι να φέρετε; Πρώτα απ' όλα ζεστά ρούχα, γιατί στον λόφο κάνει κρύο ακόμη και το καλοκαίρι. Φέρτε επίσης έναν φακό χειρός, αλλά με κόκκινο φως, γιατί το λευκό φως ενοχλεί τα μάτια όλων στο σκοτάδι. Αν δεν έχετε, καλύψτε τον φακό σας με κόκκινο πλαστικό.\n\nΚαι τέλος, πώς δηλώνετε συμμετοχή: μόνο μέσω της ιστοσελίδας του εργαστηρίου, μέχρι την Τετάρτη. Όχι, συγγνώμη, η προθεσμία είναι την Πέμπτη το μεσημέρι, γιατί θέλουμε να ετοιμάσουμε τις ομάδες την Παρασκευή. Σας ευχαριστώ πολύ και ανυπομονώ να σας δω!",
+      "plays": 2
+    },
+    "columns": [
+      "Σημειώσεις"
+    ],
+    "rows": [
+      "Ημέρα της βραδιάς",
+      "Τόπος της βραδιάς",
+      "Η ξενάγηση αρχίζει στις …",
+      "Εισιτήριο για έναν ενήλικα (€)",
+      "Εκτός από ζεστά ρούχα, να φέρουμε …",
+      "Οι δηλώσεις συμμετοχής κλείνουν την …"
+    ],
+    "answer": [
+      [
+        [
+          "Σάββατο",
+          "το Σάββατο",
+          "σάββατο",
+          "Σάββατο βράδυ",
+          "το Σάββατο το βράδυ",
+          "Σάββατο το βράδυ"
+        ]
+      ],
+      [
+        [
+          "παλιό αστεροσκοπείο",
+          "το παλιό αστεροσκοπείο",
+          "στο παλιό αστεροσκοπείο",
+          "αστεροσκοπείο",
+          "το αστεροσκοπείο",
+          "στο αστεροσκοπείο",
+          "στον λόφο",
+          "ο λόφος",
+          "λόφος",
+          "παλιό αστεροσκοπείο στον λόφο",
+          "στο παλιό αστεροσκοπείο στον λόφο",
+          "στο αστεροσκοπείο στον λόφο"
+        ]
+      ],
+      [
+        [
+          "9",
+          "9:00",
+          "9.00",
+          "21:00",
+          "21.00",
+          "εννιά",
+          "εννέα",
+          "στις 9",
+          "στις εννιά",
+          "στις εννέα",
+          "9 το βράδυ",
+          "εννιά το βράδυ",
+          "στις εννιά το βράδυ",
+          "στις 9 το βράδυ",
+          "9 μ.μ.",
+          "στις 21:00"
+        ]
+      ],
+      [
+        [
+          "6",
+          "6 ευρώ",
+          "6€",
+          "6 €",
+          "€6",
+          "έξι",
+          "έξι ευρώ",
+          "6,00",
+          "6.00",
+          "6,00 €"
+        ]
+      ],
+      [
+        [
+          "φακός με κόκκινο φως",
+          "φακό με κόκκινο φως",
+          "έναν φακό με κόκκινο φως",
+          "κόκκινο φακό",
+          "κόκκινος φακός",
+          "φακός χειρός με κόκκινο φως",
+          "φακό χειρός με κόκκινο φως",
+          "έναν φακό χειρός με κόκκινο φως",
+          "φακός με κόκκινο",
+          "φακό με κόκκινο"
+        ]
+      ],
+      [
+        [
+          "Πέμπτη",
+          "την Πέμπτη",
+          "η Πέμπτη",
+          "Πέμπτη μεσημέρι",
+          "την Πέμπτη το μεσημέρι",
+          "Πέμπτη το μεσημέρι",
+          "πέμπτη"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Day: first «την Παρασκευή», then «Όχι, συγγνώμη … Θα γίνει το Σάββατο». Place: not the university courtyard but «στο παλιό αστεροσκοπείο, στον λόφο». Start: the invitation said «οκτώ και μισή», but «η ξενάγηση αρχίζει στις εννιά». Ticket: «το εισιτήριο για έναν ενήλικα είναι έξι ευρώ» (students three, children free). To bring: «έναν φακό χειρός, αλλά με κόκκινο φως». Deadline: «μέχρι την Τετάρτη. Όχι, συγγνώμη, η προθεσμία είναι την Πέμπτη».",
+      "tr": "Gün: önce «την Παρασκευή», sonra «Όχι, συγγνώμη … Θα γίνει το Σάββατο». Yer: üniversite avlusu değil, «στο παλιό αστεροσκοπείο, στον λόφο». Başlangıç: davetiyede «οκτώ και μισή» yazıyordu ama «η ξενάγηση αρχίζει στις εννιά». Bilet: «το εισιτήριο για έναν ενήλικα είναι έξι ευρώ» (öğrenci üç, çocuk bedava). Getirilecek: «έναν φακό χειρός, αλλά με κόκκινο φως». Son gün: «μέχρι την Τετάρτη. Όχι, συγγνώμη, η προθεσμία είναι την Πέμπτη»."
+    }
+  },
+  {
+    "id": "b2f2-listen-compare-return",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b2keg.listening.compare",
+    "level": "B2",
+    "topics": [
+      "friendship",
+      "celebration"
+    ],
+    "rubric": {
+      "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα με μία έως τρεις λέξεις.",
+      "en": "Listen to the discussion twice and complete the table with one to three words.",
+      "tr": "Tartışmayı iki kez dinleyin ve tabloyu bir ile üç kelimeyle doldurun."
+    },
+    "stimulus": {
+      "tts": "— Παιδιά, ο Θάνος γυρίζει από τον Καναδά την άλλη Παρασκευή, μετά από δύο χρόνια, και θέλουμε να του κάνουμε μια όμορφη υποδοχή. Θέλουμε να είναι έκπληξη, οπότε δεν θα του πούμε τίποτα μέχρι την Πέμπτη. Ιάσονα, εσύ τι σκέφτεσαι; — Εγώ αρχικά θα τον έβγαζα σε ένα εστιατόριο, Δήμητρα, αλλά μετά θυμήθηκα τη γιαγιά του, την κυρία Ουρανία. Δεν περπατά εύκολα και δεν θα μπορούσε να έρθει. Γι' αυτό προτείνω ένα μεγάλο δείπνο στον κήπο του σπιτιού μου. Έτσι θα έρθει όλη η οικογένεια και θα τον δει επιτέλους και η γιαγιά του. Στον κήπο χωράνε άνετα τριάντα άτομα και η μητέρα μου θα μαγειρέψει με μεγάλη χαρά. — Ωραία ιδέα, Ιάσονα. Στην αρχή σκεφτόμουν κι εγώ ένα δείπνο, αλλά είπα να προτείνω κάτι διαφορετικό: μια βόλτα με βάρκα στα νησιά, για ένα Σαββατοκύριακο. Στα μηνύματά του μάς γράφει συνέχεια ότι του λείπει η θάλασσα. Νίκο, εσύ τι λες; — Εγώ είχα σκεφτεί να του πάρουμε ένα βιβλίο για την πόλη μας, Δήμητρα, αλλά μετά σκέφτηκα κάτι καλύτερο: ένα βίντεο με μηνύματα από όλους τους φίλους μας. Πολλοί από αυτούς ζουν σε άλλες πόλεις και δεν μπορούν να έρθουν την Παρασκευή, και με το βίντεο θα είναι κι εκείνοι εκεί. — Το βίντεο μου αρέσει πολύ, Νίκο, θα το δείξουμε στο δείπνο. Η βάρκα όμως κοστίζει ακριβά. — Δεν χρειάζεται να διαλέξουμε μόνο μία ιδέα, Δήμητρα. Ας κάνουμε το δείπνο την Παρασκευή και ας κανονίσουμε τη βάρκα για το καλοκαίρι. — Σύμφωνοι. Θα ρωτήσω απόψε έναν γνωστό μου που έχει βάρκα και αύριο θα σας πω την τιμή. — Τέλεια. Τον αδελφό του θα τον ρωτήσω εγώ, Ιάσονα, για να τον πάρει από το αεροδρόμιο και να τον φέρει κατευθείαν στο σπίτι σου, χωρίς να καταλάβει τίποτα. — Πολύ καλά. Εγώ θα φροντίσω για τα ποτά και για τη μουσική.",
+      "plays": 2
+    },
+    "columns": [
+      "Ο Ιάσονας",
+      "Η Δήμητρα",
+      "Ο Νίκος"
+    ],
+    "rows": [
+      "Τι προτείνει",
+      "Γιατί το προτείνει"
+    ],
+    "answer": [
+      [
+        [
+          "δείπνο στον κήπο",
+          "ένα δείπνο στον κήπο",
+          "μεγάλο δείπνο στον κήπο",
+          "ένα μεγάλο δείπνο στον κήπο",
+          "δείπνο στον κήπο του σπιτιού του",
+          "δείπνο στον κήπο του σπιτιού",
+          "δείπνο στον κήπο του Ιάσονα",
+          "δείπνο στο σπίτι του Ιάσονα",
+          "δείπνο στο σπίτι του",
+          "δείπνο στον κήπο του σπιτιού του Ιάσονα"
+        ],
+        [
+          "βόλτα με βάρκα",
+          "μια βόλτα με βάρκα",
+          "βόλτα με βάρκα στα νησιά",
+          "μια βόλτα με βάρκα στα νησιά",
+          "εκδρομή με βάρκα",
+          "εκδρομή στα νησιά",
+          "βόλτα στα νησιά",
+          "Σαββατοκύριακο στα νησιά",
+          "ένα Σαββατοκύριακο στα νησιά",
+          "βόλτα με βάρκα για ένα Σαββατοκύριακο",
+          "Σαββατοκύριακο με βάρκα"
+        ],
+        [
+          "βίντεο με μηνύματα",
+          "ένα βίντεο με μηνύματα",
+          "βίντεο με μηνύματα από τους φίλους",
+          "βίντεο με μηνύματα από όλους τους φίλους",
+          "ένα βίντεο με μηνύματα από όλους τους φίλους",
+          "βίντεο με μηνύματα των φίλων",
+          "βίντεο με μηνύματα από φίλους",
+          "βίντεο",
+          "ένα βίντεο"
+        ]
+      ],
+      [
+        [
+          "να έρθει η γιαγιά του Θάνου",
+          "να έρθει η γιαγιά",
+          "για να έρθει η γιαγιά",
+          "η γιαγιά",
+          "η γιαγιά του",
+          "η γιαγιά του Θάνου",
+          "να τον δει η γιαγιά του",
+          "να τον δει η γιαγιά",
+          "να έρθει όλη η οικογένεια",
+          "να έρθει η οικογένεια",
+          "όλη η οικογένεια",
+          "η οικογένεια",
+          "η γιαγιά δεν περπατά εύκολα",
+          "η γιαγιά του δεν περπατά εύκολα"
+        ],
+        [
+          "του λείπει η θάλασσα",
+          "λείπει η θάλασσα",
+          "η θάλασσα",
+          "τη θάλασσα",
+          "επειδή του λείπει η θάλασσα",
+          "γιατί του λείπει η θάλασσα",
+          "να δει τη θάλασσα",
+          "του λείπει η θάλασσα του Θάνου"
+        ],
+        [
+          "να είναι και οι φίλοι που ζουν αλλού",
+          "οι φίλοι που δεν μπορούν να έρθουν",
+          "να συμμετέχουν οι φίλοι που δεν μπορούν να έρθουν",
+          "να συμμετέχουν όσοι δεν μπορούν να έρθουν",
+          "όσοι ζουν σε άλλες πόλεις",
+          "οι φίλοι που ζουν σε άλλες πόλεις",
+          "οι φίλοι σε άλλες πόλεις",
+          "φίλοι σε άλλες πόλεις",
+          "να συμμετέχουν και οι φίλοι από άλλες πόλεις",
+          "να είναι εκεί και οι φίλοι που δεν μπορούν να έρθουν",
+          "οι φίλοι από άλλες πόλεις",
+          "να είναι κι αυτοί εκεί",
+          "να είναι κι εκείνοι εκεί",
+          "να συμμετέχουν όλοι οι φίλοι",
+          "οι φίλοι που λείπουν",
+          "να είναι εκεί οι φίλοι από άλλες πόλεις"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Iasonas: first «ένα εστιατόριο», but then «ένα μεγάλο δείπνο στον κήπο του σπιτιού μου», so that the grandmother, who «δεν περπατά εύκολα», and the whole family can come. Dimitra: not a dinner but «μια βόλτα με βάρκα στα νησιά», because «του λείπει η θάλασσα». Nikos: first «ένα βιβλίο», then «ένα βίντεο με μηνύματα από όλους τους φίλους μας», because many friends «ζουν σε άλλες πόλεις και δεν μπορούν να έρθουν».",
+      "tr": "Iasonas: önce «ένα εστιατόριο», sonra «ένα μεγάλο δείπνο στον κήπο του σπιτιού μου»; böylece «δεν περπατά εύκολα» olan büyükanne ve bütün aile gelebilir. Dimitra: yemek değil, «μια βόλτα με βάρκα στα νησιά», çünkü «του λείπει η θάλασσα». Nikos: önce «ένα βιβλίο», sonra «ένα βίντεο με μηνύματα από όλους τους φίλους μας», çünkü birçok arkadaş «ζουν σε άλλες πόλεις και δεν μπορούν να έρθουν»."
+    }
+  },
+  {
+    "id": "b2f2-write-advice",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "b2keg.writing.friendly",
+    "level": "B2",
+    "topics": [
+      "family_history",
+      "advice",
+      "friendly_letter"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα γράμμα σε έναν φίλο σας (180–220 λέξεις).",
+      "en": "Write a letter to a friend (180–220 words).",
+      "tr": "Bir arkadaşınıza mektup yazın (180–220 kelime)."
+    },
+    "prompt": {
+      "el": "Ο φίλος σας ο Μάρκος σάς έγραψε ότι ο προπάππος του καταγόταν από ένα χωριό της Ηπείρου και ότι θα ήθελε να βρει τους συγγενείς του στην Ελλάδα, αλλά δεν ξέρει από πού να ξεκινήσει. Σας ζητά τη συμβουλή σας. Γράψτε του ένα γράμμα. Πείτε του τι να κάνει πρώτα, σε ποιες υπηρεσίες ή ανθρώπους να απευθυνθεί, ποιες δυσκολίες να περιμένει και προσφέρετε να τον βοηθήσετε. Υπογράψτε με το όνομα Άννα.",
+      "en": "Your friend Markos has written that his great-grandfather came from a village in Epirus and that he would like to find his relatives in Greece, but he does not know where to start. He asks for your advice. Write him a letter. Tell him what to do first, which offices or people to turn to, what difficulties to expect, and offer to help him. Sign as Anna.",
+      "tr": "Arkadaşınız Markos, büyük dedesinin Epir'de bir köyden geldiğini ve Yunanistan'daki akrabalarını bulmak istediğini ama nereden başlayacağını bilmediğini yazdı. Sizden tavsiye istiyor. Ona bir mektup yazın. Önce ne yapması gerektiğini, hangi dairelere veya kişilere başvurması gerektiğini, hangi zorlukları bekleyebileceğini söyleyin ve ona yardım etmeyi önerin. Anna adıyla imzalayın."
+    },
+    "words": [
+      180,
+      220
+    ],
+    "must_include": [
+      {
+        "en": "what he should do first",
+        "tr": "önce ne yapması gerektiği"
+      },
+      {
+        "en": "which offices or people to turn to",
+        "tr": "hangi dairelere veya kişilere başvuracağı"
+      },
+      {
+        "en": "the difficulties he should expect",
+        "tr": "bekleyeceği zorluklar"
+      },
+      {
+        "en": "an offer to help him",
+        "tr": "ona yardım etme önerisi"
+      }
+    ],
+    "explain": {
+      "en": "Open warmly («Αγαπητέ Μάρκο», «Χάρηκα με το μήνυμά σου») and close with «Με αγάπη». Give advice with the imperative («μίλησε», «ρώτησε», «γράψε») and with the conditional for what you would do («θα έκανα στη θέση σου»). Use «αν …» clauses for conditions («αν η εκκλησία κρατά βιβλία»), «οπότε» and «μέχρι να» for results and time, and a perfect or past tense for your friend's earlier experience. Keep a friendly register and about 200 words.",
+      "tr": "Sıcak bir girişle başlayın («Αγαπητέ Μάρκο», «Χάρηκα με το μήνυμά σου») ve «Με αγάπη» ile bitirin. Tavsiyeyi emir kipiyle («μίλησε», «ρώτησε», «γράψε») ve ne yapacağınızı koşul kipiyle («θα έκανα στη θέση σου») verin. Koşullar için «αν …» cümleleri («αν η εκκλησία κρατά βιβλία»), sonuç ve zaman için «οπότε» ve «μέχρι να» kullanın; arkadaşınızın daha önceki deneyimi için geçmiş zaman kullanın. Samimi bir üslupta ve yaklaşık 200 kelimede kalın."
+    },
+    "source": {
+      "model_answer": "Αγαπητέ Μάρκο,\n\nΧάρηκα πάρα πολύ με το μήνυμά σου! Η ιδέα να ψάξεις την καταγωγή της οικογένειάς σου είναι υπέροχη και σου εύχομαι να τα καταφέρεις. Επειδή έχω βοηθήσει κι εγώ έναν φίλο μου με κάτι παρόμοιο, θα σου πω τι θα έκανα στη θέση σου.\n\nΠρώτα απ' όλα, μίλησε με τους μεγαλύτερους συγγενείς σου. Ρώτησέ τους πώς λεγόταν ο προπάππους σου, πότε έφυγε από το χωριό και τι θυμούνται για εκείνον. Μάζεψε επίσης παλιά έγγραφα και φωτογραφίες, γιατί θα σου χρειαστούν. Μετά, γράψε στο ληξιαρχείο του δήμου στον οποίο ανήκει σήμερα το χωριό και ζήτησε τα στοιχεία της γέννησής του. Αν η εκκλησία του χωριού κρατά βιβλία βαπτίσεων, μπορεί να βρεις εκεί περισσότερα.\n\nΝα ξέρεις ότι δεν θα είναι εύκολο. Τα ονόματα έχουν συχνά αλλάξει και πολλά αρχεία έχουν χαθεί στον πόλεμο, οπότε μην απογοητευτείς αν δεν βρεις τίποτα από την πρώτη φορά. Όταν ο φίλος μου έψαχνε, χρειάστηκε σχεδόν ένας χρόνος μέχρι να βρει έναν μακρινό ξάδελφο.\n\nΑν θέλεις, μπορώ να γράψω εγώ τα γράμματα στα ελληνικά και, αν έρθεις στην Ελλάδα το καλοκαίρι, θα σε συνοδεύσω στο χωριό. Θα ήταν μια πολύ ωραία εμπειρία για όλους μας!\n\nΓράψε μου πώς πάει.\n\nΜε αγάπη,\nΆννα"
+    }
+  },
+  {
+    "id": "b2f2-speak-interview",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.interview",
+    "level": "B2",
+    "topics": [
+      "origin",
+      "family",
+      "free_time"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "ask": {
+      "en": "Answer three short personal questions about where you come from, your family and your free time.",
+      "tr": "Nereden geldiğin, ailen ve boş zamanın hakkında üç kısa kişisel soruyu yanıtla."
+    },
+    "prompt": {
+      "el": "Από πού κατάγεστε και πού μεγαλώσατε; Πώς είναι η οικογένειά σας και πόσο συχνά βλέπεστε; Τι κάνετε στον ελεύθερο χρόνο σας και με ποιον;",
+      "en": "Where do you come from and where did you grow up? What is your family like and how often do you see each other? What do you do in your free time and with whom?",
+      "tr": "Aslen nerelisiniz ve nerede büyüdünüz? Aileniz nasıl ve ne sıklıkla görüşüyorsunuz? Boş zamanınızda ne yapıyorsunuz ve kiminle?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Κατάγομαι από ένα χωριό κοντά στη θάλασσα, αλλά μεγάλωσα στην πρωτεύουσα, όπου έζησα μέχρι τα είκοσί μου. Η οικογένειά μου είναι μεγάλη: έχω δύο αδέλφια και πολλούς θείους και ξαδέλφια. Βλεπόμασταν κάθε Κυριακή για φαγητό, αλλά τώρα που μένω στο εξωτερικό μιλάμε κυρίως στο τηλέφωνο. Στον ελεύθερο χρόνο μου μου αρέσει να περπατάω στη φύση και να μαγειρεύω με φίλους. Την περασμένη Κυριακή φτιάξαμε μαζί μια παραδοσιακή σούπα και ήταν πολύ ωραία.",
+      "en": "I come from a village near the sea, but I grew up in the capital, where I lived until I was twenty. My family is large: I have two siblings and many uncles, aunts and cousins. We used to see each other every Sunday for a meal, but now that I live abroad we talk mostly on the phone. In my free time I like walking in nature and cooking with friends. Last Sunday we made a traditional soup together and it was very good.",
+      "tr": "Denize yakın bir köyden geliyorum ama başkentte büyüdüm; yirmili yaşlarıma kadar orada yaşadım. Ailem büyük: iki kardeşim ve çok sayıda amcam, teyzem ve kuzenim var. Eskiden her pazar yemek için görüşürdük ama şimdi yurt dışında yaşadığım için çoğunlukla telefonda konuşuyoruz. Boş zamanımda doğada yürümeyi ve arkadaşlarla yemek yapmayı severim. Geçen pazar birlikte geleneksel bir çorba yaptık ve çok güzeldi."
+    },
+    "useful": [
+      "Κατάγομαι από …, αλλά μεγάλωσα στο/στη …",
+      "Η οικογένειά μου είναι …",
+      "Βλεπόμαστε κάθε … / Μιλάμε στο τηλέφωνο …",
+      "Στον ελεύθερο χρόνο μου μου αρέσει να …"
+    ],
+    "explain": {
+      "en": "Answer all three questions in full sentences with a detail each. Use the past for where you grew up («μεγάλωσα»), the present for family and how often you meet, and a recent example in the past for your free time («την περασμένη Κυριακή …»).",
+      "tr": "Üç soruyu da, her biri bir ayrıntıyla, tam cümlelerle yanıtlayın. Nerede büyüdüğünüz için geçmiş zamanı («μεγάλωσα»), aile ve görüşme sıklığı için şimdiki zamanı, boş zamanınız için geçmişte yakın bir örneği («την περασμένη Κυριακή …») kullanın."
+    }
+  },
+  {
+    "id": "b2f2-speak-monologue",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.monologue",
+    "level": "B2",
+    "topics": [
+      "technology",
+      "family",
+      "society"
+    ],
+    "rubric": {
+      "el": "Αναπτύσσω την άποψή μου.",
+      "en": "Develop your view.",
+      "tr": "Görüşünü geliştir."
+    },
+    "ask": {
+      "en": "Develop your view for about two minutes: do screens bring families closer or push them apart? Give two reasons, an example and a conclusion.",
+      "tr": "Yaklaşık iki dakika görüşünü geliştir: ekranlar aileleri birbirine yaklaştırır mı, uzaklaştırır mı? İki gerekçe, bir örnek ve bir sonuç ver."
+    },
+    "prompt": {
+      "el": "Οι οθόνες φέρνουν πιο κοντά ή πιο μακριά τα μέλη μιας οικογένειας; Τι κερδίζουμε και τι χάνουμε;",
+      "en": "Do screens bring the members of a family closer together or further apart? What do we gain and what do we lose?",
+      "tr": "Ekranlar bir ailenin üyelerini birbirine yaklaştırır mı, uzaklaştırır mı? Ne kazanıyoruz, ne kaybediyoruz?"
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Κατά τη γνώμη μου, οι οθόνες κάνουν και τα δύο, αλλά το αποτέλεσμα εξαρτάται από το πώς τις χρησιμοποιούμε. Πρώτον, χάρη στις βιντεοκλήσεις, μια οικογένεια που ζει σε διαφορετικές χώρες μπορεί να μιλάει κάθε μέρα. Η γιαγιά μου, για παράδειγμα, βλέπει τα εγγόνια της κάθε Κυριακή, ενώ παλιότερα οι συγγενείς έγραφαν γράμματα που έφταναν μετά από δύο εβδομάδες. Δεύτερον, όμως, όταν η οικογένεια βρίσκεται στο ίδιο δωμάτιο και ο καθένας κοιτάζει το κινητό του, είναι σαν να είναι όλοι μακριά ο ένας από τον άλλον. Αν οι γονείς έβαζαν μερικούς κανόνες, όπως να μην υπάρχουν κινητά στο τραπέζι, θα μιλούσαν περισσότερο μεταξύ τους. Παρόλο που η τεχνολογία έχει μειονεκτήματα, δεν θα ήθελα να την απαγορεύσω. Συμπερασματικά, νομίζω ότι οι οθόνες μάς φέρνουν πιο κοντά όταν είμαστε μακριά και πιο μακριά όταν είμαστε κοντά, γι' αυτό χρειάζονται μέτρο.",
+      "en": "In my opinion, screens do both, but the result depends on how we use them. First, thanks to video calls, a family that lives in different countries can talk every day. My grandmother, for example, sees her grandchildren every Sunday, while in the past relatives wrote letters that arrived after two weeks. Second, however, when the family is in the same room and everyone looks at their own phone, it is as if everyone were far from one another. If parents set a few rules, such as no phones at the table, they would talk more with each other. Although technology has disadvantages, I would not want to ban it. In conclusion, I think screens bring us closer when we are far apart and further apart when we are close, so they need moderation.",
+      "tr": "Bence ekranlar ikisini de yapıyor ama sonuç onları nasıl kullandığımıza bağlı. Birincisi, görüntülü aramalar sayesinde farklı ülkelerde yaşayan bir aile her gün konuşabiliyor. Örneğin büyükannem torunlarını her pazar görüyor; eskiden akrabalar iki hafta sonra ulaşan mektuplar yazıyordu. İkincisi ise aile aynı odadayken herkes kendi telefonuna bakıyorsa, sanki herkes birbirinden uzaktadır. Ebeveynler masada telefon olmasın gibi birkaç kural koysalardı birbirleriyle daha çok konuşurlardı. Teknolojinin dezavantajları olsa da onu yasaklamak istemezdim. Sonuç olarak bence ekranlar uzakta olduğumuzda bizi yaklaştırıyor, yakınken uzaklaştırıyor; bu yüzden ölçülü kullanılmalı."
+    },
+    "useful": [
+      "Κατά τη γνώμη μου …",
+      "Πρώτον … Δεύτερον …",
+      "Για παράδειγμα …",
+      "Αν οι γονείς έβαζαν …, θα …",
+      "Παρόλο που …",
+      "Συμπερασματικά …"
+    ],
+    "explain": {
+      "en": "Give a view, two reasons, an example and a conclusion. Use an unreal condition («Αν οι γονείς έβαζαν …, θα μιλούσαν …») for a possible change and a concession («Παρόλο που …») for the other side.",
+      "tr": "Bir görüş, iki gerekçe, bir örnek ve bir sonuç söyleyin. Olası bir değişiklik için gerçek dışı koşulu («Αν οι γονείς έβαζαν …, θα μιλούσαν …») ve karşı taraf için ödünlemeyi («Παρόλο που …») kullanın."
+    }
+  },
+  {
+    "id": "b2f2-speak-discussion",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.discussion",
+    "level": "B2",
+    "topics": [
+      "volunteering",
+      "school",
+      "society"
+    ],
+    "rubric": {
+      "el": "Λέω τη γνώμη μου με επιχειρήματα.",
+      "en": "Give your opinion with arguments.",
+      "tr": "Görüşünü gerekçeleriyle söyle."
+    },
+    "ask": {
+      "en": "Argue the opposite view to the other candidate's: she says volunteering should be compulsory in schools; you argue that it should stay a free choice. Give two reasons, an example and a conclusion.",
+      "tr": "Diğer adayın görüşünün tersini savun: o, okullarda gönüllü çalışmanın zorunlu olması gerektiğini söylüyor; sen bunun özgür bir seçim kalması gerektiğini savun. İki gerekçe, bir örnek ve bir sonuç ver."
+    },
+    "prompt": {
+      "el": "Η άλλη υποψήφια πιστεύει ότι η εθελοντική εργασία πρέπει να είναι υποχρεωτική για όλους τους μαθητές του λυκείου, επειδή έτσι μαθαίνουν να βοηθούν τους άλλους. Εσείς πιστεύετε ότι πρέπει να παραμείνει ελεύθερη επιλογή. Απαντήστε στην άποψή της, δώστε δύο επιχειρήματα και ένα παράδειγμα και καταλήξτε σε συμπέρασμα.",
+      "en": "The other candidate believes that volunteer work should be compulsory for all upper-secondary pupils, because that way they learn to help others. You believe it should remain a free choice. Respond to her view, give two arguments and an example, and reach a conclusion.",
+      "tr": "Diğer aday, bu sayede başkalarına yardım etmeyi öğrendikleri için gönüllü çalışmanın tüm lise öğrencileri için zorunlu olması gerektiğini düşünüyor. Siz bunun özgür bir seçim kalması gerektiğini düşünüyorsunuz. Onun görüşüne yanıt verin, iki gerekçe ve bir örnek verin ve bir sonuca varın."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Καταλαβαίνω τη θέση σου και συμφωνώ ότι οι νέοι έχουν πολλά να μάθουν από τον εθελοντισμό. Εγώ όμως πιστεύω ότι πρέπει να παραμείνει ελεύθερη επιλογή. Πρώτον, ο εθελοντισμός έχει νόημα μόνο όταν το θέλεις πραγματικά: όποιος αναγκάζεται, κάνει τη δουλειά βιαστικά και χωρίς κανένα ενδιαφέρον. Δεύτερον, οι μαθητές έχουν ήδη πολλές υποχρεώσεις και αν τους βάζαμε και άλλη, πολλοί θα το έβλεπαν σαν τιμωρία. Για παράδειγμα, μια φίλη μου έκανε ώρες κοινωνικής εργασίας επειδή το απαιτούσε το σχολείο της και μου είπε ότι δεν θα το ξανάκανε ποτέ. Από την άλλη πλευρά, δεν διαφωνώ ότι το σχολείο μπορεί να βοηθήσει, για παράδειγμα με μια ενημέρωση και με προτάσεις. Συμπερασματικά, νομίζω ότι οι νέοι πρέπει να ενθαρρύνονται, όχι να αναγκάζονται.",
+      "en": "I understand your position and I agree that young people have a lot to learn from volunteering. But I believe it should remain a free choice. First, volunteering makes sense only when you really want it: whoever is forced does the job in a hurry and without any interest. Second, pupils already have many obligations, and if we added another, many would see it as a punishment. For example, a friend of mine did hours of community work because her school required it and she told me she would never do it again. On the other hand, I do not disagree that the school can help, for example with information and suggestions. In conclusion, I think young people should be encouraged, not forced.",
+      "tr": "Konumunu anlıyorum ve gençlerin gönüllülükten öğreneceği çok şey olduğuna katılıyorum. Ama bence bu özgür bir seçim kalmalı. Birincisi, gönüllülük ancak gerçekten istediğinde anlamlıdır: zorlanan kişi işi aceleyle ve hiç ilgi duymadan yapar. İkincisi, öğrencilerin zaten birçok yükümlülüğü var ve bir tane daha eklersek çoğu bunu ceza gibi görür. Örneğin bir arkadaşım okulu şart koştuğu için toplum hizmeti saatleri yaptı ve bir daha asla yapmayacağını söyledi. Öte yandan okulun örneğin bilgilendirme ve önerilerle yardımcı olabileceğine itiraz etmiyorum. Sonuç olarak bence gençler teşvik edilmeli, zorlanmamalı."
+    },
+    "useful": [
+      "Καταλαβαίνω τη θέση σου, αλλά …",
+      "Συμφωνώ ότι …, όμως …",
+      "Από την άλλη πλευρά …",
+      "Αν τους βάζαμε …, θα …",
+      "Συμπερασματικά …"
+    ],
+    "explain": {
+      "en": "Start by acknowledging the other view, then argue yours with two reasons and an example. Use an unreal condition («αν τους βάζαμε …, θα το έβλεπαν …») and contrast words («όμως», «από την άλλη πλευρά»).",
+      "tr": "Önce karşı görüşü kabul edin, sonra kendi görüşünüzü iki gerekçe ve bir örnekle savunun. Gerçek dışı bir koşul («αν τους βάζαμε …, θα το έβλεπαν …») ve karşıtlık sözcükleri («όμως», «από την άλλη πλευρά») kullanın."
+    }
+  }
+]

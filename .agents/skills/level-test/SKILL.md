@@ -1,13 +1,13 @@
 ---
 name: level-test
-description: Write another form of a level test of the Oknos book (A1, A2 or B1): a short test in the real exam's format, with new questions, checked twice and solved blind, that the learner takes from the Exam screen's road. Use when the learner says "give me another A1 test", "write a new form", "I took all the forms", "bir A1 testi daha", "yeni bir form yaz", "seviye testini tekrar çözmek istiyorum", or when the Exam screen's next step asks for a form.
+description: Write another form of a level test of the Oknos courses (A1, A2, B1 or B2): a short test in the real exam's format, with new questions, checked twice and solved blind, that the learner takes from the Exam screen's road. Use when the learner says "give me another A1 test", "write a new form", "I took all the forms", "bir A1 testi daha", "yeni bir form yaz", "seviye testini tekrar çözmek istiyorum", or when the Exam screen's next step asks for a form.
 ---
 
 # Another form of a level test
 
-The book's level tests (`docs/design/EXAM-AND-LEVEL-TESTS.md`) are optional, short tests in the real exam's format at the end of each level: A1 after lesson 12, A2 after lesson 24, B1 after the bridge. Each form counts once, so a learner who has taken the shipped forms needs a new one. A wrong key in a test is worse than in practice: there is no feedback until the part is handed in, and it misleads the verdict. So every form is checked twice and solved blind before it is offered.
+The book's level tests (`docs/design/EXAM-AND-LEVEL-TESTS.md`) are optional, short tests in the real exam's format at the end of each level: A1 after lesson 12, A2 after lesson 24, B1 after the bridge (in the Oknos B1 course, after its chapter b1-13), B2 at the end of the Oknos B2 course (b2-13). The Exam screen's road shows the tests of the learner's active course. Each form counts once, so a learner who has taken the shipped forms needs a new one. A wrong key in a test is worse than in practice: there is no feedback until the part is handed in, and it misleads the verdict. So every form is checked twice and solved blind before it is offered.
 
-**First read** `docs/COACHING.md` (§2 the learner, §5 the quality rules, §12 mocks), the design's §5 (direction B) and §6.2 (the form specification), and the blueprint of the level: `exams/level-a1.json`, `level-a2.json` or `level-b1.json`. Its units, task ids, item types and question counts are binding.
+**First read** `docs/COACHING.md` (§2 the learner, §5 the quality rules, §12 mocks), the design's §5 (direction B) and §6.2 (the form specification), and the blueprint of the level: `exams/level-a1.json`, `level-a2.json`, `level-b1.json` or `level-b2.json`. Its units, task ids, item types and question counts are binding.
 
 ## 1. Which level
 
@@ -21,8 +21,8 @@ Read the shipped forms of that level in `content/open/level-tests/items/` and **
 
 Write a new form with the same shape and difficulty and **different situations, texts, dialogues and speaking cards** from every existing form and from what the learner has met (`covered`, `recent_wrong` in the report). Topics from the learner's life where they fit (COACHING §2).
 
-- The level's words and grammar only: A1 uses lessons 1–12 and `content/open/oknos-book/items/words-a1.json`; A2 lessons 1–24 and words A1–A2; B1 the bridge and `beyond_a2`. Search the chapters (`content/open/oknos-book/lessons/`) before using a form you are unsure is taught.
-- Tags: A1 items carry the level's own tags (`lt-a1.*`); A2 and B1 items carry **the real exam's tags** the level task accepts (its `accepts` in the blueprint, e.g. `a2ltr.reading.notices_tf`), so their answers count for the exam's readiness. `level` is the level.
+- The level's words and grammar only: A1 uses lessons 1–12 and `content/open/oknos-book/items/words-a1.json`; A2 lessons 1–24 and words A1–A2; B1 the bridge and `beyond_a2` (for a learner in the Oknos B1 course, also its chapters, `content/open/oknos-b1/lessons/`); B2 the Oknos B2 course's chapters and outline (`content/open/oknos-b2/lessons/`) and `beyond_b1`. Search the chapters (`content/open/oknos-book/lessons/`) before using a form you are unsure is taught.
+- Tags: A1 items carry the level's own tags (`lt-a1.*`); A2, B1 and B2 items carry **the real exam's tags** the level task accepts (its `accepts` in the blueprint, e.g. `a2ltr.reading.notices_tf`), so their answers count for the exam's readiness. `level` is the level.
 - History (A2): facts only from the official syllabus, in your own words; a `source` with the syllabus section.
 - Every question has `explain` {en, tr} quoting the words that decide it; rubrics in the exam's Greek wording with en/tr; each part opens with its easiest task.
 

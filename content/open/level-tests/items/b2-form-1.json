@@ -1,0 +1,862 @@
+[
+  {
+    "id": "b2f1-read-house-1",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "family"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Πριν από τέσσερα χρόνια δούλευα ως λογίστρια σε μια εταιρεία στην Αθήνα και περίμενα όλη τη χρονιά τις διακοπές μου. Τότε πέθανε η θεία μου η Ευδοκία και μου άφησε το πέτρινο σπίτι της οικογένειας στη Σίφνο, που ήταν κλειστό εδώ και είκοσι χρόνια. Όταν πήγα να το δω, η στέγη είχε πέσει σε δύο δωμάτια και η αυλή είχε γεμίσει αγκάθια. Οποιοσδήποτε άλλος θα το είχε πουλήσει αμέσως. Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας, όταν ο παππούς μου έχτιζε τον τοίχο της αυλής χωρίς να βιάζεται, και αποφάσισα να μείνω.\nΠαραιτήθηκα τον Σεπτέμβριο. Οι συνάδελφοί μου πίστευαν ότι είχα τρελαθεί και ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω. Το πρώτο διάστημα ήταν πιο δύσκολο απ' όσο περίμενα. Ο πρώτος μάστορας που βρήκα ζήτησε τόσα χρήματα, που κατάλαβα ότι έπρεπε να μάθω μόνη μου τα βασικά: να ανακατεύω τον ασβέστη, να στερεώνω τις πέτρες, να διαβάζω τα σχέδια. Αν δεν με είχε βοηθήσει ο γείτονας, ο κύριος Μανώλης, ένας συνταξιούχος χτίστης, νομίζω ότι θα τα είχα παρατήσει τον πρώτο χειμώνα.\nΗ μεγάλη έκπληξη ήρθε την άνοιξη. Ενώ έσκαβα στην αυλή για να στηρίξω τον τοίχο, βρήκα κάτω από το χώμα μια παλιά δεξαμενή για βρόχινο νερό. Ο κύριος Μανώλης μού εξήγησε ότι την είχαν χτίσει οι πρόγονοί μου πριν από δύο αιώνες και ότι, χάρη σε αυτήν, το σπίτι δεν έμενε ποτέ χωρίς νερό. Εγώ είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω. Τελικά την καθάρισα και τώρα ποτίζω τον κήπο με το νερό της βροχής.\nΣήμερα το σπίτι δεν είναι τέλειο: η στέγη ακόμη στάζει όταν φυσάει νοτιάς και οι περαστικοί μού χτυπούν την πόρτα, νομίζοντας ότι είναι ταβέρνα. Τα Σαββατοκύριακα έρχονται φίλοι από την Αθήνα και τρώμε όλοι μαζί στην αυλή, κάτω από τη συκιά. Ωστόσο δεν το μετανιώνω ούτε στιγμή. Δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα, αλλά δεν έχω νιώσει ποτέ τόσο ελεύθερη."
+    },
+    "prompt": {
+      "el": "Όταν είδε το σπίτι κατεστραμμένο, η αφηγήτρια αποφάσισε να μείνει, επειδή…",
+      "en": "When she saw the house in ruins, the narrator decided to stay, because…",
+      "tr": "Evi harap hâlde görünce anlatıcı kalmaya karar verdi, çünkü…"
+    },
+    "options": [
+      "ο αδελφός της την έπεισε ότι το σπίτι θα αποκτούσε μεγάλη αξία.",
+      "θυμήθηκε πόσο καλά περνούσε εκεί όταν ήταν παιδί.",
+      "δεν βρήκε κανέναν που να θέλει να το αγοράσει.",
+      "η θεία της της είχε ζητήσει να μην το πουλήσει ποτέ."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας»: the childhood summers decide it (B). The brother only says she will come back; no buyer, and no request from the aunt («μου άφησε το σπίτι»), is mentioned.",
+      "tr": "«Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας»: karar çocukluk yazlarıdır (B). Kardeş yalnızca geri döneceğini söyler; ne alıcı sorunu ne de teyzenin bir isteği geçer («μου άφησε το σπίτι»)."
+    }
+  },
+  {
+    "id": "b2f1-read-house-2",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "family",
+      "renovation"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Πριν από τέσσερα χρόνια δούλευα ως λογίστρια σε μια εταιρεία στην Αθήνα και περίμενα όλη τη χρονιά τις διακοπές μου. Τότε πέθανε η θεία μου η Ευδοκία και μου άφησε το πέτρινο σπίτι της οικογένειας στη Σίφνο, που ήταν κλειστό εδώ και είκοσι χρόνια. Όταν πήγα να το δω, η στέγη είχε πέσει σε δύο δωμάτια και η αυλή είχε γεμίσει αγκάθια. Οποιοσδήποτε άλλος θα το είχε πουλήσει αμέσως. Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας, όταν ο παππούς μου έχτιζε τον τοίχο της αυλής χωρίς να βιάζεται, και αποφάσισα να μείνω.\nΠαραιτήθηκα τον Σεπτέμβριο. Οι συνάδελφοί μου πίστευαν ότι είχα τρελαθεί και ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω. Το πρώτο διάστημα ήταν πιο δύσκολο απ' όσο περίμενα. Ο πρώτος μάστορας που βρήκα ζήτησε τόσα χρήματα, που κατάλαβα ότι έπρεπε να μάθω μόνη μου τα βασικά: να ανακατεύω τον ασβέστη, να στερεώνω τις πέτρες, να διαβάζω τα σχέδια. Αν δεν με είχε βοηθήσει ο γείτονας, ο κύριος Μανώλης, ένας συνταξιούχος χτίστης, νομίζω ότι θα τα είχα παρατήσει τον πρώτο χειμώνα.\nΗ μεγάλη έκπληξη ήρθε την άνοιξη. Ενώ έσκαβα στην αυλή για να στηρίξω τον τοίχο, βρήκα κάτω από το χώμα μια παλιά δεξαμενή για βρόχινο νερό. Ο κύριος Μανώλης μού εξήγησε ότι την είχαν χτίσει οι πρόγονοί μου πριν από δύο αιώνες και ότι, χάρη σε αυτήν, το σπίτι δεν έμενε ποτέ χωρίς νερό. Εγώ είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω. Τελικά την καθάρισα και τώρα ποτίζω τον κήπο με το νερό της βροχής.\nΣήμερα το σπίτι δεν είναι τέλειο: η στέγη ακόμη στάζει όταν φυσάει νοτιάς και οι περαστικοί μού χτυπούν την πόρτα, νομίζοντας ότι είναι ταβέρνα. Τα Σαββατοκύριακα έρχονται φίλοι από την Αθήνα και τρώμε όλοι μαζί στην αυλή, κάτω από τη συκιά. Ωστόσο δεν το μετανιώνω ούτε στιγμή. Δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα, αλλά δεν έχω νιώσει ποτέ τόσο ελεύθερη."
+    },
+    "prompt": {
+      "el": "Ο αδελφός της αφηγήτριας πίστευε ότι…",
+      "en": "The narrator's brother believed that…",
+      "tr": "Anlatıcının kardeşi şuna inanıyordu:"
+    },
+    "options": [
+      "η απόφασή της δεν θα κρατούσε περισσότερο από έναν χρόνο.",
+      "έπρεπε να πουλήσει το σπίτι σε έναν ξένο αγοραστή.",
+      "θα έβρισκε εύκολα έναν καλό μάστορα στο νησί.",
+      "η οικογένεια θα της έδινε χρήματα για την ανακαίνιση."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "«ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω»: he expects her to give up and return within a year (A). The text says nothing of a foreign buyer, an easy master builder or money from the family; it is the colleagues who think she has gone mad.",
+      "tr": "«ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω»: bir yıl içinde vazgeçip döneceğini düşünür (A). Metinde yabancı bir alıcıdan, kolay bulunan bir ustadan ya da aileden gelecek paradan söz edilmez; çıldırdığını düşünenler iş arkadaşlarıdır."
+    }
+  },
+  {
+    "id": "b2f1-read-house-3",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "renovation",
+      "environment"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Πριν από τέσσερα χρόνια δούλευα ως λογίστρια σε μια εταιρεία στην Αθήνα και περίμενα όλη τη χρονιά τις διακοπές μου. Τότε πέθανε η θεία μου η Ευδοκία και μου άφησε το πέτρινο σπίτι της οικογένειας στη Σίφνο, που ήταν κλειστό εδώ και είκοσι χρόνια. Όταν πήγα να το δω, η στέγη είχε πέσει σε δύο δωμάτια και η αυλή είχε γεμίσει αγκάθια. Οποιοσδήποτε άλλος θα το είχε πουλήσει αμέσως. Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας, όταν ο παππούς μου έχτιζε τον τοίχο της αυλής χωρίς να βιάζεται, και αποφάσισα να μείνω.\nΠαραιτήθηκα τον Σεπτέμβριο. Οι συνάδελφοί μου πίστευαν ότι είχα τρελαθεί και ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω. Το πρώτο διάστημα ήταν πιο δύσκολο απ' όσο περίμενα. Ο πρώτος μάστορας που βρήκα ζήτησε τόσα χρήματα, που κατάλαβα ότι έπρεπε να μάθω μόνη μου τα βασικά: να ανακατεύω τον ασβέστη, να στερεώνω τις πέτρες, να διαβάζω τα σχέδια. Αν δεν με είχε βοηθήσει ο γείτονας, ο κύριος Μανώλης, ένας συνταξιούχος χτίστης, νομίζω ότι θα τα είχα παρατήσει τον πρώτο χειμώνα.\nΗ μεγάλη έκπληξη ήρθε την άνοιξη. Ενώ έσκαβα στην αυλή για να στηρίξω τον τοίχο, βρήκα κάτω από το χώμα μια παλιά δεξαμενή για βρόχινο νερό. Ο κύριος Μανώλης μού εξήγησε ότι την είχαν χτίσει οι πρόγονοί μου πριν από δύο αιώνες και ότι, χάρη σε αυτήν, το σπίτι δεν έμενε ποτέ χωρίς νερό. Εγώ είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω. Τελικά την καθάρισα και τώρα ποτίζω τον κήπο με το νερό της βροχής.\nΣήμερα το σπίτι δεν είναι τέλειο: η στέγη ακόμη στάζει όταν φυσάει νοτιάς και οι περαστικοί μού χτυπούν την πόρτα, νομίζοντας ότι είναι ταβέρνα. Τα Σαββατοκύριακα έρχονται φίλοι από την Αθήνα και τρώμε όλοι μαζί στην αυλή, κάτω από τη συκιά. Ωστόσο δεν το μετανιώνω ούτε στιγμή. Δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα, αλλά δεν έχω νιώσει ποτέ τόσο ελεύθερη."
+    },
+    "prompt": {
+      "el": "Όταν βρήκε τη δεξαμενή, η αφηγήτρια αρχικά σκόπευε…",
+      "en": "When she found the cistern, the narrator at first intended…",
+      "tr": "Sarnıcı bulduğunda anlatıcı başta şunu düşünüyordu:"
+    },
+    "options": [
+      "να τη μετατρέψει σε μια μικρή πισίνα.",
+      "να τη σκεπάσει, επειδή υπέθετε ότι η επισκευή της θα ήταν ακριβή.",
+      "να την πουλήσει μαζί με το υπόλοιπο σπίτι.",
+      "να ποτίσει αμέσως τον κήπο με το νερό της."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω»: she meant to close it for fear of the cost (B). Using it for the garden is what she did in the end («ποτίζω τον κήπο»), not her first plan; a pool and a sale are not in the text.",
+      "tr": "«είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω»: masraftan korktuğu için kapatmayı düşünüyordu (B). Bahçeyi sulamak sonunda yaptığı şeydir («ποτίζω τον κήπο»), ilk planı değil; havuz ve satış metinde yok."
+    }
+  },
+  {
+    "id": "b2f1-read-house-4",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "work",
+      "housing"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Πριν από τέσσερα χρόνια δούλευα ως λογίστρια σε μια εταιρεία στην Αθήνα και περίμενα όλη τη χρονιά τις διακοπές μου. Τότε πέθανε η θεία μου η Ευδοκία και μου άφησε το πέτρινο σπίτι της οικογένειας στη Σίφνο, που ήταν κλειστό εδώ και είκοσι χρόνια. Όταν πήγα να το δω, η στέγη είχε πέσει σε δύο δωμάτια και η αυλή είχε γεμίσει αγκάθια. Οποιοσδήποτε άλλος θα το είχε πουλήσει αμέσως. Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας, όταν ο παππούς μου έχτιζε τον τοίχο της αυλής χωρίς να βιάζεται, και αποφάσισα να μείνω.\nΠαραιτήθηκα τον Σεπτέμβριο. Οι συνάδελφοί μου πίστευαν ότι είχα τρελαθεί και ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω. Το πρώτο διάστημα ήταν πιο δύσκολο απ' όσο περίμενα. Ο πρώτος μάστορας που βρήκα ζήτησε τόσα χρήματα, που κατάλαβα ότι έπρεπε να μάθω μόνη μου τα βασικά: να ανακατεύω τον ασβέστη, να στερεώνω τις πέτρες, να διαβάζω τα σχέδια. Αν δεν με είχε βοηθήσει ο γείτονας, ο κύριος Μανώλης, ένας συνταξιούχος χτίστης, νομίζω ότι θα τα είχα παρατήσει τον πρώτο χειμώνα.\nΗ μεγάλη έκπληξη ήρθε την άνοιξη. Ενώ έσκαβα στην αυλή για να στηρίξω τον τοίχο, βρήκα κάτω από το χώμα μια παλιά δεξαμενή για βρόχινο νερό. Ο κύριος Μανώλης μού εξήγησε ότι την είχαν χτίσει οι πρόγονοί μου πριν από δύο αιώνες και ότι, χάρη σε αυτήν, το σπίτι δεν έμενε ποτέ χωρίς νερό. Εγώ είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω. Τελικά την καθάρισα και τώρα ποτίζω τον κήπο με το νερό της βροχής.\nΣήμερα το σπίτι δεν είναι τέλειο: η στέγη ακόμη στάζει όταν φυσάει νοτιάς και οι περαστικοί μού χτυπούν την πόρτα, νομίζοντας ότι είναι ταβέρνα. Τα Σαββατοκύριακα έρχονται φίλοι από την Αθήνα και τρώμε όλοι μαζί στην αυλή, κάτω από τη συκιά. Ωστόσο δεν το μετανιώνω ούτε στιγμή. Δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα, αλλά δεν έχω νιώσει ποτέ τόσο ελεύθερη."
+    },
+    "prompt": {
+      "el": "Πώς νιώθει η αφηγήτρια σήμερα για την απόφασή της;",
+      "en": "How does the narrator feel today about her decision?",
+      "tr": "Anlatıcı bugün kararı hakkında ne hissediyor?"
+    },
+    "options": [
+      "Μετανιώνει, γιατί το σπίτι έχει ακόμη προβλήματα.",
+      "Είναι ευχαριστημένη, αν και κερδίζει λιγότερα χρήματα και το σπίτι δεν είναι τέλειο.",
+      "Είναι ευχαριστημένη, επειδή κερδίζει περισσότερα χρήματα απ' ό,τι στην Αθήνα.",
+      "Σκέφτεται να κάνει το σπίτι ταβέρνα, αφού την παίρνουν για ταβερνιάρισσα."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«δεν το μετανιώνω ούτε στιγμή» and «δεν έχω νιώσει ποτέ τόσο ελεύθερη», although «δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα» and the roof still leaks (B). A is the opposite; C contradicts the money; in D passers-by only think the house is a tavern.",
+      "tr": "«δεν το μετανιώνω ούτε στιγμή» ve «δεν έχω νιώσει ποτέ τόσο ελεύθερη», oysa «δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα» ve çatı hâlâ damlıyor (B). A tersidir; C parayla çelişir; D'de yoldan geçenler evi yalnızca taverna sanıyor."
+    }
+  },
+  {
+    "id": "b2f1-read-summary-house",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.summary",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "renovation"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και συμπληρώστε την περίληψη. Τρεις λέξεις περισσεύουν.",
+      "en": "Read the text and complete the summary. Three words are not needed.",
+      "tr": "Metni okuyun ve özeti tamamlayın. Üç kelime fazladır."
+    },
+    "stimulus": {
+      "text": "Πριν από τέσσερα χρόνια δούλευα ως λογίστρια σε μια εταιρεία στην Αθήνα και περίμενα όλη τη χρονιά τις διακοπές μου. Τότε πέθανε η θεία μου η Ευδοκία και μου άφησε το πέτρινο σπίτι της οικογένειας στη Σίφνο, που ήταν κλειστό εδώ και είκοσι χρόνια. Όταν πήγα να το δω, η στέγη είχε πέσει σε δύο δωμάτια και η αυλή είχε γεμίσει αγκάθια. Οποιοσδήποτε άλλος θα το είχε πουλήσει αμέσως. Εγώ όμως θυμήθηκα τα καλοκαίρια της παιδικής μου ηλικίας, όταν ο παππούς μου έχτιζε τον τοίχο της αυλής χωρίς να βιάζεται, και αποφάσισα να μείνω.\nΠαραιτήθηκα τον Σεπτέμβριο. Οι συνάδελφοί μου πίστευαν ότι είχα τρελαθεί και ο αδελφός μου μού έλεγε ότι σε έναν χρόνο θα γύριζα πίσω. Το πρώτο διάστημα ήταν πιο δύσκολο απ' όσο περίμενα. Ο πρώτος μάστορας που βρήκα ζήτησε τόσα χρήματα, που κατάλαβα ότι έπρεπε να μάθω μόνη μου τα βασικά: να ανακατεύω τον ασβέστη, να στερεώνω τις πέτρες, να διαβάζω τα σχέδια. Αν δεν με είχε βοηθήσει ο γείτονας, ο κύριος Μανώλης, ένας συνταξιούχος χτίστης, νομίζω ότι θα τα είχα παρατήσει τον πρώτο χειμώνα.\nΗ μεγάλη έκπληξη ήρθε την άνοιξη. Ενώ έσκαβα στην αυλή για να στηρίξω τον τοίχο, βρήκα κάτω από το χώμα μια παλιά δεξαμενή για βρόχινο νερό. Ο κύριος Μανώλης μού εξήγησε ότι την είχαν χτίσει οι πρόγονοί μου πριν από δύο αιώνες και ότι, χάρη σε αυτήν, το σπίτι δεν έμενε ποτέ χωρίς νερό. Εγώ είχα σκοπό να την κλείσω, επειδή νόμιζα ότι θα κόστιζε πολύ να την επισκευάσω. Τελικά την καθάρισα και τώρα ποτίζω τον κήπο με το νερό της βροχής.\nΣήμερα το σπίτι δεν είναι τέλειο: η στέγη ακόμη στάζει όταν φυσάει νοτιάς και οι περαστικοί μού χτυπούν την πόρτα, νομίζοντας ότι είναι ταβέρνα. Τα Σαββατοκύριακα έρχονται φίλοι από την Αθήνα και τρώμε όλοι μαζί στην αυλή, κάτω από τη συκιά. Ωστόσο δεν το μετανιώνω ούτε στιγμή. Δεν έχω κερδίσει ποτέ τόσο λίγα χρήματα, αλλά δεν έχω νιώσει ποτέ τόσο ελεύθερη."
+    },
+    "text": "Μια λογίστρια από την Αθήνα {1} ένα πέτρινο σπίτι από τη θεία της και αποφάσισε να το κρατήσει. {2} ο πρώτος μάστορας ζήτησε πολλά χρήματα, έμαθε μόνη της τις βασικές εργασίες. Χάρη στη {3} του γείτονά της, ενός συνταξιούχου χτίστη, δεν τα παράτησε τον πρώτο χειμώνα. Την άνοιξη βρήκε στην αυλή μια παλιά {4} νερού, την οποία τελικά καθάρισε και χρησιμοποιεί.",
+    "bank": [
+      "δεξαμενή",
+      "αγόρασε",
+      "βοήθεια",
+      "Παρόλο που",
+      "κληρονόμησε",
+      "στέγη",
+      "Επειδή"
+    ],
+    "answer": {
+      "1": "κληρονόμησε",
+      "2": "Επειδή",
+      "3": "βοήθεια",
+      "4": "δεξαμενή"
+    },
+    "translation": {
+      "en": "An accountant from Athens inherited a stone house from her aunt and decided to keep it. Because the first master builder asked for a lot of money, she learned the basic jobs herself. Thanks to the help of her neighbour, a retired mason, she did not give up in the first winter. In the spring she found in the yard an old water tank, which she finally cleaned and uses.",
+      "tr": "Atinalı bir muhasebeci, teyzesinden taş bir ev miras aldı ve onu tutmaya karar verdi. İlk usta çok para istediği için temel işleri kendisi öğrendi. Emekli bir duvar ustası olan komşusunun yardımı sayesinde ilk kışta vazgeçmedi. İlkbaharda avluda eski bir su sarnıcı buldu, onu sonunda temizledi ve kullanıyor."
+    },
+    "explain": {
+      "en": "{1}: the house came to her by the aunt's death, «μου άφησε το πέτρινο σπίτι», so «κληρονόμησε», not «αγόρασε». {2}: the high price is the reason, so «Επειδή» (cf. «ζήτησε τόσα χρήματα, που…»), not the concession «Παρόλο που». {3}: after «Χάρη στη» a noun is needed: «βοήθεια» («Αν δεν με είχε βοηθήσει ο γείτονας»). {4}: «μια παλιά δεξαμενή για βρόχινο νερό»; «στέγη» (the roof) is in the text, but it fell in; it holds no water.",
+      "tr": "{1}: ev teyzenin ölümüyle ona kaldı, «μου άφησε το πέτρινο σπίτι», bu yüzden «κληρονόμησε», «αγόρασε» değil. {2}: yüksek fiyat nedendir, bu yüzden «Επειδή» («ζήτησε τόσα χρήματα, που…»), ödünleme «Παρόλο που» değil. {3}: «Χάρη στη» sonrası bir ad gerekir: «βοήθεια» («Αν δεν με είχε βοηθήσει ο γείτονας»). {4}: «μια παλιά δεξαμενή για βρόχινο νερό»; «στέγη» (çatı) metinde geçiyor, ama çökmüştü; su tutmaz."
+    }
+  },
+  {
+    "id": "b2f1-read-gap-beach",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.gap_phrases",
+    "level": "B2",
+    "topics": [
+      "environment",
+      "sea",
+      "municipal_notice"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις φράσεις του πίνακα. Τρεις φράσεις περισσεύουν.",
+      "en": "Fill the gaps with phrases from the box. Three phrases are not needed.",
+      "tr": "Boşlukları kutudaki ifadelerle doldurun. Üç ifade fazladır."
+    },
+    "text": "Ο Δήμος ενημερώνει τους κατοίκους και τους επισκέπτες ότι από την 1η Ιουνίου η είσοδος στην προστατευόμενη παραλία του νησιού {1} με ηλεκτρονική κράτηση. Ο αριθμός των λουομένων δεν θα ξεπερνά τους τριακόσιους την ημέρα, {2} θα βοηθήσει την άμμο και τα αμμόφυτα να ανακάμψουν. Όσοι ενδιαφέρονται καλούνται να κάνουν την κράτησή τους μέσω της ιστοσελίδας του Δήμου, {3} θα βρουν και τον χάρτη της παραλίας με τις ζώνες για τις ομπρέλες. {4}, δεν επιτρέπεται η είσοδος σκύλων και η χρήση μουσικής. {5} παραβεί τον κανονισμό θα πληρώσει πρόστιμο εκατό ευρώ. Ο Δήμος, {6} να προστατεύσει τη φύση της περιοχής, θα προσλάβει φύλακες που θα ενημερώνουν τους επισκέπτες. Οι κρατήσεις είναι δωρεάν και ισχύουν για μία ημέρα. Το πρόγραμμα θα διαρκέσει μέχρι τις 15 Σεπτεμβρίου και η κίνηση των αυτοκινήτων κοντά στην παραλία θα περιοριστεί. Η προσπάθεια αυτή θα επανεξεταστεί στο τέλος του καλοκαιριού, ώστε να αποφασιστεί αν το πρόγραμμα θα συνεχιστεί και του χρόνου.",
+    "bank": [
+      "στην οποία",
+      "Όσοι",
+      "θα επιτρέπεται μόνο",
+      "έχοντας ως στόχο",
+      "των οποίων",
+      "Όπως και πέρυσι",
+      "γεγονός που",
+      "έχει απαγορευτεί",
+      "Όποιος"
+    ],
+    "answer": {
+      "1": "θα επιτρέπεται μόνο",
+      "2": "γεγονός που",
+      "3": "στην οποία",
+      "4": "Όπως και πέρυσι",
+      "5": "Όποιος",
+      "6": "έχοντας ως στόχο"
+    },
+    "translation": {
+      "en": "The Municipality informs residents and visitors that from 1 June entry to the island's protected beach will be allowed only with an online booking. The number of bathers will not exceed three hundred a day, a fact that will help the sand and the dune plants to recover. Those interested are asked to make their booking through the Municipality's website, on which they will also find the map of the beach with the zones for umbrellas. As last year, dogs and music are not allowed. Whoever breaks the regulation will pay a fine of one hundred euros. The Municipality, aiming to protect the nature of the area, will hire wardens who will inform visitors. This effort will be reviewed at the end of the summer, so that it can be decided whether the programme will continue next year too.",
+      "tr": "Belediye, sakinlere ve ziyaretçilere 1 Haziran'dan itibaren adanın korunan plajına girişe yalnızca çevrimiçi rezervasyonla izin verileceğini duyurur. Denize girenlerin sayısı günde üç yüzü geçmeyecek; bu durum kumun ve kum bitkilerinin toparlanmasına yardımcı olacak. İlgilenenlerden rezervasyonlarını, üzerinde şemsiye bölgelerini gösteren plaj haritasını da bulacakları Belediye'nin internet sitesinden yapmaları rica olunur. Geçen yıl olduğu gibi köpeklerin girişi ve müzik yasaktır. Yönetmeliğe uymayan yüz euro para cezası öder. Belediye, bölgenin doğasını korumayı amaçlayarak ziyaretçileri bilgilendirecek bekçiler işe alacaktır. Bu çaba yaz sonunda yeniden değerlendirilecek; program gelecek yıl da sürecek mi karar verilecek."
+    },
+    "explain": {
+      "en": "1 needs a verb phrase for «η είσοδος»: «θα επιτρέπεται μόνο» (a rule from 1 June); «έχει απαγορευτεί» would contradict the booking system. 2: «γεγονός που» refers to the whole previous clause and has «θα βοηθήσει» as its verb. 3: «ιστοσελίδα» is feminine, so «στην οποία», not «των οποίων». 4 opens a sentence about what is not allowed: «Όπως και πέρυσι». 5: the subject of «παραβεί» is singular: «Όποιος», not «Όσοι». 6: a participle phrase after «Ο Δήμος,» that goes with «να προστατεύσει»: «έχοντας ως στόχο».",
+      "tr": "1, «η είσοδος» için bir fiil öbeği ister: «θα επιτρέπεται μόνο» (1 Haziran'dan itibaren bir kural); «έχει απαγορευτεί» rezervasyon sistemiyle çelişir. 2: «γεγονός που» önceki cümlenin tamamına gönderir, fiili «θα βοηθήσει». 3: «ιστοσελίδα» dişil, bu yüzden «των οποίων» değil «στην οποία». 4, neyin yasak olduğunu anlatan bir cümleyi açar: «Όπως και πέρυσι». 5: «παραβεί»nin öznesi tekil: «Όσοι» değil «Όποιος». 6: «Ο Δήμος,» sonrası «να προστατεύσει» ile giden bir ortaç öbeği: «έχοντας ως στόχο»."
+    }
+  },
+  {
+    "id": "b2f1-use-deriv-1",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Η _____ του παλιού σπιτιού κράτησε οκτώ μήνες, επειδή οι μάστορες βρήκαν σοβαρά προβλήματα στα θεμέλια.",
+      "en": "The _____ of the old house lasted eight months, because the builders found serious problems in the foundations.",
+      "tr": "Eski evin _____ sekiz ay sürdü, çünkü ustalar temelde ciddi sorunlar buldu."
+    },
+    "options": [
+      "ανακαίνιση",
+      "ανακαινισμένο",
+      "ανακαινίζω",
+      "ανακαινιστής"
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "After «Η» and before the verb «κράτησε» the gap needs a feminine noun for the work: «ανακαίνιση». «Ανακαινιστής» is masculine (a person), «ανακαινισμένο» an adjective and «ανακαινίζω» a verb.",
+      "tr": "«Η» sonrasında ve «κράτησε» fiilinden önce boşluk, işi anlatan dişil bir ad ister: «ανακαίνιση». «Ανακαινιστής» eril (bir kişi), «ανακαινισμένο» sıfat, «ανακαινίζω» fiildir."
+    }
+  },
+  {
+    "id": "b2f1-use-deriv-2",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "environment",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Αυτά τα πλαστικά μπουκάλια δεν είναι _____, γι' αυτό πρέπει να πάνε στα κοινά σκουπίδια.",
+      "en": "These plastic bottles are not _____, so they have to go in the ordinary rubbish.",
+      "tr": "Bu plastik şişeler _____ değil, bu yüzden normal çöpe atılmaları gerekiyor."
+    },
+    "options": [
+      "ανακυκλωμένα",
+      "ανακύκλωση",
+      "ανακυκλώσιμα",
+      "ανακυκλώνουν"
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "«Δεν είναι» needs a neuter plural adjective for «τα μπουκάλια»: «ανακυκλώσιμα» (recyclable) explains why they go in the ordinary rubbish. «Ανακυκλωμένα» means already recycled, which gives no reason; «ανακύκλωση» is a noun and «ανακυκλώνουν» a verb.",
+      "tr": "«Δεν είναι» sonrası «τα μπουκάλια» için çoğul nötr bir sıfat gerekir: «ανακυκλώσιμα» (geri dönüştürülebilir) neden adi çöpe gittiklerini açıklar. «Ανακυκλωμένα» zaten geri dönüştürülmüş demektir, neden vermez; «ανακύκλωση» ad, «ανακυκλώνουν» fiildir."
+    }
+  },
+  {
+    "id": "b2f1-use-deriv-3",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "work",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Ο υποψήφιος δεν έχει τα _____ προσόντα για τη θέση, γι' αυτό δεν κλήθηκε σε συνέντευξη.",
+      "en": "The candidate does not have the _____ qualifications for the post, so he was not invited to an interview.",
+      "tr": "Aday pozisyon için _____ niteliklere sahip değil, bu yüzden mülakata çağrılmadı."
+    },
+    "options": [
+      "αναγκασμένα",
+      "αναγκαία",
+      "αναγκαστικά",
+      "ανάγκες"
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«Τα … προσόντα» needs a neuter plural adjective that fits the sense: «αναγκαία» (necessary). «Αναγκαστικά» and «αναγκασμένα» (forced) fit the grammar but not the sense; «ανάγκες» is a noun.",
+      "tr": "«Τα … προσόντα» anlama uyan çoğul nötr bir sıfat ister: «αναγκαία» (gerekli). «Αναγκαστικά» ve «αναγκασμένα» (zorunlu, zorlanmış) dil bilgisine uyar, anlama uymaz; «ανάγκες» bir addır."
+    }
+  },
+  {
+    "id": "b2f1-use-deriv-4",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Βρήκαμε στην αποθήκη τα παλιά έπιπλα του παππού, _____ από όλους εδώ και είκοσι χρόνια.",
+      "en": "We found in the storeroom grandfather's old furniture, _____ by everyone for twenty years.",
+      "tr": "Depoda dedenin eski mobilyalarını bulduk; yirmi yıldır herkes tarafından _____."
+    },
+    "options": [
+      "ξεχωριστά",
+      "ξεκούραστα",
+      "ξεχαρβαλωμένα",
+      "ξεχασμένα"
+    ],
+    "answer": 3,
+    "explain": {
+      "en": "After the noun «έπιπλα» the gap needs a neuter plural participle that can take «από όλους»: «ξεχασμένα» (forgotten, from ξεχνώ). «Ξεχαρβαλωμένα» (rickety), «ξεχωριστά» (separate) and «ξεκούραστα» (rested) do not fit «από όλους … εδώ και είκοσι χρόνια».",
+      "tr": "«Έπιπλα» adından sonra «από όλους» alabilen çoğul nötr bir ortaç gerekir: «ξεχασμένα» (unutulmuş, ξεχνώ'dan). «Ξεχαρβαλωμένα» (derme çatma), «ξεχωριστά» (ayrı) ve «ξεκούραστα» (dinlenmiş) «από όλους … εδώ και είκοσι χρόνια» ile uymaz."
+    }
+  },
+  {
+    "id": "b2f1-use-extra-letter",
+    "type": "odd_word",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.extra_word",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "formal_letter"
+    ],
+    "rubric": {
+      "el": "Σε κάθε γραμμή υπάρχει μία λέξη που περισσεύει. Τη βρίσκω.",
+      "en": "Each line has one extra word. Find it.",
+      "tr": "Her satırda fazladan bir sözcük var. Onu bul."
+    },
+    "lines": [
+      {
+        "el": "Σας γράφω σχετικά με το διαμέρισμα, στο οποίο που μένω εδώ και δύο χρόνια.",
+        "answer": "που"
+      },
+      {
+        "el": "Σας παρακαλώ ότι να εξετάσετε το θέμα το συντομότερο δυνατόν.",
+        "answer": "ότι"
+      },
+      {
+        "el": "Μόλις θα λάβετε την παρούσα επιστολή, παρακαλώ να επικοινωνήσετε μαζί μου.",
+        "answer": "θα"
+      },
+      {
+        "el": "Η κατάσταση του μπάνιου είναι πολύ πιο χειρότερη από ό,τι ήταν πέρυσι.",
+        "answer": "πιο"
+      },
+      {
+        "el": "Σε περίπτωση που αν δεν λάβω απάντηση ως τις είκοσι του μήνα, θα αναγκαστώ να αποταθώ στη δικαιοσύνη.",
+        "answer": "αν"
+      }
+    ],
+    "translation": {
+      "en": "I am writing to you about the flat in which I have lived for two years. Please examine the matter as soon as possible. As soon as you receive this letter, please contact me. The state of the bathroom is much worse than it was last year. In case I do not receive an answer by the twentieth of the month, I will be forced to turn to the courts.",
+      "tr": "Size iki yıldır içinde oturduğum daire hakkında yazıyorum. Konuyu mümkün olan en kısa sürede incelemenizi rica ederim. Bu mektubu alır almaz benimle iletişime geçmenizi rica ederim. Banyonun durumu geçen yıldan çok daha kötü. Ayın yirmisine kadar yanıt alamazsam yargıya başvurmak zorunda kalacağım."
+    },
+    "explain": {
+      "en": "1: «στο οποίο» is already the relative pronoun; «που» is a second one. 2: «παρακαλώ» takes «να» directly; «ότι» does not go with it. 3: after «μόλις» the subjunctive form is used without «θα» («μόλις λάβετε»). 4: «χειρότερη» is already a comparative, so «πιο» is doubled. 5: «σε περίπτωση που» is the fixed phrase; «αν» adds a second conditional.",
+      "tr": "1: «στο οποίο» zaten ilgi zamiridir; «που» ikincisidir. 2: «παρακαλώ» doğrudan «να» alır; «ότι» onunla gitmez. 3: «μόλις» sonrasında «θα» olmadan dilek biçimi kullanılır («μόλις λάβετε»). 4: «χειρότερη» zaten bir karşılaştırma derecesidir, «πιο» ikilenir. 5: «σε περίπτωση που» kalıptır; «αν» ikinci bir koşul ekler."
+    }
+  },
+  {
+    "id": "b2f1-use-gap-email",
+    "type": "gap_bank",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.gap_fill",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "friendly_email"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Τρεις λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Three words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldurun. Üç kelime fazladır."
+    },
+    "text": "Αγαπητή Μαρία,\nευχαριστώ πολύ για το μήνυμά σου! Επιτέλους μετακόμισα στο νέο διαμέρισμα, {1} έψαχνα από τον Σεπτέμβριο. Δεν περίμενα ότι θα ήταν τόσο δύσκολο να βρω σπίτι με λογικό {2}, αλλά τελικά τα κατάφερα. Το σπίτι είναι μικρό αλλά φωτεινό και η γειτονιά πολύ ήσυχη, κάτι που για μένα μετράει πάρα πολύ. Προς το παρόν είναι όλα σε κούτες και δεν υπάρχει ούτε μια καρέκλα ελεύθερη, οπότε θα ήθελα να με επισκεφτείς {3} τακτοποιήσω τα πράγματά μου. Αν μπορούσες να έρθεις το επόμενο Σάββατο, θα σου έφτιαχνα καφέ στο μπαλκόνι, από το οποίο {4} ολόκληρος ο κόλπος! Περιμένω νέα σου.\nΦιλιά,\nΕλένη",
+    "bank": [
+      "προτού",
+      "φαίνεται",
+      "στο οποίο",
+      "ενοίκιο",
+      "αφού",
+      "ενοικιαστής",
+      "το οποίο"
+    ],
+    "answer": {
+      "1": "το οποίο",
+      "2": "ενοίκιο",
+      "3": "αφού",
+      "4": "φαίνεται"
+    },
+    "translation": {
+      "en": "Dear Maria, thank you very much for your message! At last I have moved into the new flat, which I had been looking for since September. I did not expect it to be so hard to find a home with a reasonable rent, but in the end I managed it. For now everything is in boxes and there is not a single free chair, so I would like you to visit me after I have put my things in order. If you could come next Saturday, I would make you a coffee on the balcony, from which the whole bay can be seen! I'm waiting for your news. Love, Eleni",
+      "tr": "Sevgili Maria, mesajın için çok teşekkür ederim! Sonunda Eylül'den beri aradığım yeni daireye taşındım. Makul kiralı bir ev bulmanın bu kadar zor olacağını beklemiyordum ama sonunda başardım. Şimdilik her şey kolilerde ve boş tek bir sandalye bile yok, bu yüzden eşyalarımı yerleştirdikten sonra beni ziyaret etmeni isterim. Gelecek cumartesi gelebilirsen, bütün körfezin göründüğü balkonda sana bir kahve yapardım! Haberini bekliyorum. Sevgiler, Eleni"
+    },
+    "explain": {
+      "en": "{1}: «το οποίο» is the object of «έψαχνα» (the flat); «στο οποίο» would need a preposition after the verb. {2}: «λογικό» is neuter, so the noun is «ενοίκιο» (the rent), not the person «ενοικιαστής». {3}: everything is still in boxes and there is nowhere to sit («δεν υπάρχει ούτε μια καρέκλα ελεύθερη»), so the visit is for after the unpacking: «αφού τακτοποιήσω», not «προτού». {4}: «ο κόλπος» is singular and is seen from the balcony: «φαίνεται».",
+      "tr": "{1}: «το οποίο», «έψαχνα» fiilinin nesnesidir (daire); «στο οποίο» fiilden sonra bir edat gerektirirdi. {2}: «λογικό» nötr, bu yüzden ad «ενοίκιο» (kira), kişi olan «ενοικιαστής» değil. {3}: her şey hâlâ kolilerde ve oturacak yer yok («δεν υπάρχει ούτε μια καρέκλα ελεύθερη»), bu yüzden ziyaret yerleşmeden sonradır: «αφού τακτοποιήσω», «προτού» değil. {4}: «ο κόλπος» tekildir ve balkondan görünür: «φαίνεται»."
+    }
+  },
+  {
+    "id": "b2f1-listen-notes-careers",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b2keg.listening.notes",
+    "level": "B2",
+    "topics": [
+      "work",
+      "careers"
+    ],
+    "rubric": {
+      "el": "Ακούστε την ομιλία δύο φορές και συμπληρώστε τις σημειώσεις. Γράψτε μία έως τρεις λέξεις ή έναν αριθμό.",
+      "en": "Listen to the talk twice and complete the notes. Write one to three words or a number.",
+      "tr": "Konuşmayı iki kez dinleyin ve notları tamamlayın. Bir ila üç kelime veya bir sayı yazın."
+    },
+    "stimulus": {
+      "tts": "Καλημέρα σε όλους και καλώς ήρθατε στην ημέρα καριέρας του πολυτεχνείου. Με λένε Κατερίνα Βλάχου και είμαι υπεύθυνη προσωπικού σε μια εταιρεία που αποκαθιστά παλιά κτίρια. Σήμερα θα σας πω ποια θέση προσφέρουμε και πώς μπορείτε να κάνετε αίτηση. Στην αρχή της χρονιάς ψάχναμε έναν γραμματέα και δύο τεχνικούς συντήρησης. Η θέση του γραμματέα όμως έχει ήδη καλυφθεί, οπότε σήμερα μιλάω μόνο για τους τεχνικούς συντήρησης, δηλαδή για όσους θέλουν να δουλέψουν με πέτρα, ξύλο και ασβέστη σε παραδοσιακά σπίτια και μοναστήρια.\n\nΗ δουλειά γίνεται κυρίως έξω, στο εργοτάξιο. Είχαμε σκεφτεί αρχικά να ξεκινάμε στις εννιά, όπως στο γραφείο, αλλά το καλοκαίρι η ζέστη το μεσημέρι είναι ανυπόφορη. Έτσι αποφασίσαμε ότι η εργάσιμη μέρα ξεκινά στις οκτώ το πρωί και τελειώνει στις τέσσερις το απόγευμα, με μισή ώρα διάλειμμα.\n\nΌσον αφορά τις αποδοχές: τους πρώτους έξι μήνες, δηλαδή τη δοκιμαστική περίοδο, ο μισθός είναι χίλια διακόσια ευρώ τον μήνα. Μετά τη δοκιμαστική περίοδο ανεβαίνει στα χίλια τετρακόσια πενήντα ευρώ, και κάθε χρόνο υπάρχει αύξηση, αν η αξιολόγηση είναι καλή.\n\nΔεν χρειάζεται να έχετε εμπειρία. Όποιος προσληφθεί θα παρακολουθήσει πρώτα ένα πρόγραμμα εκπαίδευσης έξι εβδομάδων. Συγγνώμη, κοιτούσα το περσινό πρόγραμμα. Φέτος είναι οκτώ εβδομάδες, γιατί προσθέσαμε μια ενότητα για την ασφάλεια στις σκαλωσιές. Η εκπαίδευση πληρώνεται κανονικά.\n\nΚαι τώρα το πιο σημαντικό: πώς κάνετε αίτηση. Παλιότερα δεχόμασταν και μηνύματα στο ηλεκτρονικό ταχυδρομείο, αλλά πια οι αιτήσεις γίνονται μόνο μέσω της ιστοσελίδας μας, όπου συμπληρώνετε μια φόρμα και ανεβάζετε το βιογραφικό σας. Η προθεσμία ήταν η πρώτη Μαρτίου, ωστόσο επειδή πολλοί φοιτητές ζήτησαν περισσότερο χρόνο, την παρατείναμε μέχρι τις δεκαπέντε Μαρτίου. Μετά από αυτή την ημερομηνία δεν θα δεχτούμε καμία αίτηση. Οι συνεντεύξεις θα γίνουν τον Απρίλιο. Σας ευχαριστώ πολύ για την προσοχή σας· αν έχετε ερωτήσεις, θα είμαι στο περίπτερο δίπλα στην είσοδο.",
+      "plays": 2
+    },
+    "columns": [
+      "Σημειώσεις"
+    ],
+    "rows": [
+      "Η θέση που είναι ακόμη ελεύθερη",
+      "Η εργάσιμη μέρα ξεκινά στις …",
+      "Μισθός μετά τη δοκιμαστική περίοδο (€ τον μήνα)",
+      "Διάρκεια της εκπαίδευσης (εβδομάδες)",
+      "Οι αιτήσεις γίνονται μόνο …",
+      "Προθεσμία της αίτησης: … Μαρτίου"
+    ],
+    "answer": [
+      [
+        [
+          "τεχνικός συντήρησης",
+          "τεχνικοί συντήρησης",
+          "τεχνικούς συντήρησης",
+          "ο τεχνικός συντήρησης",
+          "οι τεχνικοί συντήρησης",
+          "τεχνικός συντήρησης κτιρίων",
+          "τεχνικοί συντήρησης κτιρίων",
+          "τεχνικός συντήρησης παραδοσιακών κτιρίων"
+        ]
+      ],
+      [
+        [
+          "8",
+          "8:00",
+          "8.00",
+          "08:00",
+          "08.00",
+          "οκτώ",
+          "οκτώ το πρωί",
+          "8 το πρωί",
+          "στις 8",
+          "στις οκτώ",
+          "8 π.μ.",
+          "στις οκτώ το πρωί"
+        ]
+      ],
+      [
+        [
+          "1450",
+          "1.450",
+          "1450 ευρώ",
+          "1.450 ευρώ",
+          "1450 €",
+          "1.450 €",
+          "1450€",
+          "1.450€",
+          "χίλια τετρακόσια πενήντα",
+          "χίλια τετρακόσια πενήντα ευρώ"
+        ]
+      ],
+      [
+        [
+          "8",
+          "οκτώ",
+          "8 εβδομάδες",
+          "οκτώ εβδομάδες"
+        ]
+      ],
+      [
+        [
+          "μέσω ιστοσελίδας",
+          "μέσω της ιστοσελίδας",
+          "ιστοσελίδα",
+          "η ιστοσελίδα",
+          "την ιστοσελίδα",
+          "στην ιστοσελίδα",
+          "με ιστοσελίδα",
+          "μέσω της ιστοσελίδας μας",
+          "ιστοσελίδα της εταιρείας",
+          "μέσω διαδικτύου",
+          "διαδικτυακά",
+          "ηλεκτρονικά",
+          "online",
+          "μέσω internet"
+        ]
+      ],
+      [
+        [
+          "15",
+          "15 Μαρτίου",
+          "15η",
+          "15η Μαρτίου",
+          "δεκαπέντε",
+          "δεκαπέντε Μαρτίου",
+          "15/3",
+          "15.3"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Post: the secretary's job is filled («έχει ήδη καλυφθεί»), so only «τεχνικούς συντήρησης» remains. Start: first «στις εννιά», then «αποφασίσαμε ότι η εργάσιμη μέρα ξεκινά στις οκτώ το πρωί». Salary: «χίλια διακόσια» is for the first six months; after the trial period «χίλια τετρακόσια πενήντα». Training: «έξι εβδομάδων. Συγγνώμη, … Φέτος είναι οκτώ εβδομάδες». Applications: «μόνο μέσω της ιστοσελίδας μας», no longer by e-mail. Deadline: «η πρώτη Μαρτίου» was extended «μέχρι τις δεκαπέντε Μαρτίου».",
+      "tr": "Pozisyon: sekreter işi doldu («έχει ήδη καλυφθεί»), geriye yalnızca «τεχνικούς συντήρησης» kalır. Başlangıç: önce «στις εννιά», sonra «αποφασίσαμε ότι η εργάσιμη μέρα ξεκινά στις οκτώ το πρωί». Maaş: «χίλια διακόσια» ilk altı ay içindir; deneme süresinden sonra «χίλια τετρακόσια πενήντα». Eğitim: «έξι εβδομάδων. Συγγνώμη, … Φέτος είναι οκτώ εβδομάδες». Başvuru: «μόνο μέσω της ιστοσελίδας μας», artık e-postayla değil. Son tarih: «η πρώτη Μαρτίου» «μέχρι τις δεκαπέντε Μαρτίου» olarak uzatıldı."
+    }
+  },
+  {
+    "id": "b2f1-listen-compare-block",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b2keg.listening.compare",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "neighbours"
+    ],
+    "rubric": {
+      "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα με μία έως τρεις λέξεις.",
+      "en": "Listen to the discussion twice and complete the table with one to three words.",
+      "tr": "Tartışmayı iki kez dinleyin ve tabloyu bir ile üç kelimeyle doldurun."
+    },
+    "stimulus": {
+      "tts": "— Καλησπέρα, παιδιά. Ο διαχειριστής μάς είπε ότι το ταμείο της πολυκατοικίας έχει δύο χιλιάδες ευρώ και πρέπει να αποφασίσουμε τι θα κάνουμε με αυτά. Ας ακούσουμε πρώτα όλες τις ιδέες και ας αποφασίσουμε μετά. Θοδωρή, εσύ τι προτείνεις; — Εγώ θα επισκεύαζα τη στέγη, Φωτεινή. Ο τελευταίος όροφος έχει υγρασία εδώ και δύο χρόνια και, αν δεν κάνουμε κάτι πριν από τον χειμώνα, το νερό θα περάσει και στους κάτω ορόφους. Η επισκευή κοστίζει χίλια οκτακόσια ευρώ, δηλαδή σχεδόν όλο το ταμείο, αλλά αν περιμένουμε, οι ζημιές θα γίνουν πολύ ακριβότερες. Αλέκα, εσύ τι λες; — Αρχικά ήθελα να βάψουμε την είσοδο, Θοδωρή, γιατί είναι πολύ φθαρμένη. Την περασμένη εβδομάδα όμως η κυρία Σοφία από τον δεύτερο όροφο παραλίγο να πέσει στα σκαλιά, επειδή το φως δεν ανάβει σωστά. Γι' αυτό τώρα προτείνω καινούργιο φωτισμό στην είσοδο, με αισθητήρα. Για μένα το πιο σημαντικό είναι να μην κινδυνεύουν οι ηλικιωμένοι. Ο ηλεκτρολόγος μού είπε ότι η δουλειά θέλει μία μόνο μέρα και ο φωτισμός κοστίζει πεντακόσια ευρώ. — Και τα δύο είναι σοβαρά, παιδιά, αλλά εγώ έχω μια τρίτη ιδέα, που είναι και φθηνότερη: έναν στεγασμένο χώρο για τα ποδήλατα και τα καροτσάκια, στην αυλή. Αυτή τη στιγμή το κλιμακοστάσιο είναι γεμάτο και, αν έρθει έλεγχος από την πυροσβεστική, θα πάρουμε πρόστιμο. Το έχω δει με έναν μαραγκό και είναι πολύ απλή κατασκευή, μόνο ξύλο και λαμαρίνα. Ο χώρος θα κοστίσει γύρω στα εξακόσια ευρώ. — Φωτεινή, δεν διαφωνώ, όμως το ταμείο δεν φτάνει για όλα. Αν διαλέξουμε τη στέγη, δεν θα μείνουν χρήματα για τίποτε άλλο. Ας ψηφίσουμε την Κυριακή, όταν θα είναι εδώ και οι υπόλοιποι ένοικοι. — Εντάξει, Θοδωρή. Την Κυριακή θα φέρω και τις προσφορές των τεχνικών, για να δούμε πόσο ακριβώς κοστίζουν όλα, και θα ζητήσω από τον διαχειριστή να έρθει κι αυτός.",
+      "plays": 2
+    },
+    "columns": [
+      "Ο Θοδωρής",
+      "Η Αλέκα",
+      "Η Φωτεινή"
+    ],
+    "rows": [
+      "Τι προτείνει να γίνει με τα χρήματα",
+      "Ο βασικός λόγος"
+    ],
+    "answer": [
+      [
+        [
+          "επισκευή της στέγης",
+          "επισκευή στέγης",
+          "η επισκευή της στέγης",
+          "επισκευάσουμε τη στέγη",
+          "τη στέγη",
+          "στέγη",
+          "η στέγη",
+          "να επισκευαστεί η στέγη",
+          "επισκευή στέγης"
+        ],
+        [
+          "νέος φωτισμός",
+          "νέος φωτισμός στην είσοδο",
+          "καινούργιος φωτισμός",
+          "καινούργιο φωτισμό",
+          "νέο φωτισμό",
+          "φωτισμός",
+          "φωτισμό",
+          "φωτισμός στην είσοδο",
+          "καινούργιο φωτισμό στην είσοδο",
+          "νέο φωτισμό στην είσοδο",
+          "φώτα στην είσοδο",
+          "φώτα με αισθητήρα",
+          "αλλαγή φωτισμού",
+          "αλλαγή του φωτισμού"
+        ],
+        [
+          "στεγασμένος χώρος για ποδήλατα",
+          "στεγασμένο χώρο για ποδήλατα",
+          "στεγασμένος χώρος",
+          "στεγασμένο χώρο",
+          "χώρος για ποδήλατα",
+          "χώρο για ποδήλατα",
+          "χώρος για τα ποδήλατα",
+          "χώρο για τα ποδήλατα",
+          "θέση για ποδήλατα",
+          "στέγαστρο για ποδήλατα",
+          "στεγασμένος χώρος για τα ποδήλατα",
+          "στεγασμένο χώρο για τα ποδήλατα",
+          "στεγασμένος χώρος για ποδήλατα και καροτσάκια",
+          "χώρος για ποδήλατα και καροτσάκια"
+        ]
+      ],
+      [
+        [
+          "υγρασία",
+          "η υγρασία",
+          "υγρασία στον τελευταίο όροφο",
+          "ζημιές",
+          "οι ζημιές",
+          "ακριβότερες ζημιές",
+          "να μην περάσει το νερό",
+          "το νερό θα περάσει στους κάτω ορόφους",
+          "το νερό",
+          "τις ζημιές"
+        ],
+        [
+          "ασφάλεια",
+          "η ασφάλεια",
+          "ασφάλεια των ηλικιωμένων",
+          "η ασφάλεια των ηλικιωμένων",
+          "για την ασφάλεια",
+          "οι ηλικιωμένοι",
+          "να μην κινδυνεύουν οι ηλικιωμένοι",
+          "να μην πέφτουν οι ηλικιωμένοι",
+          "να μην πέσει κανείς",
+          "τα σκαλιά",
+          "το φως δεν ανάβει",
+          "ηλικιωμένοι"
+        ],
+        [
+          "πρόστιμο",
+          "το πρόστιμο",
+          "πυροσβεστική",
+          "η πυροσβεστική",
+          "έλεγχος από την πυροσβεστική",
+          "πρόστιμο από την πυροσβεστική",
+          "το κλιμακοστάσιο είναι γεμάτο",
+          "γεμάτο κλιμακοστάσιο",
+          "γεμάτο το κλιμακοστάσιο",
+          "έλεγχος",
+          "ο έλεγχος",
+          "το κλιμακοστάσιο"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Thodoris: «Εγώ θα επισκεύαζα τη στέγη»; the reason is the damp that will spread: «υγρασία … το νερό θα περάσει … οι ζημιές θα γίνουν ακριβότερες». Aleka: first «ήθελα να βάψουμε την είσοδο», but now «προτείνω καινούργιο φωτισμό στην είσοδο», because «παραλίγο να πέσει στα σκαλιά» and «να μην κινδυνεύουν οι ηλικιωμένοι». Fotini: «έναν στεγασμένο χώρο για τα ποδήλατα και τα καροτσάκια»; the stairwell is full and «θα πάρουμε πρόστιμο» from the fire service.",
+      "tr": "Thodoris: «Εγώ θα επισκεύαζα τη στέγη»; neden yayılacak nemdir: «υγρασία … το νερό θα περάσει … οι ζημιές θα γίνουν ακριβότερες». Aleka: önce «ήθελα να βάψουμε την είσοδο», ama şimdi «προτείνω καινούργιο φωτισμό στην είσοδο», çünkü «παραλίγο να πέσει στα σκαλιά» ve «να μην κινδυνεύουν οι ηλικιωμένοι». Fotini: «έναν στεγασμένο χώρο για τα ποδήλατα και τα καροτσάκια»; merdiven boşluğu dolu ve itfaiyeden «θα πάρουμε πρόστιμο»."
+    }
+  },
+  {
+    "id": "b2f1-write-complaint",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "b2keg.writing.formal",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "complaint",
+      "formal_letter"
+    ],
+    "rubric": {
+      "el": "Γράψτε μια επιστολή διαμαρτυρίας (180–220 λέξεις).",
+      "en": "Write a letter of complaint (180–220 words).",
+      "tr": "Bir şikâyet mektubu yazın (180–220 kelime)."
+    },
+    "prompt": {
+      "el": "Νοικιάσατε ένα διαμέρισμα μέσω μιας μεσιτικής εταιρείας. Στην αγγελία το διαμέρισμα περιγραφόταν ως «ήσυχο και ανακαινισμένο». Μετά τη μετακόμισή σας διαπιστώσατε ότι στο διπλανό κτίριο γίνονται εργασίες από το πρωί ως το βράδυ και ότι ο θερμοσίφωνας δεν λειτουργεί. Στείλατε δύο μηνύματα στην εταιρεία, αλλά δεν πήρατε απάντηση. Γράψτε στη διεύθυνση της εταιρείας. Εξηγήστε τι υποσχόταν η αγγελία και τι βρήκατε, πείτε τι έχετε κάνει ως τώρα, τι συνέπειες έχει το πρόβλημα για εσάς και τι ζητάτε να γίνει και ως πότε. Υπογράψτε με το όνομα Κ. Δημητρίου.",
+      "en": "You rented a flat through a letting agency. In the advertisement the flat was described as \"quiet and renovated\". After you moved in you found that building work goes on next door from morning till evening and that the water heater does not work. You sent the agency two messages but got no answer. Write to the agency's management. Explain what the advertisement promised and what you found, say what you have done so far, what effects the problem has on you and what you ask to be done and by when. Sign as K. Dimitriou.",
+      "tr": "Bir emlak şirketi aracılığıyla bir daire kiraladınız. İlanda daire \"sessiz ve yenilenmiş\" diye anlatılıyordu. Taşındıktan sonra yandaki binada sabahtan akşama kadar inşaat çalışması yapıldığını ve şofbenin çalışmadığını gördünüz. Şirkete iki mesaj gönderdiniz ama yanıt alamadınız. Şirket yönetimine yazın. İlanın ne vaat ettiğini ve ne bulduğunuzu anlatın, şimdiye kadar ne yaptığınızı, sorunun size etkilerini ve ne yapılmasını ve ne zamana kadar istediğinizi belirtin. K. Dimitriou adıyla imzalayın."
+    },
+    "words": [
+      180,
+      220
+    ],
+    "must_include": [
+      {
+        "en": "what the advertisement promised and what you found",
+        "tr": "ilanın ne vaat ettiği ve ne bulduğunuz"
+      },
+      {
+        "en": "the two messages that got no answer",
+        "tr": "yanıtsız kalan iki mesaj"
+      },
+      {
+        "en": "the effects on you",
+        "tr": "size etkileri"
+      },
+      {
+        "en": "what you ask for and by when",
+        "tr": "ne istediğiniz ve ne zamana kadar"
+      }
+    ],
+    "explain": {
+      "en": "Use «Προς», «Θέμα», «Κύριοι» and close with «Με εκτίμηση». Contrast the advertisement with the facts («περιγραφόταν ως … στην πραγματικότητα …»), use the perfect for what you have already done («έχω ήδη στείλει … δεν έχω λάβει»), the unreal condition for the effect («αν γνώριζα …, δεν θα είχα υπογράψει») and a deadline with «μέχρι τις …», then the consequence if nothing changes («διαφορετικά, θα αναγκαστώ …»). Keep to a formal register and about 200 words.",
+      "tr": "«Προς», «Θέμα», «Κύριοι» kullanın ve «Με εκτίμηση» ile bitirin. İlanı gerçeklerle karşılaştırın («περιγραφόταν ως … στην πραγματικότητα …»), yaptıklarınız için perfect kullanın («έχω ήδη στείλει … δεν έχω λάβει»), etki için gerçek dışı koşulu («αν γνώριζα …, δεν θα είχα υπογράψει»), son tarih için «μέχρι τις …» kullanın, sonra hiçbir şey değişmezse sonucu yazın («διαφορετικά, θα αναγκαστώ …»). Resmî üslupta ve yaklaşık 200 kelimede kalın."
+    },
+    "source": {
+      "model_answer": "Προς τη Διεύθυνση της εταιρείας «Στέγη Ακίνητα»\nΘέμα: Παράπονο για το διαμέρισμα της οδού Αγίου Ανδρέου 12\n\nΚύριοι,\n\nΣας γράφω για να διαμαρτυρηθώ για την κατάσταση του διαμερίσματος που νοικιάζω από την 1η Νοεμβρίου μέσω της εταιρείας σας. Στην αγγελία το διαμέρισμα περιγραφόταν ως «ήσυχο και πλήρως ανακαινισμένο». Στην πραγματικότητα, από τη στιγμή που μετακόμισα, στο διπλανό κτίριο γίνονται οικοδομικές εργασίες από τις επτά το πρωί ως τις έξι το απόγευμα, ενώ ο θερμοσίφωνας δεν λειτουργεί.\n\nΈχω ήδη στείλει δύο μηνύματα, στις 10 και στις 20 Νοεμβρίου, αλλά μέχρι σήμερα δεν έχω λάβει καμία απάντηση, παρόλο που είχατε υποσχεθεί ότι θα επικοινωνούσατε μαζί μου εντός τριών ημερών. Αυτό είναι απαράδεκτο.\n\nΟι συνέπειες για μένα είναι σοβαρές. Εξαιτίας του θορύβου δεν μπορώ να εργαστώ από το σπίτι, ενώ χωρίς ζεστό νερό αναγκάζομαι να πηγαίνω στο γυμναστήριο κάθε πρωί για να κάνω ντους. Αν γνώριζα από την αρχή την πραγματική κατάσταση, δεν θα είχα υπογράψει το συμβόλαιο.\n\nΖητώ, λοιπόν, να επισκευαστεί ο θερμοσίφωνας μέχρι τις 15 Δεκεμβρίου και να μου προσφερθεί μείωση του ενοικίου για τους μήνες της ταλαιπωρίας. Διαφορετικά, θα αναγκαστώ να απευθυνθώ στην Ένωση Καταναλωτών. Παρακαλώ να με ενημερώσετε εγγράφως για τις ενέργειές σας. Αναμένω την απάντησή σας.\n\nΜε εκτίμηση,\nΚ. Δημητρίου"
+    }
+  },
+  {
+    "id": "b2f1-speak-interview",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.interview",
+    "level": "B2",
+    "topics": [
+      "housing",
+      "work",
+      "learning_greek"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "ask": {
+      "en": "Answer three short personal questions about your home, your work and your Greek.",
+      "tr": "Evin, işin ve Yunancan hakkında üç kısa kişisel soruyu yanıtla."
+    },
+    "prompt": {
+      "el": "Πού μένετε και τι σας αρέσει ή δεν σας αρέσει στο σπίτι σας; Με τι ασχολείστε επαγγελματικά και τι θα αλλάζατε στη δουλειά σας; Γιατί μαθαίνετε ελληνικά και πού τα χρησιμοποιείτε;",
+      "en": "Where do you live, and what do you like or dislike about your home? What is your job, and what would you change about it? Why are you learning Greek, and where do you use it?",
+      "tr": "Nerede oturuyorsunuz, evinizde neyi seviyor ya da sevmiyorsunuz? Ne iş yapıyorsunuz ve işinizde neyi değiştirirdiniz? Neden Yunanca öğreniyorsunuz ve onu nerede kullanıyorsunuz?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Μένω σε ένα διαμέρισμα στον τρίτο όροφο μιας παλιάς πολυκατοικίας, κοντά στο κέντρο. Μου αρέσει επειδή έχει πολύ φως, αλλά δεν μου αρέσει που η κουζίνα είναι πολύ μικρή. Δουλεύω ως μηχανικός σε μια εταιρεία κατασκευών. Αν μπορούσα να αλλάξω κάτι, θα δούλευα λιγότερες ώρες, γιατί συχνά γυρίζω σπίτι πολύ αργά. Μαθαίνω ελληνικά εδώ και δύο χρόνια, επειδή η σύντροφός μου κατάγεται από την Ελλάδα. Τα χρησιμοποιώ όταν μιλάω με τους γονείς της και όταν περνάμε το καλοκαίρι στο νησί τους.",
+      "en": "I live in a flat on the third floor of an old block, near the centre. I like it because it has a lot of light, but I do not like that the kitchen is very small. I work as an engineer in a construction company. If I could change something, I would work fewer hours, because I often get home very late. I have been learning Greek for two years, because my partner comes from Greece. I use it when I talk with her parents and when we spend the summer on their island.",
+      "tr": "Eski bir apartmanın üçüncü katında, merkeze yakın bir dairede oturuyorum. Çok ışık aldığı için seviyorum ama mutfağın çok küçük olmasını sevmiyorum. Bir inşaat şirketinde mühendis olarak çalışıyorum. Bir şeyi değiştirebilseydim daha az saat çalışırdım, çünkü eve sık sık çok geç dönüyorum. İki yıldır Yunanca öğreniyorum, çünkü partnerim aslen Yunanistan'dan. Onun ailesiyle konuşurken ve yazı onların adasında geçirirken kullanıyorum."
+    },
+    "useful": [
+      "Μένω σε …",
+      "Μου αρέσει που …, αλλά δεν μου αρέσει που …",
+      "Αν μπορούσα, θα …",
+      "Μαθαίνω ελληνικά εδώ και … χρόνια, επειδή …"
+    ],
+    "explain": {
+      "en": "Answer all three questions in full sentences with a reason each. Use «εδώ και» with the present for how long, and an unreal condition («Αν μπορούσα …, θα …») for what you would change.",
+      "tr": "Üç soruyu da, her biri bir gerekçeyle, tam cümlelerle yanıtlayın. Ne kadar süredir için «εδώ και» ile şimdiki zamanı, neyi değiştireceğiniz için gerçek dışı koşulu («Αν μπορούσα …, θα …») kullanın."
+    }
+  },
+  {
+    "id": "b2f1-speak-monologue",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.monologue",
+    "level": "B2",
+    "topics": [
+      "society",
+      "villages",
+      "work"
+    ],
+    "rubric": {
+      "el": "Αναπτύσσω την άποψή μου.",
+      "en": "Develop your view.",
+      "tr": "Görüşünü geliştir."
+    },
+    "ask": {
+      "en": "Develop your view for about two minutes: should young people leave big cities and move to villages? Give two reasons, an example and a conclusion.",
+      "tr": "Yaklaşık iki dakika görüşünü geliştir: gençler büyük şehirleri bırakıp köylere taşınmalı mı? İki gerekçe, bir örnek ve bir sonuç ver."
+    },
+    "prompt": {
+      "el": "Πρέπει οι νέοι να φεύγουν από τις μεγάλες πόλεις και να μετακομίζουν σε χωριά; Τι θα κέρδιζαν και τι θα έχαναν;",
+      "en": "Should young people leave the big cities and move to villages? What would they gain and what would they lose?",
+      "tr": "Gençler büyük şehirleri bırakıp köylere taşınmalı mı? Ne kazanırlardı, ne kaybederlerdi?"
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Κατά τη γνώμη μου, η μετακόμιση σε ένα χωριό είναι μια καλή επιλογή για πολλούς νέους, αρκεί να έχουν εξασφαλίσει μια δουλειά. Πρώτον, τα σπίτια και τα ενοίκια είναι πολύ φθηνότερα απ' ό,τι στην πόλη, και έτσι ένας νέος μπορεί να κάνει οικονομίες ή να ανοίξει τη δική του επιχείρηση. Δεύτερον, η ζωή είναι πιο ήρεμη: χωρίς κίνηση και θόρυβο, κανείς δεν χάνει δύο ώρες τη μέρα στον δρόμο. Για παράδειγμα, μια φίλη μου, που δούλευε σε μια τράπεζα, πήγε πέρυσι σε ένα χωριό της Κρήτης και τώρα φτιάχνει τυρί και το πουλάει μέσω διαδικτύου. Βέβαια, υπάρχουν και μειονεκτήματα. Αν ζούσα σε ένα χωριό, θα μου έλειπαν τα θέατρα και οι φίλοι μου και δεν θα είχα εύκολα έναν γιατρό κοντά μου. Παρόλο που αυτά είναι σοβαρά, νομίζω ότι με το διαδίκτυο και τα καλύτερα δρομολόγια η απόσταση δεν είναι πια τόσο μεγάλη. Συμπερασματικά, θα το συνιστούσα σε όποιον μπορεί να δουλέψει από εκεί, αλλά όχι σε όποιον δεν έχει δουλειά.",
+      "en": "In my opinion, moving to a village is a good choice for many young people, as long as they have secured a job. First, houses and rents are much cheaper than in the city, so a young person can save money or open their own business. Second, life is calmer: without traffic and noise, nobody loses two hours a day on the road. For example, a friend of mine who worked in a bank went last year to a village in Crete and now makes cheese and sells it online. Of course, there are also disadvantages. If I lived in a village, I would miss theatres and my friends, and I would not easily have a doctor near me. Although these are serious, I think that with the internet and better timetables the distance is no longer so great. In conclusion, I would recommend it to anyone who can work from there, but not to anyone who has no job.",
+      "tr": "Bence bir köye taşınmak, bir işi garantilemiş olmaları şartıyla, birçok genç için iyi bir seçim. Birincisi, evler ve kiralar şehirdekinden çok daha ucuz; böylece genç biri para biriktirebilir ya da kendi işini kurabilir. İkincisi, hayat daha sakin: trafik ve gürültü olmadan kimse günde iki saatini yolda kaybetmez. Örneğin bankada çalışan bir arkadaşım geçen yıl Girit'te bir köye gitti ve şimdi peynir yapıp internetten satıyor. Elbette dezavantajlar da var. Bir köyde yaşasaydım tiyatroları ve arkadaşlarımı özlerdim, yakınımda kolayca bir doktor da bulamazdım. Bunlar ciddi olsa da internetle ve daha iyi seferlerle mesafenin artık o kadar büyük olmadığını düşünüyorum. Sonuç olarak oradan çalışabilecek herkese tavsiye ederim, ama işi olmayana değil."
+    },
+    "useful": [
+      "Κατά τη γνώμη μου …",
+      "Πρώτον … Δεύτερον …",
+      "Για παράδειγμα …",
+      "Αν ζούσα …, θα …",
+      "Παρόλο που …",
+      "Συμπερασματικά …"
+    ],
+    "explain": {
+      "en": "Give a view, two reasons, an example and a conclusion. Use at least one unreal condition («Αν ζούσα …, θα …») for what they would gain or lose, and a concession («Παρόλο που …»).",
+      "tr": "Bir görüş, iki gerekçe, bir örnek ve bir sonuç söyleyin. Ne kazanıp ne kaybedeceklerini anlatmak için en az bir gerçek dışı koşul («Αν ζούσα …, θα …») ve bir ödünleme («Παρόλο που …») kullanın."
+    }
+  },
+  {
+    "id": "b2f1-speak-discussion",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.discussion",
+    "level": "B2",
+    "topics": [
+      "work",
+      "remote_work"
+    ],
+    "rubric": {
+      "el": "Λέω τη γνώμη μου με επιχειρήματα.",
+      "en": "Give your opinion with arguments.",
+      "tr": "Görüşünü gerekçeleriyle söyle."
+    },
+    "ask": {
+      "en": "Argue the opposite view to the other candidate's: he says working from home is better; you argue that working in an office is better. Give two reasons, an example and a conclusion.",
+      "tr": "Diğer adayın görüşünün tersini savun: o, evden çalışmanın daha iyi olduğunu söylüyor; sen ofiste çalışmanın daha iyi olduğunu savun. İki gerekçe, bir örnek ve bir sonuç ver."
+    },
+    "prompt": {
+      "el": "Ο άλλος υποψήφιος πιστεύει ότι η δουλειά από το σπίτι είναι καλύτερη από τη δουλειά στο γραφείο, γιατί γλιτώνεις χρόνο και χρήματα. Εσείς πιστεύετε ότι είναι προτιμότερη η δουλειά στο γραφείο. Απαντήστε στην άποψή του, δώστε δύο επιχειρήματα και ένα παράδειγμα και καταλήξτε σε συμπέρασμα.",
+      "en": "The other candidate believes that working from home is better than working in an office, because you save time and money. You believe working in an office is preferable. Respond to his view, give two arguments and an example, and reach a conclusion.",
+      "tr": "Diğer aday, zaman ve para kazandığınız için evden çalışmanın ofiste çalışmaktan daha iyi olduğunu düşünüyor. Siz ofiste çalışmanın daha iyi olduğunu düşünüyorsunuz. Onun görüşüne yanıt verin, iki gerekçe ve bir örnek verin ve bir sonuca varın."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Καταλαβαίνω τη θέση σου και συμφωνώ ότι όποιος δουλεύει από το σπίτι γλιτώνει χρόνο και χρήματα. Εγώ όμως πιστεύω ότι η δουλειά στο γραφείο είναι προτιμότερη. Πρώτον, όταν βλέπεις τους συναδέλφους σου κάθε μέρα, επικοινωνείς πιο εύκολα και λύνεις τα προβλήματα πολύ πιο γρήγορα απ' ό,τι με μηνύματα και βιντεοκλήσεις. Δεύτερον, στο σπίτι είναι δύσκολο να χωρίσεις τη δουλειά από την προσωπική ζωή: αν δούλευα όλη μέρα στο σαλόνι, πιθανότατα δεν θα έκλεινα ποτέ τον υπολογιστή. Για παράδειγμα, ένας φίλος μου που δουλεύει από το σπίτι λέει ότι νιώθει μόνος και ότι δεν τελειώνει ποτέ τη δουλειά του. Από την άλλη πλευρά, δεν διαφωνώ ότι μία ή δύο μέρες από το σπίτι θα ήταν ευχάριστες. Συμπερασματικά, νομίζω ότι ο καλύτερος συνδυασμός είναι κυρίως γραφείο και λίγες μέρες τηλεργασίας.",
+      "en": "I understand your position and I agree that whoever works from home saves time and money. But I believe that working in an office is preferable. First, when you see your colleagues every day, you communicate more easily and solve problems much faster than with messages and video calls. Second, at home it is hard to separate work from personal life: if I worked all day in the living room, I probably would never close the computer. For example, a friend of mine who works from home says he feels lonely and never finishes his work. On the other hand, I do not disagree that one or two days at home would be pleasant. In conclusion, I think the best combination is mostly the office and a few days of remote work.",
+      "tr": "Konumunu anlıyorum ve evden çalışan birinin zaman ve para kazandığına katılıyorum. Ama ben ofiste çalışmanın daha iyi olduğuna inanıyorum. Birincisi, iş arkadaşlarını her gün gördüğünde daha kolay iletişim kurar ve sorunları mesajlarla ve görüntülü aramalarla olduğundan çok daha çabuk çözersin. İkincisi, evde işi özel hayattan ayırmak zor: bütün gün oturma odasında çalışsaydım büyük olasılıkla bilgisayarı hiç kapatmazdım. Örneğin evden çalışan bir arkadaşım kendini yalnız hissettiğini ve işini hiç bitiremediğini söylüyor. Öte yandan bir iki günün evde geçmesinin hoş olacağına itiraz etmiyorum. Sonuç olarak en iyi birleşimin çoğunlukla ofis ve birkaç gün uzaktan çalışma olduğunu düşünüyorum."
+    },
+    "useful": [
+      "Καταλαβαίνω τη θέση σου, αλλά …",
+      "Συμφωνώ ότι …, όμως …",
+      "Από την άλλη πλευρά …",
+      "Αν δούλευα …, θα …",
+      "Συμπερασματικά …"
+    ],
+    "explain": {
+      "en": "Start by acknowledging the other view, then argue yours with two reasons and an example. Use at least one unreal condition («αν δούλευα …, δεν θα …») and a comparison («πιο εύκολα», «πιο γρήγορα απ' ό,τι»).",
+      "tr": "Önce karşı görüşü kabul edin, sonra kendi görüşünüzü iki gerekçe ve bir örnekle savunun. En az bir gerçek dışı koşul («αν δούλευα …, δεν θα …») ve bir karşılaştırma («πιο εύκολα», «πιο γρήγορα απ' ό,τι») kullanın."
+    }
+  }
+]

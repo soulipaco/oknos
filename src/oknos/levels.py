@@ -1,7 +1,9 @@
 """The book's level tests: the road on the Exam screen (docs/design/EXAM-AND-LEVEL-TESTS.md).
 
 A level test is a mock whose blueprint is of kind "level" (`exams/level-a1.json` …): a shorter
-test in the real exam's format that closes a stage of the curriculum. Its forms are mocks like
+test in the real exam's format that closes a stage of the curriculum. A course has its own road:
+the Oknos book shows A1, A2 and B1, Oknos B1 the B1 test (closing b1-13, not the book's bridge) and
+Oknos B2 the B2 test (`on_road`, `stage_of`). Its forms are mocks like
 any other (the open pack `content/open/level-tests/` carries them in `mocks/`, the coach may
 write more); this module only reads their runs and says, per level:
 
@@ -50,11 +52,33 @@ def part_state(points: float | None, line: float, se: float | None, status: str 
     return "below"
 
 
+def course_of(prog) -> str | None:
+    cur = getattr(prog, "curriculum", None) if prog is not None else None
+    return getattr(cur, "id", None)
+
+
+def stage_of(bp: exams.Blueprint, prog) -> str | None:
+    """The stage this level test closes in the learner's course: the B1 test closes the book's bridge
+    and the Oknos B1 course's last chapter (the blueprint's after_stages)."""
+    return bp.stage_in(course_of(prog))
+
+
+def on_road(bp: exams.Blueprint, prog) -> bool:
+    """Is this level test on the road of the learner's course: it closes one of the course's stages,
+    or its level is one the course teaches (the book's A1 to B1; Oknos B1's B1; Oknos B2's B2). With
+    no course, every level test of an exam the learner tracks (B2 only for a learner aiming at it)."""
+    if prog is None:
+        return bp.exam is None or bp.exam in exams.tracked()
+    stage = stage_of(bp, prog)
+    return any(s["id"] == stage for s in prog.stages) or bp.level in {s.get("level") for s in prog.stages}
+
+
 def reached(bp: exams.Blueprint, prog) -> bool:
     """Has the learner come to the end of this level: its last stage done, or its chapter read?"""
-    if prog is None or not bp.after_stage:
+    stage = stage_of(bp, prog)
+    if prog is None or not stage:
         return False
-    st = next((s for s in prog.stages if s["id"] == bp.after_stage), None)
+    st = next((s for s in prog.stages if s["id"] == stage), None)
     if st is None:
         return False
     return st["order"] < prog.current or bool(st["chapter"] and st["chapter"]["read"])
@@ -65,11 +89,14 @@ def _runs(conn: sqlite3.Connection, blueprint: str) -> list[sqlite3.Row]:
 
 
 def view(conn: sqlite3.Connection, catalog: Catalog, prog=None, defs: list[dict] | None = None) -> list[dict]:
-    """Every level test, in level order, as the road shows it."""
+    """The level tests of the learner's course (on_road), in level order, as the road shows it."""
     defs = defs if defs is not None else mock.definitions(catalog)
     stage_titles = {s["id"]: s["title"] for s in prog.stages} if prog else {}
     out = []
     for bp in exams.level_blueprints().values():
+        if not on_road(bp, prog):
+            continue
+        stage = stage_of(bp, prog)
         runs = _runs(conn, bp.id)
         taken = {r["mock_id"] for r in runs if r["status"] != "running" or r["finished_at"]}
         running = next((r for r in reversed(runs) if r["status"] == "running" and not r["finished_at"]), None)
@@ -104,7 +131,7 @@ def view(conn: sqlite3.Connection, catalog: Catalog, prog=None, defs: list[dict]
         out.append({
             "id": bp.id, "level": bp.level, "short": bp.short, "title": bp.title.model_dump(),
             "note": bp.note.model_dump() if bp.note else None, "exam": bp.exam,
-            "after_stage": bp.after_stage, "after_title": stage_titles.get(bp.after_stage),
+            "after_stage": stage, "after_title": stage_titles.get(stage),
             "reached": is_reached, "minutes": sum(u.minutes for u in bp.units),
             "pass_rule": bp.pass_rule.model_dump(), "forms": forms,
             "next_form": next((f["id"] for f in forms if f["state"] == "new" and f["ok"]), None),
@@ -129,9 +156,10 @@ def count_done(conn: sqlite3.Connection, catalog, prog, level_id: str) -> list[s
     if not lv or lv["passed"] is not True:
         raise ValueError("the level test is not passed")
     ids = [s["id"] for s in prog.stages]
-    if bp.after_stage not in ids:
+    stage = stage_of(bp, prog)
+    if stage not in ids:
         raise ValueError("the level's last stage is not in this curriculum")
-    upto = ids.index(bp.after_stage)
+    upto = ids.index(stage)
     cur = prog.curriculum.id
     done = {r[0] for r in conn.execute("SELECT stage FROM stage_checks WHERE curriculum=? AND passed=1", (cur,))}
     score = sum(p["points"] for p in lv["parts"]) / sum(p["out_of"] for p in lv["parts"])

@@ -1,0 +1,863 @@
+[
+  {
+    "id": "b2f3-read-weave-1",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "craft",
+      "family"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Η Μαρίνα και ο Νικήτας γνωρίστηκαν στη σχολή καλών τεχνών και, όταν αποφοίτησαν, κανείς από τους δύο δεν βρήκε δουλειά. Την άνοιξη του 2022 η Μαρίνα επισκέφτηκε τη γιαγιά της σε ένα ορεινό χωριό και βρήκε στο υπόγειο τον παλιό αργαλειό της, σκεπασμένο με σεντόνια. Κανείς δεν τον είχε αγγίξει εδώ και δεκαπέντε χρόνια, γιατί ο δρόμος προς το χωριό κλείνει συχνά τον χειμώνα από το χιόνι. Η γιαγιά, η κυρία Λέλα, δέχτηκε να τους μάθει την τέχνη της με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι.\nΤον πρώτο χρόνο έφτιαχναν κουβέρτες και κιλίμια και τα πουλούσαν σε φίλους και γνωστούς. Όταν ένα μεγάλο κατάστημα της πρωτεύουσας τους παρήγγειλε τριακόσια κασκόλ για τα Χριστούγεννα, νόμισαν ότι η τύχη τους είχε αλλάξει. Δανείστηκαν χρήματα και, για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς της περιοχής. Το αποτέλεσμα ήταν απογοητευτικό: τα κασκόλ βγήκαν άνισα και ξέφτιζαν, και το κατάστημα επέστρεψε τα μισά. Για ένα διάστημα οι δύο νέοι σκέφτηκαν να τα παρατήσουν.\nΤότε η γιαγιά τούς είπε κάτι που δεν ξέχασαν ποτέ: «Η βιασύνη δεν υφαίνει». Ξεκίνησαν από την αρχή με καινούργιους κανόνες. Αγοράζουν μαλλί μόνο από δύο βοσκούς του χωριού, δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες. Παράλληλα οργανώνουν ένα Σαββατοκύριακο τον μήνα σεμινάρια υφαντικής για επισκέπτες, που αποδείχτηκαν πιο προσοδοφόρα απ' ό,τι περίμεναν.\nΣήμερα το εργαστήριό τους στεγάζεται στο παλιό σχολείο του χωριού, απασχολούν τρεις γυναίκες και έχουν εξοφλήσει το δάνειο. Δεν έγιναν πλούσιοι: η Μαρίνα λέει ότι κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο. Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη. «Αν δεν είχαμε αποτύχει εκείνον τον πρώτο χειμώνα, ίσως να μην είχαμε καταλάβει τι πουλάμε», λέει ο Νικήτας. «Δεν πουλάμε κασκόλ. Πουλάμε χρόνο»."
+    },
+    "prompt": {
+      "el": "Η γιαγιά δέχτηκε να μάθει την τέχνη της στους δύο νέους με τον όρο ότι…",
+      "en": "The grandmother agreed to teach her craft to the two young people on condition that…",
+      "tr": "Büyükanne, sanatını iki gence şu şartla öğretmeyi kabul etti:"
+    },
+    "options": [
+      "θα της παραχωρούσαν το μισό από τα κέρδη τους.",
+      "θα έφτιαχναν μόνο έργα αρκετά καλά για το δικό τους σπίτι.",
+      "θα έμεναν για πάντα στο χωριό της.",
+      "θα υφαίνουν μόνο κουβέρτες και κιλίμια."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι»: they must make only what they would want at home (B). Sharing profits, staying in the village for ever and weaving only blankets and kilims are not mentioned as conditions.",
+      "tr": "«με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι»: yalnızca kendi evlerinde istemeyecekleri bir şey dokumayacaklar (B). Kârın yarısı, köyde sonsuza dek kalmak ve yalnızca battaniye ile kilim dokumak şart olarak geçmez."
+    }
+  },
+  {
+    "id": "b2f3-read-weave-2",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "craft",
+      "work"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Η Μαρίνα και ο Νικήτας γνωρίστηκαν στη σχολή καλών τεχνών και, όταν αποφοίτησαν, κανείς από τους δύο δεν βρήκε δουλειά. Την άνοιξη του 2022 η Μαρίνα επισκέφτηκε τη γιαγιά της σε ένα ορεινό χωριό και βρήκε στο υπόγειο τον παλιό αργαλειό της, σκεπασμένο με σεντόνια. Κανείς δεν τον είχε αγγίξει εδώ και δεκαπέντε χρόνια, γιατί ο δρόμος προς το χωριό κλείνει συχνά τον χειμώνα από το χιόνι. Η γιαγιά, η κυρία Λέλα, δέχτηκε να τους μάθει την τέχνη της με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι.\nΤον πρώτο χρόνο έφτιαχναν κουβέρτες και κιλίμια και τα πουλούσαν σε φίλους και γνωστούς. Όταν ένα μεγάλο κατάστημα της πρωτεύουσας τους παρήγγειλε τριακόσια κασκόλ για τα Χριστούγεννα, νόμισαν ότι η τύχη τους είχε αλλάξει. Δανείστηκαν χρήματα και, για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς της περιοχής. Το αποτέλεσμα ήταν απογοητευτικό: τα κασκόλ βγήκαν άνισα και ξέφτιζαν, και το κατάστημα επέστρεψε τα μισά. Για ένα διάστημα οι δύο νέοι σκέφτηκαν να τα παρατήσουν.\nΤότε η γιαγιά τούς είπε κάτι που δεν ξέχασαν ποτέ: «Η βιασύνη δεν υφαίνει». Ξεκίνησαν από την αρχή με καινούργιους κανόνες. Αγοράζουν μαλλί μόνο από δύο βοσκούς του χωριού, δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες. Παράλληλα οργανώνουν ένα Σαββατοκύριακο τον μήνα σεμινάρια υφαντικής για επισκέπτες, που αποδείχτηκαν πιο προσοδοφόρα απ' ό,τι περίμεναν.\nΣήμερα το εργαστήριό τους στεγάζεται στο παλιό σχολείο του χωριού, απασχολούν τρεις γυναίκες και έχουν εξοφλήσει το δάνειο. Δεν έγιναν πλούσιοι: η Μαρίνα λέει ότι κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο. Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη. «Αν δεν είχαμε αποτύχει εκείνον τον πρώτο χειμώνα, ίσως να μην είχαμε καταλάβει τι πουλάμε», λέει ο Νικήτας. «Δεν πουλάμε κασκόλ. Πουλάμε χρόνο»."
+    },
+    "prompt": {
+      "el": "Το κατάστημα επέστρεψε τα μισά κασκόλ, επειδή…",
+      "en": "The shop sent half of the scarves back, because…",
+      "tr": "Mağaza eşarpların yarısını geri gönderdi, çünkü…"
+    },
+    "options": [
+      "τα είχαν παραδώσει μετά την προθεσμία.",
+      "ο αργαλειός της γιαγιάς είχε χαλάσει στη μέση της δουλειάς.",
+      "για να τελειώσουν γρήγορα, χρησιμοποίησαν έτοιμο υλικό αντί για το τοπικό μαλλί.",
+      "η γιαγιά τούς είχε αφήσει μόνους με την παραγγελία."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "«για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς … τα κασκόλ βγήκαν άνισα και ξέφτιζαν»: the factory thread was used to save time and the scarves came out badly (C). They did make the deadline («για να προλάβουν»); a broken loom and the grandmother leaving them alone are not in the text.",
+      "tr": "«για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς … τα κασκόλ βγήκαν άνισα και ξέφτιζαν»: zaman kazanmak için fabrika ipliği kullanıldı ve eşarplar kötü çıktı (C). Süreye yetiştiler («για να προλάβουν»); bozulan tezgâh ve büyükannenin onları yalnız bırakması metinde yok."
+    }
+  },
+  {
+    "id": "b2f3-read-weave-3",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "business",
+      "craft"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Η Μαρίνα και ο Νικήτας γνωρίστηκαν στη σχολή καλών τεχνών και, όταν αποφοίτησαν, κανείς από τους δύο δεν βρήκε δουλειά. Την άνοιξη του 2022 η Μαρίνα επισκέφτηκε τη γιαγιά της σε ένα ορεινό χωριό και βρήκε στο υπόγειο τον παλιό αργαλειό της, σκεπασμένο με σεντόνια. Κανείς δεν τον είχε αγγίξει εδώ και δεκαπέντε χρόνια, γιατί ο δρόμος προς το χωριό κλείνει συχνά τον χειμώνα από το χιόνι. Η γιαγιά, η κυρία Λέλα, δέχτηκε να τους μάθει την τέχνη της με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι.\nΤον πρώτο χρόνο έφτιαχναν κουβέρτες και κιλίμια και τα πουλούσαν σε φίλους και γνωστούς. Όταν ένα μεγάλο κατάστημα της πρωτεύουσας τους παρήγγειλε τριακόσια κασκόλ για τα Χριστούγεννα, νόμισαν ότι η τύχη τους είχε αλλάξει. Δανείστηκαν χρήματα και, για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς της περιοχής. Το αποτέλεσμα ήταν απογοητευτικό: τα κασκόλ βγήκαν άνισα και ξέφτιζαν, και το κατάστημα επέστρεψε τα μισά. Για ένα διάστημα οι δύο νέοι σκέφτηκαν να τα παρατήσουν.\nΤότε η γιαγιά τούς είπε κάτι που δεν ξέχασαν ποτέ: «Η βιασύνη δεν υφαίνει». Ξεκίνησαν από την αρχή με καινούργιους κανόνες. Αγοράζουν μαλλί μόνο από δύο βοσκούς του χωριού, δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες. Παράλληλα οργανώνουν ένα Σαββατοκύριακο τον μήνα σεμινάρια υφαντικής για επισκέπτες, που αποδείχτηκαν πιο προσοδοφόρα απ' ό,τι περίμεναν.\nΣήμερα το εργαστήριό τους στεγάζεται στο παλιό σχολείο του χωριού, απασχολούν τρεις γυναίκες και έχουν εξοφλήσει το δάνειο. Δεν έγιναν πλούσιοι: η Μαρίνα λέει ότι κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο. Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη. «Αν δεν είχαμε αποτύχει εκείνον τον πρώτο χειμώνα, ίσως να μην είχαμε καταλάβει τι πουλάμε», λέει ο Νικήτας. «Δεν πουλάμε κασκόλ. Πουλάμε χρόνο»."
+    },
+    "prompt": {
+      "el": "Μετά την αποτυχία, οι δύο νέοι αποφάσισαν…",
+      "en": "After the failure the two young people decided…",
+      "tr": "Başarısızlıktan sonra iki genç şuna karar verdi:"
+    },
+    "options": [
+      "να πουλούν σε περισσότερα καταστήματα για να ξεπληρώσουν το δάνειο.",
+      "να παράγουν λιγότερα και να δίνουν στον εαυτό τους περισσότερο χρόνο για κάθε παραγγελία.",
+      "να αγοράζουν φθηνότερο νήμα από το εργοστάσιο.",
+      "να γυρίσουν στην πόλη και να ψάξουν δουλειά."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες»: smaller quantities and more time (B). A is the opposite of «αποκλειστικά μέσω της ιστοσελίδας»; they now buy wool from two local shepherds, not factory thread (C); they started again in the village («Ξεκίνησαν από την αρχή»), not in the city (D).",
+      "tr": "«δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες»: daha az miktar, daha çok zaman (B). A, «αποκλειστικά μέσω της ιστοσελίδας» ile çelişir; artık fabrika ipliği değil iki yerel çobandan yün alıyorlar (C); şehirde değil, köyde yeniden başladılar («Ξεκίνησαν από την αρχή») (D)."
+    }
+  },
+  {
+    "id": "b2f3-read-weave-4",
+    "type": "mcq",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.mcq",
+    "level": "B2",
+    "topics": [
+      "business",
+      "money"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+      "en": "Read the text and choose the right answer.",
+      "tr": "Metni okuyun ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "text": "Η Μαρίνα και ο Νικήτας γνωρίστηκαν στη σχολή καλών τεχνών και, όταν αποφοίτησαν, κανείς από τους δύο δεν βρήκε δουλειά. Την άνοιξη του 2022 η Μαρίνα επισκέφτηκε τη γιαγιά της σε ένα ορεινό χωριό και βρήκε στο υπόγειο τον παλιό αργαλειό της, σκεπασμένο με σεντόνια. Κανείς δεν τον είχε αγγίξει εδώ και δεκαπέντε χρόνια, γιατί ο δρόμος προς το χωριό κλείνει συχνά τον χειμώνα από το χιόνι. Η γιαγιά, η κυρία Λέλα, δέχτηκε να τους μάθει την τέχνη της με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι.\nΤον πρώτο χρόνο έφτιαχναν κουβέρτες και κιλίμια και τα πουλούσαν σε φίλους και γνωστούς. Όταν ένα μεγάλο κατάστημα της πρωτεύουσας τους παρήγγειλε τριακόσια κασκόλ για τα Χριστούγεννα, νόμισαν ότι η τύχη τους είχε αλλάξει. Δανείστηκαν χρήματα και, για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς της περιοχής. Το αποτέλεσμα ήταν απογοητευτικό: τα κασκόλ βγήκαν άνισα και ξέφτιζαν, και το κατάστημα επέστρεψε τα μισά. Για ένα διάστημα οι δύο νέοι σκέφτηκαν να τα παρατήσουν.\nΤότε η γιαγιά τούς είπε κάτι που δεν ξέχασαν ποτέ: «Η βιασύνη δεν υφαίνει». Ξεκίνησαν από την αρχή με καινούργιους κανόνες. Αγοράζουν μαλλί μόνο από δύο βοσκούς του χωριού, δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες. Παράλληλα οργανώνουν ένα Σαββατοκύριακο τον μήνα σεμινάρια υφαντικής για επισκέπτες, που αποδείχτηκαν πιο προσοδοφόρα απ' ό,τι περίμεναν.\nΣήμερα το εργαστήριό τους στεγάζεται στο παλιό σχολείο του χωριού, απασχολούν τρεις γυναίκες και έχουν εξοφλήσει το δάνειο. Δεν έγιναν πλούσιοι: η Μαρίνα λέει ότι κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο. Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη. «Αν δεν είχαμε αποτύχει εκείνον τον πρώτο χειμώνα, ίσως να μην είχαμε καταλάβει τι πουλάμε», λέει ο Νικήτας. «Δεν πουλάμε κασκόλ. Πουλάμε χρόνο»."
+    },
+    "prompt": {
+      "el": "Τι ισχύει για τη Μαρίνα και τον Νικήτα σήμερα;",
+      "en": "What is true of Marina and Nikitas today?",
+      "tr": "Marina ile Nikitas için bugün ne doğrudur?"
+    },
+    "options": [
+      "Έχουν ξεπεράσει τις οικονομικές δυσκολίες, αλλά δεν κερδίζουν πολλά.",
+      "Κερδίζουν περισσότερα απ' ό,τι θα κέρδιζαν σε ένα γραφείο.",
+      "Σκέφτονται σοβαρά να γυρίσουν στην πόλη.",
+      "Κάνουν μόνοι τους όλη τη δουλειά στον αργαλειό."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "«έχουν εξοφλήσει το δάνειο» but «κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο»: debt paid, modest income (A). B is the opposite; in C «Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη»; in D they employ «τρεις γυναίκες του χωριού».",
+      "tr": "«έχουν εξοφλήσει το δάνειο» ama «κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο»: borç ödenmiş, gelir mütevazı (A). B tersidir; C'de «Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη»; D'de «τρεις γυναίκες του χωριού» çalıştırıyorlar."
+    }
+  },
+  {
+    "id": "b2f3-read-summary-weave",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.summary",
+    "level": "B2",
+    "topics": [
+      "craft",
+      "business"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και συμπληρώστε την περίληψη. Τρεις λέξεις περισσεύουν.",
+      "en": "Read the text and complete the summary. Three words are not needed.",
+      "tr": "Metni okuyun ve özeti tamamlayın. Üç kelime fazladır."
+    },
+    "stimulus": {
+      "text": "Η Μαρίνα και ο Νικήτας γνωρίστηκαν στη σχολή καλών τεχνών και, όταν αποφοίτησαν, κανείς από τους δύο δεν βρήκε δουλειά. Την άνοιξη του 2022 η Μαρίνα επισκέφτηκε τη γιαγιά της σε ένα ορεινό χωριό και βρήκε στο υπόγειο τον παλιό αργαλειό της, σκεπασμένο με σεντόνια. Κανείς δεν τον είχε αγγίξει εδώ και δεκαπέντε χρόνια, γιατί ο δρόμος προς το χωριό κλείνει συχνά τον χειμώνα από το χιόνι. Η γιαγιά, η κυρία Λέλα, δέχτηκε να τους μάθει την τέχνη της με έναν μόνο όρο: να μην υφάνουν ποτέ κάτι που δεν θα ήθελαν να έχουν στο δικό τους σπίτι.\nΤον πρώτο χρόνο έφτιαχναν κουβέρτες και κιλίμια και τα πουλούσαν σε φίλους και γνωστούς. Όταν ένα μεγάλο κατάστημα της πρωτεύουσας τους παρήγγειλε τριακόσια κασκόλ για τα Χριστούγεννα, νόμισαν ότι η τύχη τους είχε αλλάξει. Δανείστηκαν χρήματα και, για να προλάβουν την προθεσμία, αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς της περιοχής. Το αποτέλεσμα ήταν απογοητευτικό: τα κασκόλ βγήκαν άνισα και ξέφτιζαν, και το κατάστημα επέστρεψε τα μισά. Για ένα διάστημα οι δύο νέοι σκέφτηκαν να τα παρατήσουν.\nΤότε η γιαγιά τούς είπε κάτι που δεν ξέχασαν ποτέ: «Η βιασύνη δεν υφαίνει». Ξεκίνησαν από την αρχή με καινούργιους κανόνες. Αγοράζουν μαλλί μόνο από δύο βοσκούς του χωριού, δεν δέχονται παραγγελίες με προθεσμία μικρότερη από δύο μήνες και πουλούν αποκλειστικά μέσω της ιστοσελίδας τους, σε μικρές ποσότητες. Παράλληλα οργανώνουν ένα Σαββατοκύριακο τον μήνα σεμινάρια υφαντικής για επισκέπτες, που αποδείχτηκαν πιο προσοδοφόρα απ' ό,τι περίμεναν.\nΣήμερα το εργαστήριό τους στεγάζεται στο παλιό σχολείο του χωριού, απασχολούν τρεις γυναίκες και έχουν εξοφλήσει το δάνειο. Δεν έγιναν πλούσιοι: η Μαρίνα λέει ότι κερδίζει λιγότερα απ' ό,τι θα κέρδιζε σε ένα γραφείο. Ούτε όμως φαντάζονται ότι θα γύριζαν στην πόλη. «Αν δεν είχαμε αποτύχει εκείνον τον πρώτο χειμώνα, ίσως να μην είχαμε καταλάβει τι πουλάμε», λέει ο Νικήτας. «Δεν πουλάμε κασκόλ. Πουλάμε χρόνο»."
+    },
+    "text": "Δύο νέοι απόφοιτοι {1} στο υπόγειο της γιαγιάς της Μαρίνας έναν παλιό αργαλειό και άρχισαν να υφαίνουν. Για να προλάβουν μια μεγάλη παραγγελία, αγόρασαν νήμα από {2}, αλλά τα κασκόλ βγήκαν άνισα. {3} το κατάστημα επέστρεψε τα μισά, δεν τα παράτησαν και άλλαξαν το σχέδιό τους. Σήμερα πουλούν λίγα προϊόντα και {4} σεμινάρια υφαντικής για επισκέπτες.",
+    "bank": [
+      "οργανώνουν",
+      "βοσκούς",
+      "ανακάλυψαν",
+      "Επειδή",
+      "εργοστάσιο",
+      "κληρονόμησαν",
+      "Παρόλο που"
+    ],
+    "answer": {
+      "1": "ανακάλυψαν",
+      "2": "εργοστάσιο",
+      "3": "Παρόλο που",
+      "4": "οργανώνουν"
+    },
+    "translation": {
+      "en": "Two young graduates discovered an old loom in the grandmother's basement and began to weave. To meet a big order in time, they bought thread from a factory, but the scarves came out uneven. Although the shop sent half of them back, they did not give up and changed their plan. Today they sell few products and organise weaving seminars for visitors.",
+      "tr": "İki genç mezun, büyükannenin bodrumunda eski bir tezgâh keşfetti ve dokumaya başladı. Büyük bir siparişe yetişmek için bir fabrikadan iplik aldılar ama eşarplar düzensiz çıktı. Mağaza yarısını geri göndermiş olsa da pes etmediler ve planlarını değiştirdiler. Bugün az ürün satıyorlar ve ziyaretçiler için dokuma seminerleri düzenliyorlar."
+    },
+    "explain": {
+      "en": "{1}: «βρήκε στο υπόγειο τον παλιό αργαλειό»: they found it, «ανακάλυψαν»; «κληρονόμησαν» is wrong, the grandmother is alive and teaches them. {2}: «αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς»: «εργοστάσιο», not «βοσκούς». {3}: they thought of giving up, but did not: a concession, «Παρόλο που»; «Επειδή» would make the return of the scarves the reason for not giving up. {4}: «οργανώνουν … σεμινάρια υφαντικής» (present).",
+      "tr": "{1}: «βρήκε στο υπόγειο τον παλιό αργαλειό»: onu buldular, «ανακάλυψαν»; «κληρονόμησαν» yanlış, büyükanne hayatta ve onlara öğretiyor. {2}: «αγόρασαν έτοιμο νήμα από ένα εργοστάσιο, αντί για το μαλλί από τους βοσκούς»: «εργοστάσιο», «βοσκούς» değil. {3}: vazgeçmeyi düşündüler ama vazgeçmediler: ödünleme, «Παρόλο που»; «Επειδή» eşarpların geri gelmesini vazgeçmemenin nedeni yapardı. {4}: «οργανώνουν … σεμινάρια υφαντικής» (şimdiki zaman)."
+    }
+  },
+  {
+    "id": "b2f3-read-gap-contest",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b2keg.reading.gap_phrases",
+    "level": "B2",
+    "topics": [
+      "museum",
+      "competition",
+      "formal_notice"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις φράσεις του πίνακα. Τρεις φράσεις περισσεύουν.",
+      "en": "Fill the gaps with phrases from the box. Three phrases are not needed.",
+      "tr": "Boşlukları kutudaki ifadelerle doldurun. Üç ifade fazladır."
+    },
+    "text": "Το Μουσείο Λαϊκής Τέχνης προκηρύσσει για τρίτη χρονιά διαγωνισμό κεραμικής για νέους δημιουργούς, {1} να ενισχύσει την παράδοση του πηλού στην περιοχή. Στον διαγωνισμό {2} έργα που έχουν φτιαχτεί από τον ίδιο τον συμμετέχοντα, χωρίς τη βοήθεια εργαστηρίου. Η συμμετοχή είναι δωρεάν και οι αιτήσεις υποβάλλονται μέχρι τις 30 Απριλίου μέσω της ιστοσελίδας του Μουσείου, {3} θα βρείτε και τη φόρμα συμμετοχής. {4} έχουν ξεπεράσει τα τριάντα πέντε έτη δεν δικαιούνται να λάβουν μέρος. Τα έργα θα κριθούν από επιτροπή, {5} τα μέλη θα ανακοινωθούν τον Μάιο, με βάση την πρωτοτυπία και την τεχνική τους. Οι τρεις πρώτοι θα εκθέσουν τα έργα τους στην κεντρική αίθουσα του Μουσείου και ο νικητής θα πάρει χρηματικό έπαθλο. {6} κάποιο έργο φθαρεί κατά τη μεταφορά, το Μουσείο θα αποζημιώσει τον δημιουργό. Τα έργα πρέπει να φτάσουν συσκευασμένα με προσοχή, μαζί με ένα σύντομο κείμενο που εξηγεί την ιδέα του καλλιτέχνη.",
+    "bank": [
+      "στην οποία",
+      "Όσοι",
+      "με σκοπό",
+      "των οποίων",
+      "Όποιος",
+      "Σε περίπτωση που",
+      "θα γίνονται δεκτά μόνο",
+      "της οποίας",
+      "παρόλο που"
+    ],
+    "answer": {
+      "1": "με σκοπό",
+      "2": "θα γίνονται δεκτά μόνο",
+      "3": "στην οποία",
+      "4": "Όσοι",
+      "5": "της οποίας",
+      "6": "Σε περίπτωση που"
+    },
+    "translation": {
+      "en": "For the third year the Museum of Folk Art announces a ceramics competition for young creators, with the aim of strengthening the tradition of clay in the region. Only works made by the participant himself, without the help of a workshop, will be accepted in the competition. Participation is free and applications are submitted until 30 April through the Museum's website, on which you will also find the entry form. Those who are over thirty-five years old are not entitled to take part. The works will be judged by a committee, whose members will be announced in May, on the basis of originality and technique. The first three will exhibit their works in the Museum's central hall and the winner will receive a cash prize. If a work is damaged in transport, the Museum will compensate the creator. The works must arrive carefully packed, together with a short text explaining the artist's idea.",
+      "tr": "Halk Sanatı Müzesi üçüncü kez, bölgedeki çömlek geleneğini güçlendirmeyi amaçlayarak genç yaratıcılar için bir seramik yarışması duyurur. Yarışmada yalnızca katılımcının kendisi tarafından, atölye yardımı olmadan yapılmış eserler kabul edilecektir. Katılım ücretsizdir ve başvurular 30 Nisan'a kadar, üzerinde katılım formunu da bulacağınız Müze'nin internet sitesi aracılığıyla yapılır. Otuz beş yaşını aşanlar yarışmaya katılamaz. Eserler, üyeleri Mayıs ayında açıklanacak bir jüri tarafından özgünlük ve tekniğe göre değerlendirilecektir. İlk üç, eserlerini Müze'nin merkez salonunda sergileyecek ve birinci nakit ödül alacaktır. Bir eser nakliyede zarar görürse Müze yaratıcıya tazminat ödeyecektir. Eserler, sanatçının fikrini açıklayan kısa bir metinle birlikte, özenle paketlenmiş olarak ulaşmalıdır."
+    },
+    "explain": {
+      "en": "1: «με σκοπό να ενισχύσει» (with the aim of strengthening) gives the purpose of the competition; «παρόλο που» would need a contrast and a verb of its own. 2: the sentence needs a verb for the rule, with «έργα» as its subject: «θα γίνονται δεκτά μόνο» (neuter plural). 3: «ιστοσελίδα» is feminine, so «στην οποία», not «των οποίων». 4: «έχουν … δικαιούνται» are plural, so «Όσοι», not «Όποιος». 5: «επιτροπή» is singular and feminine, so «της οποίας τα μέλη»; «των οποίων» would need a plural noun. 6: the condition for compensation: «Σε περίπτωση που … φθαρεί»; «παρόλο που» would say the Museum pays in spite of the damage.",
+      "tr": "1: «με σκοπό να ενισχύσει» (güçlendirmek amacıyla) yarışmanın amacını verir; «παρόλο που» bir karşıtlık ve kendi fiilini isterdi. 2: cümle, öznesi «έργα» olan bir kural fiili ister: «θα γίνονται δεκτά μόνο» (nötr çoğul). 3: «ιστοσελίδα» dişil, bu yüzden «των οποίων» değil «στην οποία». 4: «έχουν … δικαιούνται» çoğul, bu yüzden «Όποιος» değil «Όσοι». 5: «επιτροπή» tekil ve dişil, bu yüzden «της οποίας τα μέλη»; «των οποίων» çoğul bir ad isterdi. 6: tazminatın koşulu: «Σε περίπτωση που … φθαρεί»; «παρόλο που» Müze'nin zarara rağmen ödediğini söylerdi."
+    }
+  },
+  {
+    "id": "b2f3-use-deriv-1",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "theatre",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Ο νέος σκηνοθέτης έγινε γνωστός για τις _____ ιδέες του, που δεν μοιάζουν με κανενός άλλου.",
+      "en": "The young director became known for his _____ ideas, which are like nobody else's.",
+      "tr": "Genç yönetmen, kimsenin fikirlerine benzemeyen _____ fikirleriyle tanındı."
+    },
+    "options": [
+      "πρωτοτυπία",
+      "πρωτότυπες",
+      "πρωτοτυπεί",
+      "πρωτότυπα"
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Between «τις» and «ιδέες» the gap needs a feminine plural adjective: «πρωτότυπες» (original), which «δεν μοιάζουν με κανενός άλλου» explains. «Πρωτοτυπία» is the noun (originality), «πρωτοτυπεί» a verb and «πρωτότυπα» the neuter plural or the adverb.",
+      "tr": "«τις» ile «ιδέες» arasında dişil çoğul bir sıfat gerekir: «πρωτότυπες» (özgün); «δεν μοιάζουν με κανενός άλλου» bunu açıklar. «Πρωτοτυπία» ad (özgünlük), «πρωτοτυπεί» fiil, «πρωτότυπα» ise nötr çoğul ya da zarftır."
+    }
+  },
+  {
+    "id": "b2f3-use-deriv-2",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "nature",
+      "walking",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Με τόση ομίχλη το μονοπάτι ήταν σχεδόν _____ και ο οδηγός μας έχασε τον δρόμο.",
+      "en": "With so much fog the path was almost _____ and our guide lost the way.",
+      "tr": "Bu kadar sisle patika neredeyse _____ idi ve rehberimiz yolu kaybetti."
+    },
+    "options": [
+      "ορατό",
+      "αόρατο",
+      "ορατότητα",
+      "αόρατα"
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«Το μονοπάτι ήταν σχεδόν …» needs a neuter singular adjective, and the guide lost the way, so the path could not be seen: «αόρατο». «Ορατό» (visible) contradicts the sense; «αόρατα» is plural; «ορατότητα» is a noun.",
+      "tr": "«Το μονοπάτι ήταν σχεδόν …» nötr tekil bir sıfat ister ve rehber yolu kaybettiğine göre patika görünmüyordu: «αόρατο». «Ορατό» (görünür) anlama aykırı; «αόρατα» çoğul; «ορατότητα» bir addır."
+    }
+  },
+  {
+    "id": "b2f3-use-deriv-3",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "craft",
+      "shipping",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Προσοχή στη συσκευασία: τα αγγεία είναι _____ και σπάνε πολύ εύκολα.",
+      "en": "Be careful with the packing: the vases are _____ and break very easily.",
+      "tr": "Paketlemeye dikkat: vazolar _____ ve çok kolay kırılır."
+    },
+    "options": [
+      "σπασμένα",
+      "άθραυστα",
+      "εύθραυστα",
+      "σπάσιμο"
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "«Τα αγγεία είναι … και σπάνε πολύ εύκολα» needs a neuter plural adjective that says why they break: «εύθραυστα» (fragile). «Άθραυστα» (unbreakable) is the opposite; «σπασμένα» (already broken) does not go with «και σπάνε εύκολα»; «σπάσιμο» is a noun.",
+      "tr": "«Τα αγγεία είναι … και σπάνε πολύ εύκολα» neden kırıldıklarını söyleyen çoğul nötr bir sıfat ister: «εύθραυστα» (kırılgan). «Άθραυστα» (kırılmaz) tersidir; «σπασμένα» (zaten kırık) «και σπάνε εύκολα» ile gitmez; «σπάσιμο» bir addır."
+    }
+  },
+  {
+    "id": "b2f3-use-deriv-4",
+    "type": "mcq",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.derivation",
+    "level": "B2",
+    "topics": [
+      "villages",
+      "heritage",
+      "word_families"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+      "en": "Choose the word that fits the gap.",
+      "tr": "Boşluğa uyan kelimeyi seçin."
+    },
+    "prompt": {
+      "el": "Μετά τον πόλεμο το χωριό έμεινε _____ και τα σπίτια του γέμισαν χόρτα.",
+      "en": "After the war the village stayed _____ and its houses filled with weeds.",
+      "tr": "Savaştan sonra köy _____ kaldı ve evleri otlarla doldu."
+    },
+    "options": [
+      "κατοικημένο",
+      "κατοικία",
+      "κάτοικος",
+      "ακατοίκητο"
+    ],
+    "answer": 3,
+    "explain": {
+      "en": "«Το χωριό έμεινε …» needs a neuter adjective, and the houses «γέμισαν χόρτα», so nobody lived there: «ακατοίκητο». «Κατοικημένο» (inhabited) contradicts the sense; «κατοικία» and «κάτοικος» are nouns.",
+      "tr": "«Το χωριό έμεινε …» nötr bir sıfat ister ve evler «γέμισαν χόρτα», yani kimse oturmuyordu: «ακατοίκητο». «Κατοικημένο» (nüfuslu) anlama aykırı; «κατοικία» ve «κάτοικος» adlardır."
+    }
+  },
+  {
+    "id": "b2f3-use-gap-letter",
+    "type": "gap_bank",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.gap_fill",
+    "level": "B2",
+    "topics": [
+      "small_business",
+      "friendly_email"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Τρεις λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Three words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldurun. Üç kelime fazladır."
+    },
+    "text": "Αγαπητή Ελπίδα,\nπώς είσαι; Σου γράφω για να σου πω ότι άνοιξα επιτέλους το δικό μου εργαστήριο κεραμικής! {1} το ανοίξω, δούλευα πέντε χρόνια σε ένα γραφείο και ονειρευόμουν αυτή τη στιγμή κάθε μέρα. Δανείστηκα χρήματα από την τράπεζα, {2} να αγοράσω έναν καλό φούρνο, και η δουλειά πάει ήδη πολύ καλά: έχω δέκα τακτικούς {3}. Αν ερχόσουν τον Αύγουστο, θα σε {4} με χαρά σε όλο το εργαστήριο και θα φτιάχναμε μαζί ένα μικρό βάζο. Μου λείπεις πολύ!\nΜε αγάπη,\nΔάφνη",
+    "bank": [
+      "ξεναγός",
+      "ώστε",
+      "Αφού",
+      "πελάτες",
+      "ξεναγούσα",
+      "Προτού",
+      "πελατεία"
+    ],
+    "answer": {
+      "1": "Προτού",
+      "2": "ώστε",
+      "3": "πελάτες",
+      "4": "ξεναγούσα"
+    },
+    "translation": {
+      "en": "Dear Elpida, how are you? I am writing to tell you that I have finally opened my own ceramics workshop! Before I opened it, I worked for five years in an office and dreamed of this moment every day. I borrowed money from the bank so that I could buy a good kiln, and the business is already going very well: I have ten regular customers. If you came in August, I would gladly show you round the whole workshop and we would make a small vase together. I miss you a lot! With love, Dafni",
+      "tr": "Sevgili Elpida, nasılsın? Sana nihayet kendi seramik atölyemi açtığımı söylemek için yazıyorum! Onu açmadan önce beş yıl bir ofiste çalıştım ve her gün bu anı hayal ettim. İyi bir fırın alabilmek için bankadan borç aldım ve iş şimdiden çok iyi gidiyor: on düzenli müşterim var. Ağustos'ta gelseydin seni memnuniyetle bütün atölyede gezdirirdim ve birlikte küçük bir vazo yapardık. Seni çok özlüyorum! Sevgiler, Dafni"
+    },
+    "explain": {
+      "en": "{1}: she worked in an office for five years before opening the workshop: «Προτού το ανοίξω, δούλευα»; «Αφού» (after) would turn the order round. {2}: «ώστε να αγοράσω» gives the purpose of the loan; «Αφού» cannot be followed by «να». {3}: after «δέκα τακτικούς» a plural masculine noun: «πελάτες»; «πελατεία» is a singular collective noun. {4}: «Αν ερχόσουν …, θα σε ξεναγούσα»: an unreal condition needs the imperfect; «ξεναγός» is a noun.",
+      "tr": "{1}: atölyeyi açmadan önce beş yıl ofiste çalıştı: «Προτού το ανοίξω, δούλευα»; «Αφού» (sonra) sırayı tersine çevirirdi. {2}: «ώστε να αγοράσω» borcun amacını verir; «Αφού»dan sonra «να» gelmez. {3}: «δέκα τακτικούς» sonrası çoğul eril bir ad: «πελάτες»; «πελατεία» tekil bir topluluk adıdır. {4}: «Αν ερχόσουν …, θα σε ξεναγούσα»: gerçek dışı koşul eksik geçmiş ister; «ξεναγός» bir addır."
+    }
+  },
+  {
+    "id": "b2f3-use-extra-theatre",
+    "type": "odd_word",
+    "skill": "grammar",
+    "exam_task": "b2keg.use.extra_word",
+    "level": "B2",
+    "topics": [
+      "theatre",
+      "formal_notice"
+    ],
+    "rubric": {
+      "el": "Σε κάθε γραμμή υπάρχει μία λέξη που περισσεύει. Τη βρίσκω.",
+      "en": "Each line has one extra word. Find it.",
+      "tr": "Her satırda fazladan bir sözcük var. Onu bul."
+    },
+    "lines": [
+      {
+        "el": "Η παράσταση θα παρουσιάζεται στο κοινό από τις 10 μέχρι και ως τις 20 Μαΐου.",
+        "answer": "ως"
+      },
+      {
+        "el": "Οι θεατές που θα φτάσουν αργά θα πρέπει ότι να περιμένουν έξω ως το διάλειμμα.",
+        "answer": "ότι"
+      },
+      {
+        "el": "Μπορείτε να επισκεφθείτε την έκθεση χωρίς να δεν πληρώσετε εισιτήριο.",
+        "answer": "δεν"
+      },
+      {
+        "el": "Οι θεατές με κινητικά προβλήματα αυτοί μπορούν να χρησιμοποιούν τον ανελκυστήρα της εισόδου.",
+        "answer": "αυτοί"
+      },
+      {
+        "el": "Όσον αφορά για τις τιμές των εισιτηρίων, αυτές παραμένουν ίδιες με πέρυσι.",
+        "answer": "για"
+      }
+    ],
+    "translation": {
+      "en": "The performance will be on from 10 up to and including 20 May. Spectators who arrive late will have to wait outside until the interval. You can visit the exhibition without paying a ticket. Spectators with mobility problems can use the lift at the entrance. As for ticket prices, they stay the same as last year.",
+      "tr": "Oyun 10 Mayıs'tan 20 Mayıs'a kadar (20'si dahil) sahnelenecek. Geç gelen seyirciler ara verilene kadar dışarıda beklemek zorunda kalacak. Sergiyi bilet ödemeden gezebilirsiniz. Hareket güçlüğü olan seyirciler girişteki asansörü kullanabilir. Bilet fiyatlarına gelince, geçen yılki gibi kalıyor."
+    },
+    "explain": {
+      "en": "1: «μέχρι και» already means «up to and including»: «μέχρι και τις 20 Μαΐου», so «ως» is extra. 2: «θα πρέπει» takes «να» directly; «ότι» does not go with it. 3: after «χωρίς να» the negative would be «μην», never «δεν»; here «χωρίς να πληρώσετε» needs no negative. 4: «Οι θεατές …» is already the subject of «μπορούν»; «αυτοί» repeats it. 5: «όσον αφορά» takes its object directly: «όσον αφορά τις τιμές»; «για» is extra.",
+      "tr": "1: «μέχρι και» zaten «… dahil» demektir: «μέχρι και τις 20 Μαΐου», bu yüzden «ως» fazladır. 2: «θα πρέπει» doğrudan «να» alır; «ότι» onunla gitmez. 3: «χωρίς να» sonrası olumsuzluk «μην» olurdu, «δεν» asla; burada «χωρίς να πληρώσετε» olumsuzluk istemez. 4: «Οι θεατές …» zaten «μπορούν» fiilinin öznesidir; «αυτοί» onu tekrarlar. 5: «όσον αφορά» nesnesini doğrudan alır: «όσον αφορά τις τιμές»; «για» fazladır."
+    }
+  },
+  {
+    "id": "b2f3-listen-notes-walk",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b2keg.listening.notes",
+    "level": "B2",
+    "topics": [
+      "nature",
+      "animals",
+      "guided_walk"
+    ],
+    "rubric": {
+      "el": "Ακούστε την ομιλία δύο φορές και συμπληρώστε τις σημειώσεις. Γράψτε μία έως τρεις λέξεις ή έναν αριθμό.",
+      "en": "Listen to the talk twice and complete the notes. Write one to three words or a number.",
+      "tr": "Konuşmayı iki kez dinleyin ve notları tamamlayın. Bir ila üç kelime veya bir sayı yazın."
+    },
+    "stimulus": {
+      "tts": "Καλημέρα σας και καλώς ήρθατε στον Εθνικό Δρυμό. Με λένε Γιάννη Αναστασίου και θα είμαι ο οδηγός σας σήμερα. Έχουμε μπροστά μας μια πολύ όμορφη μέρα και ο καιρός μάς βοηθά. Πριν ξεκινήσουμε, δυο λόγια για το πρόγραμμα.\n\nΣτο φυλλάδιο που πήρατε γράφει ότι συναντιόμαστε στην πλατεία του χωριού. Επειδή όμως γίνονται έργα στην πλατεία, από φέτος ξεκινάμε από το πάρκινγκ δίπλα στο εκκλησάκι, εκεί όπου αφήσατε τα αυτοκίνητά σας. Η διαδρομή είναι κυκλική: περνά μέσα από ένα δάσος οξιάς και μετά ανεβαίνει στα βράχια.\n\nΠαλιότερα η πεζοπορία κρατούσε τέσσερις ώρες. Επειδή όμως πολλοί τη βρήκαν κουραστική, την κόψαμε και τώρα διαρκεί τρεισήμισι ώρες, με δύο στάσεις για ξεκούραση. Ως προς το κόστος: στην ιστοσελίδα γράφει δέκα ευρώ το άτομο, αλλά η τιμή άλλαξε τον Απρίλιο και είναι δώδεκα ευρώ, και σε αυτά περιλαμβάνεται ο χάρτης της περιοχής. Τα παιδιά κάτω των δώδεκα ετών δεν πληρώνουν.\n\nΤώρα για τα ζώα. Ο πιο σπάνιος κάτοικος του δρυμού είναι η αγριόγατα, αλλά δεν θα τη δούμε, γιατί βγαίνει μόνο τη νύχτα. Αυτό που θα δούμε πιθανότατα, αν δεν κάνουμε θόρυβο, είναι τα αγριόγιδα στα βράχια. Και αν έχουμε τύχη, ίσως δούμε και έναν αετό.\n\nΜια σημαντική οδηγία: μη μαζεύετε λουλούδια και μην ταΐζετε κανένα ζώο. Οι σκύλοι δεν επιτρέπονται... συγγνώμη, επιτρέπονται, αλλά μόνο με λουρί. Ο ιδιοκτήτης πρέπει επίσης να μαζεύει ό,τι αφήνει ο σκύλος του.\n\nΣτο τέλος θα επιστρέψουμε στο χωριό και θα καταλήξουμε στο τυροκομείο της περιοχής, όπου όσοι θέλουν θα δοκιμάσουν τυρί από γάλα κατσικιού. Είχαμε σκεφτεί να τελειώσουμε στο καφενείο της πλατείας, αλλά εξαιτίας των έργων αυτό δεν γίνεται. Πάρτε αρκετό νερό και ένα καπέλο, γιατί στα βράχια δεν υπάρχει σκιά. Στα στενά σημεία σάς παρακαλώ να με ακολουθείτε σε μία σειρά. Αν έχετε ερωτήσεις, ρωτήστε με τώρα. Και αν είστε έτοιμοι, πάμε!",
+      "plays": 2
+    },
+    "columns": [
+      "Σημειώσεις"
+    ],
+    "rows": [
+      "Σημείο συνάντησης",
+      "Διάρκεια της πεζοπορίας (ώρες)",
+      "Συμμετοχή (€ το άτομο)",
+      "Ζώο που θα δούμε πιθανότατα",
+      "Οι σκύλοι επιτρέπονται μόνο με …",
+      "Η περιήγηση τελειώνει …"
+    ],
+    "answer": [
+      [
+        [
+          "πάρκινγκ δίπλα στο εκκλησάκι",
+          "το πάρκινγκ δίπλα στο εκκλησάκι",
+          "στο πάρκινγκ δίπλα στο εκκλησάκι",
+          "πάρκινγκ",
+          "το πάρκινγκ",
+          "στο πάρκινγκ",
+          "parking",
+          "χώρος στάθμευσης δίπλα στο εκκλησάκι",
+          "δίπλα στο εκκλησάκι",
+          "το εκκλησάκι",
+          "εκκλησάκι",
+          "στάθμευση δίπλα στο εκκλησάκι"
+        ]
+      ],
+      [
+        [
+          "3,5",
+          "3.5",
+          "3,5 ώρες",
+          "3.5 ώρες",
+          "τρεισήμισι",
+          "τρεισήμισι ώρες",
+          "τρεις και μισή",
+          "τρεις και μισή ώρες",
+          "τρεις ώρες και μισή",
+          "3 και μισή",
+          "3 ώρες και 30 λεπτά",
+          "τρεις ώρες και τριάντα λεπτά",
+          "3 ½",
+          "3½"
+        ]
+      ],
+      [
+        [
+          "12",
+          "12 ευρώ",
+          "12 €",
+          "12€",
+          "δώδεκα",
+          "δώδεκα ευρώ"
+        ]
+      ],
+      [
+        [
+          "αγριόγιδα",
+          "τα αγριόγιδα",
+          "αγριόγιδο",
+          "το αγριόγιδο",
+          "αγριόγιδα στα βράχια",
+          "τα αγριόγιδα στα βράχια",
+          "αγριόγιδα στους βράχους"
+        ]
+      ],
+      [
+        [
+          "λουρί",
+          "με λουρί",
+          "το λουρί"
+        ]
+      ],
+      [
+        [
+          "στο τυροκομείο",
+          "τυροκομείο",
+          "το τυροκομείο",
+          "στο τυροκομείο της περιοχής",
+          "τυροκομείο της περιοχής",
+          "το τυροκομείο της περιοχής"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Meeting point: the leaflet says the square, but «από φέτος ξεκινάμε από το πάρκινγκ δίπλα στο εκκλησάκι». Duration: «τέσσερις ώρες» in the past, now «τρεισήμισι ώρες». Price: the website says «δέκα ευρώ», but «η τιμή άλλαξε … και είναι δώδεκα ευρώ». Animal: the wildcat is not seen («βγαίνει μόνο τη νύχτα»); what we probably see is «τα αγριόγιδα στα βράχια». Dogs: «δεν επιτρέπονται... συγγνώμη, επιτρέπονται, αλλά μόνο με λουρί». End: not the café in the square but «στο τυροκομείο της περιοχής».",
+      "tr": "Buluşma yeri: broşür meydanı söyler, ama «από φέτος ξεκινάμε από το πάρκινγκ δίπλα στο εκκλησάκι». Süre: eskiden «τέσσερις ώρες», şimdi «τρεισήμισι ώρες». Ücret: internet sitesi «δέκα ευρώ» der, ama «η τιμή άλλαξε … και είναι δώδεκα ευρώ». Hayvan: yaban kedisi görülmez («βγαίνει μόνο τη νύχτα»); büyük olasılıkla görülecek olan «τα αγριόγιδα στα βράχια». Köpekler: «δεν επιτρέπονται... συγγνώμη, επιτρέπονται, αλλά μόνο με λουρί». Son: meydandaki kafe değil, «στο τυροκομείο της περιοχής»."
+    }
+  },
+  {
+    "id": "b2f3-listen-compare-gift",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b2keg.listening.compare",
+    "level": "B2",
+    "topics": [
+      "work",
+      "gifts",
+      "retirement"
+    ],
+    "rubric": {
+      "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα με μία έως τρεις λέξεις.",
+      "en": "Listen to the discussion twice and complete the table with one to three words.",
+      "tr": "Tartışmayı iki kez dinleyin ve tabloyu bir ile üç kelimeyle doldurun."
+    },
+    "stimulus": {
+      "tts": "— Καλησπέρα, παιδιά. Η κυρία Ρούλα βγαίνει στη σύνταξη τον Ιούνιο και πρέπει να αποφασίσουμε τι δώρο θα της κάνουμε. Έχουμε εκατόν πενήντα ευρώ από τη συλλογή. Σταύρο, εσύ τι σκέφτηκες; — Αρχικά ήθελα να της πάρουμε ένα καλό ρολόι, Μιχάλη, αλλά θυμήθηκα ότι φοράει πάντα το ρολόι του πατέρα της. Γι' αυτό τώρα προτείνω ένα διήμερο σε έναν ξενώνα στο βουνό. Η Ρούλα λατρεύει τις πεζοπορίες και μου λέει συνέχεια ότι της λείπει η ησυχία, επειδή στο γραφείο έχει τρομερό φόρτο εργασίας. Ο ξενώνας που βρήκα κοστίζει εκατόν είκοσι ευρώ με το πρωινό. — Δεν είναι κακή ιδέα, Σταύρο, αλλά εγώ θα προτιμούσα κάτι πιο διαρκές. Η Ρούλα ζωγράφιζε όταν ήταν νέα και κάθε φορά που τη ρωτάμε λέει ότι δεν είχε ποτέ χρόνο να ξαναρχίσει. Γι' αυτό προτείνω ένα σετ με χρώματα και καβαλέτο, μαζί με μαθήματα ζωγραφικής για τρεις μήνες. Είναι λίγο ακριβό, αλλά τώρα που θα έχει όλο τον χρόνο, θα μπορεί επιτέλους να το απολαύσει. Μιχάλη, εσύ τι θα έκανες; — Εγώ, Ελπίδα, έχω μια τρίτη ιδέα, και φθηνότερη: ένα λεύκωμα με φωτογραφίες από τα τριάντα χρόνια της στην υπηρεσία και με ένα σύντομο μήνυμα από τον καθένα μας. Ό,τι κι αν αγοράσουμε, φοβάμαι ότι κάποια στιγμή θα καταλήξει σε ένα συρτάρι, ενώ τα μηνύματα των συναδέλφων της θα τα κρατήσει για πάντα. Επιπλέον, ό,τι περισσέψει από τα χρήματα, μπορούμε να το δώσουμε για ένα γεύμα όλοι μαζί. — Καταλαβαίνω τον λόγο σου, Μιχάλη, αλλά ένα λεύκωμα το έχει κάθε συνταξιούχος. Εγώ επιμένω σε κάτι που θα τη βοηθήσει να ξεκινήσει μια καινούργια ζωή. — Και εγώ θεωρώ ότι ο ξενώνας είναι πιο ουσιαστικός από ένα λεύκωμα, αλλά ίσως εκατόν είκοσι ευρώ είναι πολλά για ένα μόνο Σαββατοκύριακο. Ας ψάξουμε τις τιμές για τα μαθήματα ζωγραφικής και ας ψηφίσουμε αύριο στο διάλειμμα. — Εντάξει, Σταύρο. Θα φέρω αύριο τις προσφορές από δύο καταστήματα, για να δούμε πόσο ακριβώς κοστίζουν όλα.",
+      "plays": 2
+    },
+    "columns": [
+      "Ο Σταύρος",
+      "Η Ελπίδα",
+      "Ο Μιχάλης"
+    ],
+    "rows": [
+      "Τι προτείνει για δώρο",
+      "Ο βασικός λόγος"
+    ],
+    "answer": [
+      [
+        [
+          "διήμερο σε ξενώνα",
+          "ένα διήμερο σε ξενώνα",
+          "διήμερο σε ξενώνα στο βουνό",
+          "ένα διήμερο σε ξενώνα στο βουνό",
+          "ξενώνας στο βουνό",
+          "ο ξενώνας στο βουνό",
+          "ξενώνας",
+          "ο ξενώνας",
+          "διήμερο στο βουνό",
+          "ένα διήμερο στο βουνό",
+          "διακοπές στο βουνό",
+          "σαββατοκύριακο στο βουνό",
+          "διαμονή σε ξενώνα"
+        ],
+        [
+          "σετ ζωγραφικής",
+          "ένα σετ ζωγραφικής",
+          "σετ με χρώματα",
+          "ένα σετ με χρώματα και καβαλέτο",
+          "σετ με χρώματα και καβαλέτο",
+          "χρώματα και καβαλέτο",
+          "μαθήματα ζωγραφικής",
+          "σετ με χρώματα και μαθήματα ζωγραφικής",
+          "σετ ζωγραφικής και μαθήματα",
+          "υλικά ζωγραφικής",
+          "χρώματα και μαθήματα ζωγραφικής"
+        ],
+        [
+          "λεύκωμα με φωτογραφίες",
+          "ένα λεύκωμα με φωτογραφίες",
+          "λεύκωμα",
+          "ένα λεύκωμα",
+          "το λεύκωμα",
+          "λεύκωμα με φωτογραφίες και μηνύματα",
+          "λεύκωμα με μηνύματα",
+          "άλμπουμ με φωτογραφίες",
+          "άλμπουμ",
+          "ένα άλμπουμ",
+          "φωτογραφίες και μηνύματα"
+        ]
+      ],
+      [
+        [
+          "της λείπει η ησυχία",
+          "λείπει η ησυχία",
+          "η ησυχία",
+          "ησυχία",
+          "αγαπά τις πεζοπορίες",
+          "λατρεύει τις πεζοπορίες",
+          "αγαπάει τις πεζοπορίες",
+          "πεζοπορίες",
+          "φόρτος εργασίας",
+          "έχει τρομερό φόρτο εργασίας",
+          "ο φόρτος εργασίας",
+          "να ξεκουραστεί",
+          "ξεκούραση"
+        ],
+        [
+          "δεν είχε ποτέ χρόνο να ζωγραφίσει",
+          "δεν είχε χρόνο να ξαναρχίσει",
+          "δεν είχε ποτέ χρόνο",
+          "δεν είχε χρόνο",
+          "να ξαναρχίσει να ζωγραφίζει",
+          "να ξαναρχίσει",
+          "τώρα θα έχει χρόνο",
+          "ζωγράφιζε όταν ήταν νέα",
+          "θα έχει χρόνο να ζωγραφίσει",
+          "θα έχει χρόνο",
+          "να έχει χρόνο να ζωγραφίσει",
+          "το χόμπι της",
+          "ζωγραφική",
+          "η ζωγραφική"
+        ],
+        [
+          "θα το κρατήσει για πάντα",
+          "θα κρατήσει τα μηνύματα",
+          "να κρατήσει τα μηνύματα",
+          "θα κρατήσει τα μηνύματα για πάντα",
+          "τα μηνύματα των συναδέλφων",
+          "μηνύματα των συναδέλφων",
+          "τα μηνύματα",
+          "μηνύματα",
+          "δεν θα καταλήξει σε συρτάρι",
+          "να μην καταλήξει σε ένα συρτάρι",
+          "ό,τι αγοράσουμε θα καταλήξει σε συρτάρι",
+          "θα καταλήξει σε συρτάρι"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Stavros: first a watch, but she always wears her father's, so «προτείνω ένα διήμερο σε έναν ξενώνα στο βουνό»; the reason: «λατρεύει τις πεζοπορίες … της λείπει η ησυχία». Elpida: «ένα σετ με χρώματα και καβαλέτο, μαζί με μαθήματα ζωγραφικής»; the reason: «δεν είχε ποτέ χρόνο να ξαναρχίσει», and now she will have it. Michalis: «ένα λεύκωμα με φωτογραφίες … και με ένα σύντομο μήνυμα από τον καθένα μας»; the reason: anything bought ends in a drawer, «τα μηνύματα των συναδέλφων της θα τα κρατήσει για πάντα».",
+      "tr": "Stavros: önce bir saat, ama o hep babasının saatini takıyor, bu yüzden «προτείνω ένα διήμερο σε έναν ξενώνα στο βουνό»; neden: «λατρεύει τις πεζοπορίες … της λείπει η ησυχία». Elpida: «ένα σετ με χρώματα και καβαλέτο, μαζί με μαθήματα ζωγραφικής»; neden: «δεν είχε ποτέ χρόνο να ξαναρχίσει», ve artık zamanı olacak. Michalis: «ένα λεύκωμα με φωτογραφίες … και με ένα σύντομο μήνυμα από τον καθένα μας»; neden: alınan her şey bir çekmecede biter, «τα μηνύματα των συναδέλφων της θα τα κρατήσει για πάντα»."
+    }
+  },
+  {
+    "id": "b2f3-write-fair",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "b2keg.writing.formal",
+    "level": "B2",
+    "topics": [
+      "crafts",
+      "town_hall",
+      "formal_letter"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα επίσημο αίτημα (180–220 λέξεις).",
+      "en": "Write a formal request (180–220 words).",
+      "tr": "Resmî bir talep yazın (180–220 kelime)."
+    },
+    "prompt": {
+      "el": "Είστε μέλος ενός συλλόγου χειροτεχνών στην πόλη σας και ο σύλλογος θέλει να διοργανώσει μια έκθεση χειροτεχνίας στην κεντρική πλατεία. Γράψτε ένα επίσημο αίτημα προς τον Δήμαρχο. Εξηγήστε τι θέλετε να διοργανώσετε και πότε, γιατί είναι σημαντικό για την πόλη, τι ακριβώς ζητάτε από τον Δήμο και τι προσφέρετε εσείς. Ζητήστε απάντηση μέχρι μια συγκεκριμένη ημερομηνία. Υπογράψτε με το όνομα Νίκος.",
+      "en": "You are a member of a craftspeople's association in your town, and the association wants to organise a crafts fair in the main square. Write a formal request to the mayor. Explain what you want to organise and when, why it matters for the town, what exactly you ask of the municipality and what you offer yourselves. Ask for an answer by a specific date. Sign as Nikos.",
+      "tr": "Şehrinizdeki bir el sanatçıları derneğinin üyesisiniz ve dernek ana meydanda bir el sanatları fuarı düzenlemek istiyor. Belediye başkanına resmî bir talep yazın. Ne düzenlemek istediğinizi ve ne zaman olduğunu, bunun şehir için neden önemli olduğunu, belediyeden tam olarak ne istediğinizi ve sizin neler sunduğunuzu anlatın. Belirli bir tarihe kadar yanıt isteyin. Nikos adıyla imzalayın."
+    },
+    "words": [
+      180,
+      220
+    ],
+    "must_include": [
+      {
+        "en": "what you want to organise and when",
+        "tr": "ne düzenlemek istediğiniz ve ne zaman"
+      },
+      {
+        "en": "why it matters for the town",
+        "tr": "şehir için neden önemli olduğu"
+      },
+      {
+        "en": "what you ask the municipality for and what you offer",
+        "tr": "belediyeden ne istediğiniz ve ne sunduğunuz"
+      },
+      {
+        "en": "an answer by a given date",
+        "tr": "belirli bir tarihe kadar yanıt"
+      }
+    ],
+    "explain": {
+      "en": "Use «Προς τον Δήμαρχο», «Θέμα», «Κύριε Δήμαρχε» and close with «Με εκτίμηση». State the plan with a participle or relative («ο οποίος αριθμεί …»), give the reason with «επειδή» and «αφού», make the request polite with «παρακαλούμε να μας επιτρέψετε …» and «Αν μπορούσατε …, θα …», offer something in return («αναλαμβάνουμε …») and ask for a reply with «μέχρι τις …, ώστε να …». Keep a formal register and about 200 words.",
+      "tr": "«Προς τον Δήμαρχο», «Θέμα», «Κύριε Δήμαρχε» kullanın ve «Με εκτίμηση» ile bitirin. Planı bir ortaç ya da ilgi cümlesiyle anlatın («ο οποίος αριθμεί …»), nedeni «επειδή» ve «αφού» ile verin, talebi «παρακαλούμε να μας επιτρέψετε …» ve «Αν μπορούσατε …, θα …» ile kibar yapın, karşılığında bir şey sunun («αναλαμβάνουμε …») ve yanıtı «μέχρι τις …, ώστε να …» ile isteyin. Resmî üslubu ve yaklaşık 200 kelimeyi koruyun."
+    },
+    "source": {
+      "model_answer": "Προς τον Δήμαρχο\nΘέμα: Αίτημα για τη διοργάνωση Έκθεσης Χειροτεχνίας\n\nΚύριε Δήμαρχε,\n\nΣας γράφω εκ μέρους του Συλλόγου Χειροτεχνών της πόλης μας, ο οποίος υπάρχει από το 2010 και αριθμεί σήμερα σαράντα μέλη. Σκοπεύουμε να διοργανώσουμε Έκθεση Χειροτεχνίας στην κεντρική πλατεία το Σαββατοκύριακο 14 και 15 Μαΐου, όπου κεραμίστες, υφαντές και ξυλογλύπτες θα παρουσιάσουν και θα πουλήσουν τα έργα τους.\n\nΗ εκδήλωση είναι σημαντική για την πόλη, επειδή οι παραδοσιακές τέχνες κινδυνεύουν να χαθούν, αφού οι νέοι δύσκολα βρίσκουν χώρο για να δουλέψουν και να πουλήσουν. Ταυτόχρονα, μια τέτοια έκθεση θα φέρει επισκέπτες στα καταστήματα και στα καφενεία της περιοχής.\n\nΓια τον λόγο αυτό παρακαλούμε να μας επιτρέψετε να χρησιμοποιήσουμε την πλατεία και να μας διαθέσετε είκοσι τραπέζια, ρεύμα και μια σκηνή για τα εργαστήρια των παιδιών. Αν μπορούσατε επιπλέον να συμπεριλάβετε την έκθεση στο πρόγραμμα εκδηλώσεων του Δήμου, θα φτάναμε σε πολύ περισσότερο κόσμο. Εμείς αναλαμβάνουμε την καθαριότητα και τη φύλαξη του χώρου και θα χαρίσουμε ένα έργο του συλλόγου στο δημοτικό μουσείο της πόλης.\n\nΘα σας ήμασταν ευγνώμονες για μια απάντηση μέχρι τις 30 Μαρτίου, ώστε να προλάβουμε να ενημερώσουμε τα μέλη μας. Για κάθε διευκρίνιση είμαστε στη διάθεσή σας και θα χαρούμε να σας συναντήσουμε.\n\nΜε εκτίμηση,\nΝίκος"
+    }
+  },
+  {
+    "id": "b2f3-speak-interview",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.interview",
+    "level": "B2",
+    "topics": [
+      "free_time",
+      "traditions",
+      "places"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "ask": {
+      "en": "Answer three short personal questions about your free time, the traditions of your region and a place you like.",
+      "tr": "Boş zamanın, bölgenin gelenekleri ve sevdiğin bir yer hakkında üç kısa kişisel soruyu yanıtla."
+    },
+    "prompt": {
+      "el": "Τι σας αρέσει να κάνετε στον ελεύθερο χρόνο σας και με ποιον; Ποιες παραδόσεις υπάρχουν στον τόπο καταγωγής σας και συμμετέχετε σε αυτές; Ποιο μέρος αγαπάτε περισσότερο και γιατί;",
+      "en": "What do you like to do in your free time, and with whom? What traditions are there where you come from, and do you take part in them? Which place do you love most, and why?",
+      "tr": "Boş zamanınızda ne yapmayı seversiniz ve kiminle? Geldiğiniz yerde hangi gelenekler var ve onlara katılıyor musunuz? En çok hangi yeri seviyorsunuz ve neden?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Στον ελεύθερο χρόνο μου μου αρέσει να περπατάω στη φύση, συνήθως με έναν φίλο μου που έχει σκύλο. Όταν βρέχει, διαβάζω ή μαγειρεύω. Στον τόπο μου, την παραμονή της Πρωτοχρονιάς, τα παιδιά πηγαίνουν από σπίτι σε σπίτι και τραγουδούν τα κάλαντα. Όταν ήμουν μικρός, συμμετείχα κάθε χρόνο, και τώρα που μεγάλωσα, βοηθάω στην προετοιμασία των γλυκών. Το μέρος που αγαπώ περισσότερο είναι μια μικρή λίμνη κοντά στο χωριό της γιαγιάς μου, επειδή είναι πολύ ήσυχη και εκεί νιώθω ότι ξεκουράζομαι.",
+      "en": "In my free time I like to walk in nature, usually with a friend who has a dog. When it rains, I read or cook. Where I come from, on New Year's Eve the children go from house to house and sing carols. When I was little I took part every year, and now that I have grown up I help prepare the sweets. The place I love most is a small lake near my grandmother's village, because it is very quiet and I feel rested there.",
+      "tr": "Boş zamanımda doğada yürümeyi severim, genellikle köpeği olan bir arkadaşımla. Yağmur yağınca kitap okur ya da yemek yaparım. Benim memleketimde yılbaşı arifesinde çocuklar evden eve gezip şarkı söyler. Küçükken her yıl katılırdım, şimdi büyüdüm ve tatlıların hazırlanmasına yardım ediyorum. En çok sevdiğim yer büyükannemin köyüne yakın küçük bir göl, çünkü çok sakin ve orada dinlendiğimi hissediyorum."
+    },
+    "useful": [
+      "Στον ελεύθερο χρόνο μου …",
+      "Στον τόπο μου …",
+      "Όταν ήμουν μικρός/μικρή …",
+      "Το μέρος που αγαπώ περισσότερο είναι …, επειδή …"
+    ],
+    "explain": {
+      "en": "Answer all three questions in full sentences with a reason each. Use the imperfect for what you did as a child («Όταν ήμουν μικρός, συμμετείχα …») and «επειδή» for the reason.",
+      "tr": "Üç soruyu da, her biri bir gerekçeyle, tam cümlelerle yanıtlayın. Çocukken yaptıklarınız için eksik geçmişi («Όταν ήμουν μικρός, συμμετείχα …») ve gerekçe için «επειδή» kullanın."
+    }
+  },
+  {
+    "id": "b2f3-speak-monologue",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.monologue",
+    "level": "B2",
+    "topics": [
+      "crafts",
+      "public_money",
+      "culture"
+    ],
+    "rubric": {
+      "el": "Αναπτύσσω την άποψή μου.",
+      "en": "Develop your view.",
+      "tr": "Görüşünü geliştir."
+    },
+    "ask": {
+      "en": "Develop your view for about two minutes: should traditional crafts be supported with public money? Give two reasons, an example and a conclusion.",
+      "tr": "Yaklaşık iki dakika görüşünü geliştir: geleneksel el sanatları kamu parasıyla desteklenmeli mi? İki gerekçe, bir örnek ve bir sonuç ver."
+    },
+    "prompt": {
+      "el": "Πρέπει οι παραδοσιακές τέχνες, όπως η υφαντική και η κεραμική, να στηρίζονται με δημόσιο χρήμα; Τι θα κέρδιζε και τι θα έχανε η κοινωνία;",
+      "en": "Should traditional crafts such as weaving and pottery be supported with public money? What would society gain and what would it lose?",
+      "tr": "Dokumacılık ve çömlekçilik gibi geleneksel el sanatları kamu parasıyla desteklenmeli mi? Toplum ne kazanır, ne kaybeder?"
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Κατά τη γνώμη μου, οι παραδοσιακές τέχνες αξίζει να στηρίζονται με δημόσιο χρήμα, αρκεί η στήριξη να δίνεται με σαφή κριτήρια. Πρώτον, αυτές οι τέχνες είναι μέρος της ιστορίας μας: αν χαθεί ο τελευταίος τεχνίτης, δεν θα μπορέσει κανείς να μάθει ξανά αυτό που ξέρει. Δεύτερον, ένας μικρός τεχνίτης δεν μπορεί να ανταγωνιστεί τα φθηνά βιομηχανικά προϊόντα, οπότε χωρίς βοήθεια πολλά εργαστήρια κλείνουν. Για παράδειγμα, στο χωριό της μητέρας μου ένα εργαστήριο κεραμικής σώθηκε, επειδή ο δήμος πλήρωσε το ενοίκιο για δύο χρόνια και σήμερα εκεί δουλεύουν τρεις νέοι. Βέβαια, υπάρχουν και αντίθετες απόψεις. Αν τα χρήματα δίνονταν σε όποιον τα ζητούσε, θα πήγαιναν και σε εργαστήρια που δεν έχουν μέλλον. Παρόλο που αυτό είναι ένας σοβαρός κίνδυνος, νομίζω ότι μπορεί να λυθεί αν η βοήθεια δίνεται σε όσους εκπαιδεύουν νέους τεχνίτες. Συμπερασματικά, θεωρώ ότι αυτή η δαπάνη δεν είναι πολυτέλεια, αλλά επένδυση στην πολιτιστική μας κληρονομιά.",
+      "en": "In my opinion, traditional crafts deserve to be supported with public money, as long as the support is given by clear criteria. First, these crafts are part of our history: if the last craftsman disappears, nobody will be able to learn again what he knows. Second, a small craftsman cannot compete with cheap industrial products, so without help many workshops close. For example, in my mother's village a ceramics workshop was saved because the municipality paid the rent for two years, and today three young people work there. Of course, there are opposing views. If the money were given to anyone who asked for it, it would also go to workshops that have no future. Although this is a serious risk, I think it can be solved if help is given to those who train young craftsmen. In conclusion, I consider this expense not a luxury but an investment in our cultural heritage.",
+      "tr": "Bence geleneksel el sanatları, destek net ölçütlerle verildiği sürece, kamu parasıyla desteklenmeyi hak ediyor. Birincisi, bu sanatlar tarihimizin parçası: son usta kaybolursa, bildiğini kimse yeniden öğrenemez. İkincisi, küçük bir usta ucuz sanayi ürünleriyle rekabet edemez, bu yüzden yardım olmadan birçok atölye kapanır. Örneğin annemin köyünde bir seramik atölyesi, belediye iki yıl kirasını ödediği için kurtuldu ve bugün orada üç genç çalışıyor. Elbette karşıt görüşler de var. Para isteyen herkese verilseydi, geleceği olmayan atölyelere de giderdi. Bu ciddi bir risk olsa da, yardım genç usta yetiştirenlere verilirse çözülebileceğini düşünüyorum. Sonuç olarak bu harcamayı bir lüks değil, kültürel mirasımıza yapılmış bir yatırım olarak görüyorum."
+    },
+    "useful": [
+      "Κατά τη γνώμη μου …",
+      "Πρώτον … Δεύτερον …",
+      "Για παράδειγμα …",
+      "Αν τα χρήματα δίνονταν …, θα …",
+      "Παρόλο που …",
+      "Συμπερασματικά …"
+    ],
+    "explain": {
+      "en": "Give a view, two reasons, an example and a conclusion. Use an unreal condition («Αν τα χρήματα δίνονταν …, θα πήγαιναν …») for the risks and a concession («Παρόλο που …»).",
+      "tr": "Bir görüş, iki gerekçe, bir örnek ve bir sonuç söyleyin. Riskler için bir gerçek dışı koşul («Αν τα χρήματα δίνονταν …, θα πήγαιναν …») ve bir ödünleme («Παρόλο που …») kullanın."
+    }
+  },
+  {
+    "id": "b2f3-speak-discussion",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b2keg.speaking.discussion",
+    "level": "B2",
+    "topics": [
+      "museums",
+      "culture",
+      "money"
+    ],
+    "rubric": {
+      "el": "Λέω τη γνώμη μου με επιχειρήματα.",
+      "en": "Give your opinion with arguments.",
+      "tr": "Görüşünü gerekçeleriyle söyle."
+    },
+    "ask": {
+      "en": "Argue the opposite view to the other candidate's: he says museums should always be free; you argue that visitors should pay a ticket. Give two reasons, an example and a conclusion.",
+      "tr": "Diğer adayın görüşünün tersini savun: o, müzelerin her zaman ücretsiz olması gerektiğini söylüyor; sen ziyaretçilerin bilet ödemesi gerektiğini savun. İki gerekçe, bir örnek ve bir sonuç ver."
+    },
+    "prompt": {
+      "el": "Ο άλλος υποψήφιος πιστεύει ότι η είσοδος στα μουσεία πρέπει να είναι πάντα δωρεάν, γιατί η τέχνη ανήκει σε όλους. Εσείς πιστεύετε ότι οι επισκέπτες πρέπει να πληρώνουν εισιτήριο. Απαντήστε στην άποψή του, δώστε δύο επιχειρήματα και ένα παράδειγμα και καταλήξτε σε συμπέρασμα.",
+      "en": "The other candidate believes that entry to museums should always be free, because art belongs to everyone. You believe that visitors should pay a ticket. Respond to his view, give two arguments and an example, and reach a conclusion.",
+      "tr": "Diğer aday, sanat herkese ait olduğu için müzelere girişin her zaman ücretsiz olması gerektiğini düşünüyor. Siz ziyaretçilerin bilet ödemesi gerektiğini düşünüyorsunuz. Onun görüşüne yanıt verin, iki gerekçe ve bir örnek verin ve bir sonuca varın."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Καταλαβαίνω τη θέση σου και συμφωνώ ότι η τέχνη ανήκει σε όλους. Εγώ όμως πιστεύω ότι οι επισκέπτες πρέπει να πληρώνουν ένα μικρό εισιτήριο. Πρώτον, ένα μουσείο έχει μεγάλα έξοδα: φύλαξη, συντήρηση των έργων, θέρμανση, μισθούς. Αν η είσοδος ήταν πάντα δωρεάν, το κράτος θα έπρεπε να καλύπτει τα πάντα, και αυτό δεν είναι πάντα εφικτό. Δεύτερον, όταν πληρώνεις, εκτιμάς περισσότερο αυτό που βλέπεις. Για παράδειγμα, ένας φίλος μου, που δουλεύει σε ένα μικρό μουσείο, λέει ότι με τα χρήματα από τα εισιτήρια αγόρασαν φωτισμό και ράμπες για άτομα με αναπηρία. Από την άλλη πλευρά, δεν διαφωνώ ότι μερικές μέρες τον χρόνο, ή για παιδιά και φοιτητές, η είσοδος θα μπορούσε να είναι δωρεάν. Συμπερασματικά, νομίζω ότι ένα χαμηλό εισιτήριο με εκπτώσεις και ελεύθερες μέρες είναι η πιο δίκαιη λύση.",
+      "en": "I understand your position and I agree that art belongs to everyone. But I believe that visitors should pay a small ticket. First, a museum has big expenses: guarding, maintenance of the works, heating, salaries. If entry were always free, the state would have to cover everything, and that is not always possible. Second, when you pay, you appreciate more what you see. For example, a friend of mine who works in a small museum says that with the money from tickets they bought lighting and ramps for people with disabilities. On the other hand, I do not disagree that a few days a year, or for children and students, entry could be free. In conclusion, I think that a low ticket with discounts and free days is the fairest solution.",
+      "tr": "Konumunu anlıyorum ve sanatın herkese ait olduğuna katılıyorum. Ama ben ziyaretçilerin küçük bir bilet ödemesi gerektiğine inanıyorum. Birincisi, bir müzenin büyük giderleri var: güvenlik, eserlerin bakımı, ısıtma, maaşlar. Giriş her zaman ücretsiz olsaydı devletin her şeyi karşılaması gerekirdi ve bu her zaman mümkün değil. İkincisi, para ödediğinde gördüğüne daha çok değer verirsin. Örneğin küçük bir müzede çalışan bir arkadaşım, bilet gelirleriyle aydınlatma ve engelliler için rampalar aldıklarını söylüyor. Öte yandan yılda birkaç gün ya da çocuklar ve öğrenciler için girişin ücretsiz olabileceğine itiraz etmiyorum. Sonuç olarak indirimli, düşük bir biletin ve ücretsiz günlerin en adil çözüm olduğunu düşünüyorum."
+    },
+    "useful": [
+      "Καταλαβαίνω τη θέση σου, αλλά …",
+      "Συμφωνώ ότι …, όμως …",
+      "Από την άλλη πλευρά …",
+      "Αν η είσοδος ήταν …, θα …",
+      "Συμπερασματικά …"
+    ],
+    "explain": {
+      "en": "Start by acknowledging the other view, then argue yours with two reasons and an example. Use an unreal condition («Αν η είσοδος ήταν πάντα δωρεάν, το κράτος θα έπρεπε …») and a comparison («εκτιμάς περισσότερο»).",
+      "tr": "Önce karşı görüşü kabul edin, sonra kendi görüşünüzü iki gerekçe ve bir örnekle savunun. Bir gerçek dışı koşul («Αν η είσοδος ήταν πάντα δωρεάν, το κράτος θα έπρεπε …») ve bir karşılaştırma («εκτιμάς περισσότερο») kullanın."
+    }
+  }
+]

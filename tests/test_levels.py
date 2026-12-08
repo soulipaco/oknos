@@ -43,8 +43,9 @@ def _pack(learner, pack_id, items, mock_only=False):
 def test_level_blueprints_load_apart_from_the_exams():
     assert set(exams.load_blueprints()) == {"a2ltr", "b1-keg", "b2-keg"}
     lv = exams.level_blueprints()
-    assert list(lv) == ["level-a1", "level-a2", "level-b1"]
-    assert [b.after_stage for b in lv.values()] == ["lesson-12", "lesson-24", "b1-bridge"]
+    assert list(lv) == ["level-a1", "level-a2", "level-b1", "level-b2"]
+    assert [b.after_stage for b in lv.values()] == ["lesson-12", "lesson-24", "b1-bridge", "b2-13"]
+    assert lv["level-b2"].exam == "b2-keg" and lv["level-b2"].task_for_tag("b2keg.use.extra_word").id == "lt-b2.use.extra_word"
     assert exams.find("level-a2").exam == "a2ltr" and exams.find("a2ltr").kind == "exam"
     for bp in lv.values():
         assert bp.pass_rule.unit_min_share == 0.6 and bp.pass_rule.units_needed == len(bp.units)
@@ -335,3 +336,87 @@ def test_validate_notes_a_categorise_key_in_listed_order(tmp_path):
                                    "items": ["ένα", "δύο", "τρία"], "answer": [0, 1, 2]}])
     pack, problems, _ = packs.load_pack(root, "generated")
     assert any("listed order" in n for n in lint.lint_tags(pack)[1])
+
+
+# ---------- a course's own level test (Oknos B1 and B2, 2026-12-08) ----------
+
+def _course(cid, prefix, level, order=0, read_last=False):
+    """A course of 13 stages <prefix>-01 … <prefix>-13 at one level, as curriculum.progress gives it."""
+    stages = [{"id": f"{prefix}-{i:02d}", "order": i - 1, "level": level, "title": {"en": f"{prefix}-{i:02d}"},
+               "share": 0.5, "chapter": {"read": read_last and i == 13, "opened": False, "minutes": 20}}
+              for i in range(1, 14)]
+    return SimpleNamespace(current=order, stages=stages, curriculum=SimpleNamespace(id=cid))
+
+
+def test_a_level_test_closes_its_stage_in_each_course():
+    b1, b2 = exams.find("level-b1"), exams.find("level-b2")
+    assert b1.stage_in("oknos-book") == b1.stage_in("open-a1-b1") == b1.stage_in(None) == "b1-bridge"
+    assert b1.stage_in("oknos-b1") == "b1-13"
+    assert b2.stage_in("oknos-b2") == "b2-13"
+    assert levels.stage_of(b1, _course("oknos-b1", "b1", "B1")) == "b1-13"
+    assert levels.stage_of(b1, _prog()) == "b1-bridge"  # a course without its own entry: the book's stage
+
+
+def test_the_road_holds_the_tests_of_the_active_course(learner, catalog):
+    conn = db.open_db()
+    packs.sync_items(conn, catalog)
+
+    def ids(prog):
+        return [lv["id"] for lv in levels.view(conn, catalog, prog, defs=[])]
+
+    assert ids(_prog()) == ["level-a1", "level-a2", "level-b1"]  # the book: no B2 test
+    assert ids(_course("oknos-b1", "b1", "B1")) == ["level-b1"]
+    assert ids(_course("oknos-b2", "b2", "B2")) == ["level-b2"]
+
+    lv = levels.view(conn, catalog, _course("oknos-b1", "b1", "B1", order=5), defs=[])[0]
+    assert lv["after_stage"] == "b1-13" and lv["after_title"] == {"en": "b1-13"} and not lv["reached"]
+    lv = levels.view(conn, catalog, _course("oknos-b1", "b1", "B1", order=12, read_last=True), defs=[])[0]
+    assert lv["reached"]  # the course's last chapter read
+    lv = levels.view(conn, catalog, _course("oknos-b2", "b2", "B2", order=12, read_last=True), defs=[])[0]
+    assert lv["id"] == "level-b2" and lv["after_stage"] == "b2-13" and lv["reached"]
+    assert [p["unit"] for p in lv["parts"]] == ["reading", "use", "listening", "writing", "speaking"]
+
+
+def test_at_the_end_of_a_course_its_test_is_the_next_step(learner, catalog):
+    # Oknos B2 at its end, aiming at A2 + history: the course's own test, even above the exam's level
+    prog = _course("oknos-b2", "b2", "B2", order=12, read_last=True)
+    step = _decide(learner, catalog, prog=prog, levels=[_level("level-b2", "B2", reached=True, next_form="b2-form-1")],
+                   next_action=None)
+    assert step["rule"] == 4 and step["action"] == {"type": "mock_start", "mock_id": "b2-form-1"}
+    assert step["changes"] == {"kind": "level", "id": "level-b2"}
+    prog = _course("oknos-b1", "b1", "B1", order=12, read_last=True)
+    step = _decide(learner, catalog, prog=prog, levels=[_level("level-b1", "B1", reached=True, next_form="b1-form-1")],
+                   next_action=None)
+    assert step["rule"] == 4 and step["action"]["mock_id"] == "b1-form-1"
+    # in the book, the B1 test is still left to those who aim at B1
+    step = _decide(learner, catalog, prog=_prog(order=25), levels=[_level("level-b1", "B1", reached=True)],
+                   next_action=None)
+    assert step["rule"] != 4
+
+
+def test_a_course_test_passed_early_counts_that_courses_chapters(learner, catalog, monkeypatch):
+    conn = db.open_db()
+    packs.sync_items(conn, catalog)
+    prog = _course("oknos-b1", "b1", "B1", order=2)
+    passed = [{"id": "level-b1", "passed": True, "parts": [{"points": 20.0, "out_of": 25}, {"points": 18.0, "out_of": 25}]}]
+    monkeypatch.setattr(levels, "view", lambda *a, **k: passed)
+    added = levels.count_done(conn, catalog, prog, "level-b1")
+    assert added == [f"b1-{i:02d}" for i in range(1, 14)]  # up to b1-13, not the book's bridge
+    assert {r[0] for r in conn.execute("SELECT curriculum FROM stage_checks")} == {"oknos-b1"}
+
+
+def test_the_shipped_b2_forms_are_valid_level_tests(full_catalog):
+    bp = exams.find("level-b2")
+    want = {t.id: t.questions for u in bp.units for t in u.tasks}
+    defs = {d["id"]: d for d in mock.definitions(full_catalog)}
+    for n in (1, 2, 3):
+        form = defs[f"b2-form-{n}"]
+        assert form["ok"], form["problems"]
+        assert form["blueprint"] == "level-b2" and not form["official"]
+        counts = {}
+        for k in (k for k in full_catalog.items if k.startswith(f"level-tests/b2f{n}-")):
+            item = full_catalog.items[k][1]
+            assert item.level == "B2" and item.exam_task.startswith("b2keg.")  # they count for the B2 exam too
+            task = bp.task_for_tag(item.exam_task)
+            counts[task.id] = counts.get(task.id, 0) + mock.parts_of(item)
+        assert counts == want

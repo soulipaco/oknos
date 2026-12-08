@@ -282,9 +282,12 @@
     }
   ],
   "after_stage": "b1-bridge",
+  "after_stages": {
+    "oknos-b1": "b1-13"
+  },
   "exam": "b1-keg",
   "note": {
-    "en": "An optional test of the book's B1 level, in the exam's format at about half its length. Take it after the bridge to B1, or earlier as an early try: failing it never holds you back. Each part has its own clock; one part a day is fine. A part within about two questions of its line is shown as close to the line.",
-    "tr": "Kitabın B1 seviyesi için isteğe bağlı bir test; sınavın biçiminde, yaklaşık yarı uzunlukta. B1'e geçiş bölümünden sonra çöz, ya da daha önce erken bir deneme olarak: kalmak seni hiçbir yerde durdurmaz. Her bölümün kendi saati var; günde bir bölüm yeter. Çizgiye iki soru kadar yakın bir bölüm \"çizgiye yakın\" diye gösterilir."
+    "en": "An optional test of the book's B1 level, in the exam's format at about half its length. Take it after the bridge to B1 (in the Oknos B1 course, after its last chapter), or earlier as an early try: failing it never holds you back. Each part has its own clock; one part a day is fine. A part within about two questions of its line is shown as close to the line.",
+    "tr": "Kitabın B1 seviyesi için isteğe bağlı bir test; sınavın biçiminde, yaklaşık yarı uzunlukta. B1'e geçiş bölümünden sonra (Oknos B1 kursunda son bölümünden sonra) çöz, ya da daha önce erken bir deneme olarak: kalmak seni hiçbir yerde durdurmaz. Her bölümün kendi saati var; günde bir bölüm yeter. Çizgiye iki soru kadar yakın bir bölüm \"çizgiye yakın\" diye gösterilir."
   }
 }

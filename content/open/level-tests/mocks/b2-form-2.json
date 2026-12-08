@@ -1,0 +1,54 @@
+{
+  "id": "b2-form-2",
+  "blueprint": "level-b2",
+  "created": "2026-12-08",
+  "title": {
+    "en": "B2 level test · form 2",
+    "tr": "B2 seviye testi · form 2"
+  },
+  "sections": [
+    {
+      "unit": "reading",
+      "items": [
+        "level-tests/b2f2-read-teacher-1",
+        "level-tests/b2f2-read-teacher-2",
+        "level-tests/b2f2-read-teacher-3",
+        "level-tests/b2f2-read-teacher-4",
+        "level-tests/b2f2-read-summary-teacher",
+        "level-tests/b2f2-read-gap-lab"
+      ]
+    },
+    {
+      "unit": "use",
+      "items": [
+        "level-tests/b2f2-use-deriv-1",
+        "level-tests/b2f2-use-deriv-2",
+        "level-tests/b2f2-use-deriv-3",
+        "level-tests/b2f2-use-deriv-4",
+        "level-tests/b2f2-use-gap-forum",
+        "level-tests/b2f2-use-extra-notice"
+      ]
+    },
+    {
+      "unit": "listening",
+      "items": [
+        "level-tests/b2f2-listen-notes-stars",
+        "level-tests/b2f2-listen-compare-return"
+      ]
+    },
+    {
+      "unit": "writing",
+      "items": [
+        "level-tests/b2f2-write-advice"
+      ]
+    },
+    {
+      "unit": "speaking",
+      "items": [
+        "level-tests/b2f2-speak-interview",
+        "level-tests/b2f2-speak-monologue",
+        "level-tests/b2f2-speak-discussion"
+      ]
+    }
+  ]
+}

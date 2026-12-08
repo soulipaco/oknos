@@ -1,0 +1,348 @@
+{
+  "id": "level-b2",
+  "kind": "level",
+  "title": {
+    "el": "Τεστ επιπέδου Β2",
+    "en": "B2 level test",
+    "tr": "B2 seviye testi"
+  },
+  "short": "B2",
+  "level": "B2",
+  "task_prefix": "lt-b2",
+  "checked_at": "2026-12-08",
+  "total_points": 100,
+  "pass_rule": {
+    "unit_min_share": 0.6,
+    "units_needed": 5,
+    "text": {
+      "el": "Τουλάχιστον 60% σε κάθε μέρος.",
+      "en": "At least 60% in every part (the rule of Ελληνομάθεια B2). A convention, not a promise: a short test is a diagnostic.",
+      "tr": "Her bölümde en az %60 (Ελληνομάθεια B2'nin kuralı). Bir kesinlik değil, bir gelenek: kısa bir test bir teşhistir."
+    }
+  },
+  "units": [
+    {
+      "id": "reading",
+      "skill": "reading",
+      "title": {
+        "el": "Κατανόηση γραπτού λόγου",
+        "en": "Reading",
+        "tr": "Okuma"
+      },
+      "points": 20,
+      "minutes": 25,
+      "marked_by": "app",
+      "tasks": [
+        {
+          "id": "lt-b2.reading.gap_phrases",
+          "title": {
+            "en": "A formal text with phrases to fill in",
+            "tr": "İfadelerle doldurulacak resmî bir metin"
+          },
+          "types": [
+            "gap_bank"
+          ],
+          "questions": 6,
+          "points": 6,
+          "accepts": [
+            "b2keg.reading.gap_phrases"
+          ]
+        },
+        {
+          "id": "lt-b2.reading.mcq",
+          "title": {
+            "en": "Multiple choice on a longer text",
+            "tr": "Uzun bir metin üzerine çoktan seçmeli"
+          },
+          "types": [
+            "mcq"
+          ],
+          "questions": 4,
+          "points": 7,
+          "accepts": [
+            "b2keg.reading.mcq"
+          ]
+        },
+        {
+          "id": "lt-b2.reading.summary",
+          "title": {
+            "en": "A summary of the same text",
+            "tr": "Aynı metnin özeti"
+          },
+          "types": [
+            "gap_bank"
+          ],
+          "questions": 4,
+          "points": 7,
+          "accepts": [
+            "b2keg.reading.summary"
+          ]
+        }
+      ],
+      "technique": {
+        "en": [
+          "Start with the task you find easiest; the order is yours within the part.",
+          "Read the whole text once before the questions; the answer is often in a sentence that says it in other words.",
+          "In a gapped text, check that the phrase fits the grammar of the sentence as well as its sense.",
+          "Fill in every answer: an empty one scores nothing."
+        ],
+        "tr": [
+          "Bölüm içinde en kolay bulduğun görevle başla; sıra senin.",
+          "Sorulardan önce metnin tamamını bir kez oku; cevap çoğu zaman aynı şeyi başka sözlerle söyleyen bir cümlededir.",
+          "Boşluklu metinde ifadenin cümlenin hem anlamına hem dil bilgisine uyduğunu kontrol et.",
+          "Her soruyu cevapla: boş cevap puan getirmez."
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "skill": "grammar",
+      "title": {
+        "el": "Γλωσσική επίγνωση",
+        "en": "Use of language",
+        "tr": "Dil kullanımı"
+      },
+      "points": 20,
+      "minutes": 15,
+      "marked_by": "app",
+      "tasks": [
+        {
+          "id": "lt-b2.use.extra_word",
+          "title": {
+            "en": "Find the extra word in each line",
+            "tr": "Her satırdaki fazla kelimeyi bul"
+          },
+          "types": [
+            "odd_word"
+          ],
+          "questions": 5,
+          "points": 7,
+          "accepts": [
+            "b2keg.use.extra_word"
+          ]
+        },
+        {
+          "id": "lt-b2.use.derivation",
+          "title": {
+            "en": "The right derived or compound word",
+            "tr": "Doğru türemiş ya da birleşik kelime"
+          },
+          "types": [
+            "mcq"
+          ],
+          "questions": 4,
+          "points": 6,
+          "accepts": [
+            "b2keg.use.derivation"
+          ]
+        },
+        {
+          "id": "lt-b2.use.gap_fill",
+          "title": {
+            "en": "A gapped text with a word bank",
+            "tr": "Kelime listeli boşluklu metin"
+          },
+          "types": [
+            "gap_bank"
+          ],
+          "questions": 4,
+          "points": 7,
+          "accepts": [
+            "b2keg.use.gap_fill"
+          ]
+        }
+      ],
+      "technique": {
+        "en": [
+          "The extra word breaks the grammar of its line: read the line aloud in your head without each small word in turn.",
+          "For a derived word, first decide what the gap needs: a noun, an adjective, a verb or an adverb.",
+          "Fill in every answer: an empty one scores nothing."
+        ],
+        "tr": [
+          "Fazla kelime satırın dil bilgisini bozar: satırı her küçük kelime olmadan sırayla içinden oku.",
+          "Türemiş kelimede önce boşluğun ne istediğine karar ver: isim mi, sıfat mı, fiil mi, zarf mı.",
+          "Her soruyu cevapla: boş cevap puan getirmez."
+        ]
+      }
+    },
+    {
+      "id": "listening",
+      "skill": "listening",
+      "title": {
+        "el": "Κατανόηση προφορικού λόγου",
+        "en": "Listening",
+        "tr": "Dinleme"
+      },
+      "points": 20,
+      "minutes": 15,
+      "marked_by": "app",
+      "tasks": [
+        {
+          "id": "lt-b2.listening.notes",
+          "title": {
+            "en": "Notes from a talk",
+            "tr": "Bir konuşmadan notlar"
+          },
+          "types": [
+            "table_fill"
+          ],
+          "questions": 6,
+          "points": 10,
+          "accepts": [
+            "b2keg.listening.notes"
+          ]
+        },
+        {
+          "id": "lt-b2.listening.compare",
+          "title": {
+            "en": "A table from a discussion between three people",
+            "tr": "Üç kişilik bir tartışmadan tablo"
+          },
+          "types": [
+            "table_fill"
+          ],
+          "questions": 6,
+          "points": 10,
+          "accepts": [
+            "b2keg.listening.compare"
+          ]
+        }
+      ],
+      "technique": {
+        "en": [
+          "Read the table before each recording: what each cell asks for, and whose column it is.",
+          "Each recording plays twice: answer on the first hearing, check on the second.",
+          "Speakers often correct themselves or change their plans: write what holds at the end."
+        ],
+        "tr": [
+          "Her kayıttan önce tabloyu oku: her hücre ne istiyor ve hangi kişinin sütunu.",
+          "Her kayıt iki kez çalınır: ilkinde cevapla, ikincisinde kontrol et.",
+          "Konuşanlar sık sık kendini düzeltir ya da planını değiştirir: sonunda geçerli olanı yaz."
+        ]
+      }
+    },
+    {
+      "id": "writing",
+      "skill": "writing",
+      "title": {
+        "el": "Παραγωγή γραπτού λόγου",
+        "en": "Writing",
+        "tr": "Yazma"
+      },
+      "points": 20,
+      "minutes": 40,
+      "marked_by": "coach",
+      "tasks": [
+        {
+          "id": "lt-b2.writing.text",
+          "title": {
+            "en": "A text of about 200 words, friendly or formal",
+            "tr": "Yaklaşık 200 kelimelik bir metin, samimi ya da resmî"
+          },
+          "types": [
+            "write"
+          ],
+          "questions": 1,
+          "points": 20,
+          "words": [
+            180,
+            220
+          ],
+          "accepts": [
+            "b2keg.writing.friendly",
+            "b2keg.writing.formal"
+          ]
+        }
+      ],
+      "technique": {
+        "en": [
+          "Cover every point the task asks for; a missing point costs more than a mistake.",
+          "Keep the register of the task from the first line to the last: friendly or formal.",
+          "Keep to about 200 words, and leave three minutes to check endings and accents."
+        ],
+        "tr": [
+          "Görevin istediği her noktaya değin; eksik bir nokta bir hatadan daha pahalıdır.",
+          "Görevin üslubunu ilk satırdan son satıra koru: samimi ya da resmî.",
+          "Yaklaşık 200 kelimede kal ve ekleri ve vurguları kontrol etmek için üç dakika ayır."
+        ]
+      }
+    },
+    {
+      "id": "speaking",
+      "skill": "speaking",
+      "title": {
+        "el": "Παραγωγή προφορικού λόγου",
+        "en": "Speaking",
+        "tr": "Konuşma"
+      },
+      "points": 20,
+      "minutes": 8,
+      "marked_by": "coach",
+      "tasks": [
+        {
+          "id": "lt-b2.speaking.interview",
+          "title": {
+            "en": "Short personal questions",
+            "tr": "Kısa kişisel sorular"
+          },
+          "types": [
+            "speak"
+          ],
+          "questions": 1,
+          "points": 4,
+          "accepts": [
+            "b2keg.speaking.interview"
+          ]
+        },
+        {
+          "id": "lt-b2.speaking.monologue",
+          "title": {
+            "en": "Develop your views on a question",
+            "tr": "Bir soru üzerine görüşlerini geliştir"
+          },
+          "types": [
+            "speak"
+          ],
+          "questions": 1,
+          "points": 8,
+          "accepts": [
+            "b2keg.speaking.monologue"
+          ]
+        },
+        {
+          "id": "lt-b2.speaking.discussion",
+          "title": {
+            "en": "Argue a point against another view",
+            "tr": "Başka bir görüşe karşı bir fikri savun"
+          },
+          "types": [
+            "speak"
+          ],
+          "questions": 1,
+          "points": 8,
+          "accepts": [
+            "b2keg.speaking.discussion"
+          ]
+        }
+      ],
+      "technique": {
+        "en": [
+          "Record each part in one go; a pause to think is fine.",
+          "Give your view, two reasons and an example, then a conclusion.",
+          "The coach marks the recording; until then this part waits."
+        ],
+        "tr": [
+          "Her bölümü tek seferde kaydet; düşünmek için durmak sorun değil.",
+          "Görüşünü, iki gerekçeyi ve bir örneği söyle, sonra bir sonuca bağla.",
+          "Kaydı koç değerlendirir; o zamana kadar bu bölüm bekler."
+        ]
+      }
+    }
+  ],
+  "after_stage": "b2-13",
+  "exam": "b2-keg",
+  "note": {
+    "en": "An optional test of the Oknos B2 course, in the exam's format at about half its length. Take it after the course's last chapter, or earlier as an early try: failing it never holds you back. Each part has its own clock; one part a day is fine. A part within about two questions of its line is shown as close to the line.",
+    "tr": "Oknos B2 kursu için isteğe bağlı bir test; sınavın biçiminde, yaklaşık yarı uzunlukta. Kursun son bölümünden sonra çöz, ya da daha önce erken bir deneme olarak: kalmak seni hiçbir yerde durdurmaz. Her bölümün kendi saati var; günde bir bölüm yeter. Çizgiye iki soru kadar yakın bir bölüm \"çizgiye yakın\" diye gösterilir."
+  }
+}

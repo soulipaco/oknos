@@ -9,7 +9,7 @@ screen it changes.
 1. a mock or level-test part is open (its clock runs)        → continue it
 2. writing or speaking from a test or mock waits for marks   → have them marked (a Coach run)
 3. the exam is ≤ 8 weeks away, no full mock in 3 weeks       → a mock (official if unseen and ≤ 6 weeks)
-4. a level is finished (its last lesson) and its test untaken → the level test
+4. a level is finished (its last lesson) and its test untaken → the level test (the active course's)
 5. a level-test part is below or close to its line           → practise that skill; a week on, the part of another form
 6. the learner is below the exam's level                     → the next chapter (the test of their level early, as the second)
 7. an exam unit has no number                                → the unseen exam tasks of that unit that would give it one
@@ -173,7 +173,10 @@ def decide(conn: sqlite3.Connection, catalog: Catalog, profile: dict, *, prog, r
             return _step(3, "mock_ask", exam, {"type": "coach", "action": "mock"},
                          weeks=round(soon["weeks_left"]), date=soon["date"])
 
-    relevant = [lv for lv in levels if LEVEL_RANK[lv["level"]] <= LEVEL_RANK[exam_level]]
+    # the levels up to the exam's, and a course's own level even above it: a learner in Oknos B1 or B2
+    # gets that course's test at its end whatever exam they aim at (the road holds the course's tests only)
+    floor = min((LEVEL_RANK.get(s.get("level"), 0) for s in prog.stages), default=0) if prog else 0
+    relevant = [lv for lv in levels if LEVEL_RANK[lv["level"]] <= max(LEVEL_RANK[exam_level], floor)]
 
     # 4. a finished level whose test is not taken
     for lv in relevant:

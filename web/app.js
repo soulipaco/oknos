@@ -3066,7 +3066,10 @@ function nextStepCard(data) {
       second, notNow));
 }
 
-const LV_SPAN = { "level-a1": "lv_span_a1", "level-a2": "lv_span_a2", "level-b1": "lv_span_b1" };
+const LV_SPAN = { "level-a1": "lv_span_a1", "level-a2": "lv_span_a2", "level-b1": "lv_span_b1", "level-b2": "lv_span_b2" };
+// a level test that closes another course's last chapter: the B1 test in the Oknos B1 course
+const LV_SPAN_STAGE = { "b1-13": "lv_span_b1_course", "b2-13": "lv_span_b2" };
+const lvSpan = (lv) => t(LV_SPAN_STAGE[lv.after_stage] || LV_SPAN[lv.id] || "lv_span_a1");
 
 function partLine(p) {
   // One part of a level test as the road shows it: a dot, its points, and where it stands.
@@ -3090,13 +3093,13 @@ function roadSection(data) {
       : taken ? h("span", { class: "lv-badge" }, t("lv_parts_taken", { n: lv.taken_parts, of: lv.parts.length }))
       : (lv.level === "B1" && target !== "b1-keg") || (here && lv.level > here) ? h("span", { class: "lv-badge" }, t("lv_later")) : null;
     const forms = lv.forms.filter(f => f.ok).length;
-    const body = [h("p", { class: "muted small" }, `${t(LV_SPAN[lv.id] || "lv_span_a1")} · ${forms ? t("lv_forms", { n: forms }) : t("lv_no_form")}`)];
+    const body = [h("p", { class: "muted small" }, `${lvSpan(lv)} · ${forms ? t("lv_forms", { n: forms }) : t("lv_no_form")}`)];
     if (taken) body.push(h("ul", { class: "lv-parts small" }, lv.parts.map(partLine)));
     else body.push(h("p", { class: "small" }, t(lv.reached ? "lv_ready" : "lv_about", { level: lv.short, minutes: lv.minutes })));
     if (lv.level === "B1" && target !== "b1-keg") body.push(h("p", { class: "muted small" }, t("lv_b1_only")));
     if (lv.early && taken && !lv.offer_done) body.push(h("p", { class: "muted small" }, t("lv_early")));
     if (lv.offer_done && !state.demo) {
-      body.push(h("p", { class: "small" }, t("lv_offer_done", { level: lv.short, span: t(LV_SPAN[lv.id] || "lv_span_a1") })),
+      body.push(h("p", { class: "small" }, t("lv_offer_done", { level: lv.short, span: lvSpan(lv) })),
         h("button", { class: "secondary small-btn", type: "button", onclick: async (ev) => {
           ev.currentTarget.disabled = true;
           try { await api(`/api/levels/${encodeURIComponent(lv.id)}/count-done`, {}); } catch { return showError(); }

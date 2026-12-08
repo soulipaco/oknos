@@ -282,7 +282,8 @@
             "listening",
             "reading",
             "writing",
-            "speaking"
+            "speaking",
+            "grammar"
           ],
           "title": "Skill",
           "type": "string"
@@ -411,7 +412,8 @@
       "enum": [
         "A1",
         "A2",
-        "B1"
+        "B1",
+        "B2"
       ],
       "title": "Level",
       "type": "string"
@@ -494,6 +496,14 @@
       "title": "Beyond A2",
       "type": "array"
     },
+    "beyond_b1": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Beyond"
+      },
+      "title": "Beyond B1",
+      "type": "array"
+    },
     "after_stage": {
       "anyOf": [
         {
@@ -505,6 +515,14 @@
       ],
       "default": null,
       "title": "After Stage"
+    },
+    "after_stages": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "default": {},
+      "title": "After Stages",
+      "type": "object"
     },
     "exam": {
       "anyOf": [
