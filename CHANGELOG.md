@@ -35,6 +35,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- The Greek keyboard's keys, the words of a find-the-extra-word line, the gap bank's chips, tappable words and the speaker buttons no longer stay lit on a phone after a tap: like the answer options (#1), they light up on hover only with a mouse or trackpad.
 - **An option no longer looks chosen before you tap it on a phone.** On iOS Safari the hover look stuck to the spot last tapped, so after an answer the next question's option in that place (often 3 or 4) showed as picked. The hover look of options and choices now applies only with a mouse or trackpad (`@media (hover: hover)`).
 - **No more "null" on the Book screen of Oknos B2.** A screen's optional part that was absent (B2 has no next course) was printed as the text "null"; every screen is now drawn through `fill()`, which skips empty parts as `h()` does.
 - **The chapter reader draws bold inside italic** (`*θέλω να **έρθετε***`, `***βαθιά** χρώματα*`): such lines showed raw asterisks in 31 explanations of the book, B1 and B2. The reader and `oknos validate` share one parser (`chapters.inline_parts`), and validate now reports markup the reader would show raw. A dialogue's setting takes the same inline markup (`[[ο μανάβης]]` in lesson 11 showed its brackets).

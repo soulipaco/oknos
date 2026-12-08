@@ -145,3 +145,15 @@ def test_the_reader_and_validate_read_chapter_markup_alike():
     got = json.loads(done.stdout.decode("utf-8"))
     for text, parts in zip(texts, got):
         assert parts == plain(chapters.inline_parts(text)), text
+
+
+def test_the_hover_look_of_what_a_learner_taps_in_a_task_is_for_a_real_pointer_only():
+    """iOS keeps :hover on the spot last tapped (PR #1): the options, the Greek keyboard's keys, the
+    words of an odd_word line, the gap bank's chips, tappable words and the speaker buttons light up
+    on hover only with a mouse or trackpad."""
+    import re
+
+    css = (paths.WEB_DIR / "style.css").read_text(encoding="utf-8")
+    outside = re.sub(r"@media \(hover: hover\) \{(?:[^{}]|\{[^{}]*\})*\}", "", css)
+    for sel in (".option:not(:disabled):hover", ".k:hover", ".odd-w:hover", ".chip-word:hover", ".w:hover", ".speak:hover"):
+        assert sel in css and sel not in outside, sel

@@ -320,7 +320,7 @@ button:disabled { cursor: default; }
   width: 40px; height: 40px; border-radius: 50%;
   display: inline-grid; place-items: center; flex: none;
   color: var(--accent); }
-.speak:hover { background: var(--accent-soft); }
+@media (hover: hover) { .speak:hover { background: var(--accent-soft); } }
 .speak svg { width: 20px; height: 20px; }
 .speak.small { width: 32px; height: 32px; }
 .speak.small svg { width: 16px; height: 16px; }
@@ -373,7 +373,7 @@ button:disabled { cursor: default; }
 /* odd_word: every word of a line is a button that reads as text until it is tapped */
 .odd-line .el { line-height: 2; }
 .odd-w { font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: 6px; padding: 0 3px; margin: 0; cursor: pointer; }
-.odd-w:hover { border-color: var(--line); }
+@media (hover: hover) { .odd-w:hover { border-color: var(--line); } }
 .odd-w[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); text-decoration: line-through; }
 .odd-w.right { border-color: var(--good); background: var(--good-soft); text-decoration: line-through; }
 .odd-w.wrong { border-color: var(--bad); }
@@ -455,7 +455,8 @@ button:disabled { cursor: default; }
 /* ---------- tap-a-word ---------- */
 
 .w { cursor: help; border-radius: var(--r-xs); text-decoration: underline dotted color-mix(in srgb, var(--muted) 50%, transparent); text-underline-offset: 4px; }
-.w:hover, .w:focus-visible { background: var(--accent-soft); outline: none; }
+.w:focus-visible { background: var(--accent-soft); outline: none; }
+@media (hover: hover) { .w:hover { background: var(--accent-soft); } }
 .popover { position: absolute; z-index: 70; width: min(300px, calc(100vw - 16px)); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 12px; font-size: var(--t-sm); }
 .pop-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-family: var(--font-greek); font-size: var(--t-lg); }
 .pop-row { display: grid; grid-template-columns: auto auto 1fr; gap: 6px 8px; align-items: center; margin: 4px 0; }
@@ -481,7 +482,8 @@ input.typed.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .keyboard { display: grid; gap: 6px; margin: 12px auto 0; max-width: 520px; user-select: none; }
 .krow { display: flex; justify-content: center; gap: 5px; }
 .k { flex: 1 1 0; max-width: 46px; min-width: 0; padding: 9px 0; border: 1px solid var(--line); border-radius: var(--r-xs); background: var(--surface); font-family: var(--font-greek); font-size: var(--t-lg); }
-.k:hover:not(:disabled) { background: var(--accent-soft); }
+/* touch screens keep :hover on the key last tapped (the fix of #1 for options): a real pointer only */
+@media (hover: hover) { .k:hover:not(:disabled) { background: var(--accent-soft); } }
 .k.wide { max-width: 64px; }
 .k.space { max-width: 200px; flex-grow: 4; font-family: var(--font-ui); font-size: var(--t-sm); color: var(--muted); }
 
@@ -498,7 +500,7 @@ input.typed.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .gap.wrong { border: 2px solid var(--bad); background: var(--bad-soft); }
 .bank { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
 .chip-word { font-family: var(--font-greek); font-size: var(--t-lg); padding: 6px 14px; border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface); }
-.chip-word:hover { border-color: var(--accent); }
+@media (hover: hover) { .chip-word:hover { border-color: var(--accent); } }
 .chip-word.used { opacity: .35; }
 .match { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
 .match .col { display: grid; gap: 8px; align-content: start; }
