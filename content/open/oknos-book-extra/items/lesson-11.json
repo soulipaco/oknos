@@ -1,0 +1,1247 @@
+[
+ {
+  "id": "l11-v-portokali",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το πορτοκάλι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πορτοκάλι",
+  "en": "orange (fruit)",
+  "tr": "portakal",
+  "example": {
+   "el": "Θέλω δύο κιλά πορτοκάλια.",
+   "en": "I want two kilos of oranges.",
+   "tr": "İki kilo portakal istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-fasoli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το φασόλι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "φασόλι",
+  "en": "bean",
+  "tr": "fasulye",
+  "example": {
+   "el": "Αγοράζω ένα κιλό φασόλια.",
+   "en": "I'm buying a kilo of beans.",
+   "tr": "Bir kilo fasulye alıyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-ladi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το λάδι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "λάδι",
+  "en": "oil; olive oil",
+  "tr": "yağ; zeytinyağı",
+  "example": {
+   "el": "Δεν έχουμε καθόλου λάδι.",
+   "en": "We have no oil at all.",
+   "tr": "Hiç yağımız yok."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-piperi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το πιπέρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πιπέρι",
+  "en": "pepper (the spice)",
+  "tr": "karabiber",
+  "example": {
+   "el": "Θέλω λίγο πιπέρι.",
+   "en": "I want a little pepper.",
+   "tr": "Biraz karabiber istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-alevri",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το αλεύρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "αλεύρι",
+  "en": "flour",
+  "tr": "un",
+  "example": {
+   "el": "Θέλω ένα κιλό αλεύρι.",
+   "en": "I want a kilo of flour.",
+   "tr": "Bir kilo un istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-kimas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο κιμάς",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "κιμάς",
+  "en": "minced meat; ground meat",
+  "tr": "kıyma",
+  "example": {
+   "el": "Θέλω μισό κιλό κιμά.",
+   "en": "I want half a kilo of mince.",
+   "tr": "Yarım kilo kıyma istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-choirino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το χοιρινό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "χοιρινό",
+  "en": "pork",
+  "tr": "domuz eti",
+  "example": {
+   "el": "Δεν τρώω χοιρινό.",
+   "en": "I don't eat pork.",
+   "tr": "Domuz eti yemem."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-moscharisios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μοσχαρίσιος / μοσχαρίσια / μοσχαρίσιο",
+  "pos": "adj",
+  "lemma": "μοσχαρίσιος",
+  "en": "beef, veal (of meat: from a calf or cow)",
+  "tr": "dana (eti), sığır (eti)",
+  "example": {
+   "el": "Θέλω ένα κιλό μοσχαρίσιο κιμά.",
+   "en": "I want a kilo of minced beef.",
+   "tr": "Bir kilo dana kıyma istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-makaroni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το μακαρόνι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "μακαρόνι",
+  "en": "piece of pasta; usually plural τα μακαρόνια: pasta, spaghetti",
+  "tr": "makarna (genellikle çoğul: τα μακαρόνια)",
+  "example": {
+   "el": "Τα παιδιά τρώνε μακαρόνια.",
+   "en": "The children are eating pasta.",
+   "tr": "Çocuklar makarna yiyor."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-poulao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πουλάω",
+  "pos": "verb",
+  "lemma": "πουλάω",
+  "en": "to sell",
+  "tr": "satmak",
+  "example": {
+   "el": "Ο μανάβης πουλάει φρούτα.",
+   "en": "The greengrocer sells fruit.",
+   "tr": "Manav meyve satar."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-chrostao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "χρωστάω",
+  "pos": "verb",
+  "lemma": "χρωστάω",
+  "en": "to owe",
+  "tr": "borçlu olmak",
+  "example": {
+   "el": "Χρωστάω δύο ευρώ στον μανάβη.",
+   "en": "I owe the greengrocer two euros.",
+   "tr": "Manava iki avro borcum var."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-ekatontada",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η εκατοντάδα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "εκατοντάδα",
+  "en": "a hundred (as a group); plural εκατοντάδες: hundreds (of)",
+  "tr": "yüzlük, yüz tanelik grup; çoğulu εκατοντάδες: yüzlerce",
+  "example": {
+   "el": "Βλέπω εκατοντάδες πορτοκάλια στον πάγκο.",
+   "en": "I see hundreds of oranges on the stall.",
+   "tr": "Tezgâhta yüzlerce portakal görüyorum."
+  },
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-dekada",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η δεκάδα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δεκάδα",
+  "en": "a set of ten; plural δεκάδες: dozens (of), tens (of)",
+  "tr": "onluk, on tanelik grup; çoğulu δεκάδες: onlarca",
+  "example": {
+   "el": "Αγοράζω μια δεκάδα αυγά.",
+   "en": "I'm buying a pack of ten eggs.",
+   "tr": "Onluk bir paket yumurta alıyorum."
+  },
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-kanadyo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κάνα δυο",
+  "pos": "num",
+  "lemma": "κάνα δυο",
+  "en": "a couple of; one or two (informal)",
+  "tr": "bir iki (konuşma dili)",
+  "example": {
+   "el": "Θέλω κάνα δυο αγγούρια.",
+   "en": "I want a couple of cucumbers.",
+   "tr": "Bir iki salatalık istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-ligaki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "λιγάκι",
+  "pos": "adv",
+  "lemma": "λιγάκι",
+  "en": "a little bit",
+  "tr": "birazcık",
+  "example": {
+   "el": "Θέλω λιγάκι τυρί.",
+   "en": "I want a little bit of cheese.",
+   "tr": "Birazcık peynir istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-v-toulachiston",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τουλάχιστον",
+  "pos": "adv",
+  "lemma": "τουλάχιστον",
+  "en": "at least",
+  "tr": "en azından; en az",
+  "example": {
+   "el": "Θέλω τουλάχιστον δύο κιλά ντομάτες.",
+   "en": "I want at least two kilos of tomatoes.",
+   "tr": "En az iki kilo domates istiyorum."
+  },
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-grams",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.cardinal"
+  ],
+  "text": "Θέλω {1} γραμμάρια τυρί και {2} γραμμάρια κιμά.",
+  "answer": {
+   "1": [
+    "διακόσια"
+   ],
+   "2": [
+    "τριακόσια"
+   ]
+  },
+  "options": {
+   "1": [
+    "διακόσια",
+    "διακόσιες",
+    "διακόσιοι"
+   ],
+   "2": [
+    "τριακόσια",
+    "τριακόσιες",
+    "τριακόσιοι"
+   ]
+  },
+  "translation": {
+   "en": "I want two hundred grams of cheese and three hundred grams of mince.",
+   "tr": "İki yüz gram peynir ve üç yüz gram kıyma istiyorum."
+  },
+  "explain": {
+   "en": "From 200 to 900 the hundreds agree with the noun. «Γραμμάρια» is neuter, so they end in -α, whatever the gender of the food that follows.",
+   "tr": "200'den 900'e kadar yüzlükler isme uyar. «Γραμμάρια» nötr olduğu için, arkasından gelen yiyeceğin cinsiyeti ne olursa olsun -α ile biterler."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-fem-neut",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.cardinal"
+  ],
+  "text": "Στον πάγκο βλέπω {1} φράουλες και {2} μήλα. Σήμερα ο μανάβης έχει {3} πελάτες.",
+  "answer": {
+   "1": [
+    "τριακόσιες"
+   ],
+   "2": [
+    "τετρακόσια"
+   ],
+   "3": [
+    "διακόσιους"
+   ]
+  },
+  "options": {
+   "1": [
+    "τριακόσιες",
+    "τριακόσια",
+    "τριακόσιοι"
+   ],
+   "2": [
+    "τετρακόσια",
+    "τετρακόσιες",
+    "τετρακόσιοι"
+   ],
+   "3": [
+    "διακόσιους",
+    "διακόσιοι",
+    "διακόσια"
+   ]
+  },
+  "translation": {
+   "en": "On the stall I see three hundred strawberries and four hundred apples. Today the greengrocer has two hundred customers.",
+   "tr": "Tezgâhta üç yüz çilek ve dört yüz elma görüyorum. Bugün manavın iki yüz müşterisi var."
+  },
+  "explain": {
+   "en": "The hundreds agree with the noun in gender and case. «Φράουλες» is feminine: τριακόσιες. «Μήλα» is neuter: τετρακόσια. «Πελάτες» is masculine and the object of έχει, so it is accusative: διακόσιους (the nominative is διακόσιοι).",
+   "tr": "Yüzlükler isme cinsiyet ve hâl bakımından uyar. «Φράουλες» dişil: τριακόσιες. «Μήλα» nötr: τετρακόσια. «Πελάτες» eril ve έχει fiilinin nesnesi, yani -i hâlinde: διακόσιους (yalın hâli διακόσιοι)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-thousands",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.cardinal"
+  ],
+  "text": "Το αυτοκίνητο κάνει {1} χιλιάδες ευρώ. Εγώ έχω μόνο {2} χιλιάδες.",
+  "answer": {
+   "1": [
+    "τέσσερις"
+   ],
+   "2": [
+    "τρεις"
+   ]
+  },
+  "options": {
+   "1": [
+    "τέσσερις",
+    "τέσσερα"
+   ],
+   "2": [
+    "τρεις",
+    "τρία"
+   ]
+  },
+  "translation": {
+   "en": "The car costs four thousand euros. I only have three thousand.",
+   "tr": "Araba dört bin avro. Bende sadece üç bin var."
+  },
+  "explain": {
+   "en": "«Χιλιάδες» is a feminine noun, so the number counting the thousands is feminine: τέσσερις, τρεις, even though «ευρώ» is neuter.",
+   "tr": "«Χιλιάδες» dişil bir isimdir; bu yüzden binleri sayan sayı da dişil olur: τέσσερις, τρεις. «Ευρώ» nötr olsa da bu değişmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-kilo",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.cardinal"
+  ],
+  "text": "Ένα κιλό είναι {1} γραμμάρια. Μισό κιλό είναι {2} γραμμάρια.",
+  "answer": {
+   "1": [
+    "χίλια"
+   ],
+   "2": [
+    "πεντακόσια"
+   ]
+  },
+  "options": {
+   "1": [
+    "χίλια",
+    "χίλιες",
+    "χίλιοι"
+   ],
+   "2": [
+    "πεντακόσια",
+    "πεντακόσιες",
+    "πεντακόσιοι"
+   ]
+  },
+  "translation": {
+   "en": "One kilo is a thousand grams. Half a kilo is five hundred grams.",
+   "tr": "Bir kilo bin gramdır. Yarım kilo beş yüz gramdır."
+  },
+  "explain": {
+   "en": "Χίλια (1,000) agrees with the noun like the hundreds. «Γραμμάρια» is neuter: χίλια, πεντακόσια.",
+   "tr": "Χίλια (1.000) de yüzlükler gibi isme uyar. «Γραμμάρια» nötr: χίλια, πεντακόσια."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-mcq-350",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς λέμε «350 €»;",
+   "en": "How do we say \"€350\"?",
+   "tr": "«350 €» nasıl söylenir?"
+  },
+  "options": [
+   "Τριακόσια πενήντα ευρώ.",
+   "Τριακόσιες πενήντα ευρώ.",
+   "Τριάντα πέντε ευρώ."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Ευρώ» is neuter, so 300 is τριακόσια. Τριάντα πέντε is 35.",
+   "tr": "«Ευρώ» nötr olduğu için 300, τριακόσια olur. Τριάντα πέντε ise 35'tir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-mcq-2000",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς λέμε «2.000 ευρώ»;",
+   "en": "How do we say \"2,000 euros\"?",
+   "tr": "«2.000 avro» nasıl söylenir?"
+  },
+  "options": [
+   "Δύο χίλια ευρώ.",
+   "Δύο χιλιάδες ευρώ.",
+   "Διακόσια ευρώ."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "One thousand is χίλια, but from 2,000 up we use χιλιάδες. Διακόσια is 200.",
+   "tr": "Bin χίλια'dır, ama 2.000'den itibaren χιλιάδες kullanılır. Διακόσια 200 demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-num-bank",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω. Δύο λέξεις περισσεύουν.",
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  },
+  "text": "Θέλω {1} (500) γραμμάρια τυρί. Ο μανάβης έχει {2} (600) ντομάτες. Το αυτοκίνητο κάνει δύο {3} ευρώ.",
+  "bank": [
+   "εξακόσιες",
+   "χίλιοι",
+   "χιλιάδες",
+   "πεντακόσια",
+   "διακόσιοι"
+  ],
+  "answer": {
+   "1": "πεντακόσια",
+   "2": "εξακόσιες",
+   "3": "χιλιάδες"
+  },
+  "translation": {
+   "en": "I want five hundred grams of cheese. The greengrocer has six hundred tomatoes. The car costs two thousand euros.",
+   "tr": "Beş yüz gram peynir istiyorum. Manavda altı yüz domates var. Araba iki bin avro."
+  },
+  "explain": {
+   "en": "«Γραμμάρια» is neuter (πεντακόσια), «ντομάτες» is feminine (εξακόσιες), and after δύο the thousands are χιλιάδες. χίλιοι and διακόσιοι are masculine, and there is no masculine noun here.",
+   "tr": "«Γραμμάρια» nötr (πεντακόσια), «ντομάτες» dişil (εξακόσιες), δύο'dan sonra ise binler χιλιάδες olur. χίλιοι ve διακόσιοι erildir; burada eril isim yok."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  }
+ },
+ {
+  "id": "l11-dur-since",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "time"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.duration"
+  ],
+  "text": "Μένω στην Αθήνα {1} δύο χρόνια. Δουλεύω στη λαϊκή {2} τον Μάιο.",
+  "answer": {
+   "1": [
+    "εδώ και"
+   ],
+   "2": [
+    "από"
+   ]
+  },
+  "options": {
+   "1": [
+    "εδώ και",
+    "από",
+    "μέχρι"
+   ],
+   "2": [
+    "από",
+    "εδώ και",
+    "σε"
+   ]
+  },
+  "translation": {
+   "en": "I have been living in Athens for two years. I have been working at the street market since May.",
+   "tr": "İki yıldır Atina'da oturuyorum. Mayıstan beri semt pazarında çalışıyorum."
+  },
+  "explain": {
+   "en": "Εδώ και goes before a length of time (two years); από goes before the starting point (May). The verb stays in the present because it is still going on.",
+   "tr": "Εδώ και bir süreden önce gelir (iki yıl); από ise başlangıç noktasından önce gelir (mayıs). Eylem hâlâ sürdüğü için fiil şimdiki zamanda kalır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-dur-question",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "time"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.duration"
+  ],
+  "text": "— {1} ώρα περιμένεις; — Εδώ και μισή ώρα. — Και {2} καιρό μένεις εδώ; — Εδώ και έναν μήνα.",
+  "answer": {
+   "1": [
+    "Πόση"
+   ],
+   "2": [
+    "πόσον"
+   ]
+  },
+  "options": {
+   "1": [
+    "Πόση",
+    "Πόσο",
+    "Πόσα"
+   ],
+   "2": [
+    "πόσον",
+    "πόση",
+    "πόσα"
+   ]
+  },
+  "translation": {
+   "en": "\"How long have you been waiting?\" \"For half an hour.\" \"And how long have you been living here?\" \"For a month.\"",
+   "tr": "— Ne kadar zamandır bekliyorsun? — Yarım saattir. — Peki ne zamandır burada oturuyorsun? — Bir aydır."
+  },
+  "explain": {
+   "en": "Πόσος agrees with its noun: η ώρα is feminine (πόση ώρα), ο καιρός is masculine, so in the accusative it is πόσον καιρό.",
+   "tr": "Πόσος ismine uyar: η ώρα dişil (πόση ώρα), ο καιρός eril; -i hâlinde πόσον καιρό olur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-dur-nouns",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "time"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.duration",
+   "case.accusative"
+  ],
+  "text": "Μαθαίνω ελληνικά εδώ και τρεις {1}. Δουλεύω στην Αθήνα εδώ και έναν {2}.",
+  "answer": {
+   "1": [
+    "μήνες"
+   ],
+   "2": [
+    "χρόνο"
+   ]
+  },
+  "options": {
+   "1": [
+    "μήνες",
+    "μήνας",
+    "μήνα"
+   ],
+   "2": [
+    "χρόνο",
+    "χρόνος",
+    "χρόνια"
+   ]
+  },
+  "translation": {
+   "en": "I have been learning Greek for three months. I have been working in Athens for a year.",
+   "tr": "Üç aydır Yunanca öğreniyorum. Bir yıldır Atina'da çalışıyorum."
+  },
+  "explain": {
+   "en": "The length of time is in the accusative. After τρεις the noun is plural (μήνες); after έναν it is singular (χρόνο).",
+   "tr": "Süre -i hâlinde söylenir. τρεις'ten sonra isim çoğuldur (μήνες); έναν'dan sonra tekildir (χρόνο)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-dur-mcq-stop",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "time"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Περιμένεις στη στάση από τις δέκα. Τώρα είναι δέκα και μισή. Τι λες;",
+   "en": "You have been waiting at the stop since ten. It is now half past ten. What do you say?",
+   "tr": "Saat ondan beri durakta bekliyorsun. Şimdi saat on buçuk. Ne dersin?"
+  },
+  "options": [
+   "Περιμένω από μισή ώρα.",
+   "Περιμένω εδώ και δέκα ώρες.",
+   "Περιμένω εδώ και μισή ώρα."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "From ten to half past ten is half an hour, a length of time, so it takes εδώ και. Από needs a starting point: από τις δέκα.",
+   "tr": "Ondan on buçuğa yarım saat eder; bu bir süre olduğu için εδώ και kullanılır. Από başlangıç noktası ister: από τις δέκα."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-dur-mcq-since",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "time"
+  ],
+  "rubric": {
+   "el": "Διαλέγω την απάντηση.",
+   "en": "Choose the reply.",
+   "tr": "Cevabı seç."
+  },
+  "prompt": {
+   "el": "— Από πότε μένεις εδώ;",
+   "en": "\"Since when have you been living here?\"",
+   "tr": "— Ne zamandan beri burada oturuyorsun?"
+  },
+  "options": [
+   "Δύο φορές τον μήνα.",
+   "Από τον Μάιο.",
+   "Εδώ και τον Μάιο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Από πότε asks for the starting point: από τον Μάιο. Εδώ και needs a length of time, and «δύο φορές τον μήνα» says how often.",
+   "tr": "Από πότε başlangıç noktasını sorar: από τον Μάιο. Εδώ και bir süre ister; «δύο φορές τον μήνα» ise sıklık bildirir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-dur-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-11",
+   "time"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  },
+  "left": [
+   "Πόση ώρα περιμένεις;",
+   "Πόσα χρόνια μένεις εδώ;",
+   "Πόσον καιρό μαθαίνεις ελληνικά;",
+   "Από ποια μέρα δουλεύεις εδώ;"
+  ],
+  "right": [
+   "Εδώ και τρεις μήνες.",
+   "Από τη Δευτέρα.",
+   "Εδώ και δέκα λεπτά.",
+   "Εδώ και πέντε χρόνια."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Πόση ώρα asks about minutes or hours, πόσα χρόνια about years, πόσον καιρό about a longer time such as months, and από ποια μέρα about the starting day.",
+   "tr": "Πόση ώρα dakika veya saat sorar, πόσα χρόνια yıl sorar, πόσον καιρό aylar gibi daha uzun bir süreyi, από ποια μέρα ise başlangıç gününü sorar."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  }
+ },
+ {
+  "id": "l11-ex-listen-price",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα! Πόσο κάνουν τα πορτοκάλια; — Ένα ευρώ και είκοσι λεπτά το κιλό. — Και οι ντομάτες; — Δύο ευρώ και είκοσι λεπτά. — Εντάξει. Θέλω δύο κιλά πορτοκάλια.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πόσο κάνει ένα κιλό πορτοκάλια;",
+   "en": "How much is a kilo of oranges?",
+   "tr": "Bir kilo portakal ne kadar?"
+  },
+  "options": [
+   "1,20 €",
+   "2,00 €",
+   "2,20 €"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The seller says «Ένα ευρώ και είκοσι λεπτά το κιλό» for the oranges. 2,20 € is the price of the tomatoes.",
+   "tr": "Satıcı portakal için «Ένα ευρώ και είκοσι λεπτά το κιλό» diyor. 2,20 € domatesin fiyatı."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-ex-listen-strawberries",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "— Γεια σας! Θα ήθελα φράουλες. — Πόσες θέλετε; Ένα κιλό; — Όχι, ένα κιλό είναι πολύ. Μισό κιλό, παρακαλώ. — Θέλετε και μήλα; — Ναι, δύο κιλά μήλα.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πόσες φράουλες θέλει ο πελάτης;",
+   "en": "How many strawberries does the customer want?",
+   "tr": "Müşteri ne kadar çilek istiyor?"
+  },
+  "options": [
+   "Ένα κιλό.",
+   "Μισό κιλό.",
+   "Δύο κιλά."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The customer says one kilo is too much: «Μισό κιλό, παρακαλώ». The two kilos are apples.",
+   "tr": "Müşteri bir kilonun çok olduğunu söylüyor: «Μισό κιλό, παρακαλώ». İki kilo olan elma."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-ex-listen-missing",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "— Πάω στο σούπερ μάρκετ. Τι θέλουμε; Αλεύρι; — Όχι, έχουμε αρκετό αλεύρι. — Μακαρόνια; — Έχουμε πολλά μακαρόνια. Αλλά δεν έχουμε καθόλου λάδι. — Εντάξει.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Τι δεν έχουν στο σπίτι;",
+   "en": "What do they not have at home?",
+   "tr": "Evde ne yok?"
+  },
+  "options": [
+   "Αλεύρι.",
+   "Μακαρόνια.",
+   "Λάδι."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Δεν έχουμε καθόλου λάδι»: there is no oil at all. They have enough flour and a lot of pasta.",
+   "tr": "«Δεν έχουμε καθόλου λάδι»: hiç yağ yok. Yeterince un ve bol makarna var."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-ex-listen-owe",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "— Πόσο κάνουν όλα; — Δώδεκα ευρώ. — Α! Έχω μόνο δέκα ευρώ. — Δεν πειράζει. — Το άλλο Σάββατο θα σας δώσω τα δύο ευρώ. — Εντάξει.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πόσα ευρώ χρωστάει ο πελάτης;",
+   "en": "How many euros does the customer owe?",
+   "tr": "Müşterinin kaç avro borcu kalıyor?"
+  },
+  "options": [
+   "Δέκα.",
+   "Δύο.",
+   "Δώδεκα."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Everything costs twelve euros and the customer has only ten, so two are owed: «θα σας δώσω τα δύο ευρώ».",
+   "tr": "Hepsi on iki avro, müşteride sadece on avro var; iki avro borç kalıyor: «θα σας δώσω τα δύο ευρώ»."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-ex-listen-mince",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα. Θέλω ένα κιλό κιμά. — Χοιρινό ή μοσχαρίσιο; — Μοσχαρίσιο, παρακαλώ. Στο σπίτι δεν τρώμε χοιρινό.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Τι κιμά θέλει ο πελάτης;",
+   "en": "What kind of mince does the customer want?",
+   "tr": "Müşteri ne kıyması istiyor?"
+  },
+  "options": [
+   "Χοιρινό.",
+   "Χοιρινό και μοσχαρίσιο.",
+   "Μοσχαρίσιο."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "The customer answers «Μοσχαρίσιο, παρακαλώ» and adds that at home they do not eat pork.",
+   "tr": "Müşteri «Μοσχαρίσιο, παρακαλώ» diyor ve evde domuz eti yemediklerini ekliyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l11-ex-listen-cheese",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-11",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "— Θα ήθελα τυρί, παρακαλώ. — Πόσο θέλετε; — Τριακόσια γραμμάρια. Όχι, όχι. Θέλω τετρακόσια γραμμάρια. — Τετρακόσια. Ορίστε.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πόσο τυρί παίρνει ο πελάτης;",
+   "en": "How much cheese does the customer take?",
+   "tr": "Müşteri ne kadar peynir alıyor?"
+  },
+  "options": [
+   "Τετρακόσια γραμμάρια.",
+   "Τριακόσια γραμμάρια.",
+   "Διακόσια γραμμάρια."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The customer first says three hundred grams, then changes: «Θέλω τετρακόσια γραμμάρια».",
+   "tr": "Müşteri önce üç yüz gram diyor, sonra değiştiriyor: «Θέλω τετρακόσια γραμμάρια»."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-11",
+   "by": "sonnet-draft"
+  }
+ }
+]

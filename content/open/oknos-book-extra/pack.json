@@ -1,0 +1,19 @@
+{
+ "id": "oknos-book-extra",
+ "title": {
+  "en": "Oknos book: extra practice",
+  "tr": "Oknos kitabı: ek alıştırmalar",
+  "el": "Όκνος: επιπλέον ασκήσεις"
+ },
+ "version": 1,
+ "levels": [
+  "A1",
+  "A2"
+ ],
+ "visibility": "open",
+ "licence": "CC-BY-SA-4.0",
+ "source": "Original, written for Oknos: extra practice items for the Oknos book's lessons (words, small grammar points and A2 exam practice) and three optional history chapters, by Claude (Sonnet drafts, Opus review) in 2026-12. What to add came from comparing the book with what four A1-A2 coursebooks teach; no text is taken from any textbook, word list or exam paper.",
+ "exam_blueprints": [
+  "a2ltr"
+ ]
+}

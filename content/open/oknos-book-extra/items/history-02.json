@@ -1,0 +1,798 @@
+[
+  {
+    "id": "h02-w-aftokratoras",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο αυτοκράτορας",
+    "pos": "noun",
+    "gender": "m",
+    "lemma": "αυτοκράτορας",
+    "en": "emperor",
+    "tr": "imparator",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Ο Κωνσταντίνος ήταν αυτοκράτορας.",
+      "en": "Constantine was an emperor.",
+      "tr": "Konstantin bir imparatordu."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-orthodoxos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ορθόδοξος / ορθόδοξη / ορθόδοξο",
+    "pos": "adj",
+    "lemma": "ορθόδοξος",
+    "en": "Orthodox",
+    "tr": "Ortodoks",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Κοντά στο σπίτι μου υπάρχει μια ορθόδοξη εκκλησία.",
+      "en": "There is an Orthodox church near my home.",
+      "tr": "Evimin yakınında bir Ortodoks kilisesi var."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-monastiri",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το μοναστήρι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "μοναστήρι",
+    "en": "monastery",
+    "tr": "manastır",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Το Σάββατο θα πάμε σε ένα παλιό μοναστήρι.",
+      "en": "On Saturday we will go to an old monastery.",
+      "tr": "Cumartesi eski bir manastıra gideceğiz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-polemao",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "πολεμάω",
+    "pos": "verb",
+    "lemma": "πολεμάω",
+    "en": "to fight (in a war)",
+    "tr": "savaşmak",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Πολλοί άνθρωποι πολέμησαν για την ελευθερία.",
+      "en": "Many people fought for freedom.",
+      "tr": "Birçok insan özgürlük için savaştı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-epanastasi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η επανάσταση",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "επανάσταση",
+    "en": "revolution",
+    "tr": "devrim; ayaklanma",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Σήμερα διαβάζουμε για την Επανάσταση του 1821.",
+      "en": "Today we are reading about the Revolution of 1821.",
+      "tr": "Bugün 1821 Devrimi hakkında okuyoruz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-ethnos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το έθνος",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "έθνος",
+    "en": "nation",
+    "tr": "ulus; millet",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Αυτή η μέρα είναι σημαντική για όλο το έθνος.",
+      "en": "This day is important for the whole nation.",
+      "tr": "Bu gün bütün ulus için önemli."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-kratos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το κράτος",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "κράτος",
+    "en": "state",
+    "tr": "devlet",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Η Ελλάδα είναι ένα κράτος της Ευρώπης.",
+      "en": "Greece is a state in Europe.",
+      "tr": "Yunanistan bir Avrupa devletidir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-w-simaia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η σημαία",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "σημαία",
+    "en": "flag",
+    "tr": "bayrak",
+    "topics": [
+      "stage:history-02"
+    ],
+    "example": {
+      "el": "Η ελληνική σημαία είναι γαλάζια και άσπρη.",
+      "en": "The Greek flag is blue and white.",
+      "tr": "Yunan bayrağı mavi beyazdır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-q-museum",
+    "type": "true_false",
+    "skill": "reading",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Σωστό ή λάθος;",
+      "en": "True or false?",
+      "tr": "Doğru mu, yanlış mı?"
+    },
+    "statements": [
+      {
+        "el": "Ο Ιουστινιανός έχτισε την Αγία Σοφία.",
+        "en": "Justinian built Hagia Sophia.",
+        "tr": "Ayasofya'yı Justinianus yaptırdı.",
+        "answer": true
+      },
+      {
+        "el": "Η Αϊσέ μπορεί να πάει στο Άγιον Όρος.",
+        "en": "Ayşe can go to Mount Athos.",
+        "tr": "Ayşe Aynaroz'a gidebilir.",
+        "answer": false
+      },
+      {
+        "el": "Στα Μετέωρα τα μοναστήρια είναι πάνω σε ψηλούς βράχους.",
+        "en": "At Meteora the monasteries are on top of tall rocks.",
+        "tr": "Meteora'da manastırlar yüksek kayaların üstündedir.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "The guide names «ο αυτοκράτορας Ιουστινιανός» for Hagia Sophia and says «πάνω σε ψηλούς βράχους» about Meteora. About Mount Athos the guide says «Εκεί μπορούν να πάνε μόνο άντρες», so Ayşe cannot go.",
+      "tr": "Rehber Ayasofya için «ο αυτοκράτορας Ιουστινιανός», Meteora için «πάνω σε ψηλούς βράχους» diyor. Aynaroz için ise «Εκεί μπορούν να πάνε μόνο άντρες» diyor; yani Ayşe gidemez."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-q-flags",
+    "type": "mcq",
+    "skill": "reading",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Γιατί υπάρχουν πολλές σημαίες στον δρόμο;",
+      "en": "Why are there so many flags in the street?",
+      "tr": "Sokakta neden bu kadar çok bayrak var?"
+    },
+    "options": [
+      "Γιατί έρχεται ο κυβερνήτης.",
+      "Γιατί είναι εθνική γιορτή.",
+      "Γιατί η κόρη του Νίκου έχει γενέθλια."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Nikos says «σήμερα είναι 25 Μαρτίου, εθνική γιορτή». His daughter is in the parade, but nobody mentions a birthday.",
+      "tr": "Nikos «σήμερα είναι 25 Μαρτίου, εθνική γιορτή» diyor. Kızı geçit töreninde ama doğum gününden söz edilmiyor."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-try-dates",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "text": "Ο Ιουστινιανός έχτισε την Αγία Σοφία {1} 6ο αιώνα. Η Επανάσταση άρχισε {2} 1821. Η γιορτή είναι {3} 25 Μαρτίου.",
+    "answer": {
+      "1": [
+        "τον"
+      ],
+      "2": [
+        "το"
+      ],
+      "3": [
+        "στις"
+      ]
+    },
+    "options": {
+      "1": [
+        "τον",
+        "το",
+        "στις"
+      ],
+      "2": [
+        "το",
+        "τον",
+        "στις"
+      ],
+      "3": [
+        "στις",
+        "το",
+        "τον"
+      ]
+    },
+    "translation": {
+      "en": "Justinian built Hagia Sophia in the 6th century. The Revolution began in 1821. The holiday is on 25 March.",
+      "tr": "Justinianus Ayasofya'yı 6. yüzyılda yaptırdı. Devrim 1821'de başladı. Bayram 25 Mart'ta."
+    },
+    "explain": {
+      "en": "A century takes τον, because ο αιώνας is masculine: τον 6ο αιώνα. A year takes το: το 1821. A day of the month takes στις: στις 25 Μαρτίου.",
+      "tr": "Yüzyıl τον alır, çünkü ο αιώνας erildir: τον 6ο αιώνα. Yıl το alır: το 1821. Ayın günü στις alır: στις 25 Μαρτίου."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-try-past",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "text": "Το 1453 οι Οθωμανοί {1} την Κωνσταντινούπολη. Ο Κολοκοτρώνης {2} στην Πελοπόννησο. Το 1830 η Ελλάδα {3} ανεξάρτητο κράτος.",
+    "answer": {
+      "1": [
+        "πήραν"
+      ],
+      "2": [
+        "πολέμησε"
+      ],
+      "3": [
+        "έγινε"
+      ]
+    },
+    "options": {
+      "1": [
+        "πήραν",
+        "πήρε",
+        "πήρατε"
+      ],
+      "2": [
+        "πολέμησε",
+        "πολέμησαν",
+        "πολέμησα"
+      ],
+      "3": [
+        "έγινε",
+        "έγιναν",
+        "έγινα"
+      ]
+    },
+    "translation": {
+      "en": "In 1453 the Ottomans took Constantinople. Kolokotronis fought in the Peloponnese. In 1830 Greece became an independent state.",
+      "tr": "1453'te Osmanlılar Konstantinopolis'i aldı. Kolokotronis Mora'da savaştı. 1830'da Yunanistan bağımsız bir devlet oldu."
+    },
+    "explain": {
+      "en": "The verb follows its subject: οι Οθωμανοί are «they» (πήραν); ο Κολοκοτρώνης and η Ελλάδα are one each (πολέμησε, έγινε).",
+      "tr": "Fiil özneye uyar: οι Οθωμανοί «onlar» (πήραν); ο Κολοκοτρώνης ve η Ελλάδα tekil (πολέμησε, έγινε)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-try-words",
+    "type": "gap_bank",
+    "skill": "vocab",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω τα κενά. Δύο λέξεις περισσεύουν.",
+      "en": "Fill in the gaps. Two words are not needed.",
+      "tr": "Boşlukları doldur. İki kelime fazla."
+    },
+    "text": "Το 1821 άρχισε η {1}. Οι Έλληνες {2} για την ελευθερία. Το 1830 η Ελλάδα έγινε ανεξάρτητο {3}. Στην παρέλαση τα παιδιά περνάνε με την ελληνική {4}.",
+    "bank": [
+      "Επανάσταση",
+      "πολέμησαν",
+      "κράτος",
+      "σημαία",
+      "μοναστήρι",
+      "έχτισαν"
+    ],
+    "answer": {
+      "1": "Επανάσταση",
+      "2": "πολέμησαν",
+      "3": "κράτος",
+      "4": "σημαία"
+    },
+    "translation": {
+      "en": "In 1821 the Revolution began. The Greeks fought for freedom. In 1830 Greece became an independent state. In the parade the children go past with the Greek flag.",
+      "tr": "1821'de Devrim başladı. Yunanlar özgürlük için savaştı. 1830'da Yunanistan bağımsız bir devlet oldu. Geçit töreninde çocuklar Yunan bayrağıyla geçiyor."
+    },
+    "explain": {
+      "en": "In 1821 the Επανάσταση began; people πολέμησαν for freedom; a country becomes a κράτος; in a parade you carry a σημαία. μοναστήρι (monastery) and έχτισαν (built) fit none of the gaps.",
+      "tr": "1821'de Επανάσταση başladı; insanlar özgürlük için πολέμησαν; bir ülke κράτος olur; geçit töreninde σημαία taşınır. μοναστήρι (manastır) ve έχτισαν (inşa ettiler) hiçbir boşluğa uymaz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-try-people",
+    "type": "match",
+    "skill": "history",
+    "level": "A2",
+    "exam_task": "a2ltr.history.match",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίστε τα μέρη των προτάσεων.",
+      "en": "Match the sentence halves.",
+      "tr": "Cümle yarılarını eşleştirin."
+    },
+    "left": [
+      "Ο Κωνσταντίνος",
+      "Ο Ιουστινιανός",
+      "Ο Κολοκοτρώνης",
+      "Η Μπουμπουλίνα",
+      "Ο Καποδίστριας"
+    ],
+    "right": [
+      "πολέμησε στη θάλασσα με τα πλοία της.",
+      "έχτισε την Αγία Σοφία.",
+      "ήταν ο πρώτος κυβερνήτης της Ελλάδας.",
+      "έκανε το Βυζάντιο πρωτεύουσα της αυτοκρατορίας.",
+      "ήταν στρατηγός από την Πελοπόννησο."
+    ],
+    "answer": [
+      3,
+      1,
+      4,
+      0,
+      2
+    ],
+    "explain": {
+      "en": "Constantine made Byzantium the capital; Justinian built Hagia Sophia; Kolokotronis was a general from the Peloponnese; Bouboulina fought at sea («της»: a woman); Kapodistrias was the first governor.",
+      "tr": "Konstantin Byzantion'u başkent yaptı; Justinianus Ayasofya'yı yaptırdı; Kolokotronis Moralı bir komutandı; Bubulina denizde savaştı («της»: bir kadın); Kapodistrias ilk devlet başkanıydı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-try-1453",
+    "type": "mcq",
+    "skill": "history",
+    "level": "A2",
+    "exam_task": "a2ltr.history.mcq",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Πότε πήραν οι Οθωμανοί την Κωνσταντινούπολη;",
+      "en": "When did the Ottomans take Constantinople?",
+      "tr": "Osmanlılar Konstantinopolis'i ne zaman aldı?"
+    },
+    "options": [
+      "Το 330.",
+      "Το 1453.",
+      "Το 1821."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Constantinople was taken in 1453. In 330 it became the capital, and in 1821 the Greek Revolution began.",
+      "tr": "Konstantinopolis 1453'te alındı. 330'da başkent oldu, 1821'de ise Yunan Devrimi başladı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-capital",
+    "type": "mcq",
+    "skill": "history",
+    "level": "A2",
+    "exam_task": "a2ltr.history.mcq",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Ποια πόλη ήταν η πρωτεύουσα της Βυζαντινής Αυτοκρατορίας;",
+      "en": "Which city was the capital of the Byzantine Empire?",
+      "tr": "Bizans İmparatorluğu'nun başkenti hangi şehirdi?"
+    },
+    "options": [
+      "Η Αθήνα.",
+      "Η Θεσσαλονίκη.",
+      "Η Κωνσταντινούπολη."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Constantine made Byzantium the capital, and the city took his name: Κωνσταντινούπολη.",
+      "tr": "Konstantin Byzantion'u başkent yaptı ve şehir onun adını aldı: Κωνσταντινούπολη."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-march",
+    "type": "mcq",
+    "skill": "history",
+    "level": "A2",
+    "exam_task": "a2ltr.history.mcq",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Τι γιορτάζουν οι Έλληνες στις 25 Μαρτίου;",
+      "en": "What do Greeks celebrate on 25 March?",
+      "tr": "Yunanlar 25 Mart'ta neyi kutlar?"
+    },
+    "options": [
+      "Την Επανάσταση του 1821 και τον Ευαγγελισμό της Θεοτόκου.",
+      "Το Πάσχα.",
+      "Την Πρωτοχρονιά."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "25 March is both a national holiday (the Revolution of 1821) and a church holiday (the Annunciation). Easter has no fixed date, and New Year is 1 January.",
+      "tr": "25 Mart hem ulusal bayram (1821 Devrimi) hem dinî bayramdır (Meryem'e Müjde). Paskalya'nın sabit bir tarihi yoktur, yılbaşı ise 1 Ocak'tır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-state",
+    "type": "mcq",
+    "skill": "history",
+    "level": "A2",
+    "exam_task": "a2ltr.history.mcq",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Πότε έγινε η Ελλάδα ανεξάρτητο κράτος;",
+      "en": "When did Greece become an independent state?",
+      "tr": "Yunanistan ne zaman bağımsız bir devlet oldu?"
+    },
+    "options": [
+      "Το 1453.",
+      "Το 1830.",
+      "Το 1821."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "The Revolution began in 1821, but Greece became an independent state in 1830.",
+      "tr": "Devrim 1821'de başladı ama Yunanistan 1830'da bağımsız bir devlet oldu."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-years",
+    "type": "match",
+    "skill": "history",
+    "level": "A2",
+    "exam_task": "a2ltr.history.match",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίστε τα μέρη των προτάσεων.",
+      "en": "Match the sentence halves.",
+      "tr": "Cümle yarılarını eşleştirin."
+    },
+    "left": [
+      "Το 330",
+      "Τον 6ο αιώνα",
+      "Το 1453",
+      "Το 1821",
+      "Το 1828"
+    ],
+    "right": [
+      "άρχισε η Επανάσταση.",
+      "ο Καποδίστριας ήρθε στην Ελλάδα.",
+      "ο Ιουστινιανός έχτισε την Αγία Σοφία.",
+      "οι Οθωμανοί πήραν την Κωνσταντινούπολη.",
+      "ο Κωνσταντίνος έκανε το Βυζάντιο πρωτεύουσα."
+    ],
+    "answer": [
+      4,
+      2,
+      3,
+      0,
+      1
+    ],
+    "explain": {
+      "en": "330: the new capital; 6th century: Hagia Sophia; 1453: the Ottomans take the city; 1821: the Revolution; 1828: Kapodistrias arrives.",
+      "tr": "330: yeni başkent; 6. yüzyıl: Ayasofya; 1453: Osmanlılar şehri alır; 1821: Devrim; 1828: Kapodistrias gelir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-before-after",
+    "type": "categorise",
+    "skill": "history",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Πριν από το 1453 ή μετά; Βάζω το καθένα στη σωστή ομάδα.",
+      "en": "Before 1453 or after? Put each one in the right group.",
+      "tr": "1453'ten önce mi, sonra mı? Her birini doğru gruba koy."
+    },
+    "categories": [
+      "πριν από το 1453",
+      "μετά το 1453"
+    ],
+    "items": [
+      "ο Ιουστινιανός",
+      "η Μπουμπουλίνα",
+      "ο Κωνσταντίνος",
+      "ο Καποδίστριας",
+      "η Επανάσταση",
+      "ο Κολοκοτρώνης"
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "explain": {
+      "en": "Constantine (4th century) and Justinian (6th century) are Byzantine emperors. The Revolution, Kolokotronis, Bouboulina and Kapodistrias belong to the 19th century.",
+      "tr": "Konstantin (4. yüzyıl) ve Justinianus (6. yüzyıl) Bizans imparatorlarıdır. Devrim, Kolokotronis, Bubulina ve Kapodistrias 19. yüzyıla aittir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-notice",
+    "type": "true_false",
+    "skill": "reading",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Διαβάζω και σημειώνω σωστό ή λάθος.",
+      "en": "Read and mark true or false.",
+      "tr": "Oku ve doğru ya da yanlış işaretle."
+    },
+    "stimulus": {
+      "text": "ΑΝΑΚΟΙΝΩΣΗ\nΣτις 25 Μαρτίου το σχολείο μας θα πάει στην παρέλαση. Τα παιδιά πρέπει να έρθουν στην πλατεία στις δέκα. Η παρέλαση θα αρχίσει στις έντεκα. Η Μαρία από την έκτη τάξη θα κρατήσει τη σημαία."
+    },
+    "statements": [
+      {
+        "el": "Τα παιδιά πρέπει να έρθουν στην πλατεία στις έντεκα.",
+        "en": "The children must come to the square at eleven.",
+        "tr": "Çocuklar saat on birde meydana gelmeli.",
+        "answer": false
+      },
+      {
+        "el": "Η Μαρία θα κρατήσει τη σημαία.",
+        "en": "Maria will carry the flag.",
+        "tr": "Bayrağı Maria taşıyacak.",
+        "answer": true
+      },
+      {
+        "el": "Η παρέλαση είναι τον Μάρτιο.",
+        "en": "The parade is in March.",
+        "tr": "Geçit töreni mart ayında.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "The children come at ten («στις δέκα»); eleven is when the parade starts. Maria carries the flag, and 25 Μαρτίου is in March.",
+      "tr": "Çocuklar saat onda gelir («στις δέκα»); on bir geçit töreninin başlama saati. Bayrağı Maria taşır, 25 Μαρτίου da mart ayındadır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h02-p-neuter",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:history-02"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "text": "Η Ελλάδα δεν είναι {1} {2} κράτος.",
+    "answer": {
+      "1": [
+        "ένα"
+      ],
+      "2": [
+        "μεγάλο"
+      ]
+    },
+    "options": {
+      "1": [
+        "ένα",
+        "ένας",
+        "μία"
+      ],
+      "2": [
+        "μεγάλο",
+        "μεγάλος",
+        "μεγάλη"
+      ]
+    },
+    "translation": {
+      "en": "Greece is not a big state.",
+      "tr": "Yunanistan büyük bir devlet değil."
+    },
+    "explain": {
+      "en": "κράτος is neuter although it ends in -ος: ένα μεγάλο κράτος.",
+      "tr": "κράτος -ος ile bitse de nötrdür: ένα μεγάλο κράτος."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-02",
+      "by": "sonnet-draft"
+    }
+  }
+]

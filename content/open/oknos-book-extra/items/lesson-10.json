@@ -1,0 +1,1106 @@
+[
+ {
+  "id": "l10-v-rantevou",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το ραντεβού",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ραντεβού",
+  "en": "appointment; date; arrangement to meet",
+  "tr": "randevu; buluşma",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Έχω ραντεβού με τον Νίκο στις πέντε.",
+   "en": "I'm meeting Nikos at five.",
+   "tr": "Saat beşte Nikos'la buluşacağım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-prosklisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η πρόσκληση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πρόσκληση",
+  "en": "invitation",
+  "tr": "davet; davetiye",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Ευχαριστώ για την πρόσκληση!",
+   "en": "Thank you for the invitation!",
+   "tr": "Davet için teşekkür ederim!"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-vrochi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η βροχή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "βροχή",
+  "en": "rain",
+  "tr": "yağmur",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "example": {
+   "el": "Περπατάω στη βροχή.",
+   "en": "I'm walking in the rain.",
+   "tr": "Yağmurda yürüyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-zesti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η ζέστη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ζέστη",
+  "en": "heat; hot weather",
+  "tr": "sıcak; sıcaklık",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "example": {
+   "el": "Τι ζέστη σήμερα!",
+   "en": "It's so hot today!",
+   "tr": "Bugün ne sıcak!"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-kryono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κρυώνω",
+  "pos": "verb",
+  "lemma": "κρυώνω",
+  "en": "to feel cold; to get cold",
+  "tr": "üşümek; soğumak",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "example": {
+   "el": "Τον χειμώνα κρυώνω πολύ.",
+   "en": "In winter I feel very cold.",
+   "tr": "Kışın çok üşürüm."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-kalokairinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "καλοκαιρινός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "καλοκαιρινός",
+  "en": "summer (adjective); summery",
+  "tr": "yaz (sıfat olarak); yazlık",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "example": {
+   "el": "Σήμερα είναι μια καλοκαιρινή μέρα.",
+   "en": "Today is a summery day.",
+   "tr": "Bugün yaz gibi bir gün."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-fetos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "φέτος",
+  "pos": "adv",
+  "lemma": "φέτος",
+  "en": "this year",
+  "tr": "bu yıl",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Φέτος μένω στην Αθήνα.",
+   "en": "This year I'm living in Athens.",
+   "tr": "Bu yıl Atina'da oturuyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-perpatao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "περπατάω",
+  "pos": "verb",
+  "lemma": "περπατάω",
+  "en": "to walk",
+  "tr": "yürümek",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "example": {
+   "el": "Το πρωί περπατάω στο πάρκο.",
+   "en": "In the morning I walk in the park.",
+   "tr": "Sabahları parkta yürürüm."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-baino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μπαίνω",
+  "pos": "verb",
+  "lemma": "μπαίνω",
+  "en": "to go in; to get on (transport)",
+  "tr": "girmek; binmek",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "example": {
+   "el": "Μπαίνω στο μετρό στις οχτώ.",
+   "en": "I get on the metro at eight.",
+   "tr": "Saat sekizde metroya biniyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-stamatao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "σταματάω",
+  "pos": "verb",
+  "lemma": "σταματάω",
+  "en": "to stop",
+  "tr": "durmak; durdurmak",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "example": {
+   "el": "Το λεωφορείο σταματάει εδώ.",
+   "en": "The bus stops here.",
+   "tr": "Otobüs burada duruyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-katefthian",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κατευθείαν",
+  "pos": "adv",
+  "lemma": "κατευθείαν",
+  "en": "directly; straight",
+  "tr": "doğrudan; dosdoğru",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "example": {
+   "el": "Από τη δουλειά πάω κατευθείαν στο σπίτι.",
+   "en": "From work I go straight home.",
+   "tr": "İşten doğruca eve gidiyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-gyro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "γύρω",
+  "pos": "adv",
+  "lemma": "γύρω",
+  "en": "around; γύρω στις… = at about … o'clock",
+  "tr": "etrafında; yaklaşık; γύρω στις… = saat … gibi",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Θα είμαι εκεί γύρω στις εφτά.",
+   "en": "I'll be there around seven.",
+   "tr": "Saat yedi gibi orada olacağım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-kapou",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κάπου",
+  "pos": "adv",
+  "lemma": "κάπου",
+  "en": "somewhere",
+  "tr": "bir yerde; bir yere",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Πάμε κάπου το Σάββατο;",
+   "en": "Shall we go somewhere on Saturday?",
+   "tr": "Cumartesi bir yere gidelim mi?"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-argotera",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "αργότερα",
+  "pos": "adv",
+  "lemma": "αργότερα",
+  "en": "later",
+  "tr": "daha sonra",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Θα πάω στο πάρκο αργότερα.",
+   "en": "I'll go to the park later.",
+   "tr": "Parka daha sonra gideceğim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-stigmi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η στιγμή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "στιγμή",
+  "en": "moment",
+  "tr": "an",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "example": {
+   "el": "Μια στιγμή, παρακαλώ.",
+   "en": "One moment, please.",
+   "tr": "Bir dakika, lütfen."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-exodos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η έξοδος",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "έξοδος",
+  "en": "exit; a night out",
+  "tr": "çıkış; dışarı çıkma",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "example": {
+   "el": "Πού είναι η έξοδος;",
+   "en": "Where is the exit?",
+   "tr": "Çıkış nerede?"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-v-epomenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "επόμενος, -η, -ο",
+  "pos": "adj",
+  "lemma": "επόμενος",
+  "en": "next; following",
+  "tr": "sonraki; gelecek",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "example": {
+   "el": "Φεύγω με το επόμενο τρένο.",
+   "en": "I'm leaving on the next train.",
+   "tr": "Sonraki trenle gidiyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-g-season-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.accusative"
+  ],
+  "text": "{1} χειμώνα κάνει κρύο και {2} άνοιξη βρέχει.",
+  "answer": {
+   "1": [
+    "Τον"
+   ],
+   "2": [
+    "την"
+   ]
+  },
+  "options": {
+   "1": [
+    "Τον",
+    "Ο",
+    "Την"
+   ],
+   "2": [
+    "την",
+    "η",
+    "τον"
+   ]
+  },
+  "translation": {
+   "en": "In winter it is cold and in spring it rains.",
+   "tr": "Kışın hava soğuk olur, ilkbaharda da yağmur yağar."
+  },
+  "explain": {
+   "en": "To say when, use the article and noun in the accusative, with no preposition: τον χειμώνα (masculine), την άνοιξη (feminine).",
+   "tr": "Ne zaman olduğunu söylemek için artikel ve isim edatsız, -i hâlinde kullanılır: τον χειμώνα (eril), την άνοιξη (dişil)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-g-month-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.accusative"
+  ],
+  "text": "Στην Αθήνα τον {1} κάνει ζέστη, αλλά τον {2} κάνει κρύο.",
+  "answer": {
+   "1": [
+    "Ιούλιο"
+   ],
+   "2": [
+    "Ιανουάριο"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ιούλιο",
+    "Ιούλιος"
+   ],
+   "2": [
+    "Ιανουάριο",
+    "Ιανουάριος"
+   ]
+  },
+  "translation": {
+   "en": "In Athens it is hot in July, but cold in January.",
+   "tr": "Atina'da temmuzda hava sıcak, ocakta ise soğuk olur."
+  },
+  "explain": {
+   "en": "Months are masculine. After τον the month is in the accusative and loses the final -ς: ο Ιούλιος → τον Ιούλιο.",
+   "tr": "Ay adları erildir. τον'dan sonra ay adı -i hâlindedir ve sondaki -ς düşer: ο Ιούλιος → τον Ιούλιο."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-g-year-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.accusative"
+  ],
+  "text": "{1} 2020 ήμουν στη Σμύρνη. Φέτος {2} καλοκαίρι θα είμαι στην Αθήνα.",
+  "answer": {
+   "1": [
+    "Το"
+   ],
+   "2": [
+    "το"
+   ]
+  },
+  "options": {
+   "1": [
+    "Το",
+    "Τον",
+    "Την"
+   ],
+   "2": [
+    "το",
+    "τον",
+    "την"
+   ]
+  },
+  "translation": {
+   "en": "In 2020 I was in Izmir. This summer I will be in Athens.",
+   "tr": "2020'de İzmir'deydim. Bu yaz Atina'da olacağım."
+  },
+  "explain": {
+   "en": "A year takes the neuter article το and needs no word for \"in\": το 2020. καλοκαίρι is neuter too: το καλοκαίρι.",
+   "tr": "Yıl nötr artikel το alır; \"-de\" için ayrı bir edat gerekmez: το 2020. καλοκαίρι de nötrdür: το καλοκαίρι."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-g-month-season-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "weather"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match each month with its season.",
+   "tr": "Her ayı mevsimiyle eşleştir."
+  },
+  "left": [
+   "Τον Απρίλιο",
+   "Τον Ιούλιο",
+   "Τον Οκτώβριο",
+   "Τον Ιανουάριο"
+  ],
+  "right": [
+   "είναι φθινόπωρο.",
+   "είναι χειμώνας.",
+   "είναι άνοιξη.",
+   "είναι καλοκαίρι."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "April is in spring (άνοιξη), July in summer (καλοκαίρι), October in autumn (φθινόπωρο) and January in winter (χειμώνας).",
+   "tr": "Nisan ilkbaharda (άνοιξη), temmuz yazın (καλοκαίρι), ekim sonbaharda (φθινόπωρο), ocak kışın (χειμώνας)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Match each month with its season.",
+   "tr": "Her ayı mevsimiyle eşleştir."
+  }
+ },
+ {
+  "id": "l10-g-date-month-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "rubric": {
+   "el": "Ποιον μήνα; Αντιστοιχίζω.",
+   "en": "Which month? Match each date (day/month) with its month.",
+   "tr": "Hangi ay? Her tarihi (gün/ay) ayıyla eşleştir."
+  },
+  "left": [
+   "15/3",
+   "2/6",
+   "20/9",
+   "8/12"
+  ],
+  "right": [
+   "τον Σεπτέμβριο",
+   "τον Μάρτιο",
+   "τον Δεκέμβριο",
+   "τον Ιούνιο"
+  ],
+  "answer": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "In Greece the day comes first and then the month: 3 is March, 6 June, 9 September, 12 December. \"In March\" is τον Μάρτιο.",
+   "tr": "Yunanistan'da önce gün, sonra ay yazılır: 3 mart, 6 haziran, 9 eylül, 12 aralık. \"Martta\" τον Μάρτιο demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which month? Match each date (day/month) with its month.",
+   "tr": "Hangi ay? Her tarihi (gün/ay) ayıyla eşleştir."
+  }
+ },
+ {
+  "id": "l10-g-next-month-mcq",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποιος μήνας είναι μετά τον Απρίλιο;",
+   "en": "Which month comes after April?",
+   "tr": "Nisandan sonra hangi ay gelir?"
+  },
+  "options": [
+   "Ο Μάρτιος.",
+   "Ο Μάιος.",
+   "Ο Ιούνιος."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The order is Μάρτιος, Απρίλιος, Μάιος, Ιούνιος, so May follows April.",
+   "tr": "Sıra şöyle: Μάρτιος, Απρίλιος, Μάιος, Ιούνιος; nisandan sonra mayıs gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-g-when-month-mcq",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "invitations"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση είναι σωστή;",
+   "en": "Which sentence is right? (On Saturday morning I'm going to Piraeus.)",
+   "tr": "Hangi cümle doğru? (Cumartesi sabahı Pire'ye gidiyorum.)"
+  },
+  "options": [
+   "Την Σάββατο το πρωί πάω στον Πειραιά.",
+   "Το Σάββατο το πρωί πάω στον Πειραιά.",
+   "Στο Σάββατο το πρωί πάω στον Πειραιά."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Σάββατο is the only neuter day, so \"on Saturday\" is το Σάββατο, with no σε. The part of the day goes right after it: το Σάββατο το πρωί.",
+   "tr": "Σάββατο nötr olan tek gündür; \"cumartesi günü\" σε olmadan το Σάββατο olur. Günün bölümü hemen arkasından gelir: το Σάββατο το πρωί."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which sentence is right? (On Saturday morning I'm going to Piraeus.)",
+   "tr": "Hangi cümle doğru? (Cumartesi sabahı Pire'ye gidiyorum.)"
+  }
+ },
+ {
+  "id": "l10-q-me-poion-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "invitations"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.questions"
+  ],
+  "text": "— {1} ποιον πας στο σινεμά; — Με τον Νίκο.",
+  "answer": {
+   "1": [
+    "Με"
+   ]
+  },
+  "options": {
+   "1": [
+    "Με",
+    "Από",
+    "Για"
+   ]
+  },
+  "translation": {
+   "en": "— Who are you going to the cinema with? — With Nikos.",
+   "tr": "— Sinemaya kiminle gidiyorsun? — Nikos'la."
+  },
+  "explain": {
+   "en": "The preposition goes before the question word, and the answer repeats it: με ποιον; — με τον Νίκο.",
+   "tr": "Edat soru kelimesinden önce gelir ve cevapta tekrarlanır: με ποιον; — με τον Νίκο."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-q-ti-ora-pos-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.questions"
+  ],
+  "text": "— {1} ώρα φεύγεις; — Στις οχτώ. — Και {2} πας στη δουλειά; — Με το λεωφορείο.",
+  "answer": {
+   "1": [
+    "Τι"
+   ],
+   "2": [
+    "πώς"
+   ]
+  },
+  "options": {
+   "1": [
+    "Τι",
+    "Πού",
+    "Ποιον"
+   ],
+   "2": [
+    "πώς",
+    "πού",
+    "πότε"
+   ]
+  },
+  "translation": {
+   "en": "— What time do you leave? — At eight. — And how do you get to work? — By bus.",
+   "tr": "— Saat kaçta çıkıyorsun? — Sekizde. — Peki işe nasıl gidiyorsun? — Otobüsle."
+  },
+  "explain": {
+   "en": "\"What time\" is τι ώρα. The answer \"με το λεωφορείο\" says how, so the question word is πώς.",
+   "tr": "\"Saat kaçta\" τι ώρα demektir. \"με το λεωφορείο\" cevabı nasıl gidildiğini söyler, bu yüzden soru kelimesi πώς."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-q-poion-poios-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.questions",
+   "case.accusative"
+  ],
+  "text": "— {1} περιμένεις; — Τον Πέτρο. — {2} είναι ο Πέτρος; — Ένας φίλος μου.",
+  "answer": {
+   "1": [
+    "Ποιον"
+   ],
+   "2": [
+    "Ποιος"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ποιον",
+    "Ποιος"
+   ],
+   "2": [
+    "Ποιος",
+    "Ποιον"
+   ]
+  },
+  "translation": {
+   "en": "— Who are you waiting for? — For Petros. — Who is Petros? — A friend of mine.",
+   "tr": "— Kimi bekliyorsun? — Petros'u. — Petros kim? — Bir arkadaşım."
+  },
+  "explain": {
+   "en": "Ποιον is the object of περιμένεις (answer: τον Πέτρο). Ποιος goes with είναι, where it names the subject.",
+   "tr": "Ποιον, περιμένεις fiilinin nesnesidir (cevap: τον Πέτρο). είναι ile yalın hâl, yani ποιος kullanılır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-q-subject-order-mcq",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ερώτηση είναι σωστή;",
+   "en": "Which question is right? (Where does Nikos live?)",
+   "tr": "Hangi soru doğru? (Nikos nerede oturuyor?)"
+  },
+  "options": [
+   "Πού ο Νίκος μένει;",
+   "Πού μένει ο Νίκος;",
+   "Πού μένει τον Νίκο;"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The order is question word, verb, then subject: Πού μένει ο Νίκος; The subject is in the nominative (ο Νίκος).",
+   "tr": "Sıra: soru kelimesi, fiil, sonra özne: Πού μένει ο Νίκος; Özne yalın hâldedir (ο Νίκος)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which question is right? (Where does Nikos live?)",
+   "tr": "Hangi soru doğru? (Nikos nerede oturuyor?)"
+  }
+ },
+ {
+  "id": "l10-q-prep-order-mcq",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "invitations"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ερώτηση είναι σωστή;",
+   "en": "Which question is right? (Who are you going to Piraeus with?)",
+   "tr": "Hangi soru doğru? (Pire'ye kiminle gidiyorsun?)"
+  },
+  "options": [
+   "Με ποιον πας στον Πειραιά;",
+   "Ποιον πας με στον Πειραιά;",
+   "Με ποιος πας στον Πειραιά;"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The preposition comes first, never at the end as in English, and after με the form is ποιον.",
+   "tr": "Edat başta, soru kelimesinin önünde durur; με'den sonra ποιον biçimi gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which question is right? (Who are you going to Piraeus with?)",
+   "tr": "Hangi soru doğru? (Pire'ye kiminle gidiyorsun?)"
+  }
+ },
+ {
+  "id": "l10-q-ti-ora-order-mcq",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-10",
+   "invitations"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ερώτηση είναι σωστή;",
+   "en": "Which question is right? (What time is the film?)",
+   "tr": "Hangi soru doğru? (Film saat kaçta?)"
+  },
+  "options": [
+   "Τι είναι ώρα η ταινία;",
+   "Η ταινία ώρα τι είναι;",
+   "Τι ώρα είναι η ταινία;"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "The noun stays next to its question word (τι ώρα); then comes the verb, then the subject.",
+   "tr": "İsim soru kelimesinin hemen yanında durur (τι ώρα); sonra fiil, sonra özne gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which question is right? (What time is the film?)",
+   "tr": "Hangi soru doğru? (Film saat kaçta?)"
+  }
+ },
+ {
+  "id": "l10-x-listen-places",
+  "type": "match",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.places",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-10",
+   "transport"
+  ],
+  "rubric": {
+   "el": "Ακούστε τους διαλόγους. Πού γίνεται κάθε διάλογος;",
+   "en": "Listen to the dialogues. Where does each one happen?",
+   "tr": "Diyalogları dinle. Her diyalog nerede geçiyor?"
+  },
+  "stimulus": {
+   "tts": "Διάλογος ένα. — Καλησπέρα. Ένα τραπέζι, παρακαλώ. — Ορίστε, εδώ. Τι θέλετε; — Έναν καφέ, παρακαλώ. Διάλογος δύο. — Συγγνώμη, αυτό το μετρό πάει στον Πειραιά; — Ναι, πάει κατευθείαν. Διάλογος τρία. — Καλημέρα. Μια εφημερίδα και ένα νερό, παρακαλώ. — Ορίστε. Τρία ευρώ. Διάλογος τέσσερα. — Καλησπέρα. Στον Πειραιά, παρακαλώ. — Εντάξει. — Σταματάτε εδώ, παρακαλώ; Πόσο κάνει; — Δεκαπέντε ευρώ. Διάλογος πέντε. — Συγγνώμη, το λεωφορείο για το κέντρο σταματάει εδώ; — Ναι, εδώ. Το επόμενο είναι στις εννιά και μισή. Διάλογος έξι. — Δύο εισιτήρια για την ταινία στις οχτώ, παρακαλώ. — Ορίστε. Δεκατέσσερα ευρώ.",
+   "plays": 2
+  },
+  "left": [
+   "Διάλογος 1",
+   "Διάλογος 2",
+   "Διάλογος 3",
+   "Διάλογος 4",
+   "Διάλογος 5",
+   "Διάλογος 6"
+  ],
+  "right": [
+   "στο ταξί",
+   "στην καφετέρια",
+   "στο σινεμά",
+   "στο μετρό",
+   "στο περίπτερο",
+   "στη στάση"
+  ],
+  "answer": [
+   1,
+   3,
+   4,
+   0,
+   5,
+   2
+  ],
+  "explain": {
+   "en": "1: a table and a coffee (café). 2: «αυτό το μετρό» (metro). 3: a newspaper and water (kiosk). 4: the passenger names the destination, asks the driver «Σταματάτε εδώ;» and pays (taxi). 5: «το λεωφορείο … σταματάει εδώ;» (bus stop). 6: tickets for the film (cinema).",
+   "tr": "1: masa ve kahve (kafe). 2: «αυτό το μετρό» (metro). 3: gazete ve su (büfe). 4: yolcu gideceği yeri söylüyor, şoföre «Σταματάτε εδώ;» diyor ve ücreti soruyor (taksi). 5: «το λεωφορείο … σταματάει εδώ;» (otobüs durağı). 6: film için bilet (sinema)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l10-x-read-invitation",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-10",
+   "invitations"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Γεια σου, Αϊσέ! Το {1} πάω στον Πειραιά με τη Μαρία. Έρχεσαι κι εσύ; Από το σπίτι σου πας στον σταθμό και μπαίνεις στο {2}. Πας κατευθείαν στον Πειραιά. Σε περιμένω στην {3} στις πέντε και {4}. Πίνουμε έναν {5} και μετά {6} κοντά στη θάλασσα. Φιλιά, Ελένη",
+  "bank": [
+   "μισή",
+   "έξοδο",
+   "φέτος",
+   "Σάββατο",
+   "καφέ",
+   "πρόσκληση",
+   "μετρό",
+   "περπατάμε"
+  ],
+  "answer": {
+   "1": "Σάββατο",
+   "2": "μετρό",
+   "3": "έξοδο",
+   "4": "μισή",
+   "5": "καφέ",
+   "6": "περπατάμε"
+  },
+  "translation": {
+   "en": "Hi Ayşe! On Saturday I'm going to Piraeus with Maria. Are you coming too? From your home you go to the station and get on the metro. You go straight to Piraeus. I'll wait for you at the exit at half past five. We'll have a coffee and then walk by the sea. Love, Eleni",
+   "tr": "Merhaba Ayşe! Cumartesi Maria'yla Pire'ye gidiyorum. Sen de geliyor musun? Evinden istasyona gidip metroya biniyorsun. Doğruca Pire'ye gidiyorsun. Seni saat beş buçukta çıkışta bekliyorum. Bir kahve içeriz, sonra deniz kenarında yürürüz. Sevgiler, Eleni"
+  },
+  "explain": {
+   "en": "«Το Σάββατο» is the day; you get on «στο μετρό»; «στην έξοδο» is the meeting place; «πέντε και μισή» is half past five; «έναν καφέ» is something you drink; «περπατάμε» is what \"we\" do by the sea. «φέτος» (this year) and «πρόσκληση» (invitation) do not fit any gap.",
+   "tr": "«Το Σάββατο» gün; «στο μετρό» binilir; «στην έξοδο» buluşma yeri; «πέντε και μισή» beş buçuk; «έναν καφέ» içilen şey; «περπατάμε» deniz kenarında \"bizim\" yaptığımız şey. «φέτος» (bu yıl) ve «πρόσκληση» (davet) hiçbir boşluğa uymuyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-10",
+   "by": "sonnet-draft"
+  }
+ }
+]

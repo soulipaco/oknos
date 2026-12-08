@@ -1,0 +1,872 @@
+[
+  {
+    "id": "l15-v-melitzanosalata",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η μελιτζανοσαλάτα",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "μελιτζανοσαλάτα",
+    "en": "aubergine dip",
+    "tr": "patlıcan salatası",
+    "example": {
+      "el": "Θα πάρουμε μια μελιτζανοσαλάτα και ψωμί.",
+      "en": "We'll have an aubergine dip and bread.",
+      "tr": "Bir patlıcan salatası ve ekmek alacağız."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-omeleta",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ομελέτα",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "ομελέτα",
+    "en": "omelette",
+    "tr": "omlet",
+    "example": {
+      "el": "Αύριο το πρωί θα φάω μια ομελέτα με τυρί.",
+      "en": "Tomorrow morning I'll eat a cheese omelette.",
+      "tr": "Yarın sabah peynirli bir omlet yiyeceğim."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-magioneza",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η μαγιονέζα",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "μαγιονέζα",
+    "en": "mayonnaise",
+    "tr": "mayonez",
+    "example": {
+      "el": "Δεν θα βάλω μαγιονέζα στην πίτα.",
+      "en": "I won't put mayonnaise in the pita.",
+      "tr": "Pideye mayonez koymayacağım."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-spetzofai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το σπετζοφάι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "σπετζοφάι",
+    "en": "sausage and pepper stew",
+    "tr": "sosisli biber yemeği",
+    "example": {
+      "el": "Στην ταβέρνα θα φάω σπετζοφάι.",
+      "en": "At the taverna I'll eat sausage and pepper stew.",
+      "tr": "Tavernada sosisli biber yemeği yiyeceğim."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-spesialite",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η σπεσιαλιτέ",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "σπεσιαλιτέ",
+    "en": "speciality (dish)",
+    "tr": "spesiyalite; özel yemek",
+    "example": {
+      "el": "Το σπετζοφάι είναι η σπεσιαλιτέ μας.",
+      "en": "The sausage and pepper stew is our speciality.",
+      "tr": "Sosisli biber yemeği bizim spesiyalitemiz."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-tavernaki",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το ταβερνάκι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "ταβερνάκι",
+    "en": "little taverna",
+    "tr": "küçük taverna",
+    "example": {
+      "el": "Το Σάββατο θα πάμε σε ένα ταβερνάκι κοντά στη θάλασσα.",
+      "en": "On Saturday we'll go to a little taverna near the sea.",
+      "tr": "Cumartesi denize yakın küçük bir tavernaya gideceğiz."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-psino",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ψήνω",
+    "pos": "verb",
+    "lemma": "ψήνω",
+    "en": "to bake; to roast; to grill",
+    "tr": "pişirmek (fırında ya da ızgarada)",
+    "example": {
+      "el": "Την Κυριακή θα ψήσω κρέας.",
+      "en": "On Sunday I'll roast some meat.",
+      "tr": "Pazar günü et pişireceğim."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "cooking"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-richno",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ρίχνω",
+    "pos": "verb",
+    "lemma": "ρίχνω",
+    "en": "to pour; to add (in cooking); to throw",
+    "tr": "dökmek; (yemeğe) katmak; atmak",
+    "example": {
+      "el": "Θα ρίξω λίγο λάδι στη σαλάτα.",
+      "en": "I'll pour a little oil on the salad.",
+      "tr": "Salataya biraz yağ dökeceğim."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "cooking"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-mageirema",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το μαγείρεμα",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "μαγείρεμα",
+    "en": "cooking",
+    "tr": "yemek pişirme",
+    "example": {
+      "el": "Μου αρέσει πολύ το μαγείρεμα.",
+      "en": "I like cooking very much.",
+      "tr": "Yemek pişirmeyi çok seviyorum."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "cooking"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-mesimerianos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "μεσημεριανός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "μεσημεριανός",
+    "en": "midday; lunchtime",
+    "tr": "öğle (öğle vaktine ait)",
+    "example": {
+      "el": "Το μεσημεριανό φαγητό θα είναι στις δύο.",
+      "en": "Lunch will be at two.",
+      "tr": "Öğle yemeği saat ikide olacak."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-vradinos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "βραδινός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "βραδινός",
+    "en": "evening; night",
+    "tr": "akşam (akşama ait)",
+    "example": {
+      "el": "Αύριο το βραδινό φαγητό θα είναι στις εννιά.",
+      "en": "Tomorrow, dinner will be at nine.",
+      "tr": "Yarın akşam yemeği saat dokuzda olacak."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-orexi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η όρεξη",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "όρεξη",
+    "en": "appetite; mood (to do something)",
+    "tr": "iştah; istek, heves",
+    "example": {
+      "el": "Σήμερα δεν έχω όρεξη.",
+      "en": "I have no appetite today.",
+      "tr": "Bugün iştahım yok."
+    },
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-v-oposdipote",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "οπωσδήποτε",
+    "pos": "adv",
+    "lemma": "οπωσδήποτε",
+    "en": "definitely; without fail",
+    "tr": "mutlaka; kesinlikle",
+    "example": {
+      "el": "Το Σάββατο θα έρθω οπωσδήποτε.",
+      "en": "I'll definitely come on Saturday.",
+      "tr": "Cumartesi mutlaka geleceğim."
+    },
+    "topics": [
+      "stage:lesson-15"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-dim-match",
+    "type": "match",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίζω κάθε λέξη με το υποκοριστικό της.",
+      "en": "Match each word with its diminutive (the \"little\" form).",
+      "tr": "Her kelimeyi küçültme biçimiyle eşleştir."
+    },
+    "left": [
+      "το ψωμί",
+      "το κρασί",
+      "η ταβέρνα",
+      "η μπίρα",
+      "η σαλάτα"
+    ],
+    "right": [
+      "η σαλατούλα",
+      "το ταβερνάκι",
+      "το ψωμάκι",
+      "η μπιρίτσα",
+      "το κρασάκι"
+    ],
+    "answer": [
+      2,
+      4,
+      1,
+      3,
+      0
+    ],
+    "explain": {
+      "en": "Diminutives take the endings -άκι, -ούλα or -ίτσα, and the stress moves to the ending. A word in -άκι is always neuter: η ταβέρνα → το ταβερνάκι.",
+      "tr": "Küçültme biçimleri -άκι, -ούλα ya da -ίτσα ekini alır ve vurgu eke geçer. -άκι ile biten kelime her zaman nötrdür: η ταβέρνα → το ταβερνάκι."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-dim-sort",
+    "type": "categorise",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Βάζω κάθε λέξη στη σωστή ομάδα: «το» ή «η»;",
+      "en": "Sort the words by their article: «το» or «η»?",
+      "tr": "Kelimeleri artikellerine göre ayır: «το» mu, «η» mi?"
+    },
+    "categories": [
+      "το",
+      "η"
+    ],
+    "items": [
+      "ψωμάκι",
+      "πιτούλα",
+      "ταβερνάκι",
+      "μπιρίτσα",
+      "τραπεζάκι",
+      "σαλατούλα"
+    ],
+    "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "explain": {
+      "en": "Diminutives in -άκι are neuter (το). Diminutives in -ούλα and -ίτσα are feminine (η).",
+      "tr": "-άκι ile biten küçültmeler nötrdür (το). -ούλα ve -ίτσα ile bitenler dişildir (η)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-dim-form-article",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "noun.diminutive"
+    ],
+    "text": "Κοντά στο σπίτι μου υπάρχει {1} μικρό ταβερνάκι. {2} ταβερνάκι έχει ωραίο φαγητό.",
+    "answer": {
+      "1": [
+        "ένα"
+      ],
+      "2": [
+        "Το"
+      ]
+    },
+    "options": {
+      "1": [
+        "ένα",
+        "ένας",
+        "μία"
+      ],
+      "2": [
+        "Το",
+        "Η",
+        "Ο"
+      ]
+    },
+    "translation": {
+      "en": "There is a tiny little taverna near my home. The little taverna has good food.",
+      "tr": "Evimin yakınında küçücük bir taverna var. Bu küçük tavernanın yemekleri güzel."
+    },
+    "explain": {
+      "en": "η ταβέρνα is feminine, but το ταβερνάκι is neuter, so it takes ένα and το.",
+      "tr": "η ταβέρνα dişildir, ama το ταβερνάκι nötrdür; bu yüzden ένα ve το alır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-dim-form-make",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "noun.diminutive"
+    ],
+    "text": "Ένα μικρό ψωμί είναι ένα {1}. Μια μικρή πίτα είναι μια {2}.",
+    "answer": {
+      "1": [
+        "ψωμάκι"
+      ],
+      "2": [
+        "πιτούλα"
+      ]
+    },
+    "options": {
+      "1": [
+        "ψωμάκι",
+        "ψωμίτσα",
+        "ψωμούλα"
+      ],
+      "2": [
+        "πιτούλα",
+        "πίτουλα",
+        "πιτάκι"
+      ]
+    },
+    "translation": {
+      "en": "A small loaf of bread is a «ψωμάκι». A small pita is a «πιτούλα».",
+      "tr": "Küçük bir ekmeğe «ψωμάκι», küçük bir pideye «πιτούλα» denir."
+    },
+    "explain": {
+      "en": "After ένα you need the neuter ψωμάκι. After μια you need a feminine word, with the stress on the ending: πιτούλα.",
+      "tr": "ένα'dan sonra nötr ψωμάκι gelir. μια'dan sonra dişil bir kelime gerekir ve vurgu ekin üstündedir: πιτούλα."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-dim-form-plural",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "noun.diminutive",
+      "number.plural"
+    ],
+    "text": "Στην πλατεία υπάρχουν δύο {1}. Στο τραπέζι υπάρχουν τρία {2}.",
+    "answer": {
+      "1": [
+        "ταβερνάκια"
+      ],
+      "2": [
+        "ψωμάκια"
+      ]
+    },
+    "options": {
+      "1": [
+        "ταβερνάκια",
+        "ταβερνάκι",
+        "ταβερνάκιες"
+      ],
+      "2": [
+        "ψωμάκια",
+        "ψωμάκι",
+        "ψωμάκα"
+      ]
+    },
+    "translation": {
+      "en": "There are two little tavernas in the square. There are three bread rolls on the table.",
+      "tr": "Meydanda iki küçük taverna var. Masada üç küçük ekmek var."
+    },
+    "explain": {
+      "en": "The plural of a neuter word in -άκι ends in -άκια: το ταβερνάκι → τα ταβερνάκια.",
+      "tr": "-άκι ile biten nötr kelimelerin çoğulu -άκια olur: το ταβερνάκι → τα ταβερνάκια."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-order1-q1",
+    "type": "mcq",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.mcq",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— «Ο Πλάτανος», καλησπέρα σας. — Καλησπέρα. Θα πάρω δύο πίτες με γύρο και μία χωριάτικη σαλάτα, παρακαλώ. — Με τζατζίκι οι πίτες; — Ναι, με τζατζίκι. Όχι μαγιονέζα, παρακαλώ. — Θα πιείτε κάτι; — Όχι, ευχαριστώ. — Πού μένετε; — Στην πλατεία, δίπλα στο φαρμακείο. — Ωραία. Θα φέρουμε το φαγητό σε είκοσι λεπτά. — Σε δέκα λεπτά δεν γίνεται; — Όχι, σήμερα έχουμε πολλή δουλειά. — Εντάξει. Πόσο κάνουν όλα; — Δώδεκα ευρώ.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι παραγγέλνει ο πελάτης;",
+      "en": "What does the customer order?",
+      "tr": "Müşteri ne sipariş ediyor?"
+    },
+    "options": [
+      "Δύο πίτες με γύρο και μία χωριάτικη σαλάτα.",
+      "Δύο πίτες με σουβλάκι και μία μελιτζανοσαλάτα.",
+      "Μία πίτα με γύρο και δύο χωριάτικες σαλάτες."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "The customer says «Θα πάρω δύο πίτες με γύρο και μία χωριάτικη σαλάτα».",
+      "tr": "Müşteri «Θα πάρω δύο πίτες με γύρο και μία χωριάτικη σαλάτα» diyor."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-order1-q2",
+    "type": "mcq",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.mcq",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— «Ο Πλάτανος», καλησπέρα σας. — Καλησπέρα. Θα πάρω δύο πίτες με γύρο και μία χωριάτικη σαλάτα, παρακαλώ. — Με τζατζίκι οι πίτες; — Ναι, με τζατζίκι. Όχι μαγιονέζα, παρακαλώ. — Θα πιείτε κάτι; — Όχι, ευχαριστώ. — Πού μένετε; — Στην πλατεία, δίπλα στο φαρμακείο. — Ωραία. Θα φέρουμε το φαγητό σε είκοσι λεπτά. — Σε δέκα λεπτά δεν γίνεται; — Όχι, σήμερα έχουμε πολλή δουλειά. — Εντάξει. Πόσο κάνουν όλα; — Δώδεκα ευρώ.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πότε θα έρθει το φαγητό;",
+      "en": "When will the food arrive?",
+      "tr": "Yemek ne zaman gelecek?"
+    },
+    "options": [
+      "Σε δέκα λεπτά.",
+      "Σε είκοσι λεπτά.",
+      "Σε μισή ώρα."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "They say «Θα φέρουμε το φαγητό σε είκοσι λεπτά». The customer asks about ten minutes, but the answer is no.",
+      "tr": "«Θα φέρουμε το φαγητό σε είκοσι λεπτά» deniyor. Müşteri on dakikayı soruyor, ama cevap hayır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-order1-q3",
+    "type": "mcq",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.mcq",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— «Ο Πλάτανος», καλησπέρα σας. — Καλησπέρα. Θα πάρω δύο πίτες με γύρο και μία χωριάτικη σαλάτα, παρακαλώ. — Με τζατζίκι οι πίτες; — Ναι, με τζατζίκι. Όχι μαγιονέζα, παρακαλώ. — Θα πιείτε κάτι; — Όχι, ευχαριστώ. — Πού μένετε; — Στην πλατεία, δίπλα στο φαρμακείο. — Ωραία. Θα φέρουμε το φαγητό σε είκοσι λεπτά. — Σε δέκα λεπτά δεν γίνεται; — Όχι, σήμερα έχουμε πολλή δουλειά. — Εντάξει. Πόσο κάνουν όλα; — Δώδεκα ευρώ.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πόσο κάνουν όλα;",
+      "en": "How much is it all?",
+      "tr": "Hepsi ne kadar tutuyor?"
+    },
+    "options": [
+      "Δέκα ευρώ.",
+      "Είκοσι ευρώ.",
+      "Δώδεκα ευρώ."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "The price is «Δώδεκα ευρώ». Ten and twenty are the minutes in the dialogue.",
+      "tr": "Fiyat «Δώδεκα ευρώ». On ve yirmi, diyalogdaki dakikalardır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-order2-q1",
+    "type": "mcq",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.mcq",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— «Η Γωνιά», παρακαλώ. — Καλησπέρα σας. Θα πάρω μία ομελέτα και μία μερίδα σπετζοφάι. — Σήμερα δεν έχουμε σπετζοφάι. Έχουμε όμως ωραία σουβλάκια. — Εντάξει, τέσσερα σουβλάκια. — Θα πάρετε και μια μελιτζανοσαλάτα; — Όχι, μια μερίδα τζατζίκι. — Ωραία. Θα φέρουμε το φαγητό στις εννιά. — Στις οχτώ και μισή δεν γίνεται; — Όχι, δεν γίνεται. Στις εννιά. — Καλά. Πόσο κάνουν όλα; — Δεκαπέντε ευρώ.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι παραγγέλνει τελικά ο πελάτης;",
+      "en": "What does the customer order in the end?",
+      "tr": "Müşteri sonunda ne sipariş ediyor?"
+    },
+    "options": [
+      "Μία ομελέτα και μία μερίδα σπετζοφάι.",
+      "Μία ομελέτα, τέσσερα σουβλάκια και τζατζίκι.",
+      "Τέσσερα σουβλάκια και μία μελιτζανοσαλάτα."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "There is no σπετζοφάι today, so the customer takes four souvlaki. The customer says no to the μελιτζανοσαλάτα and asks for τζατζίκι.",
+      "tr": "Bugün σπετζοφάι yok, bu yüzden müşteri dört şiş alıyor. μελιτζανοσαλάτα'ya hayır diyor ve τζατζίκι istiyor."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-order2-q2",
+    "type": "mcq",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.mcq",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— «Η Γωνιά», παρακαλώ. — Καλησπέρα σας. Θα πάρω μία ομελέτα και μία μερίδα σπετζοφάι. — Σήμερα δεν έχουμε σπετζοφάι. Έχουμε όμως ωραία σουβλάκια. — Εντάξει, τέσσερα σουβλάκια. — Θα πάρετε και μια μελιτζανοσαλάτα; — Όχι, μια μερίδα τζατζίκι. — Ωραία. Θα φέρουμε το φαγητό στις εννιά. — Στις οχτώ και μισή δεν γίνεται; — Όχι, δεν γίνεται. Στις εννιά. — Καλά. Πόσο κάνουν όλα; — Δεκαπέντε ευρώ.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι ώρα θα έρθει το φαγητό;",
+      "en": "What time will the food arrive?",
+      "tr": "Yemek saat kaçta gelecek?"
+    },
+    "options": [
+      "Στις οχτώ και μισή.",
+      "Στις εννιά και μισή.",
+      "Στις εννιά."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Half past eight is not possible («δεν γίνεται»); the food will come «στις εννιά».",
+      "tr": "Sekiz buçuk mümkün değil («δεν γίνεται»); yemek «στις εννιά» gelecek."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-order2-q3",
+    "type": "mcq",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.mcq",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— «Η Γωνιά», παρακαλώ. — Καλησπέρα σας. Θα πάρω μία ομελέτα και μία μερίδα σπετζοφάι. — Σήμερα δεν έχουμε σπετζοφάι. Έχουμε όμως ωραία σουβλάκια. — Εντάξει, τέσσερα σουβλάκια. — Θα πάρετε και μια μελιτζανοσαλάτα; — Όχι, μια μερίδα τζατζίκι. — Ωραία. Θα φέρουμε το φαγητό στις εννιά. — Στις οχτώ και μισή δεν γίνεται; — Όχι, δεν γίνεται. Στις εννιά. — Καλά. Πόσο κάνουν όλα; — Δεκαπέντε ευρώ.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πόσο θα πληρώσει ο πελάτης;",
+      "en": "How much will the customer pay?",
+      "tr": "Müşteri ne kadar ödeyecek?"
+    },
+    "options": [
+      "Δεκαπέντε ευρώ.",
+      "Πέντε ευρώ.",
+      "Πενήντα ευρώ."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "The price is «Δεκαπέντε ευρώ» (fifteen). πέντε is five and πενήντα is fifty.",
+      "tr": "Fiyat «Δεκαπέντε ευρώ» (on beş). πέντε beş, πενήντα elli demektir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l15-listen-booking-fill",
+    "type": "gap_bank",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.fill",
+    "topics": [
+      "stage:lesson-15",
+      "food"
+    ],
+    "rubric": {
+      "el": "Ακούστε το μήνυμα δύο φορές και συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Listen to the message twice and fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Mesajı iki kez dinle ve boşlukları kutudaki kelimelerle doldur. İki kelime fazladır."
+    },
+    "stimulus": {
+      "tts": "Καλησπέρα σας, κύριε Παππά. Εδώ η ταβέρνα «Το Λιμάνι». Στις οχτώ δεν έχουμε τραπέζι, αλλά στις εννιά έχουμε. Θα έχετε λοιπόν ένα τραπέζι το Σάββατο στις εννιά το βράδυ, για πέντε άτομα. Το τραπέζι θα είναι έξω, δίπλα στη θάλασσα. Το Σάββατο η σπεσιαλιτέ μας θα είναι το αρνί. Την Κυριακή θα είμαστε κλειστά. Ευχαριστούμε και καλό βράδυ!",
+      "plays": 2
+    },
+    "text": "Το τραπέζι είναι για τον κύριο {1}. Η μέρα είναι {2}. Η ώρα είναι {3} το βράδυ. Θα είναι {4} άτομα. Το τραπέζι θα είναι δίπλα στη {5}. Η σπεσιαλιτέ θα είναι το {6}.",
+    "bank": [
+      "Παππά",
+      "Σάββατο",
+      "εννιά",
+      "πέντε",
+      "θάλασσα",
+      "αρνί",
+      "Κυριακή",
+      "οχτώ"
+    ],
+    "answer": {
+      "1": "Παππά",
+      "2": "Σάββατο",
+      "3": "εννιά",
+      "4": "πέντε",
+      "5": "θάλασσα",
+      "6": "αρνί"
+    },
+    "translation": {
+      "en": "The table is for Mr Pappas. The day is Saturday. The time is nine in the evening. There will be five people. The table will be next to the sea. The speciality will be lamb.",
+      "tr": "Masa Bay Pappas için. Gün cumartesi. Saat akşam dokuz. Beş kişi olacaklar. Masa denizin yanında olacak. Spesiyal yemek kuzu olacak."
+    },
+    "explain": {
+      "en": "The message says «το Σάββατο στις εννιά το βράδυ, για πέντε άτομα», «δίπλα στη θάλασσα» and «η σπεσιαλιτέ μας θα είναι το αρνί». At eight there is no table, and on Sunday the taverna will be closed.",
+      "tr": "Mesajda «το Σάββατο στις εννιά το βράδυ, για πέντε άτομα», «δίπλα στη θάλασσα» ve «η σπεσιαλιτέ μας θα είναι το αρνί» deniyor. Saat sekizde masa yok, pazar günü de taverna kapalı olacak."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-15",
+      "by": "sonnet-draft"
+    }
+  }
+]

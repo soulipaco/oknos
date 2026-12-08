@@ -1,0 +1,624 @@
+[
+  {
+    "id": "l16-touristikos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "τουριστικός, -ή, -ό",
+    "pos": "adj",
+    "en": "tourist (adj.); tourism-related",
+    "tr": "turistik",
+    "lemma": "τουριστικός",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Η Νάξος είναι ένα τουριστικό νησί.",
+      "en": "Naxos is a tourist island.",
+      "tr": "Naxos turistik bir ada."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-triimero",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το τριήμερο",
+    "pos": "noun",
+    "gender": "n",
+    "en": "three-day weekend; three-day break",
+    "tr": "üç günlük tatil",
+    "lemma": "τριήμερο",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Το τριήμερο θα πάμε στη Νάξο.",
+      "en": "We'll go to Naxos for the three-day weekend.",
+      "tr": "Üç günlük tatilde Naxos'a gideceğiz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-kamping",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το κάμπινγκ",
+    "pos": "noun",
+    "gender": "n",
+    "en": "camping; campsite",
+    "tr": "kamp; kamp alanı",
+    "lemma": "κάμπινγκ",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Θα μείνουμε σε ένα κάμπινγκ κοντά στη θάλασσα.",
+      "en": "We'll stay at a campsite near the sea.",
+      "tr": "Denize yakın bir kamp alanında kalacağız."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-akrothalassia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ακροθαλασσιά",
+    "pos": "noun",
+    "gender": "f",
+    "en": "seashore; water's edge",
+    "tr": "deniz kıyısı",
+    "lemma": "ακροθαλασσιά",
+    "topics": [
+      "stage:lesson-16",
+      "nature"
+    ],
+    "example": {
+      "el": "Το απόγευμα καθόμαστε στην ακροθαλασσιά.",
+      "en": "In the afternoon we sit at the water's edge.",
+      "tr": "Öğleden sonra deniz kıyısında oturuyoruz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-pelagos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το πέλαγος",
+    "pos": "noun",
+    "gender": "n",
+    "en": "open sea",
+    "tr": "açık deniz",
+    "lemma": "πέλαγος",
+    "topics": [
+      "stage:lesson-16",
+      "nature"
+    ],
+    "example": {
+      "el": "Από το μπαλκόνι βλέπουμε το πέλαγος.",
+      "en": "From the balcony we can see the open sea.",
+      "tr": "Balkondan açık denizi görüyoruz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-steria",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η στεριά",
+    "pos": "noun",
+    "gender": "f",
+    "en": "dry land; shore (seen from the sea)",
+    "tr": "kara",
+    "lemma": "στεριά",
+    "topics": [
+      "stage:lesson-16",
+      "nature"
+    ],
+    "example": {
+      "el": "Από το πλοίο βλέπω τη στεριά.",
+      "en": "From the ship I can see land.",
+      "tr": "Gemiden karayı görüyorum."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-skafos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το σκάφος",
+    "pos": "noun",
+    "gender": "n",
+    "en": "boat; vessel",
+    "tr": "tekne; deniz aracı",
+    "lemma": "σκάφος",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Αυτό το σκάφος είναι μικρό, αλλά πολύ ωραίο.",
+      "en": "This boat is small, but very nice.",
+      "tr": "Bu tekne küçük ama çok güzel."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-kolympao",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "κολυμπάω",
+    "pos": "verb",
+    "en": "to swim",
+    "tr": "yüzmek",
+    "lemma": "κολυμπάω",
+    "topics": [
+      "stage:lesson-16",
+      "nature"
+    ],
+    "example": {
+      "el": "Αύριο το πρωί θα κολυμπήσω στη θάλασσα.",
+      "en": "Tomorrow morning I'll swim in the sea.",
+      "tr": "Yarın sabah denizde yüzeceğim."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-mageftikos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "μαγευτικός, -ή, -ό",
+    "pos": "adj",
+    "en": "enchanting; magical",
+    "tr": "büyüleyici",
+    "lemma": "μαγευτικός",
+    "topics": [
+      "stage:lesson-16",
+      "nature"
+    ],
+    "example": {
+      "el": "Αυτή η παραλία είναι μαγευτική.",
+      "en": "This beach is enchanting.",
+      "tr": "Bu plaj büyüleyici."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-xekourasi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ξεκούραση",
+    "pos": "noun",
+    "gender": "f",
+    "en": "rest; relaxation",
+    "tr": "dinlenme",
+    "lemma": "ξεκούραση",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Το Σαββατοκύριακο θέλω ξεκούραση.",
+      "en": "At the weekend I want some rest.",
+      "tr": "Hafta sonu dinlenmek istiyorum."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-diakopi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η διακοπή",
+    "pos": "noun",
+    "gender": "f",
+    "en": "break; interruption (plural οι διακοπές: holidays)",
+    "tr": "ara; kesinti (çoğul οι διακοπές: tatil)",
+    "lemma": "διακοπή",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Το καλοκαίρι θα πάμε διακοπές στη Νάξο.",
+      "en": "In the summer we'll go on holiday to Naxos.",
+      "tr": "Yazın tatile Naxos'a gideceğiz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-exypiretoumai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "εξυπηρετούμαι",
+    "pos": "verb",
+    "en": "to be served; to be helped",
+    "tr": "hizmet almak; işi görülmek",
+    "lemma": "εξυπηρετούμαι",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Καλημέρα σας. Εξυπηρετείστε;",
+      "en": "Good morning. Are you being served?",
+      "tr": "Günaydın. Sizinle ilgilenen var mı?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-kathisma",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το κάθισμα",
+    "pos": "noun",
+    "gender": "n",
+    "en": "seat",
+    "tr": "koltuk; oturacak yer",
+    "lemma": "κάθισμα",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "example": {
+      "el": "Αυτό το κάθισμα είναι για εσένα.",
+      "en": "This seat is for you.",
+      "tr": "Bu koltuk senin için."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-read-gap-hotel",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.gapbank",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazladır."
+    },
+    "text": "Ξενοδοχείο «Γαλήνη», Νάξος\nΈχουμε μονόκλινα και {1} δωμάτια. Η {2} σε δωμάτιο για δύο άτομα κάνει 60 ευρώ. Το {3} με καφέ, ψωμί και φρούτα είναι από τις 8:00 μέχρι τις 10:30. Η {4} είναι ανοιχτή όλη τη μέρα: εκεί θα πάρετε το κλειδί σας.\nΤο πλοίο από τον Πειραιά φεύγει στις 7:30 και φτάνει στη Νάξο στις 12:45. Το εισιτήριο κάνει 35 ευρώ. Το ξενοδοχείο είναι πέντε λεπτά από το {5}.\nΗ {6} είναι μπροστά στο ξενοδοχείο: εκεί θα κολυμπήσετε κάθε μέρα.",
+    "bank": [
+      "πρωινό",
+      "παραλία",
+      "δίκλινα",
+      "ασανσέρ",
+      "λιμάνι",
+      "διανυκτέρευση",
+      "αγγελία",
+      "ρεσεψιόν"
+    ],
+    "answer": {
+      "1": "δίκλινα",
+      "2": "διανυκτέρευση",
+      "3": "πρωινό",
+      "4": "ρεσεψιόν",
+      "5": "λιμάνι",
+      "6": "παραλία"
+    },
+    "translation": {
+      "en": "Hotel \"Galini\", Naxos. We have single and double rooms. One night in a room for two people costs 60 euros. Breakfast with coffee, bread and fruit is from 8:00 to 10:30. Reception is open all day: you will get your key there. The ship from Piraeus leaves at 7:30 and arrives on Naxos at 12:45. The ticket costs 35 euros. The hotel is five minutes from the port. The beach is in front of the hotel: you will swim there every day.",
+      "tr": "\"Galini\" Oteli, Naxos. Tek kişilik ve çift kişilik odalarımız var. İki kişilik bir odada gecelik konaklama 60 avro. Kahve, ekmek ve meyveden oluşan kahvaltı 8:00 ile 10:30 arası. Resepsiyon bütün gün açık: anahtarınızı oradan alacaksınız. Pire'den gemi 7:30'da kalkıyor ve 12:45'te Naxos'a varıyor. Bilet 35 avro. Otel limana beş dakika. Plaj otelin önünde: orada her gün yüzeceksiniz."
+    },
+    "explain": {
+      "en": "«Μονόκλινα και δίκλινα δωμάτια» are single and double rooms; the price is for one «διανυκτέρευση» (night's stay); coffee, bread and fruit make the «πρωινό»; you get the key at the «ρεσεψιόν»; the ship arrives at the «λιμάνι» (port), five minutes from the hotel; you swim at the «παραλία» (beach). «ασανσέρ» (lift) and «αγγελία» (advertisement) are not needed.",
+      "tr": "«Μονόκλινα και δίκλινα δωμάτια» tek ve çift kişilik odalardır; fiyat bir «διανυκτέρευση» (gecelik konaklama) içindir; kahve, ekmek ve meyve «πρωινό» (kahvaltı) demektir; anahtar «ρεσεψιόν»dan alınır; gemi «λιμάνι»na (limana) varır, otel oraya beş dakika; «παραλία»da (plajda) yüzülür. «ασανσέρ» (asansör) ve «αγγελία» (ilan) fazladır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-listen-call-q1",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— Ξενοδοχείο «Κύμα», καλημέρα σας. — Καλημέρα. Με λένε Εμρέ Καγιά. Θέλω ένα δωμάτιο για το τριήμερο. — Βεβαίως. Θα έρθετε την Πέμπτη; — Όχι, την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή. — Και πότε θα φύγετε; Την Κυριακή; — Όχι, θα φύγουμε τη Δευτέρα το πρωί. — Πόσα άτομα είστε; — Δύο, εγώ και ένας φίλος μου. — Θέλετε ένα δίκλινο; — Όχι, θέλουμε δύο μονόκλινα. — Εντάξει. Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση και το δίκλινο εξήντα. — Έχετε πρωινό; — Βέβαια, από τις οκτώ μέχρι τις έντεκα. — Ωραία. Το πλοίο μας φεύγει από τον Πειραιά στις δέκα και φτάνει στη Νάξο στις τρεις. Θα μας περιμένετε στο λιμάνι; — Ναι, θα σας περιμένω εγώ. — Ευχαριστώ πολύ. Θα σας τηλεφωνήσω από το πλοίο. Γεια σας.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Ποια μέρα θα πάει ο Εμρέ στο ξενοδοχείο;",
+      "en": "Which day will Emre go to the hotel?",
+      "tr": "Emre otele hangi gün gidecek?"
+    },
+    "options": [
+      "Την Πέμπτη.",
+      "Την Παρασκευή.",
+      "Το Σάββατο."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Emre says «την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή»: they will come on Friday, not Thursday.",
+      "tr": "Emre «την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή» diyor: perşembe değil, cuma günü gelecekler."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-listen-call-q2",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— Ξενοδοχείο «Κύμα», καλημέρα σας. — Καλημέρα. Με λένε Εμρέ Καγιά. Θέλω ένα δωμάτιο για το τριήμερο. — Βεβαίως. Θα έρθετε την Πέμπτη; — Όχι, την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή. — Και πότε θα φύγετε; Την Κυριακή; — Όχι, θα φύγουμε τη Δευτέρα το πρωί. — Πόσα άτομα είστε; — Δύο, εγώ και ένας φίλος μου. — Θέλετε ένα δίκλινο; — Όχι, θέλουμε δύο μονόκλινα. — Εντάξει. Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση και το δίκλινο εξήντα. — Έχετε πρωινό; — Βέβαια, από τις οκτώ μέχρι τις έντεκα. — Ωραία. Το πλοίο μας φεύγει από τον Πειραιά στις δέκα και φτάνει στη Νάξο στις τρεις. Θα μας περιμένετε στο λιμάνι; — Ναι, θα σας περιμένω εγώ. — Ευχαριστώ πολύ. Θα σας τηλεφωνήσω από το πλοίο. Γεια σας.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Ποια μέρα θα φύγουν οι δύο φίλοι από το ξενοδοχείο;",
+      "en": "Which day will the two friends leave the hotel?",
+      "tr": "İki arkadaş otelden hangi gün ayrılacak?"
+    },
+    "options": [
+      "Το Σάββατο.",
+      "Την Κυριακή.",
+      "Τη Δευτέρα."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "The receptionist asks about Sunday, but Emre answers «Όχι, θα φύγουμε τη Δευτέρα το πρωί» (Monday morning).",
+      "tr": "Görevli pazarı soruyor, ama Emre «Όχι, θα φύγουμε τη Δευτέρα το πρωί» diyor (pazartesi sabahı)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-listen-call-q3",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— Ξενοδοχείο «Κύμα», καλημέρα σας. — Καλημέρα. Με λένε Εμρέ Καγιά. Θέλω ένα δωμάτιο για το τριήμερο. — Βεβαίως. Θα έρθετε την Πέμπτη; — Όχι, την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή. — Και πότε θα φύγετε; Την Κυριακή; — Όχι, θα φύγουμε τη Δευτέρα το πρωί. — Πόσα άτομα είστε; — Δύο, εγώ και ένας φίλος μου. — Θέλετε ένα δίκλινο; — Όχι, θέλουμε δύο μονόκλινα. — Εντάξει. Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση και το δίκλινο εξήντα. — Έχετε πρωινό; — Βέβαια, από τις οκτώ μέχρι τις έντεκα. — Ωραία. Το πλοίο μας φεύγει από τον Πειραιά στις δέκα και φτάνει στη Νάξο στις τρεις. Θα μας περιμένετε στο λιμάνι; — Ναι, θα σας περιμένω εγώ. — Ευχαριστώ πολύ. Θα σας τηλεφωνήσω από το πλοίο. Γεια σας.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι δωμάτια θέλουν ο Εμρέ και ο φίλος του;",
+      "en": "What rooms do Emre and his friend want?",
+      "tr": "Emre ve arkadaşı nasıl oda istiyor?"
+    },
+    "options": [
+      "Δύο μονόκλινα.",
+      "Ένα δίκλινο.",
+      "Ένα μονόκλινο."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "Asked about a double, Emre says «Όχι, θέλουμε δύο μονόκλινα» (two single rooms).",
+      "tr": "Çift kişilik oda sorulunca Emre «Όχι, θέλουμε δύο μονόκλινα» diyor (iki tek kişilik oda)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-listen-call-q4",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— Ξενοδοχείο «Κύμα», καλημέρα σας. — Καλημέρα. Με λένε Εμρέ Καγιά. Θέλω ένα δωμάτιο για το τριήμερο. — Βεβαίως. Θα έρθετε την Πέμπτη; — Όχι, την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή. — Και πότε θα φύγετε; Την Κυριακή; — Όχι, θα φύγουμε τη Δευτέρα το πρωί. — Πόσα άτομα είστε; — Δύο, εγώ και ένας φίλος μου. — Θέλετε ένα δίκλινο; — Όχι, θέλουμε δύο μονόκλινα. — Εντάξει. Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση και το δίκλινο εξήντα. — Έχετε πρωινό; — Βέβαια, από τις οκτώ μέχρι τις έντεκα. — Ωραία. Το πλοίο μας φεύγει από τον Πειραιά στις δέκα και φτάνει στη Νάξο στις τρεις. Θα μας περιμένετε στο λιμάνι; — Ναι, θα σας περιμένω εγώ. — Ευχαριστώ πολύ. Θα σας τηλεφωνήσω από το πλοίο. Γεια σας.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πόσο κάνει ένα μονόκλινο για μία διανυκτέρευση;",
+      "en": "How much is a single room for one night?",
+      "tr": "Tek kişilik bir oda geceliği ne kadar?"
+    },
+    "options": [
+      "Εξήντα ευρώ.",
+      "Σαράντα ευρώ.",
+      "Ογδόντα ευρώ."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "«Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση»: forty euros. Sixty is the price of the double.",
+      "tr": "«Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση»: kırk avro. Altmış, çift kişilik odanın fiyatı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-listen-call-q5",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— Ξενοδοχείο «Κύμα», καλημέρα σας. — Καλημέρα. Με λένε Εμρέ Καγιά. Θέλω ένα δωμάτιο για το τριήμερο. — Βεβαίως. Θα έρθετε την Πέμπτη; — Όχι, την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή. — Και πότε θα φύγετε; Την Κυριακή; — Όχι, θα φύγουμε τη Δευτέρα το πρωί. — Πόσα άτομα είστε; — Δύο, εγώ και ένας φίλος μου. — Θέλετε ένα δίκλινο; — Όχι, θέλουμε δύο μονόκλινα. — Εντάξει. Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση και το δίκλινο εξήντα. — Έχετε πρωινό; — Βέβαια, από τις οκτώ μέχρι τις έντεκα. — Ωραία. Το πλοίο μας φεύγει από τον Πειραιά στις δέκα και φτάνει στη Νάξο στις τρεις. Θα μας περιμένετε στο λιμάνι; — Ναι, θα σας περιμένω εγώ. — Ευχαριστώ πολύ. Θα σας τηλεφωνήσω από το πλοίο. Γεια σας.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Μέχρι τι ώρα έχει πρωινό;",
+      "en": "Until what time is breakfast served?",
+      "tr": "Kahvaltı saat kaça kadar?"
+    },
+    "options": [
+      "Μέχρι τις δέκα.",
+      "Μέχρι τις δώδεκα.",
+      "Μέχρι τις έντεκα."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Breakfast is «από τις οκτώ μέχρι τις έντεκα»: until eleven. Ten is when the ship leaves Piraeus.",
+      "tr": "Kahvaltı «από τις οκτώ μέχρι τις έντεκα»: on bire kadar. On, geminin Pire'den kalktığı saat."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l16-listen-call-q6",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-16",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+    },
+    "stimulus": {
+      "tts": "— Ξενοδοχείο «Κύμα», καλημέρα σας. — Καλημέρα. Με λένε Εμρέ Καγιά. Θέλω ένα δωμάτιο για το τριήμερο. — Βεβαίως. Θα έρθετε την Πέμπτη; — Όχι, την Πέμπτη δουλεύω. Θα έρθουμε την Παρασκευή. — Και πότε θα φύγετε; Την Κυριακή; — Όχι, θα φύγουμε τη Δευτέρα το πρωί. — Πόσα άτομα είστε; — Δύο, εγώ και ένας φίλος μου. — Θέλετε ένα δίκλινο; — Όχι, θέλουμε δύο μονόκλινα. — Εντάξει. Το μονόκλινο κάνει σαράντα ευρώ τη διανυκτέρευση και το δίκλινο εξήντα. — Έχετε πρωινό; — Βέβαια, από τις οκτώ μέχρι τις έντεκα. — Ωραία. Το πλοίο μας φεύγει από τον Πειραιά στις δέκα και φτάνει στη Νάξο στις τρεις. Θα μας περιμένετε στο λιμάνι; — Ναι, θα σας περιμένω εγώ. — Ευχαριστώ πολύ. Θα σας τηλεφωνήσω από το πλοίο. Γεια σας.",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι ώρα φτάνει το πλοίο στη Νάξο;",
+      "en": "What time does the ship arrive on Naxos?",
+      "tr": "Gemi Naxos'a saat kaçta varıyor?"
+    },
+    "options": [
+      "Στις τρεις.",
+      "Στις δέκα.",
+      "Στις οκτώ."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "The ship leaves Piraeus «στις δέκα» and arrives on Naxos «στις τρεις» (at three).",
+      "tr": "Gemi Pire'den «στις δέκα» kalkıyor ve Naxos'a «στις τρεις» (saat üçte) varıyor."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-16",
+      "by": "sonnet-draft"
+    }
+  }
+]

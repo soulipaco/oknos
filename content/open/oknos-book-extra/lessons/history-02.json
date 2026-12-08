@@ -1,0 +1,392 @@
+{
+  "id": "oknos-book.history-02",
+  "curriculum": "oknos-book",
+  "stage": "history-02",
+  "level": "A2",
+  "title": {
+    "tr": "Bizans'tan 1821'e: imparatorlar, manastırlar ve Devrim",
+    "en": "From Byzantium to 1821: emperors, monasteries and the Revolution"
+  },
+  "minutes": 12,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde Bizans İmparatorluğu'nu, 1453'ü, Osmanlı dönemini ve 1821 Devrimi'ni kısa ve basit Yunancayla okuyacaksın. A2 sınavının tarih ve kültür kısmında bu kişiler ve tarihler işine yarar.\n\nAnahtar nokta: Yunancada yılı **το** ile (*το 1821*), günü **στις** ile (*στις 25 Μαρτίου*), yüzyılı **τον** ile (*τον 6ο αιώνα*) söylersin.",
+          "en": "In this chapter you read about the Byzantine Empire, 1453, the Ottoman period and the Revolution of 1821 in short, simple Greek. These people and dates help you with the history and culture part of the A2 exam.\n\nThe key point: in Greek a year takes **το** (*το 1821*), a day takes **στις** (*στις 25 Μαρτίου*) and a century takes **τον** (*τον 6ο αιώνα*)."
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Müzede: Bizans",
+        "en": "At the museum: Byzantium"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yeni sözcükler: [[ξεναγός]] (rehber), [[θρησκεία]] (din), [[χριστιανική]] (Hristiyan, dişil), [[χριστιανούς]] (Hristiyanları), [[βράχους]] (kayalar), [[σουλτάνος]] (sultan), [[Οθωμανοί]] (Osmanlılar), [[περίοδος]] (dönem).",
+          "en": "New words: [[ξεναγός]] (guide), [[θρησκεία]] (religion), [[χριστιανική]] (Christian, feminine), [[χριστιανούς]] (Christians), [[βράχους]] (rocks), [[σουλτάνος]] (sultan), [[Οθωμανοί]] (Ottomans), [[περίοδος]] (period)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Ayşe, Atina'daki Bizans ve Hristiyanlık Müzesi'nde bir rehberle konuşuyor.",
+            "en": "Ayşe is talking to a guide at the Byzantine and Christian Museum in Athens."
+          },
+          "lines": [
+            {
+              "who": "Αϊσέ",
+              "el": "Πότε άρχισε η Βυζαντινή Αυτοκρατορία;",
+              "tr": "Bizans İmparatorluğu ne zaman başladı?",
+              "en": "When did the Byzantine Empire begin?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Το 330 μ.Χ. ο αυτοκράτορας Κωνσταντίνος έκανε το Βυζάντιο, μια παλιά πόλη, πρωτεύουσα της αυτοκρατορίας. Η πόλη πήρε το όνομά του: Κωνσταντινούπολη.",
+              "tr": "MS 330'da İmparator Konstantin eski bir şehir olan Byzantion'u imparatorluğun başkenti yaptı. Şehir onun adını aldı: Konstantinopolis.",
+              "en": "In 330 AD the emperor Constantine made Byzantium, an old city, the capital of the empire. The city took his name: Constantinople."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Και ποιος έχτισε την Αγία Σοφία;",
+              "tr": "Peki Ayasofya'yı kim yaptırdı?",
+              "en": "And who built Hagia Sophia?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Ο αυτοκράτορας Ιουστινιανός, τον 6ο αιώνα. Ήταν μια πολύ μεγάλη και πολύ ωραία εκκλησία.",
+              "tr": "İmparator Justinianus, 6. yüzyılda. Çok büyük ve çok güzel bir kiliseydi.",
+              "en": "The emperor Justinian, in the 6th century. It was a very big and very beautiful church."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Βλέπω πολλές εικόνες εδώ.",
+              "tr": "Burada çok ikona görüyorum.",
+              "en": "I see a lot of icons here."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Ναι. Η θρησκεία της αυτοκρατορίας ήταν χριστιανική. Σήμερα οι εικόνες είναι σημαντικές για τους ορθόδοξους χριστιανούς. Υπάρχουν και παλιά μοναστήρια, στο Άγιον Όρος και στα Μετέωρα. Στα Μετέωρα τα μοναστήρια είναι πάνω σε ψηλούς βράχους.",
+              "tr": "Evet. İmparatorluğun dini Hristiyanlıktı. Bugün ikonalar Ortodoks Hristiyanlar için önemlidir. Aynaroz'da ve Meteora'da eski manastırlar da var. Meteora'da manastırlar yüksek kayaların üstündedir.",
+              "en": "Yes. The religion of the empire was Christian. Today icons are important to Orthodox Christians. There are also old monasteries, on Mount Athos and at Meteora. At Meteora the monasteries are on top of tall rocks."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Μπορώ να πάω στο Άγιον Όρος;",
+              "tr": "Aynaroz'a gidebilir miyim?",
+              "en": "Can I go to Mount Athos?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Όχι, λυπάμαι. Εκεί μπορούν να πάνε μόνο άντρες. Στα Μετέωρα όμως μπορείτε να πάτε.",
+              "tr": "Hayır, üzgünüm. Oraya yalnızca erkekler gidebilir. Ama Meteora'ya gidebilirsiniz.",
+              "en": "No, I'm sorry. Only men may go there. But you can go to Meteora."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Πότε τελείωσε η αυτοκρατορία;",
+              "tr": "İmparatorluk ne zaman sona erdi?",
+              "en": "When did the empire end?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Το 1453. Ο σουλτάνος Μωάμεθ ο Δεύτερος και οι Οθωμανοί πήραν την Κωνσταντινούπολη. Μετά άρχισε η οθωμανική περίοδος.",
+              "tr": "1453'te. Sultan II. Mehmed ve Osmanlılar Konstantinopolis'i aldı. Ardından Osmanlı dönemi başladı.",
+              "en": "In 1453. Sultan Mehmed II and the Ottomans took Constantinople. Then the Ottoman period began."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "25 Mart: Devrim",
+        "en": "25 March: the Revolution"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yeni sözcükler: [[εθνική]] (ulusal, dişil), [[θρησκευτική]] (dinî, dişil), [[Ευαγγελισμός]] της [[Θεοτόκου]] (Meryem'e Müjde yortusu), [[στρατηγός]] (general, komutan), [[ανεξάρτητο]] (bağımsız).",
+          "en": "New words: [[εθνική]] (national, feminine), [[θρησκευτική]] (religious, feminine), [[Ευαγγελισμός]] της [[Θεοτόκου]] (the Annunciation to the Virgin Mary), [[στρατηγός]] (general), [[ανεξάρτητο]] (independent)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "25 Mart. Ayşe ile Nikos sokakta geçit törenini izliyor.",
+            "en": "25 March. Ayşe and Nikos are watching the parade in the street."
+          },
+          "lines": [
+            {
+              "who": "Αϊσέ",
+              "el": "Νίκο, γιατί υπάρχουν πολλές σημαίες σήμερα;",
+              "tr": "Nikos, bugün neden bu kadar çok bayrak var?",
+              "en": "Nikos, why are there so many flags today?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Γιατί σήμερα είναι 25 Μαρτίου, εθνική γιορτή. Όλο το έθνος θυμάται την Επανάσταση του 1821. Είναι και θρησκευτική γιορτή, ο Ευαγγελισμός της Θεοτόκου.",
+              "tr": "Çünkü bugün 25 Mart, ulusal bayram. Bütün ulus 1821 Devrimi'ni anıyor. Aynı zamanda dinî bir bayram: Meryem'e Müjde yortusu.",
+              "en": "Because today is 25 March, a national holiday. The whole nation remembers the Revolution of 1821. It is also a religious holiday, the Annunciation."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Τι έγινε το 1821;",
+              "tr": "1821'de ne oldu?",
+              "en": "What happened in 1821?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Οι Έλληνες άρχισαν την Επανάσταση. Πολέμησαν πολλά χρόνια για την ελευθερία και την ανεξαρτησία τους.",
+              "tr": "Yunanlar Devrim'i başlattı. Özgürlükleri ve bağımsızlıkları için yıllarca savaştılar.",
+              "en": "The Greeks started the Revolution. They fought for many years for their freedom and independence."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Ποιους ήρωες ξέρεις;",
+              "tr": "Hangi kahramanları biliyorsun?",
+              "en": "Which heroes do you know?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Ο Θεόδωρος Κολοκοτρώνης ήταν στρατηγός και πολέμησε στην Πελοπόννησο. Η Λασκαρίνα Μπουμπουλίνα, από τις Σπέτσες, πολέμησε στη θάλασσα με τα πλοία της.",
+              "tr": "Theodoros Kolokotronis bir komutandı ve Mora'da savaştı. Spetses adasından Laskarina Bubulina ise gemileriyle denizde savaştı.",
+              "en": "Theodoros Kolokotronis was a general and fought in the Peloponnese. Laskarina Bouboulina, from Spetses, fought at sea with her ships."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Και μετά;",
+              "tr": "Ya sonra?",
+              "en": "And then?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Το 1828 ήρθε στην Ελλάδα ο Ιωάννης Καποδίστριας, ο πρώτος κυβερνήτης. Το 1830 η Ελλάδα έγινε ανεξάρτητο κράτος.",
+              "tr": "1828'de ilk devlet başkanı Ioannis Kapodistrias Yunanistan'a geldi. 1830'da Yunanistan bağımsız bir devlet oldu.",
+              "en": "In 1828 Ioannis Kapodistrias, the first governor, came to Greece. In 1830 Greece became an independent state."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Τι ωραία παρέλαση! Τα παιδιά των σχολείων περνάνε με τις σημαίες.",
+              "tr": "Ne güzel bir geçit töreni! Okul çocukları bayraklarla geçiyor.",
+              "en": "What a lovely parade! The schoolchildren are going past with the flags."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Ναι. Η κόρη μου είναι εκεί. Φέτος θα κρατήσει τη σημαία του σχολείου!",
+              "tr": "Evet. Kızım orada. Bu yıl okulun bayrağını o taşıyacak!",
+              "en": "Yes. My daughter is there. This year she will carry the school flag!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-book-extra/h02-q-museum",
+            "oknos-book-extra/h02-q-flags"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Tarih söylemek: yıl, gün, yüzyıl",
+        "en": "Saying when: years, days, centuries"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede «1821'**de**», «25 Mart'**ta**» dersin. Yunancada bunun için üç kalıp var:\n**το** + yıl: *το 1821*\n**στις** + gün + ay: *στις 25 Μαρτίου*. Ay adı tamlayan hâlindedir (genitif, Ders 22'de gördün).\n**τον** + sıra sayısı + αιώνα: *τον 6ο αιώνα*. *Στον 6ο αιώνα* da duyarsın.\n\n**π.Χ.** milattan önce, **μ.Χ.** milattan sonra demektir. Metinlerdeki **ήταν** (idi) ve **έγινε** (oldu) biçimlerini şimdilik kalıp olarak öğren.",
+          "en": "English says «**in** 1821», «**on** 25 March». Greek has three patterns for this:\n**το** + year: *το 1821*\n**στις** + day + month: *στις 25 Μαρτίου*. The month is in the genitive, which you met in Lesson 22.\n**τον** + ordinal + αιώνα: *τον 6ο αιώνα*. You also hear *στον 6ο αιώνα*.\n\n**π.Χ.** is BC and **μ.Χ.** is AD. For now, learn **ήταν** (was) and **έγινε** (became, happened) from the texts as set forms."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ne?",
+              "en": "what?"
+            },
+            {
+              "tr": "yazılışı",
+              "en": "written"
+            },
+            {
+              "tr": "okunuşu",
+              "en": "read as"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yıl",
+                "en": "year"
+              },
+              "το 330",
+              "το τριακόσια τριάντα"
+            ],
+            [
+              {
+                "tr": "yıl",
+                "en": "year"
+              },
+              "το 1453",
+              "το χίλια τετρακόσια πενήντα τρία"
+            ],
+            [
+              {
+                "tr": "yıl",
+                "en": "year"
+              },
+              "το 1821",
+              "το χίλια οκτακόσια είκοσι ένα"
+            ],
+            [
+              {
+                "tr": "gün",
+                "en": "day"
+              },
+              "στις 25 Μαρτίου",
+              "στις είκοσι πέντε Μαρτίου"
+            ],
+            [
+              {
+                "tr": "yüzyıl",
+                "en": "century"
+              },
+              "τον 6ο αιώνα",
+              "τον έκτο αιώνα"
+            ],
+            [
+              {
+                "tr": "yüzyıl",
+                "en": "century"
+              },
+              "τον 15ο αιώνα",
+              "τον δέκατο πέμπτο αιώνα"
+            ],
+            [
+              {
+                "tr": "yüzyıl",
+                "en": "century"
+              },
+              "τον 19ο αιώνα",
+              "τον δέκατο ένατο αιώνα"
+            ]
+          ],
+          "note": {
+            "tr": "Yüzyıl Türkçedeki gibi sayılır: 1453 → 15. yüzyıl, 1821 → 19. yüzyıl. Ayın ilk günü için *στις* değil *την* kullanılır: *την πρώτη Μαΐου*.",
+            "en": "Centuries are counted as in English: 1453 → 15th century, 1821 → 19th century. For the first of the month use *την*, not *στις*: *την πρώτη Μαΐου*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η Επανάσταση άρχισε το 1821.",
+              "tr": "Devrim 1821'de başladı.",
+              "en": "The Revolution began in 1821."
+            },
+            {
+              "el": "Στις 25 Μαρτίου τα σχολεία είναι κλειστά.",
+              "tr": "25 Mart'ta okullar kapalıdır.",
+              "en": "On 25 March the schools are closed."
+            },
+            {
+              "el": "Ο Ιουστινιανός έχτισε την Αγία Σοφία τον 6ο αιώνα.",
+              "tr": "Justinianus Ayasofya'yı 6. yüzyılda yaptırdı.",
+              "en": "Justinian built Hagia Sophia in the 6th century."
+            },
+            {
+              "el": "Στις 29 Μαΐου 1453 οι Οθωμανοί πήραν την Κωνσταντινούπολη.",
+              "tr": "29 Mayıs 1453'te Osmanlılar Konstantinopolis'i aldı.",
+              "en": "On 29 May 1453 the Ottomans took Constantinople."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümün tarih sözcükleri.",
+          "en": "This chapter's history words."
+        },
+        {
+          "type": "words",
+          "items": [
+            "oknos-book-extra/h02-w-aftokratoras",
+            "oknos-book-extra/h02-w-orthodoxos",
+            "oknos-book-extra/h02-w-monastiri",
+            "oknos-book-extra/h02-w-polemao",
+            "oknos-book-extra/h02-w-epanastasi",
+            "oknos-book-extra/h02-w-ethnos",
+            "oknos-book-extra/h02-w-kratos",
+            "oknos-book-extra/h02-w-simaia"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık adlar.** *Αγία Σοφία* Ayasofya'dır; Türkçedeki **manastır** sözcüğü Yunancadan gelir (*μοναστήρι*), **ikona** da *εικόνα* ile aynı köktendir. Yunanlar bugünkü İstanbul'a hâlâ **Κωνσταντινούπολη**, kısaca [[η Πόλη]] der.",
+          "en": "**Familiar words.** *Monastery* is related to *μοναστήρι*, *icon* comes from *εικόνα* and *orthodox* from Greek words for «right» and «belief». Greeks still call today's Istanbul **Κωνσταντινούπολη**, or simply [[η Πόλη]]."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**το κράτος, το έθνος nötrdür.** *-ος* ile bitmelerine rağmen *ο* değil **το** alırlar: *το κράτος, του κράτους, τα κράτη*; *το έθνος, του έθνους, τα έθνη*.",
+          "en": "**το κράτος and το έθνος are neuter.** They end in *-ος* but take **το**, not *ο*: *το κράτος, του κράτους, τα κράτη*; *το έθνος, του έθνους, τα έθνη*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "exam_task": "a2ltr.history.match",
+          "tr": "**Cümle yarılarını eşleştirme.** Sınavda cümlenin başını sonuyla eşleştirirsin (a2ltr.history.match). Önce emin olduklarını yap, adı ve tarihi birlikte hatırla. Şu iki sözcüğü de tanı: [[Άλωση]] (1453'te şehrin alınışı) ve [[Τουρκοκρατία]] (Yunanca metinlerde Osmanlı dönemi için kullanılan ad).",
+          "en": "**Matching sentence halves.** In the exam you join the start of a sentence to its end (a2ltr.history.match). Do the sure ones first, and learn each name together with its date. Also recognise two words: [[Άλωση]] (the fall of the city in 1453) and [[Τουρκοκρατία]] (a name Greek texts use for the Ottoman period)."
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi sen dene: tarihler, geçmiş zaman, yeni sözcükler ve kişiler.",
+          "en": "Now you try: dates, the past tense, the new words and the people."
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-book-extra/h02-try-dates",
+            "oknos-book-extra/h02-try-past",
+            "oknos-book-extra/h02-try-words",
+            "oknos-book-extra/h02-try-people",
+            "oknos-book-extra/h02-try-1453"
+          ]
+        }
+      ]
+    }
+  ]
+}

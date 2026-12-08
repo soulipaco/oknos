@@ -1,0 +1,807 @@
+[
+  {
+    "id": "h01-theos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο θεός",
+    "pos": "noun",
+    "en": "god",
+    "tr": "tanrı",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "θεός",
+    "gender": "m",
+    "example": {
+      "el": "Ο Δίας είναι ένας δυνατός θεός.",
+      "en": "Zeus is a powerful god.",
+      "tr": "Zeus güçlü bir tanrıdır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-thea",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η θεά",
+    "pos": "noun",
+    "en": "goddess",
+    "tr": "tanrıça",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "θεά",
+    "gender": "f",
+    "example": {
+      "el": "Η θεά Αθηνά έχει έναν μεγάλο ναό στην Ακρόπολη.",
+      "en": "The goddess Athena has a great temple on the Acropolis.",
+      "tr": "Tanrıça Athena'nın Akropolis'te büyük bir tapınağı var."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-athanatos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "αθάνατος / αθάνατη / αθάνατο",
+    "pos": "adj",
+    "en": "immortal",
+    "tr": "ölümsüz",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "αθάνατος",
+    "example": {
+      "el": "Στους μύθους οι θεοί είναι αθάνατοι.",
+      "en": "In the myths the gods are immortal.",
+      "tr": "Efsanelerde tanrılar ölümsüzdür."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-iero",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το ιερό",
+    "pos": "noun",
+    "en": "sanctuary; sacred site",
+    "tr": "kutsal alan",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "ιερό",
+    "gender": "n",
+    "example": {
+      "el": "Σήμερα θα δούμε το αρχαίο ιερό στην Ολυμπία.",
+      "en": "Today we will see the ancient sanctuary at Olympia.",
+      "tr": "Bugün Olympia'daki antik kutsal alanı göreceğiz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-manteio",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το μαντείο",
+    "pos": "noun",
+    "en": "oracle (the place)",
+    "tr": "kehanet merkezi",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "μαντείο",
+    "gender": "n",
+    "example": {
+      "el": "Το μαντείο στους Δελφούς είναι πολύ διάσημο.",
+      "en": "The oracle at Delphi is very famous.",
+      "tr": "Delfi'deki kehanet merkezi çok ünlüdür."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-chrismos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο χρησμός",
+    "pos": "noun",
+    "en": "oracle (the answer given); prophecy",
+    "tr": "kehanet (tanrının cevabı)",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "χρησμός",
+    "gender": "m",
+    "example": {
+      "el": "Ο βασιλιάς πήρε έναν δύσκολο χρησμό.",
+      "en": "The king received a difficult oracle.",
+      "tr": "Kral anlaşılması zor bir kehanet aldı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-niki",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η νίκη",
+    "pos": "noun",
+    "en": "victory; win",
+    "tr": "zafer; galibiyet",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "νίκη",
+    "gender": "f",
+    "example": {
+      "el": "Η νίκη στον Μαραθώνα ήταν πολύ σημαντική.",
+      "en": "The victory at Marathon was very important.",
+      "tr": "Maraton zaferi çok önemliydi."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-olympionikis",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο/η ολυμπιονίκης",
+    "pos": "noun",
+    "en": "Olympic champion",
+    "tr": "olimpiyat şampiyonu",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "ολυμπιονίκης",
+    "example": {
+      "el": "Ο ολυμπιονίκης γύρισε στην πόλη του με ένα στεφάνι.",
+      "en": "The Olympic champion returned to his city with a wreath.",
+      "tr": "Olimpiyat şampiyonu şehrine bir çelenkle döndü."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-poiima",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το ποίημα",
+    "pos": "noun",
+    "en": "poem",
+    "tr": "şiir",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "ποίημα",
+    "gender": "n",
+    "example": {
+      "el": "Η Οδύσσεια είναι ένα πολύ μεγάλο ποίημα.",
+      "en": "The Odyssey is a very long poem.",
+      "tr": "Odysseia çok uzun bir şiirdir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-tavros",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο ταύρος",
+    "pos": "noun",
+    "en": "bull",
+    "tr": "boğa",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "ταύρος",
+    "gender": "m",
+    "example": {
+      "el": "Στην εικόνα βλέπω έναν μεγάλο ταύρο.",
+      "en": "I see a big bull in the picture.",
+      "tr": "Resimde büyük bir boğa görüyorum."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-dimokratia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η δημοκρατία",
+    "pos": "noun",
+    "en": "democracy",
+    "tr": "demokrasi",
+    "topics": [
+      "stage:history-01"
+    ],
+    "lemma": "δημοκρατία",
+    "gender": "f",
+    "example": {
+      "el": "Η δημοκρατία ξεκίνησε στην αρχαία Αθήνα.",
+      "en": "Democracy began in ancient Athens.",
+      "tr": "Demokrasi antik Atina'da başladı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-q-myths",
+    "type": "true_false",
+    "skill": "reading",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Σωστό ή λάθος;",
+      "en": "True or false?",
+      "tr": "Doğru mu, yanlış mı?"
+    },
+    "statements": [
+      {
+        "el": "Ο Θησέας σκότωσε τον Μινώταυρο.",
+        "en": "Theseus killed the Minotaur.",
+        "tr": "Theseus Minotauros'u öldürdü.",
+        "answer": true
+      },
+      {
+        "el": "Οι Μυκήνες είναι στην Κρήτη.",
+        "en": "Mycenae is in Crete.",
+        "tr": "Miken Girit'tedir.",
+        "answer": false
+      },
+      {
+        "el": "Οι δώδεκα θεοί μένουν στους Δελφούς.",
+        "en": "The twelve gods live at Delphi.",
+        "tr": "On iki tanrı Delfi'de yaşar.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "The guide says Theseus «σκότωσε τον Μινώταυρο». Mycenae is «στην Πελοπόννησο», not in Crete. The twelve gods live «στον Όλυμπο»; Delphi is where the oracle is.",
+      "tr": "Rehber Theseus için «σκότωσε τον Μινώταυρο» diyor. Miken Girit'te değil, «στην Πελοπόννησο» (Mora'da). On iki tanrı «στον Όλυμπο» yaşar; Delfi'de kehanet merkezi vardır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-q-athens",
+    "type": "true_false",
+    "skill": "reading",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Σωστό ή λάθος;",
+      "en": "True or false?",
+      "tr": "Doğru mu, yanlış mı?"
+    },
+    "statements": [
+      {
+        "el": "Στην αρχαία Αθήνα οι γυναίκες ψηφίζουν.",
+        "en": "In ancient Athens women vote.",
+        "tr": "Antik Atina'da kadınlar oy verir.",
+        "answer": false
+      },
+      {
+        "el": "Ο Σωκράτης δεν έγραψε βιβλία.",
+        "en": "Socrates wrote no books.",
+        "tr": "Sokrates kitap yazmadı.",
+        "answer": true
+      },
+      {
+        "el": "Ο Αλέξανδρος πέθανε στην Αθήνα.",
+        "en": "Alexander died in Athens.",
+        "tr": "İskender Atina'da öldü.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "Only free men were citizens: «όχι οι γυναίκες και οι δούλοι». «Ο Σωκράτης δεν έγραψε βιβλία» is in the text. Alexander died «στη Βαβυλώνα».",
+      "tr": "Yalnızca özgür erkekler yurttaştı: «όχι οι γυναίκες και οι δούλοι». Metinde «Ο Σωκράτης δεν έγραψε βιβλία» deniyor. İskender «στη Βαβυλώνα» (Babil'de) öldü."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-try-when",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "text": "Οι Αθηναίοι νίκησαν στον Μαραθώνα {1} 490 π.Χ. Ο Περικλής έζησε {2} 5ο αιώνα π.Χ.",
+    "answer": {
+      "1": [
+        "το"
+      ],
+      "2": [
+        "τον"
+      ]
+    },
+    "options": {
+      "1": [
+        "το",
+        "τον",
+        "την"
+      ],
+      "2": [
+        "τον",
+        "το",
+        "την"
+      ]
+    },
+    "translation": {
+      "en": "The Athenians won at Marathon in 490 BC. Pericles lived in the 5th century BC.",
+      "tr": "Atinalılar Maraton'da MÖ 490'da kazandı. Perikles MÖ 5. yüzyılda yaşadı."
+    },
+    "explain": {
+      "en": "A year takes το: το 490. A century is masculine (ο αιώνας), so the accusative is τον: τον 5ο αιώνα.",
+      "tr": "Yılın önüne το gelir: το 490. Yüzyıl erildir (ο αιώνας), -i hâlinde τον gelir: τον 5ο αιώνα."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-try-past",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "text": "Ο Σωκράτης {1} φιλόσοφος. Οι Μινωίτες {2} μεγάλα παλάτια. Ο Αλέξανδρος {3} στη Βαβυλώνα.",
+    "answer": {
+      "1": [
+        "ήταν"
+      ],
+      "2": [
+        "έχτισαν"
+      ],
+      "3": [
+        "πέθανε"
+      ]
+    },
+    "options": {
+      "1": [
+        "ήταν",
+        "ήμουν",
+        "ήσουν"
+      ],
+      "2": [
+        "έχτισαν",
+        "έχτισε",
+        "χτίσαμε"
+      ],
+      "3": [
+        "πέθανε",
+        "πέθανα",
+        "πέθαναν"
+      ]
+    },
+    "translation": {
+      "en": "Socrates was a philosopher. The Minoans built great palaces. Alexander died in Babylon.",
+      "tr": "Sokrates bir filozoftu. Minoslular büyük saraylar yaptı. İskender Babil'de öldü."
+    },
+    "explain": {
+      "en": "1: «he was» is ήταν (ήμουν is «I was», ήσουν «you were»). 2: οι Μινωίτες is «they»: έχτισαν. 3: one person: πέθανε.",
+      "tr": "1: «o …-ydi» ήταν'dır (ήμουν «ben …-ydim», ήσουν «sen …-ydin»). 2: οι Μινωίτες «onlar»: έχτισαν. 3: tek kişi: πέθανε."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-try-words",
+    "type": "gap_bank",
+    "skill": "vocab",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω τα κενά. Δύο λέξεις περισσεύουν.",
+      "en": "Fill in the gaps. Two words are not needed.",
+      "tr": "Boşlukları doldur. İki kelime fazla."
+    },
+    "text": "Η Ήρα είναι {1} και δεν πεθαίνει ποτέ. Στους Δελφούς υπάρχει ένα διάσημο {2}. Οι άνθρωποι κάνουν μια ερώτηση και η Πυθία απαντάει με έναν {3}. Στην Ολυμπία ο {4} παίρνει ένα στεφάνι.",
+    "bank": [
+      "θεά",
+      "μαντείο",
+      "χρησμό",
+      "ολυμπιονίκης",
+      "ποίημα",
+      "δημοκρατία"
+    ],
+    "answer": {
+      "1": "θεά",
+      "2": "μαντείο",
+      "3": "χρησμό",
+      "4": "ολυμπιονίκης"
+    },
+    "translation": {
+      "en": "Hera is a goddess and never dies. At Delphi there is a famous oracle. People ask a question and the Pythia answers with a prophecy. At Olympia the Olympic champion receives a wreath.",
+      "tr": "Hera bir tanrıçadır ve hiç ölmez. Delfi'de ünlü bir kehanet merkezi vardır. İnsanlar bir soru sorar, Pythia da bir kehanetle cevap verir. Olympia'da olimpiyat şampiyonu bir çelenk alır."
+    },
+    "explain": {
+      "en": "Hera is a θεά. The place at Delphi is the μαντείο, and the answer given there is a χρησμός (after με έναν: χρησμό). The winner of the games is the ολυμπιονίκης.",
+      "tr": "Hera bir θεά'dır. Delfi'deki yer μαντείο, orada verilen cevap χρησμός'tur (με έναν'dan sonra χρησμό). Oyunları kazanan ολυμπιονίκης'tir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-try-delphi",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Ποιον θεό ρωτάνε οι άνθρωποι στο μαντείο στους Δελφούς;",
+      "en": "Which god do people ask at the oracle at Delphi?",
+      "tr": "İnsanlar Delfi'deki kehanet merkezinde hangi tanrıya soru sorar?"
+    },
+    "options": [
+      "Τον Ποσειδώνα.",
+      "Τον Δία.",
+      "Τον Απόλλωνα."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "The oracle at Delphi belongs to Apollo: «Οι άνθρωποι ρωτάνε τον Απόλλωνα». Zeus has the sanctuary at Olympia in this chapter.",
+      "tr": "Delfi'deki kehanet merkezi Apollon'undur: «Οι άνθρωποι ρωτάνε τον Απόλλωνα». Bu bölümde Zeus'un kutsal alanı Olympia'dadır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-try-places",
+    "type": "match",
+    "skill": "history",
+    "exam_task": "a2ltr.history.match",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίζω.",
+      "en": "Match the halves.",
+      "tr": "Yarıları eşleştir."
+    },
+    "left": [
+      "Στους Δελφούς",
+      "Στην Ολυμπία",
+      "Στην Κνωσό",
+      "Στον Μαραθώνα",
+      "Στην Ακρόπολη"
+    ],
+    "right": [
+      "οι Αθηναίοι νίκησαν τους Πέρσες το 490 π.Χ.",
+      "βρίσκεται ο Παρθενώνας.",
+      "υπάρχει το μαντείο με την Πυθία.",
+      "οι Μινωίτες έχτισαν ένα μεγάλο παλάτι.",
+      "έγιναν οι αρχαίοι Ολυμπιακοί Αγώνες."
+    ],
+    "answer": [
+      2,
+      4,
+      3,
+      0,
+      1
+    ],
+    "explain": {
+      "en": "Delphi has the oracle with the Pythia; the ancient Olympic Games were held at Olympia; the Minoan palace is at Knossos; the battle of 490 BC was at Marathon; the Parthenon stands on the Acropolis.",
+      "tr": "Pythia'lı kehanet merkezi Delfi'de; antik Olimpiyat Oyunları Olympia'da yapıldı; Minos sarayı Knossos'ta; MÖ 490 savaşı Maraton'da; Parthenon Akropolis'te."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-match-people",
+    "type": "match",
+    "skill": "history",
+    "exam_task": "a2ltr.history.match",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίζω.",
+      "en": "Match the halves.",
+      "tr": "Yarıları eşleştir."
+    },
+    "left": [
+      "Ο Περικλής ήταν",
+      "Ο Σωκράτης ήταν",
+      "Ο Δίας είναι",
+      "Η Αθηνά είναι",
+      "Στον μύθο, ο Μινώταυρος είναι"
+    ],
+    "right": [
+      "μισός άνθρωπος και μισός ταύρος.",
+      "θεά με μεγάλη σοφία.",
+      "πολιτικός στην αρχαία Αθήνα.",
+      "ο βασιλιάς στον Όλυμπο.",
+      "φιλόσοφος και δεν έγραψε βιβλία."
+    ],
+    "answer": [
+      2,
+      4,
+      3,
+      1,
+      0
+    ],
+    "explain": {
+      "en": "Pericles was a statesman in Athens; Socrates was a philosopher who wrote no books; Zeus is the king on Olympus; Athena is a goddess of wisdom; the Minotaur is half man, half bull.",
+      "tr": "Perikles Atina'da bir siyasetçiydi; Sokrates kitap yazmayan bir filozoftu; Zeus Olimpos'un kralıdır; Athena bilgelik tanrıçasıdır; Minotauros yarı insan, yarı boğadır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-mcq-wreath",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Τι παίρνει ο ολυμπιονίκης στην αρχαία Ολυμπία;",
+      "en": "What does the Olympic champion receive at ancient Olympia?",
+      "tr": "Antik Olympia'da olimpiyat şampiyonu ne alır?"
+    },
+    "options": [
+      "Ένα χρυσό μετάλλιο.",
+      "Ένα στεφάνι από ελιά.",
+      "Ένα μεγάλο σπίτι."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "The prize at Olympia was an olive wreath: «ένα στεφάνι από ελιά». Gold medals belong to the modern Games.",
+      "tr": "Olympia'da ödül zeytin dalından bir çelenkti: «ένα στεφάνι από ελιά». Altın madalya modern oyunlarda verilir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-mcq-parthenon",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Για ποια θεά έχτισαν οι Αθηναίοι τον Παρθενώνα;",
+      "en": "For which goddess did the Athenians build the Parthenon?",
+      "tr": "Atinalılar Parthenon'u hangi tanrıça için yaptı?"
+    },
+    "options": [
+      "Για την Ήρα.",
+      "Για την Άρτεμη.",
+      "Για την Αθηνά."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "The Athenians built the Parthenon on the Acropolis for the goddess Athena: «έναν ναό για τη θεά Αθηνά».",
+      "tr": "Atinalılar Akropolis'teki Parthenon'u tanrıça Athena için yaptı: «έναν ναό για τη θεά Αθηνά»."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-mcq-teacher",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Ποιος φιλόσοφος έκανε μάθημα στον νεαρό Αλέξανδρο;",
+      "en": "Which philosopher taught the young Alexander?",
+      "tr": "Genç İskender'e hangi filozof ders verdi?"
+    },
+    "options": [
+      "Ο Αριστοτέλης.",
+      "Ο Σωκράτης.",
+      "Ο Πλάτωνας."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "Aristotle taught Alexander. Socrates died before Alexander was born, and Plato was Aristotle's own teacher.",
+      "tr": "İskender'in hocası Aristoteles'ti. Sokrates İskender doğmadan önce öldü; Platon ise Aristoteles'in hocasıydı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-mcq-pericles",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Πότε έζησε ο Περικλής;",
+      "en": "When did Pericles live?",
+      "tr": "Perikles ne zaman yaşadı?"
+    },
+    "options": [
+      "Τον 15ο αιώνα π.Χ.",
+      "Τον 5ο αιώνα π.Χ.",
+      "Τον 5ο αιώνα μ.Χ."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Pericles lived in the 5th century BC (π.Χ.), the great age of classical Athens.",
+      "tr": "Perikles, klasik Atina'nın parlak dönemi olan MÖ (π.Χ.) 5. yüzyılda yaşadı."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "h01-mcq-odyssey",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "stage:history-01"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Ποιος κάνει το μεγάλο ταξίδι στην Οδύσσεια;",
+      "en": "Who makes the great journey in the Odyssey?",
+      "tr": "Odysseia'da büyük yolculuğu kim yapar?"
+    },
+    "options": [
+      "Ο Οδυσσέας.",
+      "Ο Θησέας.",
+      "Ο Αλέξανδρος."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "The Odyssey tells of Odysseus and his long journey home after the war at Troy: «για το ταξίδι που έκανε ο Οδυσσέας».",
+      "tr": "Odysseia, Odysseus'un Truva Savaşı'ndan sonra eve dönüş yolculuğunu anlatır: «για το ταξίδι που έκανε ο Οδυσσέας»."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "history-01",
+      "by": "sonnet-draft"
+    }
+  }
+]

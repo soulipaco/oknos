@@ -1,0 +1,1306 @@
+[
+ {
+  "id": "l21-farmako",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το φάρμακο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "φάρμακο",
+  "en": "medicine; drug",
+  "tr": "ilaç",
+  "example": {
+   "el": "Πρέπει να πάρω το φάρμακο το βράδυ.",
+   "en": "I have to take the medicine in the evening.",
+   "tr": "İlacı akşam almam lazım."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-aspirini",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η ασπιρίνη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ασπιρίνη",
+  "en": "aspirin",
+  "tr": "aspirin",
+  "example": {
+   "el": "Δώστε μου μια ασπιρίνη, παρακαλώ.",
+   "en": "Give me an aspirin, please.",
+   "tr": "Bana bir aspirin verin, lütfen."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-vitamini",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η βιταμίνη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "βιταμίνη",
+  "en": "vitamin",
+  "tr": "vitamin",
+  "example": {
+   "el": "Παίρνω βιταμίνες κάθε πρωί.",
+   "en": "I take vitamins every morning.",
+   "tr": "Her sabah vitamin alıyorum."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-allergia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η αλλεργία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αλλεργία",
+  "en": "allergy",
+  "tr": "alerji",
+  "example": {
+   "el": "Έχω αλλεργία στην ασπιρίνη.",
+   "en": "I am allergic to aspirin.",
+   "tr": "Aspirine alerjim var."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-arrostia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η αρρώστια",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αρρώστια",
+  "en": "illness; disease",
+  "tr": "hastalık",
+  "example": {
+   "el": "Η γρίπη είναι μια αρρώστια με πυρετό.",
+   "en": "Flu is an illness with a fever.",
+   "tr": "Grip ateşli bir hastalıktır."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-thermometro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το θερμόμετρο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "θερμόμετρο",
+  "en": "thermometer",
+  "tr": "termometre",
+  "example": {
+   "el": "Έχεις θερμόμετρο στο σπίτι;",
+   "en": "Do you have a thermometer at home?",
+   "tr": "Evde termometren var mı?"
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-kryomenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "κρυωμένος, -η, -ο",
+  "pos": "adj",
+  "lemma": "κρυωμένος",
+  "en": "having a cold",
+  "tr": "üşütmüş; nezleli",
+  "example": {
+   "el": "Είμαι κρυωμένη και βήχω.",
+   "en": "I have a cold and I am coughing.",
+   "tr": "Üşüttüm ve öksürüyorum."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-afti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το αυτί",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "αυτί",
+  "en": "ear",
+  "tr": "kulak",
+  "example": {
+   "el": "Πονάει το αυτί μου.",
+   "en": "My ear hurts.",
+   "tr": "Kulağım ağrıyor."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "body"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-mesi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η μέση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μέση",
+  "en": "lower back; waist; middle",
+  "tr": "bel; orta",
+  "example": {
+   "el": "Πονάει η μέση μου.",
+   "en": "My lower back hurts.",
+   "tr": "Belim ağrıyor."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "body"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-foni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η φωνή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "φωνή",
+  "en": "voice",
+  "tr": "ses",
+  "example": {
+   "el": "Σήμερα δεν έχω φωνή.",
+   "en": "I have no voice today.",
+   "tr": "Bugün sesim çıkmıyor."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "body"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-ypnos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ο ύπνος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "ύπνος",
+  "en": "sleep",
+  "tr": "uyku",
+  "example": {
+   "el": "Χρειάζεστε ύπνο και πολύ νερό.",
+   "en": "You need sleep and lots of water.",
+   "tr": "Uykuya ve bol suya ihtiyacınız var."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-diaita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η δίαιτα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δίαιτα",
+  "en": "diet",
+  "tr": "diyet; rejim",
+  "example": {
+   "el": "Ο γιατρός λέει να κάνω δίαιτα.",
+   "en": "The doctor says I should go on a diet.",
+   "tr": "Doktor diyet yapmamı söylüyor."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-asthenoforo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το ασθενοφόρο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ασθενοφόρο",
+  "en": "ambulance",
+  "tr": "ambulans",
+  "example": {
+   "el": "Το ασθενοφόρο έρχεται σε πέντε λεπτά.",
+   "en": "The ambulance is coming in five minutes.",
+   "tr": "Ambulans beş dakikaya geliyor."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "emergencies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-atychima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το ατύχημα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ατύχημα",
+  "en": "accident",
+  "tr": "kaza",
+  "example": {
+   "el": "Είχα ένα ατύχημα με το αυτοκίνητο.",
+   "en": "I had an accident with the car.",
+   "tr": "Arabayla bir kaza geçirdim."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "emergencies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-pathaino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "παθαίνω",
+  "pos": "verb",
+  "lemma": "παθαίνω",
+  "en": "to have something happen to you; to suffer",
+  "tr": "başına gelmek; (hastalık) geçirmek",
+  "example": {
+   "el": "Τι έπαθες; Είσαι άρρωστος;",
+   "en": "What happened to you? Are you ill?",
+   "tr": "Sana ne oldu? Hasta mısın?"
+  },
+  "topics": [
+   "stage:lesson-21",
+   "emergencies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-voitheia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η βοήθεια",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "βοήθεια",
+  "en": "help; aid",
+  "tr": "yardım",
+  "example": {
+   "el": "Χρειάζομαι βοήθεια.",
+   "en": "I need help.",
+   "tr": "Yardıma ihtiyacım var."
+  },
+  "topics": [
+   "stage:lesson-21",
+   "emergencies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-siga",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "σιγά",
+  "pos": "adv",
+  "lemma": "σιγά",
+  "en": "quietly; slowly",
+  "tr": "alçak sesle; yavaşça",
+  "example": {
+   "el": "Μίλα σιγά, το παιδί κοιμάται.",
+   "en": "Speak quietly, the child is sleeping.",
+   "tr": "Alçak sesle konuş, çocuk uyuyor."
+  },
+  "topics": [
+   "stage:lesson-21"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-stenochoriemai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "στενοχωριέμαι",
+  "pos": "verb",
+  "lemma": "στενοχωριέμαι",
+  "en": "to be upset; to worry",
+  "tr": "üzülmek",
+  "example": {
+   "el": "Μη στενοχωριέσαι, δεν είναι τίποτα.",
+   "en": "Don't worry, it's nothing.",
+   "tr": "Üzülme, bir şey değil."
+  },
+  "topics": [
+   "stage:lesson-21"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-imp-kathomai",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperative"
+  ],
+  "text": "Κυρία Μαρίνα, {1} εδώ, παρακαλώ. Νίκο, {2} κι εσύ.",
+  "answer": {
+   "1": [
+    "καθίστε"
+   ],
+   "2": [
+    "κάθισε",
+    "κάτσε"
+   ]
+  },
+  "options": {
+   "1": [
+    "καθίστε",
+    "κάθισε",
+    "καθίσετε"
+   ],
+   "2": [
+    "κάθισε",
+    "καθίστε",
+    "καθίσεις"
+   ]
+  },
+  "translation": {
+   "en": "Mrs Marina, sit here, please. Nikos, you sit down too.",
+   "tr": "Marina Hanım, buraya oturun, lütfen. Nikos, sen de otur."
+  },
+  "explain": {
+   "en": "The imperative of κάθομαι is κάθισε (or κάτσε) for εσύ and καθίστε for εσείς (polite). καθίσετε and καθίσεις need να, θα or μην in front.",
+   "tr": "κάθομαι fiilinin emir kipi εσύ için κάθισε (ya da κάτσε), εσείς (resmî) için καθίστε olur. καθίσετε ve καθίσεις önlerinde να, θα ya da μην ister."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-imp-sikonomai",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperative"
+  ],
+  "text": "Νίκο, {1}! Είναι οκτώ η ώρα. Παιδιά, {2} κι εσείς!",
+  "answer": {
+   "1": [
+    "σήκω",
+    "σηκώσου"
+   ],
+   "2": [
+    "σηκωθείτε"
+   ]
+  },
+  "options": {
+   "1": [
+    "σήκω",
+    "σηκωθείτε",
+    "σηκωθείς"
+   ],
+   "2": [
+    "σηκωθείτε",
+    "σήκω",
+    "σηκωθούμε"
+   ]
+  },
+  "translation": {
+   "en": "Nikos, get up! It's eight o'clock. Children, you get up too!",
+   "tr": "Nikos, kalk! Saat sekiz. Çocuklar, siz de kalkın!"
+  },
+  "explain": {
+   "en": "To one person you know: σήκω (or σηκώσου). To several people: σηκωθείτε.",
+   "tr": "Tanıdığın tek bir kişiye σήκω (ya da σηκώσου), birkaç kişiye σηκωθείτε denir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-imp-xekourasou",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Η Άννα, η φίλη σου, είναι άρρωστη. Τι της λες;",
+   "en": "Your friend Anna is ill. What do you say to her?",
+   "tr": "Arkadaşın Anna hasta. Ona ne dersin?"
+  },
+  "options": [
+   "Ξεκουραστείτε σήμερα.",
+   "Ξεκουράσου σήμερα.",
+   "Ξεκουράζομαι σήμερα."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "A friend is εσύ: ξεκουράσου (rest). Ξεκουραστείτε is polite or plural, and ξεκουράζομαι means «I am resting».",
+   "tr": "Arkadaşa εσύ denir: ξεκουράσου (dinlen). Ξεκουραστείτε resmî ya da çoğuldur; ξεκουράζομαι ise «dinleniyorum» demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-imp-perimenete",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Κύριε Παππά, ___ λίγο, παρακαλώ. Ο γιατρός έρχεται.",
+   "en": "Mr Pappas, ___ a moment, please. The doctor is coming.",
+   "tr": "Pappas Bey, biraz ___, lütfen. Doktor geliyor."
+  },
+  "options": [
+   "περίμενε",
+   "περιμένετε",
+   "περιμένουν"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Κύριε Παππά» is polite address, so the plural: περιμένετε. περίμενε is for εσύ, and περιμένουν means «they wait».",
+   "tr": "«Κύριε Παππά» resmî hitaptır, bu yüzden çoğul: περιμένετε. περίμενε εσύ içindir; περιμένουν «bekliyorlar» demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-imp-ela-pes",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperative"
+  ],
+  "text": "Γιώργο, {1} μέσα και {2} μου: τι έπαθες;",
+  "answer": {
+   "1": [
+    "έλα"
+   ],
+   "2": [
+    "πες"
+   ]
+  },
+  "options": {
+   "1": [
+    "έλα",
+    "ελάτε",
+    "έρθεις"
+   ],
+   "2": [
+    "πες",
+    "πείτε",
+    "πεις"
+   ]
+  },
+  "translation": {
+   "en": "Giorgos, come in and tell me: what happened to you?",
+   "tr": "Giorgos, içeri gel ve söyle bana: sana ne oldu?"
+  },
+  "explain": {
+   "en": "Giorgos is addressed as εσύ: έλα (from έρχομαι) and πες (from λέω). The weak pronoun μου follows the imperative.",
+   "tr": "Giorgos'a εσύ diye hitap ediliyor: έλα (έρχομαι) ve πες (λέω). Zayıf zamir μου emir kipinden sonra gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-dir-tha",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future"
+  ],
+  "text": "Νίκο, για το φαρμακείο θα {1} ευθεία και μετά θα {2} δεξιά.",
+  "answer": {
+   "1": [
+    "πας"
+   ],
+   "2": [
+    "στρίψεις"
+   ]
+  },
+  "options": {
+   "1": [
+    "πας",
+    "πήγαινε",
+    "πήγες"
+   ],
+   "2": [
+    "στρίψεις",
+    "στρίψε",
+    "έστριψες"
+   ]
+  },
+  "translation": {
+   "en": "Nikos, for the pharmacy you'll go straight on and then you'll turn right.",
+   "tr": "Nikos, eczane için dümdüz gideceksin, sonra sağa döneceksin."
+  },
+  "explain": {
+   "en": "Directions can be given with θα: θα πας, θα στρίψεις. The imperative (πήγαινε, στρίψε) never follows θα, and πήγες, έστριψες are past forms.",
+   "tr": "Yol tarifi θα ile de verilebilir: θα πας, θα στρίψεις. Emir kipi (πήγαινε, στρίψε) θα'dan sonra gelmez; πήγες ve έστριψες geçmiş zamandır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-dir-na",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.subjunctive"
+  ],
+  "text": "Κυρία Μαρίνα, να {1} ευθεία και στο φανάρι να {2} αριστερά.",
+  "answer": {
+   "1": [
+    "πάτε"
+   ],
+   "2": [
+    "στρίψετε"
+   ]
+  },
+  "options": {
+   "1": [
+    "πάτε",
+    "πας",
+    "πήγατε"
+   ],
+   "2": [
+    "στρίψετε",
+    "στρίψτε",
+    "στρίψεις"
+   ]
+  },
+  "translation": {
+   "en": "Mrs Marina, go straight on and turn left at the traffic light.",
+   "tr": "Marina Hanım, dümdüz gidin ve trafik ışığında sola dönün."
+  },
+  "explain": {
+   "en": "να + the second person also gives an instruction. Polite address takes the plural: να πάτε, να στρίψετε. στρίψτε is the imperative and does not follow να.",
+   "tr": "να + ikinci kişi de talimat verir. Resmî hitapta çoğul kullanılır: να πάτε, να στρίψετε. στρίψτε emir kipidir, να'dan sonra gelmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-dir-prostaktiki",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με προστακτική.",
+   "en": "Fill in the gaps with the imperative.",
+   "tr": "Boşlukları emir kipiyle doldur."
+  },
+  "grammar": [
+   "verb.imperative"
+  ],
+  "text": "Κύριε, {1} ευθεία και {2} δεξιά στη γωνία.",
+  "answer": {
+   "1": [
+    "πηγαίνετε"
+   ],
+   "2": [
+    "στρίψτε"
+   ]
+  },
+  "options": {
+   "1": [
+    "πηγαίνετε",
+    "πήγαινε",
+    "πηγαίνουν"
+   ],
+   "2": [
+    "στρίψτε",
+    "στρίψε",
+    "στρίψετε"
+   ]
+  },
+  "translation": {
+   "en": "Sir, go straight on and turn right at the corner.",
+   "tr": "Beyefendi, dümdüz gidin ve köşede sağa dönün."
+  },
+  "explain": {
+   "en": "«Κύριε» is polite address: πηγαίνετε, στρίψτε. πήγαινε and στρίψε are for εσύ; στρίψετε needs να, θα or μην.",
+   "tr": "«Κύριε» resmî hitaptır: πηγαίνετε, στρίψτε. πήγαινε ve στρίψε εσύ içindir; στρίψετε önünde να, θα ya da μην ister."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps with the imperative.",
+   "tr": "Boşlukları emir kipiyle doldur."
+  }
+ },
+ {
+  "id": "l21-dir-same",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση λέει το ίδιο με το «Στρίψτε δεξιά»;",
+   "en": "Which sentence says the same as «Στρίψτε δεξιά»?",
+   "tr": "Hangi cümle «Στρίψτε δεξιά» ile aynı şeyi söylüyor?"
+  },
+  "options": [
+   "Μη στρίψετε δεξιά.",
+   "Να στρίψετε δεξιά.",
+   "Στρίψατε δεξιά."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Να στρίψετε» gives the same instruction as «στρίψτε». «Μη στρίψετε» forbids it, and «στρίψατε» is the past: you turned.",
+   "tr": "«Να στρίψετε», «στρίψτε» ile aynı talimatı verir. «Μη στρίψετε» yasaklar; «στρίψατε» geçmiş zamandır: döndünüz."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-dir-present",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τον ίδιο τύπο με το «πας».",
+   "en": "Choose the same kind of form as «πας».",
+   "tr": "«πας» ile aynı türden biçimi seç."
+  },
+  "prompt": {
+   "el": "Πας ευθεία και ___ αριστερά.",
+   "en": "You go straight on and ___ left.",
+   "tr": "Dümdüz gidiyorsun ve sola ___."
+  },
+  "options": [
+   "στρίψεις",
+   "στρίψε",
+   "στρίβεις"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Πας» is the present, so the second verb is also the present: στρίβεις. στρίψεις cannot stand alone, and στρίψε is the imperative.",
+   "tr": "«Πας» şimdiki zamandır, ikinci fiil de öyle olur: στρίβεις. στρίψεις tek başına kullanılmaz; στρίψε emir kipidir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-dir-bank-nikos",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω. Δύο λέξεις περισσεύουν.",
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazladır."
+  },
+  "text": "Νίκο, το φαρμακείο είναι κοντά. {1} ευθεία. Στη γωνία θα {2} δεξιά. Μετά πρέπει να {3} λίγο ακόμα. Μην {4} λεωφορείο!",
+  "bank": [
+   "προχωρήσεις",
+   "Πηγαίνετε",
+   "πάρεις",
+   "Πήγαινε",
+   "στρίψε",
+   "στρίψεις"
+  ],
+  "answer": {
+   "1": "Πήγαινε",
+   "2": "στρίψεις",
+   "3": "προχωρήσεις",
+   "4": "πάρεις"
+  },
+  "translation": {
+   "en": "Nikos, the pharmacy is near. Go straight on. At the corner you'll turn right. Then you have to walk on a little more. Don't take a bus!",
+   "tr": "Nikos, eczane yakın. Dümdüz git. Köşede sağa döneceksin. Sonra biraz daha ilerlemen lazım. Otobüse binme!"
+  },
+  "explain": {
+   "en": "Nikos is εσύ, so the imperative is Πήγαινε (Πηγαίνετε is plural). After θα, να and μην comes the form in -εις: στρίψεις, προχωρήσεις, πάρεις; the imperative στρίψε cannot follow them.",
+   "tr": "Nikos'a εσύ denir, emir kipi Πήγαινε olur (Πηγαίνετε çoğuldur). θα, να ve μην'den sonra -εις ile biten biçim gelir: στρίψεις, προχωρήσεις, πάρεις; emir kipi στρίψε bunlardan sonra gelmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazladır."
+  }
+ },
+ {
+  "id": "l21-dir-bank-hospital",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-21",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω. Δύο λέξεις περισσεύουν.",
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazladır."
+  },
+  "text": "Για το νοσοκομείο {1} το λεωφορείο από την πλατεία. Θα {2} από το λεωφορείο στην τρίτη στάση. Εκεί να {3} για τον δρόμο. Μην {4} με τα πόδια από εδώ, είναι πολύ μακριά.",
+  "bank": [
+   "ρωτήσετε",
+   "πάρατε",
+   "κατεβείτε",
+   "πάτε",
+   "ρωτήστε",
+   "πάρτε"
+  ],
+  "answer": {
+   "1": "πάρτε",
+   "2": "κατεβείτε",
+   "3": "ρωτήσετε",
+   "4": "πάτε"
+  },
+  "translation": {
+   "en": "For the hospital, take the bus from the square. You'll get off the bus at the third stop. There, ask the way. Don't walk from here; it's very far.",
+   "tr": "Hastane için meydandan otobüse binin. Üçüncü durakta otobüsten ineceksiniz. Orada yolu sorun. Buradan yürüyerek gitmeyin, çok uzak."
+  },
+  "explain": {
+   "en": "With no θα, να or μην the instruction is the imperative: πάρτε. After θα, να and μην use κατεβείτε, ρωτήσετε, πάτε. πάρατε is the past (you took), and the imperative ρωτήστε cannot follow να.",
+   "tr": "θα, να ya da μην yoksa talimat emir kipiyle verilir: πάρτε. θα, να ve μην'den sonra κατεβείτε, ρωτήσετε, πάτε gelir. πάρατε geçmiş zamandır (aldınız); emir kipi ρωτήστε να'dan sonra gelmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazladır."
+  }
+ },
+ {
+  "id": "l21-listen-places",
+  "type": "match",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.places",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τους διαλόγους δύο φορές. Πού γίνεται κάθε διάλογος;",
+   "en": "Listen to the dialogues twice. Where does each one happen?",
+   "tr": "Diyalogları iki kez dinle. Her diyalog nerede geçiyor?"
+  },
+  "stimulus": {
+   "tts": "Διάλογος ένα. — Καλημέρα. Βήχω πολύ. Θέλω ένα σιρόπι, παρακαλώ. — Ορίστε. Κάνει έξι ευρώ. Θέλετε και βιταμίνες; Διάλογος δύο. — Καλημέρα. Έχω πυρετό και θέλω να δω γιατρό. Το νοσοκομείο είναι πολύ μακριά, γι' αυτό ήρθα εδώ. — Καθίστε, παρακαλώ. Ο γιατρός θα σας δει σε δέκα λεπτά. Διάλογος τρία. — Καλησπέρα. Η μητέρα μου είχε ατύχημα και από χθες είναι εδώ. Πού είναι, παρακαλώ; — Στον τρίτο όροφο, στο δωμάτιο δώδεκα. Μιλήστε σιγά, κοιμάται. Διάλογος τέσσερα. — Ναι, παρακαλώ; — Βοήθεια! Ένα ατύχημα στην οδό Ερμού πέντε. Ένας κύριος δεν μπορεί να σηκωθεί. — Μην κλείσετε το τηλέφωνο. Το ασθενοφόρο έρχεται. Διάλογος πέντε. — Συγγνώμη, υπάρχει φαρμακείο εδώ κοντά; — Ναι. Προχωρήστε ευθεία και στο φανάρι στρίψτε δεξιά. — Ευχαριστώ πολύ. Διάλογος έξι. — Νίκο, σήκω! Έχεις σχολείο. — Μαμά, δε νιώθω καλά. Πονάει το αυτί μου. — Τότε μείνε στο κρεβάτι σου. Πού είναι το θερμόμετρο;",
+   "plays": 2
+  },
+  "left": [
+   "Διάλογος 1",
+   "Διάλογος 2",
+   "Διάλογος 3",
+   "Διάλογος 4",
+   "Διάλογος 5",
+   "Διάλογος 6"
+  ],
+  "right": [
+   "στο σπίτι",
+   "στο νοσοκομείο",
+   "στον δρόμο",
+   "στο φαρμακείο",
+   "στο τηλέφωνο",
+   "στο κέντρο υγείας"
+  ],
+  "answer": [
+   3,
+   5,
+   1,
+   4,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "1: someone buys a syrup and hears the price (pharmacy). 2: someone wants to see a doctor and came here because the hospital is far away (health centre). 3: a mother has been in room twelve on the third floor since yesterday, after an accident (hospital). 4: «Μην κλείσετε το τηλέφωνο» and an ambulance is sent (phone). 5: someone asks the way to a pharmacy (street). 6: a mother wakes her child for school (home).",
+   "tr": "1: biri şurup alıyor ve fiyatını duyuyor (eczane). 2: biri doktora görünmek istiyor, hastane uzak olduğu için buraya gelmiş (sağlık merkezi). 3: anne kazadan sonra dünden beri üçüncü kattaki on iki numaralı odada (hastane). 4: «Μην κλείσετε το τηλέφωνο» deniyor ve ambulans gönderiliyor (telefon). 5: biri eczanenin yolunu soruyor (sokak). 6: anne çocuğunu okul için kaldırıyor (ev)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-listen-doctor-q1",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα, κύριε Παππά. Καθίστε. Τι έχετε; — Καλημέρα, γιατρέ. Βήχω πολύ και από χθες έχω πυρετό. — Ανοίξτε το στόμα σας, παρακαλώ. Έχετε γρίπη. Έχετε αλλεργία σε κανένα φάρμακο; — Ναι, στην ασπιρίνη. — Τότε μην πάρετε ασπιρίνη. Θα πάρετε αυτό το σιρόπι τρεις φορές την ημέρα, μετά το φαγητό. Για τον πυρετό πάρτε αυτά τα χάπια: ένα το πρωί και ένα το βράδυ. Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ. Και να μείνετε στο σπίτι πέντε μέρες. — Μπορώ να πάω στη δουλειά τη Δευτέρα; — Όχι τη Δευτέρα. Να πάτε την Πέμπτη.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Σε ποιο φάρμακο έχει αλλεργία ο κύριος Παππάς;",
+   "en": "Which medicine is Mr Pappas allergic to?",
+   "tr": "Pappas Bey'in hangi ilaca alerjisi var?"
+  },
+  "options": [
+   "Στο σιρόπι.",
+   "Στην ασπιρίνη.",
+   "Σε κανένα φάρμακο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The doctor asks about allergies and he answers «Ναι, στην ασπιρίνη».",
+   "tr": "Doktor alerjisini soruyor, o da «Ναι, στην ασπιρίνη» diyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-listen-doctor-q2",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα, κύριε Παππά. Καθίστε. Τι έχετε; — Καλημέρα, γιατρέ. Βήχω πολύ και από χθες έχω πυρετό. — Ανοίξτε το στόμα σας, παρακαλώ. Έχετε γρίπη. Έχετε αλλεργία σε κανένα φάρμακο; — Ναι, στην ασπιρίνη. — Τότε μην πάρετε ασπιρίνη. Θα πάρετε αυτό το σιρόπι τρεις φορές την ημέρα, μετά το φαγητό. Για τον πυρετό πάρτε αυτά τα χάπια: ένα το πρωί και ένα το βράδυ. Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ. Και να μείνετε στο σπίτι πέντε μέρες. — Μπορώ να πάω στη δουλειά τη Δευτέρα; — Όχι τη Δευτέρα. Να πάτε την Πέμπτη.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πότε θα πάρει το σιρόπι;",
+   "en": "When will he take the syrup?",
+   "tr": "Şurubu ne zaman alacak?"
+  },
+  "options": [
+   "Πριν από το φαγητό.",
+   "Μόνο το βράδυ.",
+   "Μετά το φαγητό."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "The doctor says «τρεις φορές την ημέρα, μετά το φαγητό»: after food.",
+   "tr": "Doktor «τρεις φορές την ημέρα, μετά το φαγητό» diyor: yemekten sonra."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-listen-doctor-q3",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα, κύριε Παππά. Καθίστε. Τι έχετε; — Καλημέρα, γιατρέ. Βήχω πολύ και από χθες έχω πυρετό. — Ανοίξτε το στόμα σας, παρακαλώ. Έχετε γρίπη. Έχετε αλλεργία σε κανένα φάρμακο; — Ναι, στην ασπιρίνη. — Τότε μην πάρετε ασπιρίνη. Θα πάρετε αυτό το σιρόπι τρεις φορές την ημέρα, μετά το φαγητό. Για τον πυρετό πάρτε αυτά τα χάπια: ένα το πρωί και ένα το βράδυ. Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ. Και να μείνετε στο σπίτι πέντε μέρες. — Μπορώ να πάω στη δουλειά τη Δευτέρα; — Όχι τη Δευτέρα. Να πάτε την Πέμπτη.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πόσα χάπια πρέπει να πάρει την ημέρα;",
+   "en": "How many pills must he take a day?",
+   "tr": "Günde kaç hap alması gerekiyor?"
+  },
+  "options": [
+   "Δύο.",
+   "Ένα.",
+   "Τρία."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Ένα το πρωί και ένα το βράδυ» makes two a day. Three times a day is for the syrup.",
+   "tr": "«Ένα το πρωί και ένα το βράδυ» günde iki eder. Günde üç kez alınan şuruptur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-listen-doctor-q4",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα, κύριε Παππά. Καθίστε. Τι έχετε; — Καλημέρα, γιατρέ. Βήχω πολύ και από χθες έχω πυρετό. — Ανοίξτε το στόμα σας, παρακαλώ. Έχετε γρίπη. Έχετε αλλεργία σε κανένα φάρμακο; — Ναι, στην ασπιρίνη. — Τότε μην πάρετε ασπιρίνη. Θα πάρετε αυτό το σιρόπι τρεις φορές την ημέρα, μετά το φαγητό. Για τον πυρετό πάρτε αυτά τα χάπια: ένα το πρωί και ένα το βράδυ. Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ. Και να μείνετε στο σπίτι πέντε μέρες. — Μπορώ να πάω στη δουλειά τη Δευτέρα; — Όχι τη Δευτέρα. Να πάτε την Πέμπτη.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Τι δεν πρέπει να πίνει;",
+   "en": "What must he not drink?",
+   "tr": "Ne içmemeli?"
+  },
+  "options": [
+   "Τσάι.",
+   "Καφέ.",
+   "Νερό."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ»: no coffee.",
+   "tr": "«Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ»: kahve yok."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-listen-doctor-q5",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα, κύριε Παππά. Καθίστε. Τι έχετε; — Καλημέρα, γιατρέ. Βήχω πολύ και από χθες έχω πυρετό. — Ανοίξτε το στόμα σας, παρακαλώ. Έχετε γρίπη. Έχετε αλλεργία σε κανένα φάρμακο; — Ναι, στην ασπιρίνη. — Τότε μην πάρετε ασπιρίνη. Θα πάρετε αυτό το σιρόπι τρεις φορές την ημέρα, μετά το φαγητό. Για τον πυρετό πάρτε αυτά τα χάπια: ένα το πρωί και ένα το βράδυ. Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ. Και να μείνετε στο σπίτι πέντε μέρες. — Μπορώ να πάω στη δουλειά τη Δευτέρα; — Όχι τη Δευτέρα. Να πάτε την Πέμπτη.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πόσες μέρες πρέπει να μείνει στο σπίτι;",
+   "en": "How many days must he stay at home?",
+   "tr": "Kaç gün evde kalmalı?"
+  },
+  "options": [
+   "Δύο.",
+   "Τρεις.",
+   "Πέντε."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Να μείνετε στο σπίτι πέντε μέρες»: five days. Three is how many times a day he takes the syrup.",
+   "tr": "«Να μείνετε στο σπίτι πέντε μέρες»: beş gün. Üç, şurubun günde kaç kez alınacağıdır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l21-listen-doctor-q6",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "A2",
+  "exam_task": "a2ltr.listening.mcq",
+  "topics": [
+   "stage:lesson-21",
+   "health"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Καλημέρα, κύριε Παππά. Καθίστε. Τι έχετε; — Καλημέρα, γιατρέ. Βήχω πολύ και από χθες έχω πυρετό. — Ανοίξτε το στόμα σας, παρακαλώ. Έχετε γρίπη. Έχετε αλλεργία σε κανένα φάρμακο; — Ναι, στην ασπιρίνη. — Τότε μην πάρετε ασπιρίνη. Θα πάρετε αυτό το σιρόπι τρεις φορές την ημέρα, μετά το φαγητό. Για τον πυρετό πάρτε αυτά τα χάπια: ένα το πρωί και ένα το βράδυ. Να πίνετε πολύ νερό και τσάι, αλλά μην πίνετε καφέ. Και να μείνετε στο σπίτι πέντε μέρες. — Μπορώ να πάω στη δουλειά τη Δευτέρα; — Όχι τη Δευτέρα. Να πάτε την Πέμπτη.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πότε μπορεί να πάει στη δουλειά;",
+   "en": "When can he go to work?",
+   "tr": "İşe ne zaman gidebilir?"
+  },
+  "options": [
+   "Την Πέμπτη.",
+   "Τη Δευτέρα.",
+   "Αύριο."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "He asks about Monday, but the doctor says «Όχι τη Δευτέρα. Να πάτε την Πέμπτη»: Thursday.",
+   "tr": "Pazartesiyi soruyor ama doktor «Όχι τη Δευτέρα. Να πάτε την Πέμπτη» diyor: perşembe."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-21",
+   "by": "sonnet-draft"
+  }
+ }
+]

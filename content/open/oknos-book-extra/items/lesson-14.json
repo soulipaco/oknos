@@ -1,0 +1,1058 @@
+[
+ {
+  "id": "l14-v-dyari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το δυάρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δυάρι",
+  "en": "two-room flat (usually one bedroom and a living room)",
+  "tr": "iki odalı daire (1+1)",
+  "example": {
+   "el": "Μένω σε ένα δυάρι κοντά στο μετρό.",
+   "en": "I live in a two-room flat near the metro.",
+   "tr": "Metroya yakın, iki odalı bir dairede oturuyorum."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-monokatoikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η μονοκατοικία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μονοκατοικία",
+  "en": "detached house; single-family house",
+  "tr": "müstakil ev",
+  "example": {
+   "el": "Η γιαγιά μου μένει σε μια μονοκατοικία με αυλή.",
+   "en": "My grandmother lives in a detached house with a yard.",
+   "tr": "Büyükannem bahçeli, müstakil bir evde oturuyor."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-katoikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η κατοικία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κατοικία",
+  "en": "residence; dwelling (formal word)",
+  "tr": "konut; ikametgâh (resmî sözcük)",
+  "example": {
+   "el": "Στον πρώτο όροφο υπάρχουν γραφεία και στον δεύτερο κατοικίες.",
+   "en": "On the first floor there are offices, and on the second there are residences.",
+   "tr": "Birinci katta ofisler, ikinci katta konutlar var."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-avli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η αυλή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αυλή",
+  "en": "yard; courtyard",
+  "tr": "avlu; bahçe",
+  "example": {
+   "el": "Τα παιδιά είναι στην αυλή.",
+   "en": "The children are in the yard.",
+   "tr": "Çocuklar avluda."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-foteinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "φωτεινός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "φωτεινός",
+  "en": "bright; full of light",
+  "tr": "aydınlık; ışık alan",
+  "example": {
+   "el": "Το σαλόνι είναι πολύ φωτεινό.",
+   "en": "The living room is very bright.",
+   "tr": "Salon çok aydınlık."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-petrinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "πέτρινος, -η, -ο",
+  "pos": "adj",
+  "lemma": "πέτρινος",
+  "en": "stone (made of stone)",
+  "tr": "taş; taştan yapılmış",
+  "example": {
+   "el": "Στο χωριό υπάρχουν πολλά πέτρινα σπίτια.",
+   "en": "There are many stone houses in the village.",
+   "tr": "Köyde çok sayıda taş ev var."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-kataprasinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "καταπράσινος, -η, -ο",
+  "pos": "adj",
+  "lemma": "καταπράσινος",
+  "en": "very green; lush green",
+  "tr": "yemyeşil",
+  "example": {
+   "el": "Το πάρκο δίπλα στο σπίτι μου είναι καταπράσινο.",
+   "en": "The park next to my home is lush green.",
+   "tr": "Evimin yanındaki park yemyeşil."
+  },
+  "topics": [
+   "stage:lesson-14"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-olokatharos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ολοκάθαρος, -η, -ο",
+  "pos": "adj",
+  "lemma": "ολοκάθαρος",
+  "en": "spotless; perfectly clean",
+  "tr": "tertemiz",
+  "example": {
+   "el": "Το διαμέρισμα είναι μικρό, αλλά ολοκάθαρο.",
+   "en": "The flat is small but spotless.",
+   "tr": "Daire küçük ama tertemiz."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-panakrivos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "πανάκριβος, -η, -ο",
+  "pos": "adj",
+  "lemma": "πανάκριβος",
+  "en": "extremely expensive",
+  "tr": "çok pahalı; ateş pahası",
+  "example": {
+   "el": "Αυτό το διαμέρισμα είναι πανάκριβο.",
+   "en": "This flat is extremely expensive.",
+   "tr": "Bu daire ateş pahası."
+  },
+  "topics": [
+   "stage:lesson-14"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-symferon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "συμφέρων, -ουσα, -ον",
+  "pos": "adj",
+  "lemma": "συμφέρων",
+  "en": "good value; reasonably priced (neuter: συμφέρον)",
+  "tr": "hesaplı; uygun fiyatlı (nötr biçimi: συμφέρον)",
+  "example": {
+   "el": "Διακόσια ευρώ τον μήνα; Το ενοίκιο είναι πολύ συμφέρον!",
+   "en": "Two hundred euros a month? The rent is very good value!",
+   "tr": "Ayda iki yüz euro mu? Kira çok hesaplı!"
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-pano",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "πάνω",
+  "pos": "adv",
+  "lemma": "πάνω",
+  "en": "up; above; πάνω από = above; πάνω σε = on",
+  "tr": "yukarı; üstte; πάνω από = …-ın üstünde (yukarısında); πάνω σε = …-ın üzerinde",
+  "example": {
+   "el": "Το διαμέρισμά μου είναι πάνω από το φαρμακείο.",
+   "en": "My flat is above the pharmacy.",
+   "tr": "Dairem eczanenin üstünde."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-fanari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το φανάρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "φανάρι",
+  "en": "traffic light",
+  "tr": "trafik ışığı",
+  "example": {
+   "el": "Στο φανάρι στρίβετε δεξιά.",
+   "en": "At the traffic light you turn right.",
+   "tr": "Trafik ışığında sağa dönersiniz."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-aristeros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "αριστερός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "αριστερός",
+  "en": "left (the left one)",
+  "tr": "sol (soldaki)",
+  "example": {
+   "el": "Εγώ κοιμάμαι στο αριστερό δωμάτιο.",
+   "en": "I sleep in the room on the left.",
+   "tr": "Ben soldaki odada yatıyorum."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-dexios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "δεξιός, -ά, -ό",
+  "pos": "adj",
+  "lemma": "δεξιός",
+  "en": "right (the right-hand one)",
+  "tr": "sağ (sağdaki)",
+  "example": {
+   "el": "Στη δεξιά πόρτα γράφει «Γραφείο».",
+   "en": "The door on the right says \"Office\".",
+   "tr": "Sağdaki kapıda «Ofis» yazıyor."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-apecho",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "απέχω",
+  "pos": "verb",
+  "lemma": "απέχω",
+  "en": "to be (a certain distance) away; απέχω από = to be away from",
+  "tr": "(belli bir) uzaklıkta olmak; απέχω από = …-dan uzaklıkta olmak",
+  "example": {
+   "el": "Το σπίτι μου απέχει πέντε λεπτά από το μετρό.",
+   "en": "My home is five minutes from the metro.",
+   "tr": "Evim metroya beş dakika uzaklıkta."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-koudouni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το κουδούνι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κουδούνι",
+  "en": "doorbell; bell",
+  "tr": "kapı zili; zil",
+  "example": {
+   "el": "Στο κουδούνι γράφει «Νικολάου».",
+   "en": "The doorbell says \"Nikolaou\".",
+   "tr": "Zilde «Nikolaou» yazıyor."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-v-skylos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ο σκύλος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "σκύλος",
+  "en": "dog",
+  "tr": "köpek",
+  "example": {
+   "el": "Ο σκύλος μου κοιμάται στο σαλόνι.",
+   "en": "My dog sleeps in the living room.",
+   "tr": "Köpeğim salonda uyuyor."
+  },
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-ord-stasi",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.ordinal"
+  ],
+  "text": "Το σχολείο είναι κοντά στην {1} (3η) στάση και το μετρό είναι κοντά στην {2} (5η) στάση.",
+  "answer": {
+   "1": [
+    "τρίτη"
+   ],
+   "2": [
+    "πέμπτη"
+   ]
+  },
+  "options": {
+   "1": [
+    "τρίτη",
+    "τρίτο",
+    "τρεις"
+   ],
+   "2": [
+    "πέμπτη",
+    "πέμπτο",
+    "πέντε"
+   ]
+  },
+  "translation": {
+   "en": "The school is near the third stop and the metro is near the fifth stop.",
+   "tr": "Okul üçüncü durağa yakın, metro ise beşinci durağa yakın."
+  },
+  "explain": {
+   "en": "η στάση is feminine, so the ordinal is feminine too: τρίτη, πέμπτη. τρεις and πέντε count things; they do not give the order.",
+   "tr": "η στάση dişil olduğu için sıra sayısı da dişildir: τρίτη, πέμπτη. τρεις ve πέντε sayı bildirir, sıra bildirmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-ord-steno",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.ordinal"
+  ],
+  "text": "Στο {1} (1ο) στενό στρίβετε αριστερά. Το σπίτι μου είναι το {2} (4ο) δεξιά.",
+  "answer": {
+   "1": [
+    "πρώτο"
+   ],
+   "2": [
+    "τέταρτο"
+   ]
+  },
+  "options": {
+   "1": [
+    "πρώτο",
+    "πρώτη",
+    "πρώτος"
+   ],
+   "2": [
+    "τέταρτο",
+    "τέταρτος",
+    "τέσσερα"
+   ]
+  },
+  "translation": {
+   "en": "At the first side street you turn left. My house is the fourth on the right.",
+   "tr": "İlk ara sokakta sola dönersiniz. Benim evim sağdaki dördüncü ev."
+  },
+  "explain": {
+   "en": "το στενό (side street) is neuter: πρώτο. το σπίτι is neuter too, so «the fourth one» is το τέταρτο. τέσσερα means \"four\", not \"fourth\".",
+   "tr": "το στενό (ara sokak) nötrdür: πρώτο. το σπίτι de nötrdür, bu yüzden «dördüncüsü» το τέταρτο olur. τέσσερα «dört» demektir, «dördüncü» değil."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-ord-orofos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.ordinal",
+   "case.accusative"
+  ],
+  "text": "Ο {1} (6ος) όροφος έχει μεγάλο μπαλκόνι, αλλά εγώ μένω στον {2} (2ο).",
+  "answer": {
+   "1": [
+    "έκτος"
+   ],
+   "2": [
+    "δεύτερο"
+   ]
+  },
+  "options": {
+   "1": [
+    "έκτος",
+    "έκτο",
+    "έκτη"
+   ],
+   "2": [
+    "δεύτερο",
+    "δεύτερος",
+    "δεύτερη"
+   ]
+  },
+  "translation": {
+   "en": "The sixth floor has a big balcony, but I live on the second.",
+   "tr": "Altıncı katın büyük bir balkonu var, ama ben ikinci katta oturuyorum."
+  },
+  "explain": {
+   "en": "The first gap is the subject: nominative ο έκτος όροφος. After στον comes the accusative: δεύτερο. The word όροφο can be left out because it is clear.",
+   "tr": "İlk boşluk özne: yalın hâl, ο έκτος όροφος. στον'dan sonra -i hâli gelir: δεύτερο. Anlam açık olduğu için όροφο sözcüğü söylenmeyebilir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-ord-koudouni",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.ordinal"
+  ],
+  "text": "Το κουδούνι μου είναι το {1} (3ο) και η πόρτα μου είναι η {2} (2η) αριστερά.",
+  "answer": {
+   "1": [
+    "τρίτο"
+   ],
+   "2": [
+    "δεύτερη"
+   ]
+  },
+  "options": {
+   "1": [
+    "τρίτο",
+    "τρίτος",
+    "τρία"
+   ],
+   "2": [
+    "δεύτερη",
+    "δεύτερα",
+    "δεύτερο"
+   ]
+  },
+  "translation": {
+   "en": "My doorbell is the third one and my door is the second on the left.",
+   "tr": "Benim zilim üçüncü zil, kapım da soldaki ikinci kapı."
+  },
+  "explain": {
+   "en": "το κουδούνι is neuter: τρίτο. η πόρτα is feminine, and the feminine of δεύτερος ends in -η: δεύτερη.",
+   "tr": "το κουδούνι nötrdür: τρίτο. η πόρτα dişildir ve δεύτερος'un dişil biçimi -η ile biter: δεύτερη."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-ord-anamesa",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Η Δάφνη μένει στον όροφο ανάμεσα στον τρίτο και στον πέμπτο. Σε ποιον όροφο μένει;",
+   "en": "Dafni lives on the floor between the third and the fifth. Which floor does she live on?",
+   "tr": "Dafni üçüncü kat ile beşinci kat arasındaki katta oturuyor. Kaçıncı katta oturuyor?"
+  },
+  "options": [
+   "Στον δεύτερο.",
+   "Στον τέταρτο.",
+   "Στον έκτο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Between τρίτος (3rd) and πέμπτος (5th) is τέταρτος (4th).",
+   "tr": "τρίτος (3.) ile πέμπτος (5.) arasında τέταρτος (4.) vardır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-ord-grafi",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "directions"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γράφουμε «η 2η στάση». Πώς το λέμε;",
+   "en": "We write «η 2η στάση». How do we say it?",
+   "tr": "«η 2η στάση» yazıyoruz. Nasıl okuruz?"
+  },
+  "options": [
+   "η δεύτερη στάση",
+   "η δεύτερος στάση",
+   "η δεύτερα στάση"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The ordinal agrees with the feminine η στάση, and its feminine form is δεύτερη. δεύτερος is masculine; δεύτερα is not the feminine form.",
+   "tr": "Sıra sayısı dişil η στάση ile uyumlu olur; dişil biçimi δεύτερη'dir. δεύτερος erildir; δεύτερα dişil biçim değildir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-comp-match-meaning",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match each phrase with the one-word adjective.",
+   "tr": "Her ifadeyi tek sözcüklük sıfatla eşleştir."
+  },
+  "left": [
+   "πολύ καθαρός",
+   "πολύ πράσινος",
+   "πολύ ακριβός",
+   "πολύ άσπρος"
+  ],
+  "right": [
+   "πανάκριβος",
+   "κάτασπρος",
+   "καταπράσινος",
+   "ολοκάθαρος"
+  ],
+  "answer": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "ολο-, κατα- and παν- make an adjective stronger and are written as one word with it: ολοκάθαρος, καταπράσινος, πανάκριβος. Before a vowel κατα- loses its last α: κάτασπρος.",
+   "tr": "ολο-, κατα- ve παν- sıfatın anlamını güçlendirir ve sıfata bitişik yazılır: ολοκάθαρος, καταπράσινος, πανάκριβος. Ünlüden önce κατα- son α'sını yitirir: κάτασπρος."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Match each phrase with the one-word adjective.",
+   "tr": "Her ifadeyi tek sözcüklük sıfatla eşleştir."
+  }
+ },
+ {
+  "id": "l14-g-comp-match-agree",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Η αυλή έχει πολλά δέντρα. Είναι",
+   "Το μπάνιο σήμερα είναι",
+   "Δύο χιλιάδες ευρώ τον μήνα! Τα ενοίκια εδώ είναι",
+   "Οι δρόμοι στο χωριό είναι"
+  ],
+  "right": [
+   "πανάκριβα.",
+   "ολοκάθαροι.",
+   "καταπράσινη.",
+   "ολοκάθαρο."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The adjective agrees with its noun: η αυλή → καταπράσινη, το μπάνιο → ολοκάθαρο, τα ενοίκια → πανάκριβα, οι δρόμοι → ολοκάθαροι.",
+   "tr": "Sıfat isimle uyumlu olur: η αυλή → καταπράσινη, το μπάνιο → ολοκάθαρο, τα ενοίκια → πανάκριβα, οι δρόμοι → ολοκάθαροι."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-g-comp-kouzina",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με μία λέξη.",
+   "en": "Fill each gap with one word that means the same as the words in brackets.",
+   "tr": "Her boşluğu parantezdeki ifadeyle aynı anlama gelen tek sözcükle doldur."
+  },
+  "grammar": [
+   "syntax.agreement"
+  ],
+  "text": "Η κουζίνα μας είναι {1} (πολύ καθαρή) και τα έπιπλα είναι {2} (πολύ άσπρα).",
+  "answer": {
+   "1": [
+    "ολοκάθαρη"
+   ],
+   "2": [
+    "κάτασπρα"
+   ]
+  },
+  "options": {
+   "1": [
+    "ολοκάθαρη",
+    "ολοκάθαρο",
+    "πανάκριβη"
+   ],
+   "2": [
+    "κάτασπρα",
+    "κάτασπρες",
+    "καταπράσινα"
+   ]
+  },
+  "translation": {
+   "en": "Our kitchen is spotless and the furniture is snow white.",
+   "tr": "Mutfağımız tertemiz, mobilyalar da bembeyaz."
+  },
+  "explain": {
+   "en": "πολύ καθαρή = ολοκάθαρη (feminine, like η κουζίνα). πολύ άσπρα = κάτασπρα (neuter plural, like τα έπιπλα).",
+   "tr": "πολύ καθαρή = ολοκάθαρη (η κουζίνα gibi dişil). πολύ άσπρα = κάτασπρα (τα έπιπλα gibi nötr çoğul)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill each gap with one word that means the same as the words in brackets.",
+   "tr": "Her boşluğu parantezdeki ifadeyle aynı anlama gelen tek sözcükle doldur."
+  }
+ },
+ {
+  "id": "l14-g-comp-diamerismata",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.agreement"
+  ],
+  "text": "Αυτά τα διαμερίσματα είναι {1}: χίλια ευρώ τον μήνα! Αλλά οι αυλές είναι {2}, με πολλά δέντρα.",
+  "answer": {
+   "1": [
+    "πανάκριβα"
+   ],
+   "2": [
+    "καταπράσινες"
+   ]
+  },
+  "options": {
+   "1": [
+    "πανάκριβα",
+    "πανάκριβοι",
+    "πανάκριβο"
+   ],
+   "2": [
+    "καταπράσινες",
+    "καταπράσινα",
+    "καταπράσινη"
+   ]
+  },
+  "translation": {
+   "en": "These flats are extremely expensive: a thousand euros a month! But the yards are lush green, with lots of trees.",
+   "tr": "Bu daireler ateş pahası: ayda bin euro! Ama avlular yemyeşil, bol ağaçlı."
+  },
+  "explain": {
+   "en": "τα διαμερίσματα is neuter plural: πανάκριβα. οι αυλές is feminine plural: καταπράσινες.",
+   "tr": "τα διαμερίσματα nötr çoğuldur: πανάκριβα. οι αυλές dişil çoğuldur: καταπράσινες."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-e-listen-mesitis",
+  "type": "gap_bank",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.fill",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Ακούστε το μήνυμα δύο φορές και συμπληρώστε τις σημειώσεις με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Listen to the message twice and complete the notes with words from the box. Two words are not needed.",
+   "tr": "Mesajı iki kez dinle ve notları kutudaki sözcüklerle tamamla. İki sözcük fazla."
+  },
+  "stimulus": {
+   "tts": "Καλημέρα σας! Είμαι ο Στέλιος Μαυρίδης, ο μεσίτης. Έχω ένα δυάρι για εσάς, στην οδό Αιόλου, αριθμός δεκαοχτώ. Είναι κοντά στο μετρό, αλλά μακριά από το σχολείο. Το διαμέρισμα είναι στον τέταρτο όροφο. Στον δεύτερο όροφο υπάρχει ένα γραφείο. Το ενοίκιο είναι τριακόσια ογδόντα ευρώ τον μήνα. Την Παρασκευή, στις έξι το απόγευμα, είμαι εκεί, στο διαμέρισμα. Στις πέντε είμαι ακόμα στο γραφείο μου. Γεια σας!",
+   "plays": 2
+  },
+  "text": "Διεύθυνση: οδός Αιόλου, αριθμός {1}\nΚοντά στο: {2}\nΌροφος: {3}\nΕνοίκιο: {4} ευρώ τον μήνα\nΡαντεβού: την {5}, στις {6} το απόγευμα",
+  "bank": [
+   "18",
+   "μετρό",
+   "τέταρτος",
+   "380",
+   "Παρασκευή",
+   "έξι",
+   "δεύτερος",
+   "πέντε"
+  ],
+  "answer": {
+   "1": "18",
+   "2": "μετρό",
+   "3": "τέταρτος",
+   "4": "380",
+   "5": "Παρασκευή",
+   "6": "έξι"
+  },
+  "translation": {
+   "en": "Address: Aiolou Street, number 18. Near the: metro. Floor: fourth. Rent: 380 euros a month. Appointment: on Friday, at six in the afternoon.",
+   "tr": "Adres: Aiolou Sokağı, numara 18. Yakınında: metro. Kat: dördüncü. Kira: ayda 380 euro. Randevu: cuma günü, öğleden sonra altıda."
+  },
+  "explain": {
+   "en": "The agent says «αριθμός δεκαοχτώ», «κοντά στο μετρό», «στον τέταρτο όροφο», «τριακόσια ογδόντα ευρώ» and «Την Παρασκευή, στις έξι». There is an office on the second floor, and at five the agent is still at their own office.",
+   "tr": "Emlakçı «αριθμός δεκαοχτώ», «κοντά στο μετρό», «στον τέταρτο όροφο», «τριακόσια ογδόντα ευρώ» ve «Την Παρασκευή, στις έξι» diyor. İkinci katta bir ofis var; saat beşte ise emlakçı hâlâ kendi ofisinde."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-e-email-gap",
+  "type": "gap_bank",
+  "skill": "writing",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε το email με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Complete the e-mail with words from the box. Two words are not needed.",
+   "tr": "E-postayı kutudaki sözcüklerle tamamla. İki sözcük fazla."
+  },
+  "text": "Καλημέρα σας, κύριε Αντωνίου.\nΕίδα την {1} σας στο ίντερνετ. Ψάχνω ένα φωτεινό {2} κοντά στη δουλειά μου. Πόσο είναι το {3} τον μήνα; Σε ποιον {4} είναι; Έχω και έναν μικρό {5}. Είναι πρόβλημα; Το Σάββατο θα {6} στις έντεκα. Είναι εντάξει για εσάς;\nΕυχαριστώ πολύ,\nΣελίν Αϊντίν",
+  "bank": [
+   "αγγελία",
+   "διαμέρισμα",
+   "ενοίκιο",
+   "όροφο",
+   "σκύλο",
+   "έρθω",
+   "ήρθα",
+   "αριστερά"
+  ],
+  "answer": {
+   "1": "αγγελία",
+   "2": "διαμέρισμα",
+   "3": "ενοίκιο",
+   "4": "όροφο",
+   "5": "σκύλο",
+   "6": "έρθω"
+  },
+  "translation": {
+   "en": "Good morning, Mr Antoniou. I saw your ad on the internet. I am looking for a bright flat near my work. How much is the rent per month? Which floor is it on? I also have a small dog. Is that a problem? On Saturday I will come at eleven. Is that all right for you? Thank you very much, Selin Aydın",
+   "tr": "Günaydın Bay Antoniou. İnternette ilanınızı gördüm. İşime yakın, aydınlık bir daire arıyorum. Aylık kira ne kadar? Kaçıncı katta? Küçük bir köpeğim de var. Sorun olur mu? Cumartesi saat on birde geleceğim. Sizin için uygun mu? Çok teşekkür ederim, Selin Aydın"
+  },
+  "explain": {
+   "en": "You see an ad (την αγγελία), look for a flat (ένα διαμέρισμα) and pay rent every month (το ενοίκιο). «Σε ποιον όροφο» asks about the floor, and «έναν μικρό σκύλο» is a small dog. After θα comes έρθω, not the past ήρθα.",
+   "tr": "İlan görülür (την αγγελία), daire aranır (ένα διαμέρισμα), her ay kira ödenir (το ενοίκιο). «Σε ποιον όροφο» katı sorar, «έναν μικρό σκύλο» küçük bir köpektir. θα'dan sonra geçmiş biçim ήρθα değil, έρθω gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l14-e-email-write",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "a2ltr.writing.email_formal",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-14",
+   "home"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα email (40–60 λέξεις).",
+   "en": "Write an e-mail (40–60 words).",
+   "tr": "Bir e-posta yaz (40–60 sözcük)."
+  },
+  "prompt": {
+   "el": "Είδατε αυτή την αγγελία: «Δυάρι στο κέντρο, 3ος όροφος. Κυρία Οικονόμου.» Γράψτε ένα email στην κυρία Οικονόμου. Γράψτε ποιος ή ποια είστε, ρωτήστε για το διαμέρισμα και για το ενοίκιο, και γράψτε μια μέρα και μια ώρα για το ραντεβού.",
+   "en": "You saw this ad: \"Two-room flat in the centre, 3rd floor. Mrs Oikonomou.\" Write an e-mail to Mrs Oikonomou. Say who you are, ask about the flat and about the rent, and give a day and a time for the viewing.",
+   "tr": "Şu ilanı gördün: «Merkezde iki odalı daire, 3. kat. Bayan Oikonomou.» Bayan Oikonomou'ya bir e-posta yaz. Kim olduğunu yaz, daireyi ve kirayı sor, daireyi görmek için bir gün ve saat öner."
+  },
+  "words": [
+   40,
+   60
+  ],
+  "must_include": [
+   {
+    "en": "who you are",
+    "tr": "kim olduğun"
+   },
+   {
+    "en": "a question about the flat",
+    "tr": "daireyle ilgili bir soru"
+   },
+   {
+    "en": "a question about the rent",
+    "tr": "kirayla ilgili bir soru"
+   },
+   {
+    "en": "a day and a time to see the flat",
+    "tr": "daireyi görmek için gün ve saat"
+   }
+  ],
+  "explain": {
+   "en": "Use the formal forms (σας, εσάς). Greet Mrs Oikonomou, introduce yourself, ask your questions (\"Υπάρχει ασανσέρ;\", \"Πόσο είναι το ενοίκιο;\"), suggest a time (\"Την Τρίτη θα έρθω στις έξι\") and thank her.",
+   "tr": "Resmî biçimleri kullan (σας, εσάς). Bayan Oikonomou'yu selamla, kendini tanıt, sorularını sor (\"Υπάρχει ασανσέρ;\", \"Πόσο είναι το ενοίκιο;\"), bir zaman öner (\"Την Τρίτη θα έρθω στις έξι\") ve teşekkür et."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-14",
+   "by": "sonnet-draft",
+   "model_answer": "Καλημέρα σας, κυρία Οικονόμου. Με λένε Εμρέ Καγιά και δουλεύω στο κέντρο. Είδα την αγγελία σας για το δυάρι. Είναι φωτεινό; Υπάρχει ασανσέρ; Πόσο είναι το ενοίκιο τον μήνα; Την Τρίτη στις έξι το απόγευμα θα έρθω στο διαμέρισμα. Είναι εντάξει για εσάς; Ευχαριστώ πολύ, Εμρέ Καγιά"
+  }
+ }
+]

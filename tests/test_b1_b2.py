@@ -151,3 +151,38 @@ def test_validate_reports_markup_the_reader_cannot_draw():
     assert chapters.markup_left("Metindeki ***Το παράξενο** είναι ότι…* cümlesi") == []
     assert chapters.markup_left("bir *açık kalan işaret") == ["bir *açık kalan işaret"]
     assert chapters.markup_left("[[καλά") == ["[[καλά"]
+
+
+def test_the_book_extra_places_its_items_in_the_book_and_its_history_stages_are_optional(full_catalog):
+    """oknos-book-extra (2026-12-08): A1–A2 items join the book's lessons by their stage: topic, and
+    three short history chapters sit after lessons 19, 22 and 23 without blocking the way on."""
+    cur = curriculum.available(full_catalog)["oknos-book"]
+    ids = [s.id for s in cur.stages]
+    for h, after in (("history-01", "lesson-19"), ("history-02", "lesson-22"), ("history-03", "lesson-23")):
+        assert ids.index(h) == ids.index(after) + 1 and cur.stages[ids.index(h)].optional
+        assert full_catalog.chapter("oknos-book", h) is not None
+    placed = curriculum.assignment(cur, full_catalog)
+    extra = [k for k in placed if k.startswith("oknos-book-extra/")]
+    assert extra and all(placed[k] is not None for k in extra)
+    item = next(k for k in extra if "stage:lesson-07" in full_catalog.items[k][1].topics)
+    assert ids[placed[item]] == "lesson-07"
+
+
+def test_an_optional_stage_never_blocks_the_next_one(full_catalog):
+    from oknos import db
+
+    cur = curriculum.available(full_catalog)["oknos-book"]
+    ids = [s.id for s in cur.stages]
+    conn = db.open_db()
+    try:
+        # every stage before history-01 passed by a check: the learner is at lesson-20, not held at history-01
+        with conn:
+            for sid in ids[: ids.index("history-01")]:
+                conn.execute("INSERT INTO stage_checks(curriculum, stage, session_id, started_at, finished_at, score, passed) "
+                             "VALUES ('oknos-book', ?, NULL, ?, ?, 1, 1)", (sid, db.now(), db.now()))
+        prog = curriculum.progress(conn, full_catalog)
+    finally:
+        conn.close()
+    assert prog.stages[prog.current]["id"] == "lesson-20"
+    hist = next(s for s in prog.stages if s["id"] == "history-01")
+    assert hist["optional"] and hist["state"] == "optional"

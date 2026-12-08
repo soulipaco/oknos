@@ -1,0 +1,881 @@
+[
+ {
+  "id": "l04-v-scholi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η σχολή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "σχολή",
+  "en": "faculty; school (higher or specialist)",
+  "tr": "fakülte; yüksekokul",
+  "example": {
+   "el": "Η σχολή μου είναι στην Αθήνα.",
+   "en": "My faculty is in Athens.",
+   "tr": "Fakültem Atina'da."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "studies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-examino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το εξάμηνο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "εξάμηνο",
+  "en": "semester",
+  "tr": "yarıyıl; dönem",
+  "example": {
+   "el": "Σπουδάζω στην Αθήνα για ένα εξάμηνο.",
+   "en": "I am studying in Athens for one semester.",
+   "tr": "Bir dönemliğine Atina'da okuyorum."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "studies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-diavasma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το διάβασμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "διάβασμα",
+  "en": "reading; studying",
+  "tr": "okuma; ders çalışma",
+  "example": {
+   "el": "Τώρα η δουλειά του είναι το διάβασμα.",
+   "en": "Now his job is studying.",
+   "tr": "Şimdi onun işi ders çalışmak."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "studies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-metafrasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η μετάφραση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μετάφραση",
+  "en": "translation",
+  "tr": "çeviri",
+  "example": {
+   "el": "Η δουλειά μου είναι η μετάφραση.",
+   "en": "My work is translation.",
+   "tr": "Benim işim çeviri."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-mikroviologos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο/η μικροβιολόγος",
+  "pos": "noun",
+  "lemma": "μικροβιολόγος",
+  "en": "microbiologist",
+  "tr": "mikrobiyolog",
+  "example": {
+   "el": "Η Ελένη είναι μικροβιολόγος και δουλεύει στο νοσοκομείο.",
+   "en": "Eleni is a microbiologist and works at the hospital.",
+   "tr": "Eleni mikrobiyolog ve hastanede çalışıyor."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-ilikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η ηλικία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ηλικία",
+  "en": "age",
+  "tr": "yaş",
+  "example": {
+   "el": "Η ηλικία σας, παρακαλώ;",
+   "en": "Your age, please?",
+   "tr": "Yaşınız, lütfen?"
+  },
+  "topics": [
+   "stage:lesson-04",
+   "personal"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-zevgari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το ζευγάρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ζευγάρι",
+  "en": "couple; pair",
+  "tr": "çift",
+  "example": {
+   "el": "Ο Νίκος και η Άννα είναι ζευγάρι.",
+   "en": "Nikos and Anna are a couple.",
+   "tr": "Nikos ve Anna bir çift."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "personal"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-pliroforia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η πληροφορία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πληροφορία",
+  "en": "information; a piece of information",
+  "tr": "bilgi",
+  "example": {
+   "el": "Μια πληροφορία, παρακαλώ.",
+   "en": "Could I ask something, please?",
+   "tr": "Bir bilgi rica edeceğim."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "phone"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-apantisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η απάντηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "απάντηση",
+  "en": "answer; reply",
+  "tr": "cevap; yanıt",
+  "example": {
+   "el": "Η απάντησή μου είναι «ναι».",
+   "en": "My answer is \"yes\".",
+   "tr": "Cevabım «evet»."
+  },
+  "topics": [
+   "stage:lesson-04"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-epanalipsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η επανάληψη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "επανάληψη",
+  "en": "revision; repetition",
+  "tr": "tekrar",
+  "example": {
+   "el": "Σήμερα στο μάθημα κάνουμε επανάληψη.",
+   "en": "Today in the lesson we are doing revision.",
+   "tr": "Bugün derste tekrar yapıyoruz."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "studies"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-v-simeioma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το σημείωμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σημείωμα",
+  "en": "note (a short written message)",
+  "tr": "not (kısa yazı)",
+  "example": {
+   "el": "Το τηλέφωνό μου είναι στο σημείωμα.",
+   "en": "My phone number is on the note.",
+   "tr": "Telefon numaram notta yazıyor."
+  },
+  "topics": [
+   "stage:lesson-04",
+   "phone"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-job-student",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "jobs"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "noun.gender"
+  ],
+  "text": "Ο Νίκος σπουδάζει. Είναι {1}. Η Άννα σπουδάζει. Είναι {2}.",
+  "answer": {
+   "1": [
+    "φοιτητής"
+   ],
+   "2": [
+    "φοιτήτρια"
+   ]
+  },
+  "options": {
+   "1": [
+    "φοιτήτρια",
+    "φοιτητής",
+    "φοιτητή"
+   ],
+   "2": [
+    "φοιτήτρια",
+    "φοιτητής",
+    "φοιτητή"
+   ]
+  },
+  "translation": {
+   "en": "Nikos is studying. He is a student. Anna is studying. She is a student.",
+   "tr": "Nikos üniversitede okuyor. Öğrenci. Anna üniversitede okuyor. O da öğrenci."
+  },
+  "explain": {
+   "en": "A man is φοιτητής and a woman is φοιτήτρια. After είμαι the word stays in the nominative, so φοιτητή does not fit.",
+   "tr": "Erkek için φοιτητής, kadın için φοιτήτρια denir. είμαι'den sonra kelime yalın hâlde kalır, bu yüzden φοιτητή olmaz."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-job-teacher",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "jobs"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "noun.gender"
+  ],
+  "text": "Η κυρία Παππά δουλεύει στο σχολείο. Είναι {1}. Ο κύριος Παππάς δουλεύει στο σχολείο. Είναι {2}.",
+  "answer": {
+   "1": [
+    "δασκάλα"
+   ],
+   "2": [
+    "δάσκαλος"
+   ]
+  },
+  "options": {
+   "1": [
+    "δάσκαλος",
+    "δάσκαλα",
+    "δασκάλα"
+   ],
+   "2": [
+    "δάσκαλος",
+    "δασκάλα",
+    "δάσκαλο"
+   ]
+  },
+  "translation": {
+   "en": "Mrs Pappa works at the school. She is a teacher. Mr Pappas works at the school. He is a teacher.",
+   "tr": "Bayan Pappa okulda çalışıyor. Öğretmen. Bay Pappas okulda çalışıyor. O da öğretmen."
+  },
+  "explain": {
+   "en": "The pair is δάσκαλος (man) and δασκάλα (woman). In the feminine the stress moves: δασκάλα, not δάσκαλα.",
+   "tr": "Çift şöyledir: δάσκαλος (erkek), δασκάλα (kadın). Dişil biçimde vurgu kayar: δάσκαλα değil, δασκάλα."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-job-article",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "jobs"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "noun.gender",
+   "syntax.article"
+  ],
+  "text": "{1} γιατρός είναι στο νοσοκομείο. Το όνομά της είναι Ελένη. {2} δικηγόρος είναι στο γραφείο. Το όνομά του είναι Νίκος.",
+  "answer": {
+   "1": [
+    "Η"
+   ],
+   "2": [
+    "Ο"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ο",
+    "Η",
+    "Το"
+   ],
+   "2": [
+    "Ο",
+    "Η",
+    "Το"
+   ]
+  },
+  "translation": {
+   "en": "The doctor is at the hospital. Her name is Eleni. The lawyer is at the office. His name is Nikos.",
+   "tr": "Doktor hastanede. Adı Eleni. Avukat ofiste. Adı Nikos."
+  },
+  "explain": {
+   "en": "γιατρός and δικηγόρος are the same for a man and a woman; the article shows who is meant. της points to a woman (η), του to a man (ο).",
+   "tr": "γιατρός ve δικηγόρος kadın ve erkek için aynıdır; kimden söz edildiğini artikel gösterir. της bir kadını (η), του bir erkeği (ο) gösterir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-job-seller-waiter",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "jobs"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "noun.gender"
+  ],
+  "text": "Ο Μεχμέτ είναι πωλητής και η Μαρία είναι {1}. Ο Νίκος είναι σερβιτόρος και η Ελένη είναι {2}.",
+  "answer": {
+   "1": [
+    "πωλήτρια"
+   ],
+   "2": [
+    "σερβιτόρα"
+   ]
+  },
+  "options": {
+   "1": [
+    "πωλητής",
+    "πωλήτρια",
+    "πωλητή"
+   ],
+   "2": [
+    "σερβιτόρα",
+    "σερβιτόρος",
+    "σερβιτόρο"
+   ]
+  },
+  "translation": {
+   "en": "Mehmet is a salesman and Maria is a saleswoman. Nikos is a waiter and Eleni is a waitress.",
+   "tr": "Mehmet satış elemanı, Maria da satış elemanı. Nikos garson, Eleni de garson."
+  },
+  "explain": {
+   "en": "Jobs in -τής often make the feminine in -τρια (πωλήτρια). Many jobs in -ος make it in -α (σερβιτόρα).",
+   "tr": "-τής ile biten mesleklerin dişili çoğu zaman -τρια olur (πωλήτρια). -ος ile biten birçok meslekte dişil -α olur (σερβιτόρα)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-job-sort-article",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "jobs"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε λέξη στη σωστή ομάδα: ο ή η;",
+   "en": "Put each word in the right group: ο or η?",
+   "tr": "Her kelimeyi doğru gruba koy: ο mu, η mı?"
+  },
+  "categories": [
+   "ο",
+   "η"
+  ],
+  "items": [
+   "φοιτήτρια",
+   "δάσκαλος",
+   "νοσοκόμα",
+   "καθηγήτρια",
+   "πωλητής",
+   "σερβιτόρος",
+   "δασκάλα",
+   "φοιτητής"
+  ],
+  "answer": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "explain": {
+   "en": "The endings -ος and -ης (-τής) here are the man's forms and take ο. The forms in -α and -τρια are the woman's and take η.",
+   "tr": "Buradaki -ος ve -ης (-τής) ile bitenler erkek biçimidir ve ο alır. -α ve -τρια ile bitenler kadın biçimidir ve η alır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-job-sort-same",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "jobs"
+  ],
+  "rubric": {
+   "el": "Για μια γυναίκα: η ίδια λέξη ή άλλη λέξη;",
+   "en": "For a woman: is it the same word (ίδια λέξη) or a different one (άλλη λέξη)?",
+   "tr": "Bir kadın için: aynı kelime mi (ίδια λέξη), başka bir kelime mi (άλλη λέξη)?"
+  },
+  "categories": [
+   "ίδια λέξη",
+   "άλλη λέξη"
+  ],
+  "items": [
+   "ο γιατρός",
+   "ο φοιτητής",
+   "ο μηχανικός",
+   "ο δικηγόρος",
+   "ο δάσκαλος",
+   "ο σερβιτόρος",
+   "ο υπάλληλος",
+   "ο πωλητής"
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Same word, only the article changes: η γιατρός, η μηχανικός, η δικηγόρος, η υπάλληλος. Different word: η φοιτήτρια, η δασκάλα, η σερβιτόρα, η πωλήτρια.",
+   "tr": "Kelime aynı kalır, yalnız artikel değişir: η γιατρός, η μηχανικός, η δικηγόρος, η υπάλληλος. Kelime değişir: η φοιτήτρια, η δασκάλα, η σερβιτόρα, η πωλήτρια."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-spell-nikos",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "spelling"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "«Νι – γιώτα – κάππα – όμικρον – σίγμα.» Ποιο όνομα είναι;",
+   "en": "\"Ni – yota – kappa – omikron – sigma.\" Which name is it?",
+   "tr": "«Ni – yota – kappa – omikron – sigma.» Hangi isim?"
+  },
+  "options": [
+   "Νήκος",
+   "Νίκος",
+   "Νίκως"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "γιώτα is ι (not η, which is ήτα), and όμικρον is ο (not ω, which is ωμέγα): Νίκος.",
+   "tr": "γιώτα ι harfidir (η değil; onun adı ήτα), όμικρον da ο harfidir (ω değil; onun adı ωμέγα): Νίκος."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-spell-eleni",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "spelling"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς γράφουμε το όνομα «Ελένη»;",
+   "en": "How do we spell the name «Ελένη» letter by letter?",
+   "tr": "«Ελένη» ismi harf harf nasıl söylenir?"
+  },
+  "options": [
+   "έψιλον – λάμδα – έψιλον – νι – ήτα",
+   "έψιλον – λάμδα – έψιλον – νι – γιώτα",
+   "έψιλον – λάμδα – έψιλον – νι – ύψιλον"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "All three spellings would be read the same way, but the name ends in η, and that letter is called ήτα.",
+   "tr": "Üç yazılış da aynı okunur, ama isim η ile biter ve bu harfin adı ήτα'dır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "How do we spell the name «Ελένη» letter by letter?",
+   "tr": "«Ελένη» ismi harf harf nasıl söylenir?"
+  }
+ },
+ {
+  "id": "l04-spell-home-office",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "spelling"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή ορθογραφία.",
+   "en": "Choose the correct spelling.",
+   "tr": "Doğru yazılışı seç."
+  },
+  "grammar": [
+   "spelling.vowels"
+  ],
+  "text": "Εγώ {1} στην Αθήνα. Το {2} μου είναι στην Καλλιθέα και το {3} μου είναι στον Πειραιά.",
+  "answer": {
+   "1": [
+    "μένω"
+   ],
+   "2": [
+    "σπίτι"
+   ],
+   "3": [
+    "γραφείο"
+   ]
+  },
+  "options": {
+   "1": [
+    "μένο",
+    "μένω"
+   ],
+   "2": [
+    "σπίτι",
+    "σπίτη",
+    "σπήτι"
+   ],
+   "3": [
+    "γραφίο",
+    "γραφείω",
+    "γραφείο"
+   ]
+  },
+  "translation": {
+   "en": "I live in Athens. My home is in Kallithea and my office is in Piraeus.",
+   "tr": "Ben Atina'da oturuyorum. Evim Kallithea'da, ofisim de Pire'de."
+  },
+  "explain": {
+   "en": "An \"I\" verb ends in -ω (μένω). σπίτι is written with ι twice. γραφείο has ει in the middle and ends in -ο, as a neuter noun.",
+   "tr": "«Ben» fiili -ω ile biter (μένω). σπίτι iki yerde de ι ile yazılır. γραφείο ortada ει ile yazılır ve nötr isim olarak -ο ile biter."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-spell-work-school",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "spelling"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή ορθογραφία.",
+   "en": "Choose the correct spelling.",
+   "tr": "Doğru yazılışı seç."
+  },
+  "grammar": [
+   "spelling.vowels"
+  ],
+  "text": "Εγώ {1} από την Τουρκία. Η {2} μου είναι στο {3}.",
+  "answer": {
+   "1": [
+    "είμαι"
+   ],
+   "2": [
+    "δουλειά"
+   ],
+   "3": [
+    "σχολείο"
+   ]
+  },
+  "options": {
+   "1": [
+    "είμε",
+    "ίμαι",
+    "είμαι"
+   ],
+   "2": [
+    "δουλειά",
+    "δουληά",
+    "δουλοιά"
+   ],
+   "3": [
+    "σχολίο",
+    "σχολείο",
+    "σχολείω"
+   ]
+  },
+  "translation": {
+   "en": "I am from Turkey. My job is at a school.",
+   "tr": "Ben Türkiye'denim. İşim bir okulda."
+  },
+  "explain": {
+   "en": "είμαι is written with ει and αι. δουλειά and σχολείο are written with ει, and σχολείο ends in -ο.",
+   "tr": "είμαι, ει ve αι ile yazılır. δουλειά ve σχολείο ει ile yazılır; σχολείο -ο ile biter."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-spell-sort-sounds",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "spelling"
+  ],
+  "rubric": {
+   "el": "Πώς ακούγεται; Βάζω κάθε γράμμα στη σωστή ομάδα.",
+   "en": "How does it sound? Put each letter or letter pair in the right group.",
+   "tr": "Nasıl okunur? Her harfi ya da harf çiftini doğru gruba koy."
+  },
+  "categories": [
+   "ακούγεται «ι»",
+   "ακούγεται «ε»",
+   "ακούγεται «ο»"
+  ],
+  "items": [
+   "ει",
+   "ω",
+   "αι",
+   "η",
+   "οι",
+   "ε",
+   "υ",
+   "ο"
+  ],
+  "answer": [
+   0,
+   2,
+   1,
+   0,
+   0,
+   1,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "ι, η, υ, ει and οι all sound \"i\"; ε and αι sound \"e\"; ο and ω sound \"o\".",
+   "tr": "ι, η, υ, ει ve οι «i» okunur; ε ve αι «e» okunur; ο ve ω «o» okunur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l04-spell-sort-endings",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-04",
+   "spelling"
+  ],
+  "rubric": {
+   "el": "Ποιο γράμμα λείπει στο τέλος: η ή ι;",
+   "en": "Which letter is missing at the end: η or ι?",
+   "tr": "Sonda hangi harf eksik: η mı, ι mı?"
+  },
+  "categories": [
+   "-η / -ή",
+   "-ι / -ί"
+  ],
+  "items": [
+   "το σπίτ_",
+   "η σχολ_",
+   "το ζευγάρ_",
+   "η απάντησ_",
+   "η επανάληψ_",
+   "το παιδ_",
+   "η Ελέν_",
+   "το τυρ_"
+  ],
+  "answer": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Both letters sound \"i\". Here the feminine words (η) end in -η and the neuter words (το) end in -ι. In σχολή, παιδί and τυρί the last letter also takes the stress mark.",
+   "tr": "İki harf de «i» okunur. Buradaki dişil kelimeler (η) -η ile, nötr kelimeler (το) -ι ile biter. σχολή, παιδί ve τυρί kelimelerinde son harf vurgu işaretini de alır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-04",
+   "by": "sonnet-draft"
+  }
+ }
+]

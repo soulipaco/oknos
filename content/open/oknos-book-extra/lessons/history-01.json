@@ -1,0 +1,313 @@
+{
+  "id": "oknos-book.history-01",
+  "curriculum": "oknos-book",
+  "stage": "history-01",
+  "level": "A2",
+  "title": {
+    "tr": "Antik Yunanistan: tanrılar, şehirler ve oyunlar",
+    "en": "Ancient Greece: gods, cities and games"
+  },
+  "minutes": 12,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde antik Yunanistan'ı kısaca tanıyacaksın: Girit, tanrılar, Delfi, Olimpiyatlar, Atina ve Büyük İskender. A2 sınavındaki tarih ve kültür sorularına da hazırlanacaksın.\n\nAnahtar nokta: tarihte «ne zaman?» sorusuna **το 490 π.Χ.** (MÖ 490'da) ya da **τον 5ο αιώνα π.Χ.** (MÖ 5. yüzyılda) diye cevap verirsin.",
+          "en": "In this chapter you meet ancient Greece in brief: Crete, the gods, Delphi, the Olympic Games, Athens and Alexander the Great. It also prepares you for the history and culture questions of the A2 exam.\n\nThe key point: in history you answer «when?» with **το 490 π.Χ.** (in 490 BC) or **τον 5ο αιώνα π.Χ.** (in the 5th century BC)."
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Müzede: Girit'ten Atina'ya",
+        "en": "At the museum: from Crete to Athens"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metinlerde iki şeye dikkat et. **ήταν** «o …-ydi» ya da «onlar …-ydi» demektir; şimdilik kalıp olarak öğren. Mitleri ve eskiden hep tekrarlanan şeyleri anlatırken ise şimdiki zaman da kullanılır: *ο Δίας είναι*, *ο ολυμπιονίκης παίρνει*.",
+          "en": "Watch for two things in the texts. **ήταν** means «he, she or it was» and also «they were»; learn it as a set form for now. Myths, and things that happened again and again long ago, can be told in the present: *ο Δίας είναι*, *ο ολυμπιονίκης παίρνει*."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Ayşe bir arkeoloji müzesinde. Rehber antik Yunanistan'ı anlatıyor.",
+            "en": "Ayşe is at an archaeological museum. A guide is talking about ancient Greece."
+          },
+          "lines": [
+            {
+              "who": "Ξεναγός",
+              "el": "Ξεκινάμε από την Κρήτη. Γύρω στο 2000 π.Χ. οι Μινωίτες έχτισαν εκεί μεγάλα παλάτια, όπως στην Κνωσό.",
+              "tr": "Girit'ten başlıyoruz. MÖ 2000 dolaylarında Minoslular orada, örneğin Knossos'ta, büyük saraylar yaptılar.",
+              "en": "We start in Crete. Around 2000 BC the Minoans built great palaces there, for example at Knossos."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Ένας μύθος λέει ότι εκεί, σε έναν λαβύρινθο, μένει ο Μινώταυρος: μισός άνθρωπος και μισός ταύρος. Ο Θησέας από την Αθήνα μπήκε στον λαβύρινθο και σκότωσε τον Μινώταυρο.",
+              "tr": "Bir efsaneye göre orada, bir labirentte, Minotauros yaşar: yarı insan, yarı boğa. Atinalı Theseus labirente girdi ve Minotauros'u öldürdü.",
+              "en": "A myth says that the Minotaur lives there, in a labyrinth: half man and half bull. Theseus from Athens went into the labyrinth and killed the Minotaur."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Αργότερα, οι Μυκήνες στην Πελοπόννησο έγιναν μια πλούσια πόλη. Η παράδοση λέει ότι ο Όμηρος έγραψε δύο μεγάλα ποιήματα: την Ιλιάδα, για τον πόλεμο στην Τροία, και την Οδύσσεια, για το ταξίδι που έκανε ο Οδυσσέας.",
+              "tr": "Daha sonra Mora'daki Miken zengin bir şehir oldu. Geleneğe göre Homeros iki büyük şiir yazdı: Truva'daki savaşı anlatan İlyada'yı ve Odysseus'un yolculuğunu anlatan Odysseia'yı.",
+              "en": "Later, Mycenae in the Peloponnese became a rich city. Tradition says that Homer wrote two great poems: the Iliad, about the war at Troy, and the Odyssey, about the journey Odysseus made."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Και οι θεοί; Πού μένουν;",
+              "tr": "Peki tanrılar? Nerede yaşıyorlar?",
+              "en": "And the gods? Where do they live?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Στον Όλυμπο, ένα ψηλό βουνό. Είναι δώδεκα και είναι αθάνατοι. Ο Δίας είναι ο βασιλιάς τους και η Ήρα είναι η γυναίκα του. Η Αθηνά είναι θεά με μεγάλη σοφία, η θάλασσα ανήκει στον Ποσειδώνα και ο Απόλλωνας αγαπάει τη μουσική.",
+              "tr": "Olimpos'ta, yüksek bir dağda. On iki tanedirler ve ölümsüzdürler. Zeus onların kralıdır, Hera da karısıdır. Athena büyük bilgeliği olan bir tanrıçadır, deniz Poseidon'a aittir, Apollon ise müziği sever.",
+              "en": "On Olympus, a high mountain. There are twelve of them and they are immortal. Zeus is their king and Hera is his wife. Athena is a goddess of great wisdom, the sea belongs to Poseidon and Apollo loves music."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Στους Δελφούς υπάρχει ένα μαντείο. Οι άνθρωποι ρωτάνε τον Απόλλωνα και μια γυναίκα, η Πυθία, δίνει τον χρησμό.",
+              "tr": "Delfi'de bir kehanet merkezi vardır. İnsanlar Apollon'a soru sorar, Pythia adlı bir kadın da kehaneti bildirir.",
+              "en": "At Delphi there is an oracle. People ask Apollo, and a woman, the Pythia, gives the god's answer."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Στην Ολυμπία, σε ένα ιερό για τον Δία, έγιναν το 776 π.Χ. οι πρώτοι Ολυμπιακοί Αγώνες. Κάθε τέσσερα χρόνια αθλητές από πολλές πόλεις πάνε εκεί. Η νίκη είναι μεγάλη τιμή: ο ολυμπιονίκης παίρνει ένα στεφάνι από ελιά.",
+              "tr": "Olympia'da, Zeus'a adanmış bir kutsal alanda, ilk Olimpiyat Oyunları MÖ 776'da yapıldı. Her dört yılda bir birçok şehirden sporcu oraya gider. Zafer büyük bir onurdur: olimpiyat şampiyonu zeytin dalından bir çelenk alır.",
+              "en": "At Olympia, in a sanctuary of Zeus, the first Olympic Games were held in 776 BC. Every four years athletes from many cities go there. Victory is a great honour: the Olympic champion receives an olive wreath."
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Gezi sürüyor: sırada Atina ve İskender var.",
+            "en": "The tour goes on: next come Athens and Alexander."
+          },
+          "lines": [
+            {
+              "who": "Αϊσέ",
+              "el": "Και η Αθήνα; Τι έγινε εκεί;",
+              "tr": "Peki Atina? Orada neler oldu?",
+              "en": "And Athens? What happened there?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Το 490 π.Χ. οι Αθηναίοι νίκησαν τους Πέρσες στον Μαραθώνα. Το 480 π.Χ. οι Έλληνες νίκησαν τους Πέρσες και στη θάλασσα, κοντά στη Σαλαμίνα.",
+              "tr": "MÖ 490'da Atinalılar Maraton'da Persleri yendi. MÖ 480'de Yunanlar Persleri denizde de, Salamis yakınında, yendi.",
+              "en": "In 490 BC the Athenians beat the Persians at Marathon. In 480 BC the Greeks beat the Persians at sea too, near Salamis."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Μετά, η Αθήνα έγινε πολύ δυνατή. Ο Περικλής ήταν σημαντικός πολιτικός. Εκείνα τα χρόνια οι Αθηναίοι έχτισαν πάνω στην Ακρόπολη τον Παρθενώνα, έναν ναό για τη θεά Αθηνά.",
+              "tr": "Sonra Atina çok güçlendi. Perikles önemli bir siyasetçiydi. O yıllarda Atinalılar Akropolis'in üstüne Parthenon'u, tanrıça Athena için bir tapınağı yaptılar.",
+              "en": "After that Athens became very powerful. Pericles was an important statesman. In those years the Athenians built the Parthenon on the Acropolis, a temple for the goddess Athena."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Στην Αθήνα ξεκίνησε και η δημοκρατία. Οι πολίτες μιλάνε και ψηφίζουν τους νόμους. Πολίτες όμως είναι μόνο οι ελεύθεροι άντρες από την Αθήνα, όχι οι γυναίκες και οι δούλοι. Οι Αθηναίοι αγαπάνε και το θέατρο.",
+              "tr": "Demokrasi de Atina'da başladı. Yurttaşlar söz alır ve yasaları oylar. Ama yalnızca özgür Atinalı erkekler yurttaştır; kadınlar ve köleler değil. Atinalılar tiyatroyu da sever.",
+              "en": "Democracy also began in Athens. The citizens speak and vote on the laws. But only free men from Athens are citizens, not women and slaves. The Athenians love the theatre too."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Και οι φιλόσοφοι;",
+              "tr": "Peki filozoflar?",
+              "en": "And the philosophers?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Ο Σωκράτης δεν έγραψε βιβλία: μίλησε με πολλούς ανθρώπους και έκανε πολλές ερωτήσεις. Ο Πλάτωνας έμαθε πολλά από τον Σωκράτη και ο Αριστοτέλης σπούδασε κοντά στον Πλάτωνα.",
+              "tr": "Sokrates kitap yazmadı: birçok insanla konuştu ve çok soru sordu. Platon, Sokrates'ten çok şey öğrendi; Aristoteles de Platon'un yanında okudu.",
+              "en": "Socrates wrote no books: he talked with many people and asked many questions. Plato learned a lot from Socrates, and Aristotle studied with Plato."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Αργότερα ο Αριστοτέλης έκανε μάθημα σε έναν νεαρό από τη Μακεδονία, τον Αλέξανδρο. Ο Αλέξανδρος έγινε βασιλιάς το 336 π.Χ. και έφτασε με τον στρατό του μέχρι την Ινδία. Πέθανε στη Βαβυλώνα το 323 π.Χ. Σήμερα τον λέμε Μέγα Αλέξανδρο.",
+              "tr": "Daha sonra Aristoteles Makedonyalı bir gence, İskender'e ders verdi. İskender MÖ 336'da kral oldu ve ordusuyla Hindistan'a kadar ulaştı. MÖ 323'te Babil'de öldü. Bugün ona Büyük İskender diyoruz.",
+              "en": "Later Aristotle taught a young man from Macedonia, Alexander. Alexander became king in 336 BC and got as far as India with his army. He died in Babylon in 323 BC. Today we call him Alexander the Great."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metinlere göre:",
+          "en": "According to the texts:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-book-extra/h01-q-myths",
+            "oknos-book-extra/h01-q-athens"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Ne zaman? Yıl ve yüzyıl",
+        "en": "When? Years and centuries"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Zaman bildirirken -i hâli kullanılır; bunu *τη Δευτέρα* sözünden biliyorsun. Yılın önüne **το** gelir: *το 776*. Yüzyıl erildir (**ο αιώνας**), bu yüzden **τον** ve sıra sayısı gelir: *τον 5ο αιώνα* (τον πέμπτο αιώνα).\n\n**π.Χ.** «İsa'dan önce» yani MÖ, **μ.Χ.** «İsa'dan sonra» yani MS demektir. MÖ yıllar geriye doğru sayılır: 490, 480'den **önce** gelir.",
+          "en": "Time is given in the accusative, as you know from *τη Δευτέρα*. A year takes **το**: *το 776*. A century is masculine (**ο αιώνας**), so it takes **τον** and an ordinal: *τον 5ο αιώνα* (τον πέμπτο αιώνα).\n\n**π.Χ.** means «before Christ» (BC) and **μ.Χ.** «after Christ» (AD). Years BC count backwards: 490 comes **before** 480."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "zaman",
+              "en": "time"
+            },
+            {
+              "tr": "kalıp",
+              "en": "pattern"
+            },
+            {
+              "tr": "okunuşu",
+              "en": "read as"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yıl",
+                "en": "a year"
+              },
+              "το 490 π.Χ.",
+              "το τετρακόσια ενενήντα προ Χριστού"
+            ],
+            [
+              {
+                "tr": "yüzyıl",
+                "en": "a century"
+              },
+              "τον 5ο αιώνα π.Χ.",
+              "τον πέμπτο αιώνα προ Χριστού"
+            ],
+            [
+              {
+                "tr": "yaklaşık yıl",
+                "en": "an approximate year"
+              },
+              "γύρω στο 2000 π.Χ.",
+              "γύρω στο δύο χιλιάδες προ Χριστού"
+            ]
+          ],
+          "note": {
+            "tr": "MÖ 5. yüzyıl, 500 ile 401 yılları arasıdır.",
+            "en": "The 5th century BC runs from 500 to 401 BC."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Περικλής έζησε τον 5ο αιώνα π.Χ.",
+              "tr": "Perikles MÖ 5. yüzyılda yaşadı.",
+              "en": "Pericles lived in the 5th century BC."
+            },
+            {
+              "el": "Ο Αλέξανδρος έζησε τον 4ο αιώνα π.Χ.",
+              "tr": "İskender MÖ 4. yüzyılda yaşadı.",
+              "en": "Alexander lived in the 4th century BC."
+            },
+            {
+              "el": "Οι Έλληνες νίκησαν στη Σαλαμίνα το 480 π.Χ.",
+              "tr": "Yunanlar Salamis'te MÖ 480'de kazandı.",
+              "en": "The Greeks won at Salamis in 480 BC."
+            },
+            {
+              "el": "Γύρω στο 2000 π.Χ. οι Μινωίτες έχτισαν παλάτια.",
+              "tr": "MÖ 2000 dolaylarında Minoslular saraylar yaptı.",
+              "en": "Around 2000 BC the Minoans built palaces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümün yeni kelimeleri: tanrılar ve tapınaklar, kehanet, oyunlar, şiir, filozoflar, krallar ve demokrasi.",
+          "en": "The new words of this chapter: gods and temples, the oracle, the games, poetry, philosophers, kings and democracy."
+        },
+        {
+          "type": "words",
+          "items": [
+            "oknos-book-extra/h01-theos",
+            "oknos-book-extra/h01-thea",
+            "oknos-book-extra/h01-athanatos",
+            "oknos-book-extra/h01-iero",
+            "oknos-book-extra/h01-manteio",
+            "oknos-book-extra/h01-chrismos",
+            "oknos-book-extra/h01-niki",
+            "oknos-book-extra/h01-olympionikis",
+            "oknos-book-extra/h01-poiima",
+            "oknos-book-extra/h01-tavros",
+            "oknos-book-extra/h01-dimokratia"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık kelimeler:** *δημοκρατία* (demokrasi), *θέατρο* (tiyatro), *φιλόσοφος* (filozof), *μύθος* (mit), *Μαραθώνας* (Maraton).\n\n**Yer adlarının bir kısmı Türkçede farklıdır:** *Κρήτη* Girit, *Πελοπόννησος* Mora, *Τροία* Truva, *Μυκήνες* Miken, *Δελφοί* Delfi, *Βαβυλώνα* Babil.",
+          "en": "**Familiar words:** *δημοκρατία* (democracy), *θέατρο* (theatre), *φιλόσοφος* (philosopher), *ποίημα* (poem), *μύθος* (myth), *Μαραθώνας* (Marathon, which gave the race its name)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Bazı yer adları çoğuldur.** *οι Δελφοί* → **στους** Δελφούς; *οι Μυκήνες* → **στις** Μυκήνες. Fiil de çoğul olur: *οι Μυκήνες **έγιναν***.",
+          "en": "**Some place names are plural.** *οι Δελφοί* → **στους** Δελφούς; *οι Μυκήνες* → **στις** Μυκήνες. The verb is plural too: *οι Μυκήνες **έγιναν***."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda cümle yarılarını eşleştirme** (a2ltr.history.match). Önce emin olduğun isimleri ya da yerleri eşleştir; kalanlar azalır. Fiilin tekil mi çoğul mu olduğuna da bak.",
+          "en": "**Matching sentence halves in the exam** (a2ltr.history.match). Match the names or places you are sure of first, so fewer are left. Check too whether the verb is singular or plural.",
+          "exam_task": "a2ltr.history.match"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi sen dene: tarih söyleme, geçmiş zaman, yeni kelimeler, Delfi ve ünlü yerler.",
+          "en": "Now you try: saying dates, the past, the new words, Delphi and the famous places."
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-book-extra/h01-try-when",
+            "oknos-book-extra/h01-try-past",
+            "oknos-book-extra/h01-try-words",
+            "oknos-book-extra/h01-try-delphi",
+            "oknos-book-extra/h01-try-places"
+          ]
+        }
+      ]
+    }
+  ]
+}

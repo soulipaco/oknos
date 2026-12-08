@@ -1,0 +1,1125 @@
+[
+ {
+  "id": "l03-v-pote",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πότε",
+  "pos": "adv",
+  "en": "when",
+  "tr": "ne zaman",
+  "lemma": "πότε",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Πότε δουλεύεις;",
+   "en": "When do you work?",
+   "tr": "Ne zaman çalışıyorsun?"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-fora",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η φορά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "time (occasion)",
+  "tr": "kez; defa",
+  "lemma": "φορά",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Διαβάζω το μήνυμα μια φορά.",
+   "en": "I read the message once.",
+   "tr": "Mesajı bir kez okuyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-kathe",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κάθε",
+  "pos": "pron",
+  "en": "every; each",
+  "tr": "her",
+  "lemma": "κάθε",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Κάθε Δευτέρα δουλεύω στον Πειραιά.",
+   "en": "Every Monday I work in Piraeus.",
+   "tr": "Her pazartesi Pire'de çalışıyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-schedon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "σχεδόν",
+  "pos": "adv",
+  "en": "almost; nearly",
+  "tr": "neredeyse; hemen hemen",
+  "lemma": "σχεδόν",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Δουλεύω σχεδόν κάθε Σάββατο.",
+   "en": "I work almost every Saturday.",
+   "tr": "Neredeyse her cumartesi çalışıyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-mono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μόνο",
+  "pos": "adv",
+  "en": "only; just",
+  "tr": "sadece; yalnız",
+  "lemma": "μόνο",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Δουλεύω μόνο την Τρίτη.",
+   "en": "I only work on Tuesdays.",
+   "tr": "Sadece salı günleri çalışıyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-pali",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πάλι",
+  "pos": "adv",
+  "en": "again",
+  "tr": "yine",
+  "lemma": "πάλι",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Σήμερα δουλεύω πάλι στο σπίτι.",
+   "en": "Today I'm working at home again.",
+   "tr": "Bugün yine evde çalışıyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-xana",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ξανά",
+  "pos": "adv",
+  "en": "again; once more",
+  "tr": "tekrar; bir daha",
+  "lemma": "ξανά",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Διαβάζω ξανά το μήνυμα.",
+   "en": "I read the message again.",
+   "tr": "Mesajı tekrar okuyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-katoiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κατοικώ",
+  "pos": "verb",
+  "en": "to live; to reside (more formal than μένω)",
+  "tr": "ikamet etmek; oturmak (μένω'dan daha resmî)",
+  "lemma": "κατοικώ",
+  "topics": [
+   "stage:lesson-03",
+   "forms"
+  ],
+  "example": {
+   "el": "Κατοικώ στην Καλλιθέα.",
+   "en": "I reside in Kallithea.",
+   "tr": "Kallithea'da ikamet ediyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-dilono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "δηλώνω",
+  "pos": "verb",
+  "en": "to state; to declare",
+  "tr": "belirtmek; beyan etmek",
+  "lemma": "δηλώνω",
+  "topics": [
+   "stage:lesson-03",
+   "forms"
+  ],
+  "example": {
+   "el": "Στο έντυπο δηλώνω πού μένω.",
+   "en": "On the form I state where I live.",
+   "tr": "Formda nerede oturduğumu belirtiyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-symplirono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "συμπληρώνω",
+  "pos": "verb",
+  "en": "to fill in; to complete",
+  "tr": "doldurmak; tamamlamak",
+  "lemma": "συμπληρώνω",
+  "topics": [
+   "stage:lesson-03",
+   "forms"
+  ],
+  "example": {
+   "el": "Συμπληρώνω το έντυπο στο σχολείο.",
+   "en": "I fill in the form at the school.",
+   "tr": "Formu okulda dolduruyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-prosopikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "προσωπικός, -ή, -ό",
+  "pos": "adj",
+  "en": "personal",
+  "tr": "kişisel; şahsi",
+  "lemma": "προσωπικός",
+  "topics": [
+   "stage:lesson-03",
+   "forms"
+  ],
+  "example": {
+   "el": "Το μήνυμα είναι προσωπικό.",
+   "en": "The message is personal.",
+   "tr": "Mesaj kişisel."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-polykatoikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η πολυκατοικία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "block of flats; apartment building",
+  "tr": "apartman",
+  "lemma": "πολυκατοικία",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Μένω σε μια πολυκατοικία στην Καλλιθέα.",
+   "en": "I live in a block of flats in Kallithea.",
+   "tr": "Kallithea'da bir apartmanda oturuyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-v-diefthyntis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο διευθυντής",
+  "pos": "noun",
+  "gender": "m",
+  "en": "manager; director; headteacher",
+  "tr": "müdür; yönetici",
+  "lemma": "διευθυντής",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "example": {
+   "el": "Ο διευθυντής μένει στον Πειραιά.",
+   "en": "The manager lives in Piraeus.",
+   "tr": "Müdür Pire'de oturuyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-qw-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  },
+  "left": [
+   "Πού μένεις;",
+   "Από πού είσαι;",
+   "Πότε δουλεύεις;",
+   "Τι διαβάζεις;",
+   "Γιατί μένεις στον Πειραιά;"
+  ],
+  "right": [
+   "Ένα βιβλίο.",
+   "Γιατί δουλεύω εκεί.",
+   "Στην Καλλιθέα.",
+   "Τη Δευτέρα και την Τρίτη.",
+   "Από την Τουρκία."
+  ],
+  "answer": [
+   2,
+   4,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The question word tells you what to answer: πού (where) a place, από πού (where from) an origin, πότε (when) a time, τι (what) a thing, γιατί (why) a reason.",
+   "tr": "Soru kelimesi nasıl bir cevap gerektiğini gösterir: πού (nerede) bir yer, από πού (nereden) bir memleket, πότε (ne zaman) bir zaman, τι (ne) bir şey, γιατί (neden) bir sebep ister."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  }
+ },
+ {
+  "id": "l03-qw-pou-pote",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.questions"
+  ],
+  "text": "— {1} δουλεύεις; — Στο θέατρο. — {2} δουλεύεις εκεί; — Την Παρασκευή.",
+  "answer": {
+   "1": [
+    "Πού"
+   ],
+   "2": [
+    "Πότε"
+   ]
+  },
+  "options": {
+   "1": [
+    "Πού",
+    "Πότε",
+    "Τι"
+   ],
+   "2": [
+    "Πότε",
+    "Πού",
+    "Πώς"
+   ]
+  },
+  "translation": {
+   "en": "Where do you work? At the theatre. When do you work there? On Friday.",
+   "tr": "Nerede çalışıyorsun? Tiyatroda. Orada ne zaman çalışıyorsun? Cuma günü."
+  },
+  "explain": {
+   "en": "A place (στο θέατρο) answers πού; a day (την Παρασκευή) answers πότε.",
+   "tr": "Yer (στο θέατρο) πού sorusunun, gün (την Παρασκευή) πότε sorusunun cevabıdır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-qw-apo-pou-ti",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.questions"
+  ],
+  "text": "— {1} είσαι, Νίκο; — Από τη Θεσσαλονίκη. — {2} γράφεις τώρα; — Ένα μήνυμα.",
+  "answer": {
+   "1": [
+    "Από πού"
+   ],
+   "2": [
+    "Τι"
+   ]
+  },
+  "options": {
+   "1": [
+    "Από πού",
+    "Πού",
+    "Πότε"
+   ],
+   "2": [
+    "Τι",
+    "Πού",
+    "Πότε"
+   ]
+  },
+  "translation": {
+   "en": "Where are you from, Nikos? From Thessaloniki. What are you writing now? A message.",
+   "tr": "Nerelisin, Nikos? Selanik'ten. Şimdi ne yazıyorsun? Bir mesaj."
+  },
+  "explain": {
+   "en": "An answer with από needs the question Από πού; a thing (ένα μήνυμα) answers τι.",
+   "tr": "από ile verilen cevap Από πού sorusunu ister; bir şey (ένα μήνυμα) τι sorusunun cevabıdır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-qw-syxna-giati",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.questions"
+  ],
+  "text": "— {1} δουλεύεις στο σπίτι; — Σχεδόν ποτέ. — {2} δεν δουλεύεις σήμερα; — Γιατί είναι Κυριακή.",
+  "answer": {
+   "1": [
+    "Πόσο συχνά"
+   ],
+   "2": [
+    "Γιατί"
+   ]
+  },
+  "options": {
+   "1": [
+    "Πόσο συχνά",
+    "Πού",
+    "Τι"
+   ],
+   "2": [
+    "Γιατί",
+    "Πού",
+    "Τι"
+   ]
+  },
+  "translation": {
+   "en": "How often do you work at home? Almost never. Why aren't you working today? Because it is Sunday.",
+   "tr": "Evde ne sıklıkla çalışıyorsun? Neredeyse hiç. Bugün neden çalışmıyorsun? Çünkü bugün pazar."
+  },
+  "explain": {
+   "en": "Πόσο συχνά asks how often. Γιατί means both «why» in the question and «because» in the answer.",
+   "tr": "Πόσο συχνά ne sıklıkla diye sorar. Γιατί soruda «neden», cevapta «çünkü» demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-qw-answer-pote",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Η απάντηση είναι: «Την Πέμπτη.» Ποια είναι η ερώτηση;",
+   "en": "The answer is «Την Πέμπτη» (on Thursday). What is the question?",
+   "tr": "Cevap «Την Πέμπτη» (perşembe günü). Soru hangisi?"
+  },
+  "options": [
+   "Πού δουλεύετε;",
+   "Πότε δουλεύετε;",
+   "Τι διαβάζετε;"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "A day answers πότε (when). Πού asks for a place and τι for a thing.",
+   "tr": "Gün, πότε (ne zaman) sorusunun cevabıdır. Πού yer, τι ise bir şey sorar."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-qw-order",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ερώτηση είναι σωστή;",
+   "en": "Which question is correct?",
+   "tr": "Hangi soru doğru?"
+  },
+  "options": [
+   "Πού είσαι από;",
+   "Πού από είσαι;",
+   "Από πού είσαι;"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "In Greek the preposition goes before the question word, and both start the question: Από πού είσαι;",
+   "tr": "Yunancada edat soru kelimesinden önce gelir ve ikisi birlikte sorunun başında durur: Από πού είσαι;"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-sv-eleni",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "syntax.agreement"
+  ],
+  "text": "— Πού μένει η Σοφία; — {1} στην Καλλιθέα. — Και πού δουλεύει; — {2} σε ένα σχολείο.",
+  "answer": {
+   "1": [
+    "Μένει"
+   ],
+   "2": [
+    "Δουλεύει"
+   ]
+  },
+  "options": {
+   "1": [
+    "Μένει",
+    "Μένω",
+    "Μένουν"
+   ],
+   "2": [
+    "Δουλεύει",
+    "Δουλεύεις",
+    "Δουλεύουν"
+   ]
+  },
+  "translation": {
+   "en": "Where does Sofia live? She lives in Kallithea. And where does she work? She works at a school.",
+   "tr": "Sofia nerede oturuyor? Kallithea'da oturuyor. Peki nerede çalışıyor? Bir okulda çalışıyor."
+  },
+  "explain": {
+   "en": "The answer is about one person, Sofia, so the verb ends in -ει. The ending shows the subject, so you do not need to repeat the name or add a pronoun.",
+   "tr": "Cevap tek kişi, Sofia hakkında; fiil -ει ile biter. Ek özneyi gösterdiği için ismi tekrarlamaya ya da zamir eklemeye gerek yok."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-sv-two-people",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "syntax.agreement"
+  ],
+  "text": "— Πού μένουν ο Αλί και η Μαρία; — {1} στην Αθήνα. — Και πότε δουλεύουν; — {2} κάθε Τετάρτη.",
+  "answer": {
+   "1": [
+    "Μένουν"
+   ],
+   "2": [
+    "Δουλεύουν"
+   ]
+  },
+  "options": {
+   "1": [
+    "Μένουν",
+    "Μένει",
+    "Μένουμε"
+   ],
+   "2": [
+    "Δουλεύουν",
+    "Δουλεύει",
+    "Δουλεύετε"
+   ]
+  },
+  "translation": {
+   "en": "Where do Ali and Maria live? They live in Athens. And when do they work? They work every Wednesday.",
+   "tr": "Ali ile Maria nerede oturuyor? Atina'da oturuyorlar. Peki ne zaman çalışıyorlar? Her çarşamba çalışıyorlar."
+  },
+  "explain": {
+   "en": "Two people joined by και are «they»: the verb ends in -ουν, even when the names are not repeated.",
+   "tr": "και ile bağlanan iki kişi «onlar» demektir: isimler tekrarlanmasa da fiil -ουν ile biter."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-sv-one-and-two",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "syntax.agreement"
+  ],
+  "text": "Η Μαρία {1} στο θέατρο και ο Γιάννης {2} στο σχολείο. Η Μαρία και ο Γιάννης {3} στην ίδια πολυκατοικία.",
+  "answer": {
+   "1": [
+    "δουλεύει"
+   ],
+   "2": [
+    "δουλεύει"
+   ],
+   "3": [
+    "μένουν"
+   ]
+  },
+  "options": {
+   "1": [
+    "δουλεύει",
+    "δουλεύουν",
+    "δουλεύεις"
+   ],
+   "2": [
+    "δουλεύει",
+    "δουλεύουν",
+    "δουλεύω"
+   ],
+   "3": [
+    "μένουν",
+    "μένει",
+    "μένετε"
+   ]
+  },
+  "translation": {
+   "en": "Maria works at the theatre and Giannis works at the school. Maria and Giannis live in the same block of flats.",
+   "tr": "Maria tiyatroda, Giannis okulda çalışıyor. Maria ile Giannis aynı apartmanda oturuyor."
+  },
+  "explain": {
+   "en": "One person takes -ει (δουλεύει). Two people joined by και take the plural -ουν (μένουν).",
+   "tr": "Tek kişi -ει alır (δουλεύει). και ile bağlanan iki kişi çoğul -ουν alır (μένουν)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-sv-pronouns",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03",
+   "forms"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "syntax.agreement"
+  ],
+  "text": "Εγώ γράφω ένα μήνυμα και εσύ {1} ένα βιβλίο. Ο διευθυντής {2} ένα έντυπο.",
+  "answer": {
+   "1": [
+    "διαβάζεις"
+   ],
+   "2": [
+    "συμπληρώνει"
+   ]
+  },
+  "options": {
+   "1": [
+    "διαβάζεις",
+    "διαβάζει",
+    "διαβάζω"
+   ],
+   "2": [
+    "συμπληρώνει",
+    "συμπληρώνουν",
+    "συμπληρώνεις"
+   ]
+  },
+  "translation": {
+   "en": "I am writing a message and you are reading a book. The manager is filling in a form.",
+   "tr": "Ben bir mesaj yazıyorum, sen de bir kitap okuyorsun. Müdür bir form dolduruyor."
+  },
+  "explain": {
+   "en": "εσύ takes -εις: διαβάζεις. Ο διευθυντής is one person you talk about: συμπληρώνει. Here εγώ and εσύ are used to show the contrast.",
+   "tr": "εσύ -εις alır: διαβάζεις. Ο διευθυντής hakkında konuşulan tek kişi: συμπληρώνει. Burada εγώ ve εσύ karşıtlığı vurgulamak için kullanılıyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-sv-who",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "«Στον Πειραιά δουλεύει ο διευθυντής.» Ποιος δουλεύει;",
+   "en": "«Στον Πειραιά δουλεύει ο διευθυντής.» Who works?",
+   "tr": "«Στον Πειραιά δουλεύει ο διευθυντής.» Kim çalışıyor?"
+  },
+  "options": [
+   "Ο διευθυντής.",
+   "Ο Πειραιάς.",
+   "Εγώ."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The subject is in the nominative (ο διευθυντής), even when it comes after the verb. Στον Πειραιά only says where.",
+   "tr": "Özne fiilden sonra gelse de yalın hâldedir (ο διευθυντής). Στον Πειραιά yalnızca yeri söyler."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-sv-drop-pronoun",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Μιλάτε μόνο για εσάς. Ποια πρόταση είναι η πιο φυσική;",
+   "en": "You are talking only about yourself. Which sentence is the most natural?",
+   "tr": "Yalnızca kendinden bahsediyorsun. Hangi cümle en doğal?"
+  },
+  "options": [
+   "Εγώ μένω στην Αθήνα και εγώ δουλεύω στον Πειραιά.",
+   "Μένω στην Αθήνα και δουλεύω στον Πειραιά.",
+   "Μένω στην Αθήνα και δουλεύεις στον Πειραιά."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The ending -ω already means «I», so εγώ is normally left out. δουλεύεις would mean «you work».",
+   "tr": "-ω eki zaten «ben» demek, bu yüzden εγώ genellikle söylenmez. δουλεύεις «sen çalışıyorsun» demek olur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-an-names",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.article",
+   "case.nominative"
+  ],
+  "text": "{1} Γιώργος δουλεύει εδώ. {2} Άννα μένει στον Πειραιά.",
+  "answer": {
+   "1": [
+    "Ο"
+   ],
+   "2": [
+    "Η"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ο",
+    "Τον",
+    "Το"
+   ],
+   "2": [
+    "Η",
+    "Την",
+    "Ο"
+   ]
+  },
+  "translation": {
+   "en": "Giorgos works here. Anna lives in Piraeus.",
+   "tr": "Giorgos burada çalışıyor. Anna Pire'de oturuyor."
+  },
+  "explain": {
+   "en": "Greek puts the article before a person's name. As the subject, a man's name takes ο and a woman's name takes η.",
+   "tr": "Yunancada kişi adının önüne artikel gelir. Özne olunca erkek adı ο, kadın adı η alır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-an-days",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.article",
+   "case.accusative"
+  ],
+  "text": "Δουλεύω {1} Δευτέρα και {2} Σάββατο. {3} Κυριακή δεν δουλεύω ποτέ.",
+  "answer": {
+   "1": [
+    "τη"
+   ],
+   "2": [
+    "το"
+   ],
+   "3": [
+    "Την"
+   ]
+  },
+  "options": {
+   "1": [
+    "τη",
+    "η",
+    "στη"
+   ],
+   "2": [
+    "το",
+    "τον",
+    "στην"
+   ],
+   "3": [
+    "Την",
+    "Η",
+    "Το"
+   ]
+  },
+  "translation": {
+   "en": "I work on Mondays and Saturdays. I never work on Sundays.",
+   "tr": "Pazartesi ve cumartesi günleri çalışıyorum. Pazar günleri hiç çalışmıyorum."
+  },
+  "explain": {
+   "en": "«On» a day is just the accusative article, without σε: τη Δευτέρα, το Σάββατο, την Κυριακή.",
+   "tr": "«Pazartesi günü» gibi bir gün söylerken σε kullanılmaz; yalnızca belirtme hâlindeki artikel gelir: τη Δευτέρα, το Σάββατο, την Κυριακή."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-an-call-name",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.article",
+   "case.vocative"
+  ],
+  "text": "— Γεια σου, {1}! — Γεια σου! Αυτός είναι {2}.",
+  "answer": {
+   "1": [
+    "Νίκο"
+   ],
+   "2": [
+    "ο Γιάννης"
+   ]
+  },
+  "options": {
+   "1": [
+    "Νίκο",
+    "ο Νίκος",
+    "τον Νίκο"
+   ],
+   "2": [
+    "ο Γιάννης",
+    "τον Γιάννη",
+    "το Γιάννη"
+   ]
+  },
+  "translation": {
+   "en": "Hi, Nikos! Hi! This is Giannis.",
+   "tr": "Merhaba Nikos! Merhaba! Bu Giannis."
+  },
+  "explain": {
+   "en": "When you call someone, drop the article: Νίκο. When you introduce someone after είναι, keep it, in the nominative: ο Γιάννης.",
+   "tr": "Birine seslenirken artikel kullanılmaz: Νίκο. είναι ile birini tanıtırken artikel kalır ve yalın hâldedir: ο Γιάννης."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-an-countries",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.article",
+   "case.accusative"
+  ],
+  "text": "Η Ζεϊνέπ είναι από {1} Τουρκία, αλλά τώρα μένει {2} Ελλάδα.",
+  "answer": {
+   "1": [
+    "την"
+   ],
+   "2": [
+    "στην"
+   ]
+  },
+  "options": {
+   "1": [
+    "την",
+    "η",
+    "τον"
+   ],
+   "2": [
+    "στην",
+    "στον",
+    "στο"
+   ]
+  },
+  "translation": {
+   "en": "Zeynep is from Turkey, but now she lives in Greece.",
+   "tr": "Zeynep Türkiyeli, ama şimdi Yunanistan'da oturuyor."
+  },
+  "explain": {
+   "en": "Countries take the article. Η Τουρκία and η Ελλάδα are feminine: after από it is την, and σε + την joins into στην.",
+   "tr": "Ülke adları artikel alır. η Τουρκία ve η Ελλάδα dişildir: από'dan sonra την gelir, σε + την birleşip στην olur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l03-an-greeting",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Λέτε «γεια» στη Μαρία. Τι λέτε;",
+   "en": "You are saying hi to Maria. What do you say?",
+   "tr": "Maria'ya selam veriyorsun. Ne dersin?"
+  },
+  "options": [
+   "Γεια σου, η Μαρία!",
+   "Γεια σου, τη Μαρία!",
+   "Γεια σου, Μαρία!"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "When you speak to someone directly, the name has no article.",
+   "tr": "Birine doğrudan seslenirken ismin önüne artikel gelmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-03",
+   "by": "sonnet-draft"
+  }
+ }
+]

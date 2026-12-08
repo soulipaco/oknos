@@ -1,0 +1,382 @@
+[
+  {
+    "id": "l01-pou",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "πού",
+    "pos": "adv",
+    "en": "where",
+    "tr": "nerede; nereye",
+    "lemma": "πού",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Γεια σου! Πού είσαι;",
+      "en": "Hi! Where are you?",
+      "tr": "Selam! Neredesin?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-pos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "πώς",
+    "pos": "adv",
+    "en": "how",
+    "tr": "nasıl",
+    "lemma": "πώς",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Καλημέρα! Πώς είσαι;",
+      "en": "Good morning! How are you?",
+      "tr": "Günaydın! Nasılsın?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-legomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "λέγομαι",
+    "pos": "verb",
+    "en": "to be called (λέγομαι … = my name is …)",
+    "tr": "adı … olmak (λέγομαι … = adım …)",
+    "lemma": "λέγομαι",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Καλησπέρα σας. Λέγομαι Ντενίζ.",
+      "en": "Good evening. My name is Deniz.",
+      "tr": "İyi akşamlar. Adım Deniz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-sygnomi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "η συγνώμη",
+    "pos": "noun",
+    "gender": "f",
+    "en": "apology; sorry; excuse me",
+    "tr": "özür; pardon; affedersiniz",
+    "lemma": "συγνώμη",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Συγνώμη, από πού είστε;",
+      "en": "Excuse me, where are you from?",
+      "tr": "Affedersiniz, nerelisiniz?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-synchoro",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "συγχωρώ",
+    "pos": "verb",
+    "en": "to forgive; to excuse (με συγχωρείς / με συγχωρείτε = excuse me, informal / formal)",
+    "tr": "affetmek; bağışlamak (με συγχωρείς / με συγχωρείτε = affedersin / affedersiniz)",
+    "lemma": "συγχωρώ",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Με συγχωρείτε, κυρία. Πώς σας λένε;",
+      "en": "Excuse me, madam. What is your name?",
+      "tr": "Affedersiniz hanımefendi. Adınız ne?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-chairomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "χαίρομαι",
+    "pos": "verb",
+    "en": "to be glad; to enjoy",
+    "tr": "sevinmek; memnun olmak",
+    "lemma": "χαίρομαι",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Είσαι εδώ! Χαίρομαι πολύ!",
+      "en": "You're here! I'm so glad!",
+      "tr": "Buradasın! Çok sevindim!"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-allou",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "αλλού",
+    "pos": "adv",
+    "en": "elsewhere; somewhere else",
+    "tr": "başka yerde; başka yere",
+    "lemma": "αλλού",
+    "topics": [
+      "stage:lesson-01"
+    ],
+    "example": {
+      "el": "Όχι εδώ, αλλού.",
+      "en": "Not here, somewhere else.",
+      "tr": "Burada değil, başka yerde."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-loipon",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "λοιπόν",
+    "pos": "adv",
+    "en": "so; well; then",
+    "tr": "peki; öyleyse",
+    "lemma": "λοιπόν",
+    "topics": [
+      "stage:lesson-01",
+      "greetings"
+    ],
+    "example": {
+      "el": "Λοιπόν, από πού είσαι;",
+      "en": "So, where are you from?",
+      "tr": "Peki, nerelisin?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-diladi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "δηλαδή",
+    "pos": "adv",
+    "en": "that is; in other words",
+    "tr": "yani",
+    "lemma": "δηλαδή",
+    "topics": [
+      "stage:lesson-01"
+    ],
+    "example": {
+      "el": "Είμαι από τη Σμύρνη, δηλαδή από την Τουρκία.",
+      "en": "I'm from Izmir, that is, from Turkey.",
+      "tr": "İzmirliyim, yani Türkiye'denim."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-lexi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "η λέξη",
+    "pos": "noun",
+    "gender": "f",
+    "en": "word",
+    "tr": "kelime; sözcük",
+    "lemma": "λέξη",
+    "topics": [
+      "stage:lesson-01",
+      "school"
+    ],
+    "example": {
+      "el": "Το «ευχαριστώ» είναι μια ωραία λέξη.",
+      "en": "“Ευχαριστώ” (thank you) is a nice word.",
+      "tr": "“Ευχαριστώ” (teşekkür ederim) güzel bir kelime."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-frasi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "η φράση",
+    "pos": "noun",
+    "gender": "f",
+    "en": "phrase; expression",
+    "tr": "ifade; söz öbeği",
+    "lemma": "φράση",
+    "topics": [
+      "stage:lesson-01",
+      "school"
+    ],
+    "example": {
+      "el": "Το «χαίρω πολύ» είναι μια φράση, όχι μια λέξη.",
+      "en": "“Χαίρω πολύ” (nice to meet you) is a phrase, not a word.",
+      "tr": "“Χαίρω πολύ” (memnun oldum) bir ifade, kelime değil."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-taxi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "η τάξη",
+    "pos": "noun",
+    "gender": "f",
+    "en": "class; classroom; order",
+    "tr": "sınıf; düzen",
+    "lemma": "τάξη",
+    "topics": [
+      "stage:lesson-01",
+      "school"
+    ],
+    "example": {
+      "el": "Εδώ είναι η τάξη.",
+      "en": "Here is the classroom.",
+      "tr": "Sınıf burada."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-tetradio",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "το τετράδιο",
+    "pos": "noun",
+    "gender": "n",
+    "en": "notebook; exercise book",
+    "tr": "defter",
+    "lemma": "τετράδιο",
+    "topics": [
+      "stage:lesson-01",
+      "school"
+    ],
+    "example": {
+      "el": "Να το τετράδιο! — Ευχαριστώ!",
+      "en": "Here's the notebook! — Thank you!",
+      "tr": "İşte defter! — Teşekkür ederim!"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-thranio",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "το θρανίο",
+    "pos": "noun",
+    "gender": "n",
+    "en": "school desk",
+    "tr": "okul sırası",
+    "lemma": "θρανίο",
+    "topics": [
+      "stage:lesson-01",
+      "school"
+    ],
+    "example": {
+      "el": "Το θρανίο είναι εδώ.",
+      "en": "The desk is here.",
+      "tr": "Sıra burada."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l01-kimolia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A1",
+    "el": "η κιμωλία",
+    "pos": "noun",
+    "gender": "f",
+    "en": "chalk",
+    "tr": "tebeşir",
+    "lemma": "κιμωλία",
+    "topics": [
+      "stage:lesson-01",
+      "school"
+    ],
+    "example": {
+      "el": "Συγνώμη, πού είναι η κιμωλία;",
+      "en": "Excuse me, where is the chalk?",
+      "tr": "Affedersiniz, tebeşir nerede?"
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-01",
+      "by": "sonnet-draft"
+    }
+  }
+]

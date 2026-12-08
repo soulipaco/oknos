@@ -1,0 +1,665 @@
+[
+ {
+  "id": "l09-michani",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η μηχανή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μηχανή",
+  "en": "machine; engine; motorbike",
+  "tr": "makine; motor; motosiklet",
+  "example": {
+   "el": "Θέλω μια καινούρια μηχανή για καφέ.",
+   "en": "I want a new coffee machine.",
+   "tr": "Yeni bir kahve makinesi istiyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-klimatistiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το κλιματιστικό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κλιματιστικό",
+  "en": "air conditioner",
+  "tr": "klima",
+  "example": {
+   "el": "Το κλιματιστικό είναι καινούριο.",
+   "en": "The air conditioner is new.",
+   "tr": "Klima yeni."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-blenter",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το μπλέντερ",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "μπλέντερ",
+  "en": "blender",
+  "tr": "blender",
+  "example": {
+   "el": "Αγοράζω ένα μικρό μπλέντερ.",
+   "en": "I am buying a small blender.",
+   "tr": "Küçük bir blender alıyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-aporrypantiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το απορρυπαντικό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "απορρυπαντικό",
+  "en": "detergent",
+  "tr": "deterjan",
+  "example": {
+   "el": "Θέλω απορρυπαντικό για το πλυντήριο.",
+   "en": "I want some detergent for the washing machine.",
+   "tr": "Çamaşır makinesi için deterjan istiyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-sapouni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το σαπούνι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σαπούνι",
+  "en": "soap",
+  "tr": "sabun",
+  "example": {
+   "el": "Αυτό το σαπούνι είναι πολύ καλό.",
+   "en": "This soap is very good.",
+   "tr": "Bu sabun çok iyi."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-sfoungari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το σφουγγάρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σφουγγάρι",
+  "en": "sponge",
+  "tr": "sünger",
+  "example": {
+   "el": "Πλένω το ψυγείο με ένα σφουγγάρι.",
+   "en": "I wash the fridge with a sponge.",
+   "tr": "Buzdolabını bir süngerle yıkıyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-sampouan",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το σαμπουάν",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σαμπουάν",
+  "en": "shampoo",
+  "tr": "şampuan",
+  "example": {
+   "el": "Πού είναι το σαμπουάν μου;",
+   "en": "Where is my shampoo?",
+   "tr": "Şampuanım nerede?"
+  },
+  "topics": [
+   "stage:lesson-09",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-odontokrema",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η οδοντόκρεμα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "οδοντόκρεμα",
+  "en": "toothpaste",
+  "tr": "diş macunu",
+  "example": {
+   "el": "Θέλω μια οδοντόκρεμα, παρακαλώ.",
+   "en": "I'd like a tube of toothpaste, please.",
+   "tr": "Bir diş macunu istiyorum, lütfen."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-pleno",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πλένω",
+  "pos": "verb",
+  "lemma": "πλένω",
+  "en": "to wash",
+  "tr": "yıkamak",
+  "example": {
+   "el": "Το Σάββατο πλένω το αυτοκίνητό μου.",
+   "en": "On Saturdays I wash my car.",
+   "tr": "Cumartesi günü arabamı yıkıyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-skoupizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "σκουπίζω",
+  "pos": "verb",
+  "lemma": "σκουπίζω",
+  "en": "to sweep, to vacuum; to wipe, to dry",
+  "tr": "süpürmek; silmek, kurulamak",
+  "example": {
+   "el": "Κάθε πρωί σκουπίζω το σπίτι.",
+   "en": "Every morning I sweep the house.",
+   "tr": "Her sabah evi süpürüyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-psonizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ψωνίζω",
+  "pos": "verb",
+  "lemma": "ψωνίζω",
+  "en": "to shop; to do the shopping",
+  "tr": "alışveriş yapmak",
+  "example": {
+   "el": "Συχνά ψωνίζω από το σούπερ μάρκετ.",
+   "en": "I often shop at the supermarket.",
+   "tr": "Sık sık süpermarketten alışveriş yapıyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-vazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "βάζω",
+  "pos": "verb",
+  "lemma": "βάζω",
+  "en": "to put; to put on",
+  "tr": "koymak; giymek; takmak",
+  "example": {
+   "el": "Βάζω το γάλα στο ψυγείο.",
+   "en": "I put the milk in the fridge.",
+   "tr": "Sütü buzdolabına koyuyorum."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-syrtari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το συρτάρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "συρτάρι",
+  "en": "drawer",
+  "tr": "çekmece",
+  "example": {
+   "el": "Το σαπούνι είναι στο συρτάρι.",
+   "en": "The soap is in the drawer.",
+   "tr": "Sabun çekmecede."
+  },
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-prota",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πρώτα",
+  "pos": "adv",
+  "lemma": "πρώτα",
+  "en": "first; first of all",
+  "tr": "önce; ilk olarak",
+  "example": {
+   "el": "Το πρωί πρώτα πίνω έναν καφέ.",
+   "en": "In the morning I first drink a coffee.",
+   "tr": "Sabah önce bir kahve içiyorum."
+  },
+  "topics": [
+   "stage:lesson-09"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-ystera",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ύστερα",
+  "pos": "adv",
+  "lemma": "ύστερα",
+  "en": "then; afterwards",
+  "tr": "sonra",
+  "example": {
+   "el": "Τρώω και ύστερα διαβάζω.",
+   "en": "I eat and then I read.",
+   "tr": "Yemek yiyorum, sonra okuyorum."
+  },
+  "topics": [
+   "stage:lesson-09"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-tote",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τότε",
+  "pos": "adv",
+  "lemma": "τότε",
+  "en": "then, in that case; at that time",
+  "tr": "o zaman; öyleyse",
+  "example": {
+   "el": "Δεν θέλεις καφέ; Τότε τι θέλεις;",
+   "en": "You don't want coffee? Then what do you want?",
+   "tr": "Kahve istemiyor musun? O zaman ne istiyorsun?"
+  },
+  "topics": [
+   "stage:lesson-09"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-wo-front-object",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.word_order",
+   "case.accusative"
+  ],
+  "text": "{1} καφέ θέλω, όχι το τσάι. {2} σούπα τρώει ο Νίκος, όχι τη σαλάτα.",
+  "answer": {
+   "1": [
+    "Τον"
+   ],
+   "2": [
+    "Τη"
+   ]
+  },
+  "options": {
+   "1": [
+    "Τον",
+    "Ο",
+    "Το"
+   ],
+   "2": [
+    "Τη",
+    "Η",
+    "Το"
+   ]
+  },
+  "translation": {
+   "en": "It's the coffee I want, not the tea. It's the soup Nikos is eating, not the salad.",
+   "tr": "Kahveyi istiyorum, çayı değil. Nikos çorbayı yiyor, salatayı değil."
+  },
+  "explain": {
+   "en": "An object can come first for emphasis, but it stays in the accusative: τον καφέ, τη σούπα. Ο and Η are nominative, the form of the subject.",
+   "tr": "Nesne vurgu için başa gelebilir, ama -i hâlinde kalır: τον καφέ, τη σούπα. Ο ve Η yalın hâldir, yani öznenin biçimidir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-wo-question",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-09",
+   "shops"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ερώτηση είναι σωστή;",
+   "en": "Which question is correct for “Where does Eleni shop?”",
+   "tr": "“Eleni nereden alışveriş yapıyor?” için hangi soru doğru?"
+  },
+  "options": [
+   "Πού η Ελένη ψωνίζει;",
+   "Πού ψωνίζει η Ελένη;",
+   "Ψωνίζει πού η Ελένη;"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The question word goes first and the verb comes right after it, before the subject: Πού ψωνίζει η Ελένη;",
+   "tr": "Soru sözcüğü başa gelir, fiil hemen ardından, özneden önce gelir: Πού ψωνίζει η Ελένη;"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which question is correct for “Where does Eleni shop?”",
+   "tr": "“Eleni nereden alışveriş yapıyor?” için hangi soru doğru?"
+  }
+ },
+ {
+  "id": "l09-wo-negative",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση είναι σωστή;",
+   "en": "Which sentence is correct for “Anna does not wash the car”?",
+   "tr": "“Anna arabayı yıkamıyor” için hangi cümle doğru?"
+  },
+  "options": [
+   "Δεν η Άννα πλένει το αυτοκίνητο.",
+   "Η Άννα πλένει δεν το αυτοκίνητο.",
+   "Η Άννα δεν πλένει το αυτοκίνητο."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "Δεν stands directly before the verb: η Άννα δεν πλένει.",
+   "tr": "Δεν fiilin hemen önünde durur: η Άννα δεν πλένει."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Which sentence is correct for “Anna does not wash the car”?",
+   "tr": "“Anna arabayı yıkamıyor” için hangi cümle doğru?"
+  }
+ },
+ {
+  "id": "l09-wo-noun-phrase",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-09",
+   "home"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.word_order"
+  ],
+  "text": "— Πού είναι {1}; — Σε {2}.",
+  "answer": {
+   "1": [
+    "το σαπούνι μου"
+   ],
+   "2": [
+    "ένα μεγάλο συρτάρι"
+   ]
+  },
+  "options": {
+   "1": [
+    "το σαπούνι μου",
+    "μου το σαπούνι",
+    "το μου σαπούνι"
+   ],
+   "2": [
+    "ένα μεγάλο συρτάρι",
+    "μεγάλο ένα συρτάρι",
+    "συρτάρι ένα μεγάλο"
+   ]
+  },
+  "translation": {
+   "en": "— Where is my soap? — In a big drawer.",
+   "tr": "— Sabunum nerede? — Büyük bir çekmecede."
+  },
+  "explain": {
+   "en": "The possessive μου comes after the noun. The article comes first, then the adjective, then the noun: ένα μεγάλο συρτάρι.",
+   "tr": "İyelik sözcüğü μου isimden sonra gelir. Önce artikel, sonra sıfat, sonra isim gelir: ένα μεγάλο συρτάρι."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-wo-answers",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-09"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω ερωτήσεις και απαντήσεις.",
+   "en": "Match the questions with the answers.",
+   "tr": "Soruları cevaplarla eşleştir."
+  },
+  "left": [
+   "Ποιον περιμένεις;",
+   "Τι περιμένεις;",
+   "Πού περιμένεις;",
+   "Ποιος περιμένει;"
+  ],
+  "right": [
+   "Στην πλατεία περιμένω.",
+   "Η Ελένη περιμένει.",
+   "Τον Νίκο περιμένω.",
+   "Το λεωφορείο περιμένω."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The answer can start with the new information: the person (τον Νίκο), the thing (το λεωφορείο), the place (στην πλατεία) or the subject (η Ελένη). A moved object stays in the accusative.",
+   "tr": "Cevap yeni bilgiyle başlayabilir: kişi (τον Νίκο), şey (το λεωφορείο), yer (στην πλατεία) ya da özne (η Ελένη). Başa alınan nesne -i hâlinde kalır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l09-wo-who-waits",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-09"
+  ],
+  "rubric": {
+   "el": "Διαβάζω και διαλέγω το σωστό.",
+   "en": "Read and choose the right answer.",
+   "tr": "Oku ve doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "«Τη Μαρία περιμένει ο Νίκος.» Ποιος περιμένει;",
+   "en": "“Τη Μαρία περιμένει ο Νίκος.” Who is waiting?",
+   "tr": "“Τη Μαρία περιμένει ο Νίκος.” Bekleyen kim?"
+  },
+  "options": [
+   "Ο Νίκος.",
+   "Η Μαρία.",
+   "Ο Νίκος και η Μαρία."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The case shows who does what, not the place in the sentence: τη Μαρία is accusative (the object), ο Νίκος is nominative (the subject).",
+   "tr": "Kimin ne yaptığını cümledeki yer değil, hâl gösterir: τη Μαρία -i hâlindedir (nesne), ο Νίκος yalın hâldedir (özne)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-09",
+   "by": "sonnet-draft"
+  }
+ }
+]

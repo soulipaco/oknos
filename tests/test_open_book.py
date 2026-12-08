@@ -53,10 +53,10 @@ def test_a_fresh_learner_starts_by_reading_the_first_chapter(open_book, full_cat
 
 def test_every_stage_of_the_oknos_book_has_a_chapter(full_catalog):
     cur = curriculum.available(full_catalog)["oknos-book"]
-    assert len(cur.stages) == 26
+    assert len([s for s in cur.stages if not s.optional]) == 26  # and three optional history chapters (oknos-book-extra)
     for stage in cur.stages:
         found = full_catalog.chapters.get((cur.id, stage.id))
-        assert found is not None and found[0].id == "oknos-book", stage.id
+        assert found is not None and found[0].id == ("oknos-book-extra" if stage.optional else "oknos-book"), stage.id
         assert found[1].level == stage.level
     assert not [p for p in full_catalog.problems if "oknos-book" in p]
     book = paths.CONTENT_DIR / "open" / "oknos-book"

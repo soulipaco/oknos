@@ -122,6 +122,9 @@ class Stage(Strict):
     review_of: list[str] = []        # a review stage: the stages it consolidates
     include: list[Rule] = []
     can_do: list[Words] = []         # what the learner can do after it, in plain words
+    # an optional stage (a short history chapter after a lesson): it never blocks the next stage;
+    # its items join practice once the learner has passed it, its chapter read first as usual
+    optional: bool = False
 
 
 class Pool(Strict):
@@ -437,12 +440,16 @@ def progress(conn: sqlite3.Connection, catalog: Catalog, cur: Curriculum | None 
                        "tasks": per[i]["other"], "extra_from_pool": per[i]["pool"], "core": len(keys), "learned": learned, "secure": secure, "tried": tried,
                        "share": round(share, 3), "passed_check": s.id in passed, "mastered": done,
                        "can_do": [c.model_dump() for c in s.can_do]})
-        if current is None and not done:
+        if current is None and not done and not s.optional:
             current = i
     if current is None:
         current = len(cur.stages) - 1
-    for st in stages:
-        st["state"] = "done" if st["order"] < current else "current" if st["order"] == current else "locked"
+    for st, s in zip(stages, cur.stages):
+        st["optional"] = s.optional
+        if s.optional:  # never "current": done when mastered, else open once reached
+            st["state"] = "done" if st["mastered"] else "optional" if st["order"] < current else "locked"
+        else:
+            st["state"] = "done" if st["order"] < current else "current" if st["order"] == current else "locked"
     # a stage reached but not yet mastered stays "current"; earlier stages may be mastered ahead of time
     return Progress(curriculum=cur, current=current, stages=stages, assigned=assigned, pooled=pooled, taught=taught)
 

@@ -1,0 +1,725 @@
+[
+ {
+  "id": "h03-parelthon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το παρελθόν",
+  "pos": "noun",
+  "en": "the past",
+  "tr": "geçmiş",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "παρελθόν",
+  "gender": "n",
+  "example": {
+   "el": "Ο παππούς μου μιλάει συχνά για το παρελθόν.",
+   "en": "My grandfather often talks about the past.",
+   "tr": "Dedem sık sık geçmişten söz eder."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-synoro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το σύνορο",
+  "pos": "noun",
+  "en": "border (often plural: τα σύνορα)",
+  "tr": "sınır (çoğunlukla çoğul: τα σύνορα)",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "σύνορο",
+  "gender": "n",
+  "example": {
+   "el": "Το λεωφορείο περνάει τα σύνορα το πρωί.",
+   "en": "The bus crosses the border in the morning.",
+   "tr": "Otobüs sabah sınırı geçiyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-prosfygas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ο πρόσφυγας",
+  "pos": "noun",
+  "en": "refugee",
+  "tr": "mülteci; göçmen",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "πρόσφυγας",
+  "gender": "m",
+  "example": {
+   "el": "Πολλοί πρόσφυγες ήρθαν στον Πειραιά.",
+   "en": "Many refugees came to Piraeus.",
+   "tr": "Pek çok mülteci Pire'ye geldi."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-antallagi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η ανταλλαγή",
+  "pos": "noun",
+  "en": "exchange",
+  "tr": "değişim; mübadele",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "ανταλλαγή",
+  "gender": "f",
+  "example": {
+   "el": "Το σχολείο μας κάνει ανταλλαγή μαθητών με ένα σχολείο στην Τουρκία.",
+   "en": "Our school does a pupil exchange with a school in Turkey.",
+   "tr": "Okulumuz Türkiye'deki bir okulla öğrenci değişimi yapıyor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-katochi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η κατοχή",
+  "pos": "noun",
+  "en": "occupation (of a country by a foreign army)",
+  "tr": "işgal",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "κατοχή",
+  "gender": "f",
+  "example": {
+   "el": "Στην κατοχή η ζωή ήταν πολύ δύσκολη.",
+   "en": "Life was very hard during the occupation.",
+   "tr": "İşgal sırasında hayat çok zordu."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-diktatoria",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η δικτατορία",
+  "pos": "noun",
+  "en": "dictatorship",
+  "tr": "diktatörlük",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "δικτατορία",
+  "gender": "f",
+  "example": {
+   "el": "Σε μια δικτατορία δεν υπάρχει ελευθερία.",
+   "en": "In a dictatorship there is no freedom.",
+   "tr": "Bir diktatörlükte özgürlük yoktur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-poiitis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ο ποιητής / η ποιήτρια",
+  "pos": "noun",
+  "en": "poet",
+  "tr": "şair",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "ποιητής",
+  "gender": "m",
+  "example": {
+   "el": "Αυτός ο ποιητής είναι από την Κρήτη.",
+   "en": "This poet is from Crete.",
+   "tr": "Bu şair Giritli."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-gnostos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "γνωστός / γνωστή / γνωστό",
+  "pos": "adj",
+  "en": "well-known; familiar",
+  "tr": "tanınmış; bilinen",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "γνωστός",
+  "example": {
+   "el": "Αυτό το τραγούδι είναι πολύ γνωστό στην Ελλάδα.",
+   "en": "This song is very well known in Greece.",
+   "tr": "Bu şarkı Yunanistan'da çok bilinir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-onomazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ονομάζω",
+  "pos": "verb",
+  "en": "to name; to call",
+  "tr": "adlandırmak; ad vermek",
+  "topics": [
+   "stage:history-03"
+  ],
+  "lemma": "ονομάζω",
+  "example": {
+   "el": "Το νέο πάρκο θα το ονομάσουν «Πάρκο της Ειρήνης».",
+   "en": "They will name the new park «Peace Park».",
+   "tr": "Yeni parka «Barış Parkı» adını verecekler."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-q-capital",
+  "type": "mcq",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.mcq",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ήταν η πρώτη πρωτεύουσα του νέου ελληνικού κράτους;",
+   "en": "What was the first capital of the new Greek state?",
+   "tr": "Yeni Yunan devletinin ilk başkenti neresiydi?"
+  },
+  "options": [
+   "Η Αθήνα.",
+   "Το Ναύπλιο.",
+   "Η Θεσσαλονίκη."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Η πρώτη πρωτεύουσα ήταν το Ναύπλιο». Athens became the capital after it, in 1834.",
+   "tr": "«Η πρώτη πρωτεύουσα ήταν το Ναύπλιο». Atina ondan sonra, 1834'te başkent oldu."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-q-tf",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "A2",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο Σπύρος Λούης κέρδισε τον μαραθώνιο το 1896.",
+    "en": "Spyros Louis won the marathon in 1896.",
+    "tr": "Spyros Louis 1896'da maratonu kazandı.",
+    "answer": true
+   },
+   {
+    "el": "Η κατοχή άρχισε το 1967.",
+    "en": "The occupation began in 1967.",
+    "tr": "İşgal 1967'de başladı.",
+    "answer": false
+   },
+   {
+    "el": "Ο Σεφέρης και ο Ελύτης ήταν ποιητές.",
+    "en": "Seferis and Elytis were poets.",
+    "tr": "Seferis ve Elytis şairdi.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "Louis won in 1896. The occupation lasted «από το 1941 μέχρι το 1944»; 1967 is when the dictatorship began. Seferis and Elytis are «οι ποιητές».",
+   "tr": "Louis 1896'da kazandı. İşgal «από το 1941 μέχρι το 1944» sürdü; 1967 diktatörlüğün başladığı yıl. Seferis ve Elytis şairdi («οι ποιητές»)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-try-when",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "text": "{1} 1896 έγιναν Ολυμπιακοί Αγώνες στην Αθήνα. {2} 28 Οκτωβρίου έχουμε παρέλαση. {3} 20ό αιώνα ο Σεφέρης πήρε το Νόμπελ.",
+  "answer": {
+   "1": [
+    "Το"
+   ],
+   "2": [
+    "Στις"
+   ],
+   "3": [
+    "Τον"
+   ]
+  },
+  "options": {
+   "1": [
+    "Το",
+    "Τη",
+    "Στις"
+   ],
+   "2": [
+    "Στις",
+    "Στον",
+    "Το"
+   ],
+   "3": [
+    "Τον",
+    "Ο",
+    "Στις"
+   ]
+  },
+  "translation": {
+   "en": "In 1896 Olympic Games were held in Athens. On 28 October we have a parade. In the 20th century Seferis won the Nobel Prize.",
+   "tr": "1896'da Atina'da Olimpiyat Oyunları yapıldı. 28 Ekim'de geçit töreni olur. 20. yüzyılda Seferis Nobel aldı."
+  },
+  "explain": {
+   "en": "A year takes το. A day of the month takes στις. A century is in the accusative: τον 20ό αιώνα (ο is the subject form).",
+   "tr": "Yılın önüne το gelir. Ayın günü için στις kullanılır. Yüzyıl -i hâlindedir: τον 20ό αιώνα (ο yalın hâldir)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-try-century",
+  "type": "categorise",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.era",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Σε ποιον αιώνα έγινε το καθένα;",
+   "en": "In which century did each one happen?",
+   "tr": "Her biri hangi yüzyılda oldu?"
+  },
+  "categories": [
+   "19ος αιώνας",
+   "20ός αιώνας",
+   "21ος αιώνας"
+  ],
+  "items": [
+   "η Αθήνα γίνεται πρωτεύουσα",
+   "η ανταλλαγή πληθυσμών",
+   "ο Σπύρος Λούης κερδίζει τον μαραθώνιο",
+   "οι Έλληνες αρχίζουν να πληρώνουν σε ευρώ",
+   "το «Όχι» στην Ιταλία",
+   "η δημοκρατία γυρίζει μετά τη δικτατορία"
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   2,
+   1,
+   1
+  ],
+  "explain": {
+   "en": "19th century: Athens becomes the capital (1834) and Louis wins (1896). 20th: the exchange (1923), the «No» (1940) and the return of democracy (1974). 21st: paying in euros (2002).",
+   "tr": "19. yüzyıl: Atina'nın başkent olması (1834) ve Louis'nin zaferi (1896). 20. yüzyıl: mübadele (1923), «Hayır» (1940) ve demokrasinin dönüşü (1974). 21. yüzyıl: euro ile ödeme (2002)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-try-era",
+  "type": "categorise",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.era",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε πρόσωπο ή γεγονός στη σωστή εποχή.",
+   "en": "Put each person or event in the right era.",
+   "tr": "Her kişiyi ya da olayı doğru döneme yerleştir."
+  },
+  "categories": [
+   "αρχαία εποχή",
+   "ελληνιστική και ρωμαϊκή εποχή",
+   "βυζαντινή εποχή",
+   "οθωμανική εποχή",
+   "νεότερη Ελλάδα"
+  ],
+  "items": [
+   "ο Ιουστινιανός",
+   "ο Περικλής",
+   "η Μαρία Κάλλας",
+   "ο Αδριανός",
+   "ο Ρήγας Φεραίος",
+   "ο Σωκράτης",
+   "η Αγία Σοφία χτίζεται",
+   "ο Σπύρος Λούης"
+  ],
+  "answer": [
+   2,
+   0,
+   4,
+   1,
+   3,
+   0,
+   2,
+   4
+  ],
+  "explain": {
+   "en": "Ancient: Pericles and Socrates (5th century BC). Hellenistic and Roman: Hadrian. Byzantine: Justinian and the building of Hagia Sophia (6th century). Ottoman: Rigas Feraios (18th century). Modern: Callas and Louis.",
+   "tr": "Antik: Perikles ve Sokrates (MÖ 5. yüzyıl). Helenistik ve Roma: Hadrianus. Bizans: Justinianus ve Ayasofya'nın yapımı (6. yüzyıl). Osmanlı: Rigas Feraios (18. yüzyıl). Modern: Callas ve Louis."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-try-people",
+  "type": "match",
+  "skill": "history",
+  "level": "A2",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη των προτάσεων.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Ο Σπύρος Λούης",
+   "Ο Γιώργος Σεφέρης",
+   "Ο Νίκος Καζαντζάκης",
+   "Η Μαρία Κάλλας",
+   "Η Μελίνα Μερκούρη"
+  ],
+  "right": [
+   "έγραψε τον «Ζορμπά».",
+   "τραγούδησε όπερα.",
+   "κέρδισε τον μαραθώνιο.",
+   "έγινε υπουργός Πολιτισμού.",
+   "ήταν ποιητής και πήρε το Νόμπελ."
+  ],
+  "answer": [
+   2,
+   4,
+   0,
+   1,
+   3
+  ],
+  "explain": {
+   "en": "Louis won the marathon; Seferis was a poet with a Nobel Prize; Kazantzakis wrote «Zorba»; Callas sang opera; Mercouri became Minister of Culture.",
+   "tr": "Louis maratonu kazandı; Seferis Nobel almış bir şairdi; Kazancakis «Zorba» romanını yazdı; Callas opera söyledi; Mercouri Kültür Bakanı oldu."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-try-1923",
+  "type": "mcq",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.mcq",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι έγινε το 1923;",
+   "en": "What happened in 1923?",
+   "tr": "1923'te ne oldu?"
+  },
+  "options": [
+   "Η Ελλάδα μπήκε στην ΕΟΚ.",
+   "Η Ελλάδα και η Τουρκία αποφάσισαν ανταλλαγή πληθυσμών.",
+   "Έγιναν οι πρώτοι σύγχρονοι Ολυμπιακοί Αγώνες."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "In 1923, at Lausanne, the two countries agreed on a population exchange. The EEC is 1981 and the first modern Games are 1896.",
+   "tr": "1923'te Lozan'da iki ülke nüfus mübadelesine karar verdi. AET'ye giriş 1981, ilk modern Oyunlar 1896."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-p-democracy",
+  "type": "mcq",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.mcq",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πότε γύρισε η δημοκρατία στην Ελλάδα μετά τη δικτατορία;",
+   "en": "When did democracy return to Greece after the dictatorship?",
+   "tr": "Diktatörlükten sonra demokrasi Yunanistan'a ne zaman döndü?"
+  },
+  "options": [
+   "Το 1967.",
+   "Το 1974.",
+   "Το 1981."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The dictatorship began in 1967 and democracy returned in 1974. In 1981 Greece joined the EEC.",
+   "tr": "Diktatörlük 1967'de başladı, demokrasi 1974'te döndü. 1981'de Yunanistan AET'ye girdi."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-p-october",
+  "type": "mcq",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.mcq",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι θυμούνται οι Έλληνες στις 28 Οκτωβρίου;",
+   "en": "What do Greeks remember on 28 October?",
+   "tr": "Yunanlar 28 Ekim'de neyi anar?"
+  },
+  "options": [
+   "Το «Όχι» του 1940.",
+   "Την Επανάσταση του 1821.",
+   "Τους φοιτητές του Πολυτεχνείου."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "28 October is the anniversary of the «No» of 1940. The Revolution of 1821 is celebrated on 25 March, and the Polytechnic is remembered on 17 November.",
+   "tr": "28 Ekim, 1940'taki «Hayır»ın yıl dönümüdür. 1821 Devrimi 25 Mart'ta kutlanır, Politeknik ise 17 Kasım'da anılır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-p-mercouri",
+  "type": "mcq",
+  "skill": "history",
+  "level": "A2",
+  "exam_task": "a2ltr.history.mcq",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ήταν ηθοποιός και μετά υπουργός Πολιτισμού;",
+   "en": "Who was an actress and later Minister of Culture?",
+   "tr": "Kim önce oyuncuydu, sonra Kültür Bakanı oldu?"
+  },
+  "options": [
+   "Η Μαρία Κάλλας.",
+   "Η Μπουμπουλίνα.",
+   "Η Μελίνα Μερκούρη."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "Melina Mercouri. Callas was an opera singer, and Bouboulina fought in the Revolution of 1821.",
+   "tr": "Melina Mercouri. Callas opera sanatçısıydı, Bouboulina ise 1821 Devrimi'nde savaştı."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "h03-p-gap",
+  "type": "gap_bank",
+  "skill": "history",
+  "level": "A2",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω. Μία λέξη περισσεύει.",
+   "en": "Fill in the gaps. One word is not needed.",
+   "tr": "Boşlukları doldur. Bir kelime fazla."
+  },
+  "text": "Το 1922 και το 1923 πολλοί {1} από τη Μικρά Ασία ήρθαν στην Ελλάδα. Από το 1941 μέχρι το 1944 η Ελλάδα έζησε την {2}. Από το 1967 μέχρι το 1974 έζησε μια {3}.",
+  "bank": [
+   "δικτατορία",
+   "πρόσφυγες",
+   "ποιητές",
+   "κατοχή"
+  ],
+  "answer": {
+   "1": "πρόσφυγες",
+   "2": "κατοχή",
+   "3": "δικτατορία"
+  },
+  "translation": {
+   "en": "In 1922 and 1923 many refugees from Asia Minor came to Greece. From 1941 to 1944 Greece lived through the occupation. From 1967 to 1974 it lived through a dictatorship.",
+   "tr": "1922 ve 1923'te Anadolu'dan pek çok mülteci Yunanistan'a geldi. 1941'den 1944'e kadar Yunanistan işgali yaşadı. 1967'den 1974'e kadar bir diktatörlük yaşadı."
+  },
+  "explain": {
+   "en": "1922–1923 brought the refugees (πρόσφυγες) from Asia Minor; 1941–1944 is the occupation (κατοχή); 1967–1974 is the dictatorship (δικτατορία). ποιητές (poets) is not needed.",
+   "tr": "1922–1923'te Anadolu'dan mülteciler (πρόσφυγες) geldi; 1941–1944 işgal (κατοχή), 1967–1974 diktatörlük (δικτατορία) dönemidir. ποιητές (şairler) fazladır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps. One word is not needed.",
+   "tr": "Boşlukları doldur. Bir kelime fazla."
+  }
+ },
+ {
+  "id": "h03-p-europe",
+  "type": "true_false",
+  "skill": "history",
+  "level": "A2",
+  "topics": [
+   "stage:history-03"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Η Ελλάδα μπήκε στην ΕΟΚ το 1981.",
+    "en": "Greece joined the EEC in 1981.",
+    "tr": "Yunanistan 1981'de AET'ye girdi.",
+    "answer": true
+   },
+   {
+    "el": "Οι Έλληνες πληρώνουν σε ευρώ από το 1974.",
+    "en": "Greeks have paid in euros since 1974.",
+    "tr": "Yunanlar 1974'ten beri euro ile ödüyor.",
+    "answer": false
+   },
+   {
+    "el": "Το 2004 έγιναν Ολυμπιακοί Αγώνες στην Αθήνα.",
+    "en": "Olympic Games were held in Athens in 2004.",
+    "tr": "2004'te Atina'da Olimpiyat Oyunları yapıldı.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "The EEC is 1981 and the Athens Games are 2004. Greeks have paid in euros since 2002; 1974 is the return of democracy.",
+   "tr": "AET'ye giriş 1981, Atina Olimpiyatları 2004. Euro ile ödeme 2002'de başladı; 1974 demokrasinin döndüğü yıl."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "history-03",
+   "by": "sonnet-draft"
+  }
+ }
+]

@@ -1,0 +1,677 @@
+[
+ {
+  "id": "l07-zachari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η ζάχαρη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ζάχαρη",
+  "en": "sugar",
+  "tr": "şeker",
+  "example": {
+   "el": "Ο καφές μου δεν έχει ζάχαρη.",
+   "en": "My coffee has no sugar.",
+   "tr": "Kahvemde şeker yok."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-zesto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το ζεστό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ζεστό",
+  "en": "hot drink (at a café, usually a herbal tea)",
+  "tr": "sıcak içecek (kafede genelde bitki çayı)",
+  "example": {
+   "el": "Δεν θέλω καφέ. Θα ήθελα ένα ζεστό.",
+   "en": "I don't want coffee. I'd like a hot drink.",
+   "tr": "Kahve istemiyorum. Sıcak bir şey alabilir miyim?"
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-pasta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η πάστα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πάστα",
+  "en": "cake (a single portion); pastry",
+  "tr": "(tek kişilik) pasta",
+  "example": {
+   "el": "Θα ήθελα μια πάστα, παρακαλώ.",
+   "en": "I would like a cake, please.",
+   "tr": "Bir pasta alabilir miyim, lütfen?"
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-voutyro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το βούτυρο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "βούτυρο",
+  "en": "butter",
+  "tr": "tereyağı",
+  "example": {
+   "el": "Θέλω ψωμί και βούτυρο.",
+   "en": "I want bread and butter.",
+   "tr": "Ekmek ve tereyağı istiyorum."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-mpira",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η μπίρα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μπίρα",
+  "en": "beer",
+  "tr": "bira",
+  "example": {
+   "el": "Ο Νίκος θέλει μια μπίρα.",
+   "en": "Nikos wants a beer.",
+   "tr": "Nikos bir bira istiyor."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-potiri",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το ποτήρι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ποτήρι",
+  "en": "glass (for drinking)",
+  "tr": "bardak",
+  "example": {
+   "el": "Θα ήθελα ένα ποτήρι νερό.",
+   "en": "I would like a glass of water.",
+   "tr": "Bir bardak su alabilir miyim?"
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-koutali",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το κουτάλι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κουτάλι",
+  "en": "spoon",
+  "tr": "kaşık",
+  "example": {
+   "el": "Θέλω ένα κουτάλι, παρακαλώ.",
+   "en": "I want a spoon, please.",
+   "tr": "Bir kaşık istiyorum, lütfen."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-peripteras",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο περιπτεράς",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "περιπτεράς",
+  "en": "kiosk keeper",
+  "tr": "büfeci",
+  "example": {
+   "el": "Ρωτάω τον περιπτερά: «Πόσο κάνει το νερό;»",
+   "en": "I ask the kiosk keeper: \"How much is the water?\"",
+   "tr": "Büfeciye soruyorum: \"Su ne kadar?\""
+  },
+  "topics": [
+   "stage:lesson-07",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-resta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τα ρέστα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ρέστα",
+  "en": "change (money you get back)",
+  "tr": "para üstü",
+  "example": {
+   "el": "Ορίστε τα ρέστα σας.",
+   "en": "Here is your change.",
+   "tr": "Buyurun, para üstünüz."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-lefta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τα λεφτά",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "λεφτά",
+  "en": "money",
+  "tr": "para",
+  "example": {
+   "el": "Δεν έχω λεφτά.",
+   "en": "I don't have any money.",
+   "tr": "Param yok."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-kostizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "κοστίζω",
+  "pos": "verb",
+  "lemma": "κοστίζω",
+  "en": "to cost",
+  "tr": "mal olmak; (fiyatı) tutmak",
+  "example": {
+   "el": "Πόσο κοστίζει αυτή η εφημερίδα;",
+   "en": "How much does this newspaper cost?",
+   "tr": "Bu gazete ne kadar?"
+  },
+  "topics": [
+   "stage:lesson-07",
+   "shops"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-kafeneio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το καφενείο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "καφενείο",
+  "en": "traditional coffee house",
+  "tr": "kahvehane",
+  "example": {
+   "el": "Ο Νίκος πίνει ελληνικό καφέ στο καφενείο.",
+   "en": "Nikos drinks Greek coffee at the coffee house.",
+   "tr": "Nikos kahvehanede Yunan kahvesi içiyor."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-katalogos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο κατάλογος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "κατάλογος",
+  "en": "menu; list",
+  "tr": "menü; liste",
+  "example": {
+   "el": "Θα ήθελα τον κατάλογο, παρακαλώ.",
+   "en": "I'd like the menu, please.",
+   "tr": "Menüyü alabilir miyim, lütfen?"
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-peinao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πεινάω",
+  "pos": "verb",
+  "lemma": "πεινάω",
+  "en": "to be hungry",
+  "tr": "acıkmak; aç olmak",
+  "example": {
+   "el": "Πεινάω. Θέλω μια τυρόπιτα.",
+   "en": "I'm hungry. I want a cheese pie.",
+   "tr": "Acıktım. Bir peynirli börek istiyorum."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-zitao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ζητάω",
+  "pos": "verb",
+  "lemma": "ζητάω",
+  "en": "to ask for; to look for",
+  "tr": "(bir şey) istemek; aramak",
+  "example": {
+   "el": "Η Μαρία ζητάει τον κατάλογο.",
+   "en": "Maria asks for the menu.",
+   "tr": "Maria menüyü istiyor."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-protimao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "προτιμάω",
+  "pos": "verb",
+  "lemma": "προτιμάω",
+  "en": "to prefer",
+  "tr": "tercih etmek",
+  "example": {
+   "el": "Εγώ προτιμάω τον ελληνικό καφέ.",
+   "en": "I prefer Greek coffee.",
+   "tr": "Ben Yunan kahvesini tercih ederim."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-tipote",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τίποτα / τίποτε",
+  "pos": "pron",
+  "lemma": "τίποτε",
+  "en": "nothing; anything",
+  "tr": "hiçbir şey; bir şey",
+  "example": {
+   "el": "Δεν θέλω τίποτα, ευχαριστώ.",
+   "en": "I don't want anything, thank you.",
+   "tr": "Hiçbir şey istemiyorum, teşekkürler."
+  },
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l07-nu-order",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω: με -ν ή χωρίς -ν;",
+   "en": "Fill in the gaps: with or without the final -ν? Use the standard spelling rule.",
+   "tr": "Boşlukları doldur: sondaki -ν ile mi, -ν olmadan mı? Standart yazım kuralını uygula."
+  },
+  "grammar": [
+   "syntax.final-nu"
+  ],
+  "text": "Ορίστε {1} τυρόπιτα και {2} ζάχαρη.",
+  "answer": {
+   "1": [
+    "την"
+   ],
+   "2": [
+    "τη"
+   ]
+  },
+  "options": {
+   "1": [
+    "τη",
+    "την"
+   ],
+   "2": [
+    "τη",
+    "την"
+   ]
+  },
+  "translation": {
+   "en": "Here you are: the cheese pie and the sugar.",
+   "tr": "Buyurun, peynirli börek ve şeker."
+  },
+  "explain": {
+   "en": "The feminine article την keeps its -ν before a vowel and before κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ: την τυρόπιτα. Before other consonants, such as ζ, it is usually τη: τη ζάχαρη.",
+   "tr": "Dişil artikel την, ünlüden ve κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ'den önce -ν'yi korur: την τυρόπιτα. ζ gibi diğer ünsüzlerden önce genellikle τη olur: τη ζάχαρη."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps: with or without the final -ν? Use the standard spelling rule.",
+   "tr": "Boşlukları doldur: sondaki -ν ile mi, -ν olmadan mı? Standart yazım kuralını uygula."
+  }
+ },
+ {
+  "id": "l07-nu-wait",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω: με -ν ή χωρίς -ν;",
+   "en": "Fill in the gaps: with or without the final -ν? Use the standard spelling rule.",
+   "tr": "Boşlukları doldur: sondaki -ν ile mi, -ν olmadan mı? Standart yazım kuralını uygula."
+  },
+  "grammar": [
+   "syntax.final-nu",
+   "article.definite.accusative"
+  ],
+  "text": "Ο περιπτεράς ρωτάει {1} Νίκο και {2} Μαρία: «Τι θέλετε;»",
+  "answer": {
+   "1": [
+    "τον"
+   ],
+   "2": [
+    "τη"
+   ]
+  },
+  "options": {
+   "1": [
+    "τον",
+    "το"
+   ],
+   "2": [
+    "τη",
+    "την"
+   ]
+  },
+  "translation": {
+   "en": "The kiosk keeper asks Nikos and Maria: \"What would you like?\"",
+   "tr": "Büfeci Nikos'a ve Maria'ya soruyor: \"Ne istersiniz?\""
+  },
+  "explain": {
+   "en": "The masculine article τον always keeps its -ν in standard spelling: τον Νίκο. The feminine την usually drops it before μ: τη Μαρία.",
+   "tr": "Eril artikel τον standart yazımda -ν'yi her zaman korur: τον Νίκο. Dişil την ise μ'den önce genellikle -ν'yi düşürür: τη Μαρία."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps: with or without the final -ν? Use the standard spelling rule.",
+   "tr": "Boşlukları doldur: sondaki -ν ile mi, -ν olmadan mı? Standart yazım kuralını uygula."
+  }
+ },
+ {
+  "id": "l07-nu-cities",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω: με -ν ή χωρίς -ν;",
+   "en": "Fill in the gaps: with or without the final -ν? Use the standard spelling rule.",
+   "tr": "Boşlukları doldur: sondaki -ν ile mi, -ν olmadan mı? Standart yazım kuralını uygula."
+  },
+  "grammar": [
+   "syntax.final-nu"
+  ],
+  "text": "Εγώ μένω {1} Θεσσαλονίκη και ο Νίκος μένει {2} Αθήνα.",
+  "answer": {
+   "1": [
+    "στη"
+   ],
+   "2": [
+    "στην"
+   ]
+  },
+  "options": {
+   "1": [
+    "στη",
+    "στην"
+   ],
+   "2": [
+    "στη",
+    "στην"
+   ]
+  },
+  "translation": {
+   "en": "I live in Thessaloniki and Nikos lives in Athens.",
+   "tr": "Ben Selanik'te oturuyorum, Nikos da Atina'da oturuyor."
+  },
+  "explain": {
+   "en": "στην follows the same rule as την: before θ it is usually στη (στη Θεσσαλονίκη), and before a vowel it keeps the -ν (στην Αθήνα).",
+   "tr": "στην, την ile aynı kurala uyar: θ'den önce genellikle στη olur (στη Θεσσαλονίκη), ünlüden önce -ν kalır (στην Αθήνα)."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps: with or without the final -ν? Use the standard spelling rule.",
+   "tr": "Boşlukları doldur: sondaki -ν ile mi, -ν olmadan mı? Standart yazım kuralını uygula."
+  }
+ },
+ {
+  "id": "l07-nu-beer",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-07",
+   "cafe"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer (standard spelling).",
+   "tr": "Doğru cevabı seç (standart yazım)."
+  },
+  "prompt": {
+   "el": "Πόσο κάνει ___ μπίρα;",
+   "en": "How much is the beer?",
+   "tr": "Bira ne kadar?"
+  },
+  "options": [
+   "τη",
+   "την",
+   "τον"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "μπίρα is feminine, and the article keeps its -ν before the pair μπ: την μπίρα. τον is masculine.",
+   "tr": "μπίρα dişildir ve artikel μπ'den önce -ν'yi korur: την μπίρα. τον erildir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Choose the right answer (standard spelling).",
+   "tr": "Doğru cevabı seç (standart yazım)."
+  }
+ },
+ {
+  "id": "l07-nu-which",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-07"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer (standard spelling).",
+   "tr": "Doğru cevabı seç (standart yazım)."
+  },
+  "prompt": {
+   "el": "Ποιο είναι σωστό;",
+   "en": "Which one is correct?",
+   "tr": "Hangisi doğru?"
+  },
+  "options": [
+   "τη τυρόπιτα",
+   "τη εφημερίδα",
+   "τη δουλειά"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "Before δ the -ν is usually dropped: τη δουλειά. It stays before τ (την τυρόπιτα) and before a vowel (την εφημερίδα).",
+   "tr": "δ'den önce -ν genellikle düşer: τη δουλειά. τ'den önce (την τυρόπιτα) ve ünlüden önce (την εφημερίδα) kalır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-07",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Choose the right answer (standard spelling).",
+   "tr": "Doğru cevabı seç (standart yazım)."
+  }
+ }
+]

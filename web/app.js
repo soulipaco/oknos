@@ -2178,6 +2178,7 @@ function lessonStatus(st) {
   const ch = st.chapter;
   if (st.state === "done") return [t("bk_done", { pct: Math.round((st.share || 0) * 100) }), "done"];
   if (st.state === "current") return [ch && !ch.read ? t("bk_now_read", { minutes: ch.minutes }) : t("bk_now_practise"), "now"];
+  if (st.state === "optional") return [ch && !ch.read ? t("bk_optional_read", { minutes: ch.minutes }) : t("bk_optional"), "later"];
   if (ch?.read) return [t("bk_read_ahead_done"), "later"];
   if (ch) return [t("bk_later_read", { minutes: ch.minutes }), "later"];
   return [t("bk_later"), "later"];

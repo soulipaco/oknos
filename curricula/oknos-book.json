@@ -871,6 +871,25 @@
    ]
   },
   {
+   "id": "history-01",
+   "title": {
+    "tr": "Antik Yunanistan: tanrılar, şehirler ve oyunlar",
+    "en": "Ancient Greece: gods, cities and games"
+   },
+   "level": "A2",
+   "optional": true,
+   "include": [
+    {
+     "packs": [
+      "oknos-book-extra"
+     ],
+     "topics": [
+      "stage:history-01"
+     ]
+    }
+   ]
+  },
+  {
    "id": "lesson-20",
    "title": {
     "en": "Lesson 20 · Bank, post office, phone shop",
@@ -995,6 +1014,25 @@
    ]
   },
   {
+   "id": "history-02",
+   "title": {
+    "tr": "Bizans'tan 1821'e: imparatorlar, manastırlar ve Devrim",
+    "en": "From Byzantium to 1821: emperors, monasteries and the Revolution"
+   },
+   "level": "A2",
+   "optional": true,
+   "include": [
+    {
+     "packs": [
+      "oknos-book-extra"
+     ],
+     "topics": [
+      "stage:history-02"
+     ]
+    }
+   ]
+  },
+  {
    "id": "lesson-23",
    "title": {
     "en": "Lesson 23 · Work and study; comparing",
@@ -1043,6 +1081,25 @@
     {
      "en": "Compare two things and give reasons",
      "tr": "İki şeyi karşılaştırmak ve gerekçe göstermek"
+    }
+   ]
+  },
+  {
+   "id": "history-03",
+   "title": {
+    "tr": "Modern Yunan devleti ve sırasıyla dönemler",
+    "en": "The modern Greek state, and the eras in order"
+   },
+   "level": "A2",
+   "optional": true,
+   "include": [
+    {
+     "packs": [
+      "oknos-book-extra"
+     ],
+     "topics": [
+      "stage:history-03"
+     ]
     }
    ]
   },

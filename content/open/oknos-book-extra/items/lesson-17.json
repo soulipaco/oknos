@@ -1,0 +1,799 @@
+[
+  {
+    "id": "l17-v-miouzikal",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το μιούζικαλ",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "μιούζικαλ",
+    "en": "musical",
+    "tr": "müzikal",
+    "example": {
+      "el": "Το Σάββατο θα δούμε ένα μιούζικαλ στο θέατρο.",
+      "en": "On Saturday we will see a musical at the theatre.",
+      "tr": "Cumartesi tiyatroda bir müzikal izleyeceğiz."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "entertainment"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-baleto",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το μπαλέτο",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "μπαλέτο",
+    "en": "ballet",
+    "tr": "bale",
+    "example": {
+      "el": "Η κόρη μου θέλει να δει μπαλέτο.",
+      "en": "My daughter wants to see a ballet.",
+      "tr": "Kızım bale izlemek istiyor."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "entertainment"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-orchistra",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ορχήστρα",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "ορχήστρα",
+    "en": "orchestra; band",
+    "tr": "orkestra",
+    "example": {
+      "el": "Απόψε στην πλατεία θα παίξει μια μικρή ορχήστρα.",
+      "en": "Tonight a small band will play in the square.",
+      "tr": "Bu akşam meydanda küçük bir orkestra çalacak."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "entertainment"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-piano",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το πιάνο",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "πιάνο",
+    "en": "piano",
+    "tr": "piyano",
+    "example": {
+      "el": "Θέλω να μάθω πιάνο.",
+      "en": "I want to learn the piano.",
+      "tr": "Piyano öğrenmek istiyorum."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "entertainment"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-panigyri",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το πανηγύρι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "πανηγύρι",
+    "en": "village festival; fair",
+    "tr": "köy şenliği; panayır",
+    "example": {
+      "el": "Τον Αύγουστο θα πάμε στο χωριό για το πανηγύρι.",
+      "en": "In August we will go to the village for the festival.",
+      "tr": "Ağustosta şenlik için köye gideceğiz."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "entertainment"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-kefi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το κέφι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "κέφι",
+    "en": "good mood; high spirits",
+    "tr": "keyif; neşe",
+    "example": {
+      "el": "Σήμερα δεν έχω κέφι για σινεμά.",
+      "en": "I'm not in the mood for the cinema today.",
+      "tr": "Bugün sinemaya gidecek keyfim yok."
+    },
+    "topics": [
+      "stage:lesson-17"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-variemai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "βαριέμαι",
+    "pos": "verb",
+    "lemma": "βαριέμαι",
+    "en": "to be bored; not to feel like (doing something)",
+    "tr": "sıkılmak; üşenmek",
+    "example": {
+      "el": "Βαριέμαι να βγω απόψε.",
+      "en": "I don't feel like going out tonight.",
+      "tr": "Bu akşam dışarı çıkmaya üşeniyorum."
+    },
+    "topics": [
+      "stage:lesson-17"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-epitrepo",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "επιτρέπω",
+    "pos": "verb",
+    "lemma": "επιτρέπω",
+    "en": "to allow; to permit",
+    "tr": "izin vermek",
+    "example": {
+      "el": "Δεν επιτρέπω το κάπνισμα στο σπίτι μου.",
+      "en": "I don't allow smoking in my home.",
+      "tr": "Evimde sigara içilmesine izin vermiyorum."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "rules"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-kapnisma",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το κάπνισμα",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "κάπνισμα",
+    "en": "smoking",
+    "tr": "sigara içme",
+    "example": {
+      "el": "Στο θέατρο απαγορεύεται το κάπνισμα.",
+      "en": "Smoking is forbidden in the theatre.",
+      "tr": "Tiyatroda sigara içmek yasaktır."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "rules"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-peirazei",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "πειράζει",
+    "pos": "verb",
+    "lemma": "πειράζει",
+    "en": "it matters; it bothers (δεν πειράζει = never mind)",
+    "tr": "sorun olur; rahatsız eder (δεν πειράζει = önemli değil)",
+    "example": {
+      "el": "Σας πειράζει να καθίσω εδώ;",
+      "en": "Do you mind if I sit here?",
+      "tr": "Buraya oturmam sizi rahatsız eder mi?"
+    },
+    "topics": [
+      "stage:lesson-17",
+      "permission"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-chari",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η χάρη",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "χάρη",
+    "en": "favour",
+    "tr": "iyilik",
+    "example": {
+      "el": "Μπορείς να κάνεις μια χάρη στην Ελένη;",
+      "en": "Can you do Eleni a favour?",
+      "tr": "Eleni'ye bir iyilik yapabilir misin?"
+    },
+    "topics": [
+      "stage:lesson-17"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-vriskomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "βρίσκομαι",
+    "pos": "verb",
+    "lemma": "βρίσκομαι",
+    "en": "to be (located); to meet up",
+    "tr": "bulunmak; buluşmak",
+    "example": {
+      "el": "Θέλετε να βρεθούμε στην πλατεία;",
+      "en": "Do you want to meet up in the square?",
+      "tr": "Meydanda buluşmak ister misiniz?"
+    },
+    "topics": [
+      "stage:lesson-17",
+      "invitations"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-synantiemai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "συναντιέμαι",
+    "pos": "verb",
+    "lemma": "συναντιέμαι",
+    "en": "to meet (each other)",
+    "tr": "buluşmak; karşılaşmak",
+    "example": {
+      "el": "Θα συναντηθούμε στις οκτώ μπροστά στο σινεμά.",
+      "en": "We will meet at eight in front of the cinema.",
+      "tr": "Saat sekizde sinemanın önünde buluşacağız."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "invitations"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-basket",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το μπάσκετ",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "μπάσκετ",
+    "en": "basketball",
+    "tr": "basketbol",
+    "example": {
+      "el": "Το Σάββατο θέλω να παίξω μπάσκετ.",
+      "en": "On Saturday I want to play basketball.",
+      "tr": "Cumartesi basketbol oynamak istiyorum."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "sport"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-proponisi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η προπόνηση",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "προπόνηση",
+    "en": "training session; practice",
+    "tr": "antrenman",
+    "example": {
+      "el": "Την Τρίτη έχω προπόνηση στις έξι.",
+      "en": "On Tuesday I have training at six.",
+      "tr": "Salı günü saat altıda antrenmanım var."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "sport"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-v-rolos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο ρόλος",
+    "pos": "noun",
+    "gender": "m",
+    "lemma": "ρόλος",
+    "en": "role; part",
+    "tr": "rol",
+    "example": {
+      "el": "Ο Νίκος έχει έναν μικρό ρόλο στην ταινία.",
+      "en": "Nikos has a small part in the film.",
+      "tr": "Nikos'un filmde küçük bir rolü var."
+    },
+    "topics": [
+      "stage:lesson-17",
+      "entertainment"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-g-form-noun-na",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "rules"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.impersonal",
+      "verb.subjunctive"
+    ],
+    "text": "Εδώ απαγορεύεται {1} κάπνισμα. Επίσης, απαγορεύεται {2} παρκάρετε.",
+    "answer": {
+      "1": [
+        "το"
+      ],
+      "2": [
+        "να"
+      ]
+    },
+    "options": {
+      "1": [
+        "το",
+        "να",
+        "θα"
+      ],
+      "2": [
+        "να",
+        "το",
+        "θα"
+      ]
+    },
+    "translation": {
+      "en": "Smoking is forbidden here. Parking is also forbidden.",
+      "tr": "Burada sigara içmek yasak. Park etmek de yasak."
+    },
+    "explain": {
+      "en": "After απαγορεύεται you can put a noun with its article (το κάπνισμα) or να + verb (να παρκάρετε). θα never follows απαγορεύεται like this.",
+      "tr": "απαγορεύεται'den sonra artikelli bir isim (το κάπνισμα) ya da να + fiil (να παρκάρετε) gelir. θα burada kullanılmaz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-g-form-museum",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "rules"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.impersonal",
+      "verb.subjunctive"
+    ],
+    "text": "Στο μουσείο δεν {1} να φάμε. Όταν μπαίνουμε, πρέπει να {2} τα κινητά μας.",
+    "answer": {
+      "1": [
+        "επιτρέπεται"
+      ],
+      "2": [
+        "κλείσουμε"
+      ]
+    },
+    "options": {
+      "1": [
+        "επιτρέπεται",
+        "επιτρεπόμαστε",
+        "επιτρέπονται"
+      ],
+      "2": [
+        "κλείσουμε",
+        "κλείσουν",
+        "κλείσετε"
+      ]
+    },
+    "translation": {
+      "en": "We are not allowed to eat in the museum. When we go in, we must switch off our phones.",
+      "tr": "Müzede yemek yememize izin yok. İçeri girerken telefonlarımızı kapatmamız gerekiyor."
+    },
+    "explain": {
+      "en": "επιτρέπεται before να stays the same for every person; only the verb after να changes (να φάμε). πρέπει also stays the same; we are the ones going in (μπαίνουμε), so the verb is κλείσουμε.",
+      "tr": "να'dan önceki επιτρέπεται her kişi için aynı kalır; yalnızca να'dan sonraki fiil değişir (να φάμε). πρέπει de değişmez; içeri girenler biziz (μπαίνουμε), bu yüzden fiil κλείσουμε olur."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-g-form-min",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "rules"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.negation",
+      "verb.subjunctive"
+    ],
+    "text": "Παρακαλούμε να {1} παρκάρετε μπροστά στην πόρτα. Δεν επιτρέπεται να {2} στο θέατρο με ποτά.",
+    "answer": {
+      "1": [
+        "μην"
+      ],
+      "2": [
+        "μπείτε"
+      ]
+    },
+    "options": {
+      "1": [
+        "μην",
+        "δεν",
+        "όχι"
+      ],
+      "2": [
+        "μπείτε",
+        "θα μπείτε"
+      ]
+    },
+    "translation": {
+      "en": "Please do not park in front of the door. You are not allowed to go into the theatre with drinks.",
+      "tr": "Lütfen kapının önüne park etmeyin. Tiyatroya içecekle girmenize izin yok."
+    },
+    "explain": {
+      "en": "The negative after να is μην, not δεν or όχι. After να the verb never takes θα: να μπείτε.",
+      "tr": "να'dan sonra olumsuzluk δεν ya da όχι ile değil, μην ile yapılır. να'dan sonra fiil θα almaz: να μπείτε."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-g-mcq-sign",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "signs"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Στην πόρτα γράφει «ΑΠΑΓΟΡΕΥΕΤΑΙ ΤΟ ΚΑΠΝΙΣΜΑ». Τι σημαίνει;",
+      "en": "On the door it says «ΑΠΑΓΟΡΕΥΕΤΑΙ ΤΟ ΚΑΠΝΙΣΜΑ». What does it mean?",
+      "tr": "Kapıda «ΑΠΑΓΟΡΕΥΕΤΑΙ ΤΟ ΚΑΠΝΙΣΜΑ» yazıyor. Bu ne demek?"
+    },
+    "options": [
+      "Μπορείτε να καπνίσετε εδώ.",
+      "Δεν μπορείτε να καπνίσετε εδώ.",
+      "Πρέπει να καπνίσετε εδώ."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "απαγορεύεται means «it is forbidden», so it says the same as δεν μπορείτε να.",
+      "tr": "απαγορεύεται «yasaktır» demektir; δεν μπορείτε να ile aynı anlama gelir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-g-mcq-photos",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "permission"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Είστε στο μουσείο και θέλετε να βγάλετε φωτογραφίες. Τι ρωτάτε;",
+      "en": "You are in a museum and you want to take photos. What do you ask?",
+      "tr": "Müzedesiniz ve fotoğraf çekmek istiyorsunuz. Ne sorarsınız?"
+    },
+    "options": [
+      "Πρέπει να βγάλω φωτογραφίες;",
+      "Θέλετε να βγάλετε φωτογραφίες;",
+      "Επιτρέπεται να βγάλω φωτογραφίες;"
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "To ask for permission, use επιτρέπεται να: «Is it allowed to…?». πρέπει να asks whether you have to, and θέλετε να asks what the other person wants.",
+      "tr": "İzin istemek için επιτρέπεται να kullanılır: «… serbest mi?». πρέπει να zorunda olup olmadığını, θέλετε να ise karşındakinin ne istediğini sorar."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-g-tf-park",
+    "type": "true_false",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "signs"
+    ],
+    "rubric": {
+      "el": "Σωστό ή λάθος;",
+      "en": "True or false?",
+      "tr": "Doğru mu, yanlış mı?"
+    },
+    "stimulus": {
+      "text": "ΠΑΡΚΟ «Η ΕΛΙΑ»\nΕπιτρέπεται το ποδήλατο.\nΕπιτρέπεται να φάτε στα τραπέζια.\nΑπαγορεύεται το κάπνισμα.\nΔεν επιτρέπεται να παίξετε μπάλα.\nΜετά τις 10:00 το βράδυ δεν πρέπει να βάλετε δυνατή μουσική."
+    },
+    "statements": [
+      {
+        "el": "Στο πάρκο μπορείτε να κάνετε ποδήλατο.",
+        "en": "You can cycle in the park.",
+        "tr": "Parkta bisiklete binebilirsiniz.",
+        "answer": true
+      },
+      {
+        "el": "Στο πάρκο μπορείτε να καπνίσετε.",
+        "en": "You can smoke in the park.",
+        "tr": "Parkta sigara içebilirsiniz.",
+        "answer": false
+      },
+      {
+        "el": "Στο πάρκο μπορείτε να παίξετε μπάλα.",
+        "en": "You can play ball in the park.",
+        "tr": "Parkta top oynayabilirsiniz.",
+        "answer": false
+      },
+      {
+        "el": "Μπορείτε να φάτε στα τραπέζια.",
+        "en": "You can eat at the tables.",
+        "tr": "Masalarda yemek yiyebilirsiniz.",
+        "answer": true
+      },
+      {
+        "el": "Στις έντεκα το βράδυ μπορείτε να βάλετε δυνατή μουσική.",
+        "en": "At eleven at night you can put on loud music.",
+        "tr": "Gece saat on birde yüksek sesle müzik açabilirsiniz.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "επιτρέπεται means you can; απαγορεύεται, δεν επιτρέπεται and δεν πρέπει να mean you cannot or must not. Eleven o'clock is after ten, so loud music is not allowed then.",
+      "tr": "επιτρέπεται yapabileceğinizi; απαγορεύεται, δεν επιτρέπεται ve δεν πρέπει να yapamayacağınızı ya da yapmamanız gerektiğini söyler. Saat on bir, ondan sonra gelir; o saatte yüksek sesle müzik açılmaz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-x-listen-message",
+    "type": "gap_bank",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.fill",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "cinema"
+    ],
+    "rubric": {
+      "el": "Ακούστε το μήνυμα δύο φορές και συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Τέσσερις λέξεις περισσεύουν.",
+      "en": "Listen to the message twice and fill the gaps with words from the box. Four words are not needed.",
+      "tr": "Mesajı iki kez dinleyin ve boşlukları kutudaki kelimelerle doldurun. Dört kelime fazladır."
+    },
+    "stimulus": {
+      "tts": "Γεια σου, Ελένη! Ο Νίκος είμαι. Την Παρασκευή θα πάμε στο θερινό σινεμά «Αστέρι», όχι το Σάββατο. Θα δούμε μια γαλλική ταινία. Η ταινία αρχίζει στις εννιά, αλλά εμείς θα βρεθούμε στις οκτώ και μισή μπροστά στο φαρμακείο, όχι στο μετρό. Το εισιτήριο κάνει επτά ευρώ. Το βράδυ θα κάνει κρύο. Πρέπει να πάρεις μια ζακέτα. Μην αργήσεις!",
+      "plays": 2
+    },
+    "text": "Σινεμά «Αστέρι»\nΗμέρα: {1}\nΘα δούμε: μια {2} ταινία\nΗ ταινία αρχίζει: στις {3}\nΘα βρεθούμε: μπροστά στο {4}\nΕισιτήριο: {5} ευρώ\nΗ Ελένη πρέπει να πάρει: μια {6}",
+    "bank": [
+      "οκτώ",
+      "ζακέτα",
+      "Σάββατο",
+      "φαρμακείο",
+      "τουρκική",
+      "εννιά",
+      "Παρασκευή",
+      "μετρό",
+      "επτά",
+      "γαλλική"
+    ],
+    "answer": {
+      "1": "Παρασκευή",
+      "2": "γαλλική",
+      "3": "εννιά",
+      "4": "φαρμακείο",
+      "5": "επτά",
+      "6": "ζακέτα"
+    },
+    "translation": {
+      "en": "\"Asteri\" cinema. Day: Friday. We will see: a French film. The film starts: at nine. We will meet: in front of the pharmacy. Ticket: seven euros. Eleni must take: a cardigan.",
+      "tr": "\"Asteri\" sineması. Gün: cuma. İzleyeceğimiz: bir Fransız filmi. Film başlıyor: saat dokuzda. Buluşma: eczanenin önünde. Bilet: yedi avro. Eleni'nin alması gereken: bir hırka."
+    },
+    "explain": {
+      "en": "Nikos says «Την Παρασκευή» (not Saturday), «μια γαλλική ταινία», «αρχίζει στις εννιά» (half past eight is when they meet), «μπροστά στο φαρμακείο» (not at the metro), «επτά ευρώ» and «Πρέπει να πάρεις μια ζακέτα».",
+      "tr": "Nikos «Την Παρασκευή» (cumartesi değil), «μια γαλλική ταινία», «αρχίζει στις εννιά» (sekiz buçuk buluşma saati), «μπροστά στο φαρμακείο» (metroda değil), «επτά ευρώ» ve «Πρέπει να πάρεις μια ζακέτα» diyor."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l17-x-read-notice",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.gapbank",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-17",
+      "cinema"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+    },
+    "text": "Θερινό σινεμά «Το Φεγγάρι»\nΑυτή την εβδομάδα έχουμε δύο {1}. Από τη Δευτέρα μέχρι την Πέμπτη θα δείτε ένα αμερικανικό μιούζικαλ με πολύ ωραία {2}. Από την Παρασκευή μέχρι την Κυριακή θα δείτε μια ελληνική κωμωδία. Το {3} κάνει οκτώ ευρώ. Στο σινεμά απαγορεύεται το {4}. Επιτρέπεται να {5} νερό ή χυμό. Όταν αρχίζει η ταινία, πρέπει να κλείσετε το {6} σας.",
+    "bank": [
+      "κινητό",
+      "τραγούδια",
+      "προπόνηση",
+      "εισιτήριο",
+      "πιείτε",
+      "ταινίες",
+      "χορέψετε",
+      "κάπνισμα"
+    ],
+    "answer": {
+      "1": "ταινίες",
+      "2": "τραγούδια",
+      "3": "εισιτήριο",
+      "4": "κάπνισμα",
+      "5": "πιείτε",
+      "6": "κινητό"
+    },
+    "translation": {
+      "en": "\"The Moon\" open-air cinema. This week we have two films. From Monday to Thursday you will see an American musical with very nice songs. From Friday to Sunday you will see a Greek comedy. The ticket costs eight euros. Smoking is forbidden in the cinema. You are allowed to drink water or juice. When the film starts, you must switch off your phone.",
+      "tr": "\"Ay\" yazlık sineması. Bu hafta iki filmimiz var. Pazartesiden perşembeye kadar çok güzel şarkıları olan bir Amerikan müzikali izleyeceksiniz. Cumadan pazara kadar bir Yunan komedisi izleyeceksiniz. Bilet sekiz avro. Sinemada sigara içmek yasaktır. Su ya da meyve suyu içebilirsiniz. Film başlayınca telefonunuzu kapatmanız gerekiyor."
+    },
+    "explain": {
+      "en": "Two things are then described, a musical and a comedy: δύο ταινίες. A musical has τραγούδια; the thing that costs eight euros is the εισιτήριο; what is forbidden is το κάπνισμα; you πιείτε water or juice; you switch off το κινητό σας. προπόνηση (training) and χορέψετε (dance) fit no gap.",
+      "tr": "Ardından iki şey anlatılıyor, bir müzikal ve bir komedi: δύο ταινίες. Müzikalde τραγούδια olur; sekiz avro tutan şey εισιτήριο; yasak olan το κάπνισμα; su ya da meyve suyu için πιείτε; kapatılan το κινητό σας. προπόνηση (antrenman) ve χορέψετε (dans edin) hiçbir boşluğa uymaz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-17",
+      "by": "sonnet-draft"
+    }
+  }
+]

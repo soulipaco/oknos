@@ -118,4 +118,4 @@ def test_the_open_book_replaces_the_maintainers_private_pack():
     manifest = json.loads((paths.CONTENT_DIR / "open" / "oknos-book" / "pack.json").read_text(encoding="utf-8"))
     assert manifest["replaces"] == ["greek-helper"] and manifest["visibility"] == "open"
     cur = curriculum.load_file(paths.REPO_ROOT / "curricula" / "oknos-book.json")
-    assert cur.formerly == ["greek-helper-book"] and cur.for_pack == "oknos-book" and len(cur.stages) == 26
+    assert cur.formerly == ["greek-helper-book"] and cur.for_pack == "oknos-book" and len([s for s in cur.stages if not s.optional]) == 26

@@ -1,0 +1,675 @@
+[
+  {
+    "id": "l22-lagana",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η λαγάνα",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "λαγάνα",
+    "en": "lagana (flat sesame bread for Clean Monday)",
+    "tr": "lagana (Temiz Pazartesi'ye özgü susamlı yassı ekmek)",
+    "example": {
+      "el": "Την Καθαρά Δευτέρα αγοράζουμε λαγάνα από τον φούρνο.",
+      "en": "On Clean Monday we buy lagana bread from the bakery.",
+      "tr": "Temiz Pazartesi günü fırından lagana ekmeği alırız."
+    },
+    "topics": [
+      "stage:lesson-22",
+      "holidays"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-argia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η αργία",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "αργία",
+    "en": "public holiday; day off",
+    "tr": "resmî tatil; tatil günü",
+    "example": {
+      "el": "Αύριο είναι αργία και δεν δουλεύω.",
+      "en": "Tomorrow is a public holiday and I am not working.",
+      "tr": "Yarın resmî tatil ve çalışmıyorum."
+    },
+    "topics": [
+      "stage:lesson-22",
+      "holidays"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-agios",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "άγιος, -α, -ο",
+    "pos": "adj",
+    "lemma": "άγιος",
+    "en": "holy; Saint (before a man's name)",
+    "tr": "kutsal; aziz (erkek adından önce)",
+    "example": {
+      "el": "Η γιορτή του Αγίου Νικολάου είναι στις έξι Δεκεμβρίου.",
+      "en": "The feast of Saint Nicholas is on the sixth of December.",
+      "tr": "Aziz Nikolaos yortusu altı Aralık'tadır."
+    },
+    "topics": [
+      "stage:lesson-22",
+      "holidays"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-agia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η αγία",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "αγία",
+    "en": "female saint; Saint (before a woman's name)",
+    "tr": "azize; Azize (kadın adından önce)",
+    "example": {
+      "el": "Η εκκλησία της Αγίας Μαρίνας είναι κοντά στο σπίτι μου.",
+      "en": "The church of Saint Marina is near my house.",
+      "tr": "Azize Marina Kilisesi evime yakın."
+    },
+    "topics": [
+      "stage:lesson-22",
+      "holidays"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-stavros",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο σταυρός",
+    "pos": "noun",
+    "gender": "m",
+    "lemma": "σταυρός",
+    "en": "cross",
+    "tr": "haç",
+    "example": {
+      "el": "Η εκκλησία έχει έναν μεγάλο σταυρό.",
+      "en": "The church has a big cross.",
+      "tr": "Kilisenin büyük bir haçı var."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-aniko",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ανήκω",
+    "pos": "verb",
+    "lemma": "ανήκω",
+    "en": "to belong",
+    "tr": "ait olmak",
+    "example": {
+      "el": "Αυτό το σπίτι ανήκει στη γιαγιά μου.",
+      "en": "This house belongs to my grandmother.",
+      "tr": "Bu ev büyükanneme ait."
+    },
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-genniemai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "γεννιέμαι",
+    "pos": "verb",
+    "lemma": "γεννιέμαι",
+    "en": "to be born",
+    "tr": "doğmak",
+    "example": {
+      "el": "Σε αυτό το νοσοκομείο γεννιούνται πολλά παιδιά.",
+      "en": "Many children are born in this hospital.",
+      "tr": "Bu hastanede çok çocuk doğuyor."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-elpizo",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ελπίζω",
+    "pos": "verb",
+    "lemma": "ελπίζω",
+    "en": "to hope",
+    "tr": "ummak; umut etmek",
+    "example": {
+      "el": "Ελπίζω να έρθεις στη γιορτή μου.",
+      "en": "I hope you will come to my name-day party.",
+      "tr": "Umarım isim günü kutlamama gelirsin."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-agapitos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "αγαπητός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "αγαπητός",
+    "en": "dear; well-liked",
+    "tr": "sevgili; sevilen",
+    "example": {
+      "el": "Αγαπητή κυρία Μαρία, χρόνια πολλά!",
+      "en": "Dear Mrs Maria, many happy returns!",
+      "tr": "Sevgili Maria Hanım, nice yıllara!"
+    },
+    "topics": [
+      "stage:lesson-22",
+      "wishes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-anthropia",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ανθρωπιά",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "ανθρωπιά",
+    "en": "humanity; kindness",
+    "tr": "insanlık, insaniyet; iyi kalplilik",
+    "example": {
+      "el": "Ο γείτονάς μου έχει πολλή ανθρωπιά.",
+      "en": "My neighbour is a very kind-hearted person.",
+      "tr": "Komşum çok insaniyetli biri."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-paidikos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "παιδικός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "παιδικός",
+    "en": "children's; childhood",
+    "tr": "çocuk (…); çocukluk (…)",
+    "example": {
+      "el": "Το παιδικό δωμάτιο είναι δίπλα στο σαλόνι.",
+      "en": "The children's room is next to the living room.",
+      "tr": "Çocuk odası salonun yanında."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-kosmos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ο κόσμος",
+    "pos": "noun",
+    "gender": "m",
+    "lemma": "κόσμος",
+    "en": "world; people; crowd",
+    "tr": "dünya; insanlar; kalabalık",
+    "example": {
+      "el": "Το Πάσχα έχει πολύ κόσμο στην εκκλησία.",
+      "en": "At Easter there are a lot of people in church.",
+      "tr": "Paskalya'da kilise çok kalabalık olur."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-laikos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "λαϊκός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "λαϊκός",
+    "en": "popular; folk; of the people",
+    "tr": "halka ait; halk (…); popüler",
+    "example": {
+      "el": "Στη γιορτή ακούμε λαϊκή μουσική.",
+      "en": "At the party we listen to Greek popular music.",
+      "tr": "Kutlamada halk arasında sevilen Yunan müziği dinliyoruz."
+    },
+    "topics": [
+      "stage:lesson-22"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-whose-form-phone",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "case.genitive.interrogative"
+    ],
+    "text": "— {1} είναι αυτό το τηλέφωνο; — Είναι {2} Νίκου.",
+    "answer": {
+      "1": [
+        "Ποιανού",
+        "Τίνος"
+      ],
+      "2": [
+        "του"
+      ]
+    },
+    "options": {
+      "1": [
+        "Ποιανού",
+        "Ποιος",
+        "Ποιον"
+      ],
+      "2": [
+        "του",
+        "ο",
+        "τον"
+      ]
+    },
+    "translation": {
+      "en": "— Whose is this phone? — It's Nikos's.",
+      "tr": "— Bu telefon kimin? — Nikos'un."
+    },
+    "explain": {
+      "en": "To ask «whose?», use the genitive question word ποιανού. The answer is in the genitive too, with its article: του Νίκου.",
+      "tr": "«Kimin?» diye sormak için tamlayan hâlindeki ποιανού kullanılır. Cevap da artikeliyle birlikte tamlayan hâlindedir: του Νίκου."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-whose-form-diki",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gap.",
+      "tr": "Boşluğu doldur."
+    },
+    "grammar": [
+      "case.genitive.possession"
+    ],
+    "text": "— Ποιανής είναι η λαμπάδα; Της Ελένης; — Ναι, είναι {1}.",
+    "answer": {
+      "1": [
+        "δική της"
+      ]
+    },
+    "options": {
+      "1": [
+        "δική της",
+        "δικό της",
+        "δικός της"
+      ]
+    },
+    "translation": {
+      "en": "— Whose is the Easter candle? Eleni's? — Yes, it's hers.",
+      "tr": "— Paskalya mumu kimin? Eleni'nin mi? — Evet, onun."
+    },
+    "explain": {
+      "en": "δικός, δική, δικό agrees with the thing owned: η λαμπάδα is feminine, so δική. της shows that the owner is a woman.",
+      "tr": "δικός, δική, δικό sahip olunan şeye uyar: η λαμπάδα dişil olduğu için δική. της ise sahibin bir kadın olduğunu gösterir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-whose-form-plural",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gap.",
+      "tr": "Boşluğu doldur."
+    },
+    "grammar": [
+      "case.genitive.pl"
+    ],
+    "text": "— Ποιανών είναι τα κόκκινα αυγά; — Είναι {1} (τα παιδιά).",
+    "answer": {
+      "1": [
+        "των παιδιών"
+      ]
+    },
+    "options": {
+      "1": [
+        "των παιδιών",
+        "τα παιδιά",
+        "του παιδιού"
+      ]
+    },
+    "translation": {
+      "en": "— Whose are the red eggs? — They're the children's.",
+      "tr": "— Kırmızı yumurtalar kimin? — Çocukların."
+    },
+    "explain": {
+      "en": "ποιανών asks about more than one owner. The answer is the genitive plural: τα παιδιά → των παιδιών.",
+      "tr": "ποιανών birden fazla sahibi sorar. Cevap çoğul tamlayan hâlidir: τα παιδιά → των παιδιών."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-whose-mcq-question",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "rubric": {
+      "el": "Διαλέγω τη σωστή ερώτηση.",
+      "en": "Choose the right question.",
+      "tr": "Doğru soruyu seç."
+    },
+    "prompt": {
+      "el": "— … ; — Της κυρίας Μαρίας.",
+      "en": "— …? — Mrs Maria's.",
+      "tr": "— …? — Maria Hanım'ın."
+    },
+    "options": [
+      "Ποια έχει την τσάντα;",
+      "Ποιανού είναι η τσάντα;",
+      "Πού είναι η τσάντα;"
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "The answer is in the genitive (της κυρίας Μαρίας), so the question asks «whose?»: Ποιανού. «Ποια έχει…;» would be answered with «Η κυρία Μαρία». ποιανού does not have to match η τσάντα.",
+      "tr": "Cevap tamlayan hâlinde (της κυρίας Μαρίας), demek ki soru «kimin?»: Ποιανού. «Ποια έχει…;» sorusunun cevabı «Η κυρία Μαρία» olurdu. ποιανού'nun η τσάντα'ya uyması gerekmez."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-whose-mcq-answer",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "rubric": {
+      "el": "Διαλέγω τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Ο σταυρός ανήκει στον Γιώργο. — Τίνος είναι ο σταυρός;",
+      "en": "The cross belongs to Giorgos. — Whose is the cross?",
+      "tr": "Haç Giorgos'a ait. — Haç kimin?"
+    },
+    "options": [
+      "Είναι ο Γιώργος.",
+      "Είναι τον Γιώργο.",
+      "Είναι του Γιώργου."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "The owner goes in the genitive: ο Γιώργος → του Γιώργου. τίνος means «whose» and does not change with gender.",
+      "tr": "Sahip tamlayan hâline girer: ο Γιώργος → του Γιώργου. τίνος «kimin» demektir ve cinse göre değişmez."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-whose-match-dikos",
+    "type": "match",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "possession"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίζω τις ερωτήσεις με τις απαντήσεις.",
+      "en": "Match the questions with the answers.",
+      "tr": "Soruları cevaplarla eşleştir."
+    },
+    "left": [
+      "Ποιανού είναι ο σταυρός;",
+      "Ποιανού είναι η λαμπάδα;",
+      "Ποιανού είναι το δώρο;",
+      "Ποιανού είναι τα γλυκά;"
+    ],
+    "right": [
+      "Είναι δικό μου.",
+      "Είναι δικά μου.",
+      "Είναι δικός μου.",
+      "Είναι δική μου."
+    ],
+    "answer": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "explain": {
+      "en": "«Mine» agrees with the thing owned: ο σταυρός → δικός μου, η λαμπάδα → δική μου, το δώρο → δικό μου, τα γλυκά → δικά μου.",
+      "tr": "«Benim» anlamındaki söz sahip olunan şeye uyar: ο σταυρός → δικός μου, η λαμπάδα → δική μου, το δώρο → δικό μου, τα γλυκά → δικά μου."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-exam-gap-kathara-deftera",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.gapbank",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "holidays"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazladır."
+    },
+    "text": "Η Καθαρά Δευτέρα είναι {1} στην Ελλάδα: τα σχολεία είναι κλειστά και πολλοί άνθρωποι δεν δουλεύουν. Από αυτή τη μέρα μέχρι το {2} πολλοί κάνουν νηστεία. Την Καθαρά Δευτέρα δεν τρώνε {3}. Τρώνε ελιές, σαλάτες και {4}, ένα ψωμί με σουσάμι. Αν ο καιρός είναι καλός, πολύς {5} πηγαίνει έξω από την πόλη. Εκεί τα {6} πετάνε χαρταετούς.",
+    "bank": [
+      "κόσμος",
+      "λαμπάδα",
+      "Πάσχα",
+      "παιδιά",
+      "αργία",
+      "φλουρί",
+      "λαγάνα",
+      "κρέας"
+    ],
+    "answer": {
+      "1": "αργία",
+      "2": "Πάσχα",
+      "3": "κρέας",
+      "4": "λαγάνα",
+      "5": "κόσμος",
+      "6": "παιδιά"
+    },
+    "translation": {
+      "en": "Clean Monday is a public holiday in Greece: the schools are closed and many people do not work. From this day until Easter many people fast. On Clean Monday they do not eat meat. They eat olives, salads and lagana, a bread with sesame. If the weather is good, a lot of people go out of town. There the children fly kites.",
+      "tr": "Temiz Pazartesi Yunanistan'da resmî tatildir: okullar kapalıdır ve birçok insan çalışmaz. Bu günden Paskalya'ya kadar birçok kişi perhiz yapar. Temiz Pazartesi günü et yemezler. Zeytin, salata ve susamlı bir ekmek olan lagana yerler. Hava güzelse çok sayıda insan şehir dışına çıkar. Orada çocuklar uçurtma uçurur."
+    },
+    "explain": {
+      "en": "Closed schools and no work make it an «αργία»; the fast lasts «μέχρι το Πάσχα»; people who fast do not eat «κρέας»; the bread with sesame is «λαγάνα»; «πολύς κόσμος» means a lot of people; «τα παιδιά» fly kites. «λαμπάδα» (Easter candle) and «φλουρί» (the coin in the New Year cake) are not needed.",
+      "tr": "Okulların kapalı olması ve çalışılmaması günü «αργία» yapar; perhiz «μέχρι το Πάσχα» sürer; perhiz yapanlar «κρέας» yemez; susamlı ekmek «λαγάνα»dır; «πολύς κόσμος» çok insan demektir; uçurtmayı «τα παιδιά» uçurur. «λαμπάδα» (Paskalya mumu) ve «φλουρί» (yılbaşı pastasındaki para) fazladır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l22-exam-gap-giorti",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.gapbank",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-22",
+      "holidays"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazladır."
+    },
+    "text": "Σήμερα γιορτάζει η κυρία Ελένη, η {1} που μένει δίπλα μας. Στην Ελλάδα πολλά ονόματα είναι ονόματα αγίων, και οι άνθρωποι γιορτάζουν τη μέρα του αγίου τους. Το πρωί η κυρία Ελένη πηγαίνει στην {2}. Το απόγευμα έρχεται πολύς {3} στο σπίτι της. Οι φίλοι της φέρνουν λουλούδια ή ένα μικρό {4}. Εκείνη τους {5} καφέ και γλυκά. Όλοι της λένε την ίδια {6}: «Χρόνια πολλά!»",
+    "bank": [
+      "γειτόνισσα",
+      "αργία",
+      "εκκλησία",
+      "κόσμος",
+      "βασιλόπιτα",
+      "δώρο",
+      "κερνάει",
+      "ευχή"
+    ],
+    "answer": {
+      "1": "γειτόνισσα",
+      "2": "εκκλησία",
+      "3": "κόσμος",
+      "4": "δώρο",
+      "5": "κερνάει",
+      "6": "ευχή"
+    },
+    "translation": {
+      "en": "Today is the name day of Mrs Eleni, the neighbour who lives next door to us. In Greece many names are saints' names, and people celebrate the day of their saint. In the morning Mrs Eleni goes to church. In the afternoon a lot of people come to her house. Her friends bring flowers or a small present. She treats them to coffee and sweets. Everyone says the same wish to her: «Many happy returns!»",
+      "tr": "Bugün yan komşumuz Eleni Hanım'ın isim günü. Yunanistan'da birçok isim azizlerin adıdır ve insanlar kendi azizlerinin gününü kutlar. Sabah Eleni Hanım kiliseye gider. Öğleden sonra evine çok insan gelir. Arkadaşları çiçek ya da küçük bir hediye getirir. O da onlara kahve ve tatlı ikram eder. Herkes ona aynı dileği söyler: «Nice yıllara!»"
+    },
+    "explain": {
+      "en": "A woman who lives next door is a «γειτόνισσα»; in the morning she goes to the «εκκλησία»; «πολύς κόσμος» means a lot of people; friends bring a small «δώρο»; the host treats the guests: «κερνάει»; «Χρόνια πολλά!» is a wish, an «ευχή». «αργία» and «βασιλόπιτα» are not needed.",
+      "tr": "Yan evde oturan kadın «γειτόνισσα»dır; sabah «εκκλησία»ya gider; «πολύς κόσμος» çok insan demektir; arkadaşlar küçük bir «δώρο» getirir; ev sahibi misafirlere ikram eder: «κερνάει»; «Χρόνια πολλά!» bir dilektir, yani «ευχή». «αργία» ve «βασιλόπιτα» fazladır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-22",
+      "by": "sonnet-draft"
+    }
+  }
+]

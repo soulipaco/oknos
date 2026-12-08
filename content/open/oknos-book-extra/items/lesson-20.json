@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "l20-v-syndesi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η σύνδεση",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "σύνδεση",
+    "en": "connection; link",
+    "tr": "bağlantı",
+    "example": {
+      "el": "Στο σπίτι έχω καλή σύνδεση στο ίντερνετ.",
+      "en": "I have a good internet connection at home.",
+      "tr": "Evde iyi bir internet bağlantım var."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-tachytita",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ταχύτητα",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "ταχύτητα",
+    "en": "speed; gear",
+    "tr": "hız; vites",
+    "example": {
+      "el": "Θέλω ίντερνετ με μεγάλη ταχύτητα.",
+      "en": "I want high-speed internet.",
+      "tr": "Yüksek hızlı internet istiyorum."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-dosi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η δόση",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "δόση",
+    "en": "instalment; dose",
+    "tr": "taksit; doz",
+    "example": {
+      "el": "Θα πληρώσω το κινητό σε έξι δόσεις.",
+      "en": "I will pay for the mobile phone in six instalments.",
+      "tr": "Cep telefonunu altı taksitte ödeyeceğim."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-epidoma",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το επίδομα",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "επίδομα",
+    "en": "allowance; benefit",
+    "tr": "ödenek; yardım parası",
+    "example": {
+      "el": "Παίρνω ένα μικρό επίδομα κάθε μήνα.",
+      "en": "I get a small allowance every month.",
+      "tr": "Her ay küçük bir ödenek alıyorum."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-amoivi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η αμοιβή",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "αμοιβή",
+    "en": "fee; payment; reward",
+    "tr": "ücret; ödül",
+    "example": {
+      "el": "Η αμοιβή για αυτή τη δουλειά είναι διακόσια ευρώ.",
+      "en": "The fee for this job is two hundred euros.",
+      "tr": "Bu işin ücreti iki yüz avro."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-pososto",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το ποσοστό",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "ποσοστό",
+    "en": "percentage; rate",
+    "tr": "oran; yüzde",
+    "example": {
+      "el": "Η τράπεζα παίρνει ένα μικρό ποσοστό.",
+      "en": "The bank takes a small percentage.",
+      "tr": "Banka küçük bir yüzde alıyor."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-ligo",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "λήγω",
+    "pos": "verb",
+    "lemma": "λήγω",
+    "en": "to expire; to end",
+    "tr": "sona ermek; süresi dolmak",
+    "example": {
+      "el": "Η ταυτότητά μου λήγει τον Μάιο.",
+      "en": "My ID card expires in May.",
+      "tr": "Kimliğimin süresi mayısta doluyor."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-elencho",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ελέγχω",
+    "pos": "verb",
+    "lemma": "ελέγχω",
+    "en": "to check; to control",
+    "tr": "kontrol etmek; denetlemek",
+    "example": {
+      "el": "Ελέγχω τον λογαριασμό μου κάθε μέρα.",
+      "en": "I check my account every day.",
+      "tr": "Hesabımı her gün kontrol ediyorum."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-kratikos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "κρατικός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "κρατικός",
+    "en": "state; government (adjective)",
+    "tr": "devlete ait; devlet",
+    "example": {
+      "el": "Ο Νίκος παίρνει ένα κρατικό επίδομα.",
+      "en": "Nikos gets a state benefit.",
+      "tr": "Nikos devlet yardımı alıyor."
+    },
+    "topics": [
+      "stage:lesson-20"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-dimosios",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "δημόσιος, -α, -ο",
+    "pos": "adj",
+    "lemma": "δημόσιος",
+    "en": "public; state",
+    "tr": "kamusal; devlet; halka açık",
+    "example": {
+      "el": "Η μητέρα μου δουλεύει σε ένα δημόσιο σχολείο.",
+      "en": "My mother works at a state school.",
+      "tr": "Annem bir devlet okulunda çalışıyor."
+    },
+    "topics": [
+      "stage:lesson-20"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-idiotikos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ιδιωτικός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "ιδιωτικός",
+    "en": "private (not public)",
+    "tr": "özel (kamuya ait olmayan)",
+    "example": {
+      "el": "Δουλεύω σε μια ιδιωτική τράπεζα.",
+      "en": "I work at a private bank.",
+      "tr": "Özel bir bankada çalışıyorum."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-sygkekrimenos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "συγκεκριμένος, -η, -ο",
+    "pos": "adj",
+    "lemma": "συγκεκριμένος",
+    "en": "specific; particular",
+    "tr": "belirli; somut",
+    "example": {
+      "el": "Θέλω ένα συγκεκριμένο πρόγραμμα, αυτό με τα πολλά δεδομένα.",
+      "en": "I want a particular plan, the one with a lot of data.",
+      "tr": "Belirli bir tarife istiyorum, bol internetli olanı."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-aparaititos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "απαραίτητος, -η, -ο",
+    "pos": "adj",
+    "lemma": "απαραίτητος",
+    "en": "necessary; essential",
+    "tr": "gerekli; vazgeçilmez",
+    "example": {
+      "el": "Για τον λογαριασμό, η ταυτότητα είναι απαραίτητη.",
+      "en": "For the account, the ID card is necessary.",
+      "tr": "Hesap için kimlik gerekli."
+    },
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-v-anagki",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "η ανάγκη",
+    "pos": "noun",
+    "gender": "f",
+    "lemma": "ανάγκη",
+    "en": "need; necessity",
+    "tr": "ihtiyaç; gereklilik",
+    "example": {
+      "el": "Δεν υπάρχει ανάγκη να περιμένετε.",
+      "en": "There is no need for you to wait.",
+      "tr": "Beklemenize gerek yok."
+    },
+    "topics": [
+      "stage:lesson-20"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-send",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.reported_speech",
+      "case.genitive"
+    ],
+    "text": "Στην τράπεζα, μια υπάλληλος μου είπε: «Θα σας στείλω την κάρτα.» Λέω στον Νίκο: «Η υπάλληλος είπε ότι θα {1} {2} την κάρτα.»",
+    "answer": {
+      "1": [
+        "μου"
+      ],
+      "2": [
+        "στείλει"
+      ]
+    },
+    "options": {
+      "1": [
+        "μου",
+        "σας",
+        "της"
+      ],
+      "2": [
+        "στείλει",
+        "στείλω",
+        "στείλουν"
+      ]
+    },
+    "translation": {
+      "en": "At the bank a clerk told me: \"I will send you the card.\" I tell Nikos: \"The clerk said that she will send me the card.\"",
+      "tr": "Bankada bir görevli bana \"Size kartı göndereceğim\" dedi. Nikos'a anlatıyorum: \"Görevli bana kartı göndereceğini söyledi.\""
+    },
+    "explain": {
+      "en": "When you report, the persons change: her «I will send» becomes «she will send» (στείλει), and «σας» (to you) becomes «μου» (to me).",
+      "tr": "Aktarırken kişiler değişir: onun «göndereceğim» sözü «gönderecek» (στείλει) olur, «σας» (size) ise «μου» (bana) olur."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-wait",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "post"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.reported_speech",
+      "verb.subjunctive"
+    ],
+    "text": "Στο ταχυδρομείο, ο υπάλληλος μου είπε: «Μπορείτε να περιμένετε λίγο, παρακαλώ;» Λέω στην Ελένη: «Μου ζήτησε {1} {2} λίγο.»",
+    "answer": {
+      "1": [
+        "να"
+      ],
+      "2": [
+        "περιμένω"
+      ]
+    },
+    "options": {
+      "1": [
+        "να",
+        "ότι",
+        "αν"
+      ],
+      "2": [
+        "περιμένω",
+        "περιμένετε",
+        "περιμένει"
+      ]
+    },
+    "translation": {
+      "en": "At the post office the clerk said to me: \"Can you wait a little, please?\" I tell Eleni: \"He asked me to wait a little.\"",
+      "tr": "Postanede görevli bana \"Biraz bekler misiniz, lütfen?\" dedi. Eleni'ye anlatıyorum: \"Benden biraz beklememi istedi.\""
+    },
+    "explain": {
+      "en": "A polite request, even in the form of a question, is reported with να, not ότι or αν. I am the one who waits: να περιμένω.",
+      "tr": "Kibar bir rica, soru biçiminde olsa bile, ότι ya da αν ile değil να ile aktarılır. Bekleyen benim: να περιμένω."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-min",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.reported_speech",
+      "verb.subjunctive"
+    ],
+    "text": "Στο τηλέφωνο, μια υπάλληλος μου είπε: «Μην κλείσετε το τηλέφωνο, παρακαλώ.» Λέω στον Νίκο: «Μου είπε να {1} {2} το τηλέφωνο.»",
+    "answer": {
+      "1": [
+        "μην"
+      ],
+      "2": [
+        "κλείσω"
+      ]
+    },
+    "options": {
+      "1": [
+        "μην",
+        "δεν",
+        "όχι"
+      ],
+      "2": [
+        "κλείσω",
+        "κλείσετε",
+        "κλείσει"
+      ]
+    },
+    "translation": {
+      "en": "On the phone a clerk told me: \"Don't hang up, please.\" I tell Nikos: \"She told me not to hang up.\"",
+      "tr": "Telefonda bir görevli bana \"Lütfen telefonu kapatmayın\" dedi. Nikos'a anlatıyorum: \"Bana telefonu kapatmamamı söyledi.\""
+    },
+    "explain": {
+      "en": "After να the negative is μην, never δεν. The request was to me, so the verb is in the «I» form: να μην κλείσω.",
+      "tr": "να'dan sonra olumsuzluk μην ile yapılır, δεν ile değil. Rica bana yapıldı, bu yüzden fiil «ben» biçiminde: να μην κλείσω."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-time",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "post"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gap.",
+      "tr": "Boşluğu doldur."
+    },
+    "grammar": [
+      "syntax.reported_speech"
+    ],
+    "text": "Χθες, στο ταχυδρομείο, μου είπαν: «Το δέμα θα φτάσει αύριο.» Σήμερα λέω στον Νίκο: «Χθες μου είπαν ότι το δέμα θα φτάσει {1}.»",
+    "answer": {
+      "1": [
+        "σήμερα"
+      ]
+    },
+    "options": {
+      "1": [
+        "σήμερα",
+        "αύριο",
+        "χθες"
+      ]
+    },
+    "translation": {
+      "en": "Yesterday at the post office they told me: \"The parcel will arrive tomorrow.\" Today I tell Nikos: \"Yesterday they told me that the parcel would arrive today.\"",
+      "tr": "Dün postanede bana \"Koli yarın gelecek\" dediler. Bugün Nikos'a anlatıyorum: \"Dün bana kolinin bugün geleceğini söylediler.\""
+    },
+    "explain": {
+      "en": "Time words change when the day has changed: yesterday's «αύριο» (tomorrow) is today, so you say σήμερα.",
+      "tr": "Gün değiştiyse zaman sözcükleri de değişir: dün söylenen «αύριο» (yarın) bugündür, bu yüzden σήμερα dersin."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-an",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Σας ρωτούν στην τράπεζα: «Έχετε ΑΦΜ;» Μετά, τι λέτε σε έναν φίλο;",
+      "en": "At the bank they ask you: «Έχετε ΑΦΜ;» (Do you have a tax number?) What do you tell a friend afterwards?",
+      "tr": "Bankada sana «Έχετε ΑΦΜ;» (Vergi numaranız var mı?) diye soruyorlar. Sonra bir arkadaşına ne dersin?"
+    },
+    "options": [
+      "Με ρώτησαν ότι έχω ΑΦΜ.",
+      "Με ρώτησαν αν έχω ΑΦΜ.",
+      "Με ρώτησαν αν έχετε ΑΦΜ."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "A yes/no question is reported with αν (whether), not ότι. The question was about you, so you say «έχω».",
+      "tr": "Evet/hayır sorusu ότι ile değil αν ile aktarılır. Soru seninle ilgiliydi, bu yüzden «έχω» dersin."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-pou",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Σας ρωτάει ένας υπάλληλος: «Πού μένετε;» Μετά, τι λέτε σε μια φίλη;",
+      "en": "A clerk asks you: «Πού μένετε;» (Where do you live?) What do you tell a friend afterwards?",
+      "tr": "Bir görevli sana «Πού μένετε;» (Nerede oturuyorsunuz?) diye soruyor. Sonra bir arkadaşına ne dersin?"
+    },
+    "options": [
+      "Με ρώτησε πού μένω.",
+      "Με ρώτησε ότι πού μένω.",
+      "Με ρώτησε πού μένετε."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "A question word (πού) stays, with no ότι before it. «Μένετε» becomes «μένω», because you are talking about yourself.",
+      "tr": "Soru sözcüğü (πού) aynen kalır, önüne ότι gelmez. Kendinden söz ettiğin için «μένετε», «μένω» olur."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-rs-match",
+    "type": "match",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Αυτά μου λέει μια υπάλληλος. Τι λέω μετά; Αντιστοιχίζω.",
+      "en": "A woman clerk says these things to you. Match each one with the way you report it.",
+      "tr": "Bir kadın görevli sana bunları söylüyor. Her birini aktarılmış biçimiyle eşleştir."
+    },
+    "left": [
+      "«Θα σας τηλεφωνήσω.»",
+      "«Θα μου τηλεφωνήσετε;»",
+      "«Θέλω να μου τηλεφωνήσετε.»",
+      "«Πότε θα τηλεφωνήσετε;»"
+    ],
+    "right": [
+      "Μου ζήτησε να της τηλεφωνήσω.",
+      "Με ρώτησε πότε θα τηλεφωνήσω.",
+      "Είπε ότι θα μου τηλεφωνήσει.",
+      "Με ρώτησε αν θα της τηλεφωνήσω."
+    ],
+    "answer": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "explain": {
+      "en": "A statement takes ότι, a yes/no question takes αν, a question with πότε keeps πότε, and a wish that you do something becomes «μου ζήτησε να».",
+      "tr": "Düz cümle ότι alır, evet/hayır sorusu αν alır, πότε'li soruda πότε kalır; senden bir şey yapman istenince «μου ζήτησε να» olur."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-vc-rotao",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "post"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.verb_complement",
+      "case.accusative"
+    ],
+    "text": "Ρωτάω {1} υπάλληλο για το δέμα. {2} ρωτάω πόσο κάνει.",
+    "answer": {
+      "1": [
+        "τον"
+      ],
+      "2": [
+        "Τον"
+      ]
+    },
+    "options": {
+      "1": [
+        "τον",
+        "στον",
+        "από τον"
+      ],
+      "2": [
+        "Τον",
+        "Του",
+        "Στον"
+      ]
+    },
+    "translation": {
+      "en": "I ask the clerk about the parcel. I ask him how much it costs.",
+      "tr": "Görevliye koliyi soruyorum. Ona ne kadar tuttuğunu soruyorum."
+    },
+    "explain": {
+      "en": "With ρωτάω the person is a direct object in the accusative, with no preposition: τον υπάλληλο, τον ρωτάω.",
+      "tr": "ρωτάω fiilinde kişi, edatsız olarak belirtme (-i) hâlinde gelir: τον υπάλληλο, τον ρωτάω. Türkçedeki «-e sormak» gibi düşünme."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-vc-zitao",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.verb_complement",
+      "case.genitive"
+    ],
+    "text": "Ζητάω μια νέα κάρτα {1} υπάλληλο. Ο Νίκος έχει στυλό. {2} ζητάω ένα στυλό.",
+    "answer": {
+      "1": [
+        "από τον"
+      ],
+      "2": [
+        "Του"
+      ]
+    },
+    "options": {
+      "1": [
+        "από τον",
+        "στον",
+        "τον"
+      ],
+      "2": [
+        "Του",
+        "Τον",
+        "Ο"
+      ]
+    },
+    "translation": {
+      "en": "I ask the clerk for a new card. Nikos has a pen. I ask him for a pen.",
+      "tr": "Görevliden yeni bir kart istiyorum. Nikos'un kalemi var. Ondan bir kalem istiyorum."
+    },
+    "explain": {
+      "en": "You ask for something (ζητάω) από someone. As a short pronoun the person is in the genitive: του ζητάω (but τον ρωτάω).",
+      "tr": "Bir şey birinden istenir: ζητάω ... από. Kişi kısa zamirle söylenince genitif olur: του ζητάω (ama τον ρωτάω)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-vc-daneizomai",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.verb_complement",
+      "verb.present"
+    ],
+    "text": "Δεν έχω στυλό. {1} ένα στυλό {2} Ελένη.",
+    "answer": {
+      "1": [
+        "Δανείζομαι"
+      ],
+      "2": [
+        "από την"
+      ]
+    },
+    "options": {
+      "1": [
+        "Δανείζομαι",
+        "Δανείζω",
+        "Ρωτάω"
+      ],
+      "2": [
+        "από την",
+        "στην",
+        "την"
+      ]
+    },
+    "translation": {
+      "en": "I don't have a pen. I borrow a pen from Eleni.",
+      "tr": "Kalemim yok. Eleni'den bir kalem ödünç alıyorum."
+    },
+    "explain": {
+      "en": "δανείζομαι means «borrow» and takes από for the person it comes from. δανείζω means «lend», and ρωτάω is only for questions.",
+      "tr": "δανείζομαι «ödünç almak» demektir ve kişi από ile söylenir. δανείζω «ödünç vermek»tir, ρωτάω ise yalnızca soru sormak içindir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-vc-daneizo",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Δίνω στον Νίκο πενήντα ευρώ. Την Παρασκευή θα πάρω τα χρήματα πίσω. Τι κάνω;",
+      "en": "I give Nikos fifty euros. On Friday I will get the money back. What am I doing?",
+      "tr": "Nikos'a elli avro veriyorum. Cuma günü parayı geri alacağım. Ne yapıyorum?"
+    },
+    "options": [
+      "Δανείζομαι πενήντα ευρώ από τον Νίκο.",
+      "Δανείζω πενήντα ευρώ από τον Νίκο.",
+      "Δανείζω πενήντα ευρώ στον Νίκο."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "The money goes from you to Nikos, so you lend: δανείζω κάτι σε κάποιον.",
+      "tr": "Para senden Nikos'a gidiyor, yani ödünç veriyorsun: δανείζω κάτι σε κάποιον."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-g-vc-zitao-mcq",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Ο Νίκος δεν έχει χρήματα, αλλά ο πατέρας του έχει. Τι κάνει ο Νίκος;",
+      "en": "Nikos has no money, but his father has. What does Nikos do?",
+      "tr": "Nikos'un parası yok ama babasının var. Nikos ne yapıyor?"
+    },
+    "options": [
+      "Ρωτάει εκατό ευρώ από τον πατέρα του.",
+      "Ζητάει εκατό ευρώ από τον πατέρα του.",
+      "Ζητάει εκατό ευρώ στον πατέρα του."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "To request a thing is ζητάω (ρωτάω is for questions), and the person takes από.",
+      "tr": "Bir şey istemek ζητάω'dur (ρωτάω soru sormak içindir) ve kişi από ile söylenir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-e-listen-bank",
+    "type": "gap_bank",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.fill",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "bank"
+    ],
+    "rubric": {
+      "el": "Ακούστε το μήνυμα δύο φορές και συμπληρώστε τις σημειώσεις. Δύο λέξεις περισσεύουν.",
+      "en": "Listen to the message twice and complete the notes. Two words are not needed.",
+      "tr": "Mesajı iki kez dinleyin ve notları tamamlayın. İki kelime fazladır."
+    },
+    "stimulus": {
+      "tts": "Καλημέρα σας, κυρία Αϊντίν. Σας τηλεφωνώ από την τράπεζα για τον νέο λογαριασμό σας. Το ραντεβού σας είναι την Τρίτη, στις έντεκα. Η τράπεζα είναι ανοιχτή από τις οκτώ μέχρι τις δύο. Πρέπει να φέρετε την ταυτότητά σας και τον ΑΦΜ σας. Είναι απαραίτητο να φέρετε και το συμβόλαιο για το σπίτι σας. Στην τράπεζα θα ζητήσετε την κυρία Δήμου, στον πρώτο όροφο. Σας ευχαριστώ.",
+      "plays": 2
+    },
+    "text": "Ραντεβού: την {1}, στις {2}.\nΗ τράπεζα είναι ανοιχτή: από τις οκτώ μέχρι τις {3}.\nΝα φέρω: την {4}, τον ΑΦΜ και το {5} για το σπίτι.\nΚυρία Δήμου: {6} όροφος.",
+    "bank": [
+      "Τρίτη",
+      "έντεκα",
+      "δύο",
+      "ταυτότητα",
+      "συμβόλαιο",
+      "πρώτος",
+      "Πέμπτη",
+      "δέκα"
+    ],
+    "answer": {
+      "1": "Τρίτη",
+      "2": "έντεκα",
+      "3": "δύο",
+      "4": "ταυτότητα",
+      "5": "συμβόλαιο",
+      "6": "πρώτος"
+    },
+    "translation": {
+      "en": "Appointment: on Tuesday, at eleven. The bank is open: from eight until two. To bring: the ID card, the tax number and the contract for the home. Mrs Dimou: first floor.",
+      "tr": "Randevu: salı günü, saat on birde. Banka açık: sekizden ikiye kadar. Getirilecekler: kimlik, vergi numarası ve ev sözleşmesi. Bayan Dimou: birinci kat."
+    },
+    "explain": {
+      "en": "The message says «την Τρίτη, στις έντεκα», «μέχρι τις δύο», «την ταυτότητά σας», «το συμβόλαιο για το σπίτι σας» and «στον πρώτο όροφο».",
+      "tr": "Mesajda «την Τρίτη, στις έντεκα», «μέχρι τις δύο», «την ταυτότητά σας», «το συμβόλαιο για το σπίτι σας» ve «στον πρώτο όροφο» deniyor."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-e-email-model",
+    "type": "gap_bank",
+    "skill": "writing",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε το email με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Complete the e-mail with words from the box. Two words are not needed.",
+      "tr": "E-postayı kutudaki kelimelerle tamamlayın. İki kelime fazladır."
+    },
+    "text": "Αγαπητοί κύριοι,\nέχω ένα {1} με την εταιρεία σας για το κινητό μου. Αυτό {2} τον Ιούνιο. Θέλω ένα νέο πρόγραμμα με πολλά {3}. Μπορείτε να μου {4} τις τιμές; Θέλω επίσης ένα νέο κινητό. Μπορώ να το πληρώσω σε {5}; Έχω και ένα πρόβλημα: στο σπίτι η {6} στο ίντερνετ δεν είναι καλή.\nΜε εκτίμηση,\nΝτενίζ Αϊντίν",
+    "bank": [
+      "συμβόλαιο",
+      "λήγει",
+      "δεδομένα",
+      "στείλετε",
+      "δόσεις",
+      "σύνδεση",
+      "ανάληψη",
+      "στείλω"
+    ],
+    "answer": {
+      "1": "συμβόλαιο",
+      "2": "λήγει",
+      "3": "δεδομένα",
+      "4": "στείλετε",
+      "5": "δόσεις",
+      "6": "σύνδεση"
+    },
+    "translation": {
+      "en": "Dear Sirs, I have a contract with your company for my mobile phone. It expires in June. I want a new plan with a lot of data. Can you send me the prices? I also want a new mobile phone. Can I pay for it in instalments? I also have a problem: at home the internet connection is not good. Yours faithfully, Deniz Aydın",
+      "tr": "Sayın yetkili, şirketinizle cep telefonum için bir sözleşmem var. Süresi haziranda doluyor. Bol internetli yeni bir tarife istiyorum. Bana fiyatları gönderebilir misiniz? Ayrıca yeni bir cep telefonu istiyorum. Taksitle ödeyebilir miyim? Bir sorunum daha var: evde internet bağlantısı iyi değil. Saygılarımla, Deniz Aydın"
+    },
+    "explain": {
+      "en": "«ένα συμβόλαιο» is what you have with a company and it «λήγει» (expires); «πολλά δεδομένα» is a lot of data; «μπορείτε να μου στείλετε» needs the «you» form (στείλω is «I»); you pay «σε δόσεις» (in instalments); «η σύνδεση στο ίντερνετ» is the internet connection. ανάληψη (withdrawal) does not fit.",
+      "tr": "Şirketle yapılan şey «συμβόλαιο»dur ve süresi dolar («λήγει»); «πολλά δεδομένα» bol internet demektir; «μπορείτε να μου στείλετε» «siz» biçimini ister (στείλω «ben»dir); «σε δόσεις» taksitle; «η σύνδεση στο ίντερνετ» internet bağlantısı. ανάληψη (para çekme) hiçbir boşluğa uymaz."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l20-e-email-write",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "a2ltr.writing.email_formal",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-20",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα email (50–70 λέξεις).",
+      "en": "Write an e-mail (50–70 words).",
+      "tr": "Bir e-posta yazın (50–70 kelime)."
+    },
+    "prompt": {
+      "el": "Έχετε συμβόλαιο για το κινητό σας, αλλά θέλετε ένα νέο πρόγραμμα. Γράψτε ένα email στην εταιρεία. Πείτε πότε λήγει το συμβόλαιό σας, τι θέλετε στο νέο πρόγραμμα και τι θέλετε να σας στείλει η εταιρεία.",
+      "en": "You have a contract for your mobile phone, but you want a new plan. Write an e-mail to the company. Say when your contract expires, what you want in the new plan, and what you want the company to send you.",
+      "tr": "Cep telefonunuz için bir sözleşmeniz var ama yeni bir tarife istiyorsunuz. Şirkete bir e-posta yazın. Sözleşmenizin ne zaman biteceğini, yeni tarifede ne istediğinizi ve şirketin size ne göndermesini istediğinizi yazın."
+    },
+    "words": [
+      50,
+      70
+    ],
+    "must_include": [
+      {
+        "en": "when your contract expires",
+        "tr": "sözleşmenizin ne zaman bittiği"
+      },
+      {
+        "en": "what you want in the new plan",
+        "tr": "yeni tarifede ne istediğiniz"
+      },
+      {
+        "en": "what you want the company to send you",
+        "tr": "şirketin size ne göndermesini istediğiniz"
+      }
+    ],
+    "explain": {
+      "en": "Start with «Αγαπητοί κύριοι», use the formal «εσείς» forms (μπορείτε, σας), cover all three points and close with «Με εκτίμηση» and your name.",
+      "tr": "«Αγαπητοί κύριοι» ile başlayın, resmî «εσείς» biçimlerini kullanın (μπορείτε, σας), üç noktayı da yazın ve «Με εκτίμηση» ile adınızı ekleyerek bitirin."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-20",
+      "by": "sonnet-draft",
+      "model_answer": "Αγαπητοί κύριοι, με λένε Ντενίζ Αϊντίν και έχω συμβόλαιο με την εταιρεία σας. Το συμβόλαιό μου λήγει τον Ιούνιο. Θέλω ένα νέο πρόγραμμα με πολλά δεδομένα και μεγάλη ταχύτητα, γιατί δουλεύω πολύ με το κινητό μου. Πόσο κάνει τον μήνα; Μπορείτε να μου στείλετε τις τιμές; Σας ευχαριστώ πολύ. Με εκτίμηση, Ντενίζ Αϊντίν"
+    }
+  }
+]

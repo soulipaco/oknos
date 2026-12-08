@@ -1,0 +1,814 @@
+[
+ {
+  "id": "l08-v-astynomia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η αστυνομία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αστυνομία",
+  "en": "police",
+  "tr": "polis; emniyet",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Πάω στην αστυνομία.",
+   "en": "I'm going to the police.",
+   "tr": "Polise gidiyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-pragma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το πράγμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πράγμα",
+  "en": "thing",
+  "tr": "şey; eşya",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Ποιο πράγμα είναι ακριβό;",
+   "en": "Which thing is expensive?",
+   "tr": "Hangi şey pahalı?"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-galazio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το γαλάζιο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "γαλάζιο",
+  "en": "light blue; sky blue (the colour; adjective: γαλάζιος, -α, -ο)",
+  "tr": "açık mavi; gök mavisi (renk; sıfatı: γαλάζιος, -α, -ο)",
+  "topics": [
+   "stage:lesson-08",
+   "colours"
+  ],
+  "example": {
+   "el": "Αγαπάω το γαλάζιο.",
+   "en": "I love light blue.",
+   "tr": "Açık maviyi çok severim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-prasinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "πράσινος, -η, -ο",
+  "pos": "adj",
+  "lemma": "πράσινος",
+  "en": "green",
+  "tr": "yeşil",
+  "topics": [
+   "stage:lesson-08",
+   "colours"
+  ],
+  "example": {
+   "el": "Η τσάντα μου είναι πράσινη.",
+   "en": "My bag is green.",
+   "tr": "Çantam yeşil."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-mov",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μοβ",
+  "pos": "adj",
+  "lemma": "μοβ",
+  "en": "purple; mauve (the form never changes)",
+  "tr": "mor (biçimi hiç değişmez)",
+  "topics": [
+   "stage:lesson-08",
+   "colours"
+  ],
+  "example": {
+   "el": "Το φόρεμα είναι μοβ.",
+   "en": "The dress is purple.",
+   "tr": "Elbise mor."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-bez",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μπεζ",
+  "pos": "adj",
+  "lemma": "μπεζ",
+  "en": "beige (the form never changes)",
+  "tr": "bej (biçimi hiç değişmez)",
+  "topics": [
+   "stage:lesson-08",
+   "colours"
+  ],
+  "example": {
+   "el": "Η τσάντα της είναι μπεζ.",
+   "en": "Her bag is beige.",
+   "tr": "Onun çantası bej."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-bornto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μπορντό",
+  "pos": "adj",
+  "lemma": "μπορντό",
+  "en": "burgundy; maroon (the form never changes)",
+  "tr": "bordo (biçimi hiç değişmez)",
+  "topics": [
+   "stage:lesson-08",
+   "colours"
+  ],
+  "example": {
+   "el": "Αυτή η τσάντα είναι μπορντό.",
+   "en": "This bag is burgundy.",
+   "tr": "Bu çanta bordo."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-stachtis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "σταχτής, -ιά, -ί",
+  "pos": "adj",
+  "lemma": "σταχτής",
+  "en": "ash-grey",
+  "tr": "kül rengi; gri",
+  "topics": [
+   "stage:lesson-08",
+   "colours"
+  ],
+  "example": {
+   "el": "Το παλιό τηλέφωνο είναι σταχτί.",
+   "en": "The old phone is ash-grey.",
+   "tr": "Eski telefon kül rengi."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-gematos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "γεμάτος, -η, -ο",
+  "pos": "adj",
+  "lemma": "γεμάτος",
+  "en": "full",
+  "tr": "dolu",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Η τσάντα μου είναι γεμάτη.",
+   "en": "My bag is full.",
+   "tr": "Çantam dolu."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-chamilos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "χαμηλός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "χαμηλός",
+  "en": "low",
+  "tr": "alçak; düşük",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Το τραπέζι είναι χαμηλό.",
+   "en": "The table is low.",
+   "tr": "Masa alçak."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-katostariko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το κατοστάρικο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κατοστάρικο",
+  "en": "hundred-euro note (informal)",
+  "tr": "yüzlük; yüz euroluk banknot (konuşma dili)",
+  "topics": [
+   "stage:lesson-08",
+   "money"
+  ],
+  "example": {
+   "el": "Έχω ένα κατοστάρικο στην τσάντα μου.",
+   "en": "I have a hundred-euro note in my bag.",
+   "tr": "Çantamda bir yüzlük var."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-melachrinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μελαχρινός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "μελαχρινός",
+  "en": "dark-haired; dark-complexioned",
+  "tr": "esmer",
+  "topics": [
+   "stage:lesson-08",
+   "people"
+  ],
+  "example": {
+   "el": "Η κοπέλα είναι μελαχρινή.",
+   "en": "The young woman is dark-haired.",
+   "tr": "Genç kadın esmer."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-leptos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "λεπτός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "λεπτός",
+  "en": "thin; slim",
+  "tr": "ince; zayıf",
+  "topics": [
+   "stage:lesson-08",
+   "people"
+  ],
+  "example": {
+   "el": "Ο Νίκος είναι ψηλός και λεπτός.",
+   "en": "Nikos is tall and slim.",
+   "tr": "Nikos uzun boylu ve zayıf."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-chontros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "χοντρός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "χοντρός",
+  "en": "thick; fat (can be rude about a person)",
+  "tr": "kalın; şişman (insan için kaba olabilir)",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Αυτό το βιβλίο είναι χοντρό.",
+   "en": "This book is thick.",
+   "tr": "Bu kitap kalın."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-nomizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "νομίζω",
+  "pos": "verb",
+  "lemma": "νομίζω",
+  "en": "to think; to believe (νομίζω πως… = I think that…)",
+  "tr": "sanmak; düşünmek (νομίζω πως… = sanırım…)",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Νομίζω πως αυτή είναι η τσάντα μου.",
+   "en": "I think that this is my bag.",
+   "tr": "Sanırım bu benim çantam."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-v-mallon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "μάλλον",
+  "pos": "adv",
+  "lemma": "μάλλον",
+  "en": "probably",
+  "tr": "galiba; büyük ihtimalle",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "example": {
+   "el": "Αυτή μάλλον είναι η τσάντα σου.",
+   "en": "This is probably your bag.",
+   "tr": "Bu galiba senin çantan."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-g-pou",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.question",
+   "clause.relative"
+  ],
+  "text": "— {1} είναι η κοπέλα {2} μιλάει ελληνικά; — Στην αστυνομία.",
+  "answer": {
+   "1": [
+    "Πού"
+   ],
+   "2": [
+    "που"
+   ]
+  },
+  "options": {
+   "1": [
+    "Πού",
+    "Που"
+   ],
+   "2": [
+    "που",
+    "πού"
+   ]
+  },
+  "translation": {
+   "en": "— Where is the young woman who speaks Greek? — At the police station.",
+   "tr": "— Yunanca konuşan genç kadın nerede? — Karakolda."
+  },
+  "explain": {
+   "en": "Πού with an accent asks «where?». που without an accent joins two parts of a sentence and means «who, which, that».",
+   "tr": "Vurgu işaretli πού «nerede?» diye sorar. İşaretsiz που cümlenin iki parçasını bağlar ve «-en, -an» anlamı verir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-g-pos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.question",
+   "clause.complement"
+  ],
+  "text": "— {1} είναι η τσάντα σας; — Μικρή και μπορντό. — Νομίζω {2} είναι αυτή.",
+  "answer": {
+   "1": [
+    "Πώς"
+   ],
+   "2": [
+    "πως"
+   ]
+  },
+  "options": {
+   "1": [
+    "Πώς",
+    "Πως"
+   ],
+   "2": [
+    "πως",
+    "πώς"
+   ]
+  },
+  "translation": {
+   "en": "— What is your bag like? — Small and burgundy. — I think that it is this one.",
+   "tr": "— Çantanız nasıl? — Küçük ve bordo. — Sanırım bu."
+  },
+  "explain": {
+   "en": "Πώς with an accent asks «how?» or «what… like?». πως without an accent means «that», as in νομίζω πως.",
+   "tr": "Vurgu işaretli πώς «nasıl?» diye sorar. İşaretsiz πως, νομίζω πως kalıbındaki gibi «ki, -diğini» anlamındadır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-g-i",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.conjunction"
+  ],
+  "text": "{1} τσάντα σας είναι μπεζ {2} πράσινη;",
+  "answer": {
+   "1": [
+    "Η"
+   ],
+   "2": [
+    "ή"
+   ]
+  },
+  "options": {
+   "1": [
+    "Η",
+    "Ή"
+   ],
+   "2": [
+    "ή",
+    "η"
+   ]
+  },
+  "translation": {
+   "en": "Is your bag beige or green?",
+   "tr": "Çantanız bej mi, yeşil mi?"
+  },
+  "explain": {
+   "en": "η without an accent is the feminine article «the». ή with an accent means «or».",
+   "tr": "İşaretsiz η dişil artikeldir. Vurgu işaretli ή «veya, yoksa» demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-g-erotimatiko",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια ερώτηση είναι σωστή;",
+   "en": "You write in Greek: «Is this your bag?» Which is right?",
+   "tr": "Yunanca «Bu senin çantan mı?» diye yazıyorsun. Hangisi doğru?"
+  },
+  "options": [
+   "Αυτή είναι η τσάντα σου?",
+   "Αυτή είναι η τσάντα σου;",
+   "Αυτή είναι η τσάντα σου·"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "A Greek question ends with ; (ερωτηματικό). The sign ? is not used, and · only marks a pause.",
+   "tr": "Yunancada soru ; (ερωτηματικό) ile biter. ? işareti kullanılmaz; · ise yalnızca bir duraklama gösterir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "You write in Greek: «Is this your bag?» Which is right?",
+   "tr": "Yunanca «Bu senin çantan mı?» diye yazıyorsun. Hangisi doğru?"
+  }
+ },
+ {
+  "id": "l08-g-ano-teleia",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση είναι σωστή;",
+   "en": "This is not a question. You want a pause like the English semicolon between the two parts. Which is right?",
+   "tr": "Bu bir soru değil. İki parça arasında İngilizcedeki noktalı virgül gibi bir duraklama istiyorsun. Hangisi doğru?"
+  },
+  "options": [
+   "Η τσάντα δεν είναι μικρή· είναι μεγάλη.",
+   "Η τσάντα δεν είναι μικρή; είναι μεγάλη.",
+   "Η τσάντα δεν είναι· μικρή είναι μεγάλη."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The raised dot · (άνω τελεία) does the job of the English semicolon and goes between the two parts. In Greek, ; is the question mark.",
+   "tr": "Üstteki nokta · (άνω τελεία) noktalı virgülün işini görür ve iki parçanın arasına gelir. Yunancada ; soru işaretidir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "This is not a question. You want a pause like the English semicolon between the two parts. Which is right?",
+   "tr": "Bu bir soru değil. İki parça arasında İngilizcedeki noktalı virgül gibi bir duraklama istiyorsun. Hangisi doğru?"
+  }
+ },
+ {
+  "id": "l08-g-pou-astynomia",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποιο είναι σωστό;",
+   "en": "How do you write «Where is the police station?»",
+   "tr": "«Karakol nerede?» nasıl yazılır?"
+  },
+  "options": [
+   "Που είναι η αστυνομία;",
+   "Πού είναι ή αστυνομία;",
+   "Πού είναι η αστυνομία;"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "The question word «where?» takes an accent: πού. The article η takes none; ή means «or».",
+   "tr": "«Nerede?» soru sözcüğü vurgu işareti alır: πού. η artikeli işaret almaz; ή «veya» demektir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "How do you write «Where is the police station?»",
+   "tr": "«Karakol nerede?» nasıl yazılır?"
+  }
+ },
+ {
+  "id": "l08-g-nati",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "— Πού είναι η τσάντα μου; — …!",
+   "en": "— Where is my bag? — There it is!",
+   "tr": "— Çantam nerede? — İşte orada!"
+  },
+  "options": [
+   "Νάτος",
+   "Νάτη",
+   "Νάτο"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Νάτος, νάτη, νάτο mean «there he/she/it is» and follow the gender of the noun. η τσάντα is feminine: νάτη.",
+   "tr": "Νάτος, νάτη, νάτο «işte orada» demektir ve ismin cinsiyetine uyar. η τσάντα dişildir: νάτη."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l08-g-nato",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "— Πού είναι το κατοστάρικο; — …, στην τσάντα!",
+   "en": "— Where is the hundred-euro note? — There it is, in the bag!",
+   "tr": "— Yüzlük nerede? — İşte, çantada!"
+  },
+  "options": [
+   "Νάτος",
+   "Νάτη",
+   "Νάτο"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "το κατοστάρικο is neuter, so you say νάτο. The word τσάντα only tells you where it is.",
+   "tr": "το κατοστάρικο nötrdür, bu yüzden νάτο denir. τσάντα sözcüğü yalnızca nerede olduğunu söyler."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "— Where is the hundred-euro note? — There it is, in the bag!",
+   "tr": "— Yüzlük nerede? — İşte, çantada!"
+  }
+ },
+ {
+  "id": "l08-g-na-o",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "— Πού είναι ο Νίκος; — …",
+   "en": "— Where is Nikos? — You see him and point him out: «There's Nikos!» What do you say?",
+   "tr": "— Nikos nerede? — Onu görüyorsun ve gösteriyorsun: «İşte Nikos!» Ne dersin?"
+  },
+  "options": [
+   "Να είναι ο Νίκος!",
+   "Να ο Νίκος!",
+   "Να Νίκος!"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "To point someone out, use να + article + noun in the nominative: να ο Νίκος. The article stays, and no verb such as είναι is needed.",
+   "tr": "Birini göstermek için να + artikel + yalın hâlde isim kullanılır: να ο Νίκος. Artikel düşmez, είναι gibi bir fiil de gerekmez."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "— Where is Nikos? — You see him and point him out: «There's Nikos!» What do you say?",
+   "tr": "— Nikos nerede? — Onu görüyorsun ve gösteriyorsun: «İşte Nikos!» Ne dersin?"
+  }
+ },
+ {
+  "id": "l08-g-natos-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "A1",
+  "topics": [
+   "stage:lesson-08"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  },
+  "left": [
+   "Πού είναι ο καφές;",
+   "Πού είναι η φωτογραφία;",
+   "Πού είναι το τηλέφωνο;"
+  ],
+  "right": [
+   "Νάτη!",
+   "Νάτο!",
+   "Νάτος!"
+  ],
+  "answer": [
+   2,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The form follows the gender of the noun: ο καφές → νάτος, η φωτογραφία → νάτη, το τηλέφωνο → νάτο.",
+   "tr": "Biçim ismin cinsiyetine uyar: ο καφές → νάτος, η φωτογραφία → νάτη, το τηλέφωνο → νάτο."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-08",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  }
+ }
+]

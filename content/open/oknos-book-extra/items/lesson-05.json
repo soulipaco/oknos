@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "l05-v-aderfos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο αδερφός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "αδερφός",
+  "en": "brother (the everyday spoken form of ο αδελφός)",
+  "tr": "erkek kardeş (ο αδελφός sözcüğünün günlük konuşmadaki biçimi)",
+  "example": {
+   "el": "Ο αδερφός μου μένει στη Σμύρνη.",
+   "en": "My brother lives in Izmir.",
+   "tr": "Erkek kardeşim İzmir'de oturuyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-adelfia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τα αδέλφια",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "αδέλφια",
+  "en": "siblings; brothers and sisters",
+  "tr": "kardeşler",
+  "example": {
+   "el": "Τα αδέλφια μου μιλάνε αγγλικά.",
+   "en": "My brothers and sisters speak English.",
+   "tr": "Kardeşlerim İngilizce konuşuyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-xadelfi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η ξαδέλφη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ξαδέλφη",
+  "en": "cousin (female)",
+  "tr": "kuzen (kız)",
+  "example": {
+   "el": "Η ξαδέλφη μου είναι από την Τουρκία.",
+   "en": "My cousin is from Turkey.",
+   "tr": "Kuzenim Türkiye'den."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-engonos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο εγγονός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "εγγονός",
+  "en": "grandson",
+  "tr": "erkek torun",
+  "example": {
+   "el": "Ο εγγονός μου μιλάει τουρκικά και ελληνικά.",
+   "en": "My grandson speaks Turkish and Greek.",
+   "tr": "Erkek torunum Türkçe ve Yunanca konuşuyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-engoni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το εγγόνι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "εγγόνι",
+  "en": "grandchild",
+  "tr": "torun",
+  "example": {
+   "el": "Το εγγόνι μου μένει στην Αθήνα.",
+   "en": "My grandchild lives in Athens.",
+   "tr": "Torunum Atina'da oturuyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-anipsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "το ανίψι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ανίψι",
+  "en": "nephew or niece",
+  "tr": "yeğen",
+  "example": {
+   "el": "Το ανίψι μου ξυπνάει νωρίς.",
+   "en": "My little nephew wakes up early.",
+   "tr": "Yeğenim erken uyanıyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-petheros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ο πεθερός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "πεθερός",
+  "en": "father-in-law",
+  "tr": "kayınpeder",
+  "example": {
+   "el": "Ο πεθερός μου μιλάει γερμανικά.",
+   "en": "My father-in-law speaks German.",
+   "tr": "Kayınpederim Almanca konuşuyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-petherika",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τα πεθερικά",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πεθερικά",
+  "en": "parents-in-law; in-laws",
+  "tr": "kayınpeder ile kayınvalide; eşin anne babası",
+  "example": {
+   "el": "Τα πεθερικά μου μένουν στην Πάτρα.",
+   "en": "My parents-in-law live in Patras.",
+   "tr": "Kayınvalidemle kayınpederim Patras'ta oturuyor."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-nyfi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η νύφη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "νύφη",
+  "en": "daughter-in-law; sister-in-law (a brother's wife); bride",
+  "tr": "gelin; yenge",
+  "example": {
+   "el": "Η νύφη μου είναι από την Ιταλία.",
+   "en": "My daughter-in-law is from Italy.",
+   "tr": "Gelinim İtalya'dan."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-chorizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "χωρίζω",
+  "pos": "verb",
+  "lemma": "χωρίζω",
+  "en": "to separate; to split up (of a couple)",
+  "tr": "ayırmak; ayrılmak, boşanmak",
+  "example": {
+   "el": "Η μπαλκονόπορτα χωρίζει το σαλόνι από το μπαλκόνι.",
+   "en": "The balcony door separates the living room from the balcony.",
+   "tr": "Balkon kapısı salonu balkondan ayırıyor."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-kouventa",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η κουβέντα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κουβέντα",
+  "en": "chat; conversation",
+  "tr": "sohbet",
+  "example": {
+   "el": "Κάνουμε κουβέντα στο μπαλκόνι.",
+   "en": "We have a chat on the balcony.",
+   "tr": "Balkonda sohbet ediyoruz."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-gelao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "γελάω",
+  "pos": "verb",
+  "lemma": "γελάω",
+  "en": "to laugh",
+  "tr": "gülmek",
+  "example": {
+   "el": "Το παιδί γελάει πολύ.",
+   "en": "The child laughs a lot.",
+   "tr": "Çocuk çok gülüyor."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-tragoudao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τραγουδάω",
+  "pos": "verb",
+  "lemma": "τραγουδάω",
+  "en": "to sing",
+  "tr": "şarkı söylemek",
+  "example": {
+   "el": "Η μητέρα μου τραγουδάει στα τουρκικά.",
+   "en": "My mother sings in Turkish.",
+   "tr": "Annem Türkçe şarkı söylüyor."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-xechnao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "ξεχνάω",
+  "pos": "verb",
+  "lemma": "ξεχνάω",
+  "en": "to forget",
+  "tr": "unutmak",
+  "example": {
+   "el": "Πάντα ξεχνάω το όνομά του.",
+   "en": "I always forget his name.",
+   "tr": "Onun adını hep unutuyorum."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-balkonoporta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "η μπαλκονόπορτα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μπαλκονόπορτα",
+  "en": "balcony door",
+  "tr": "balkon kapısı",
+  "example": {
+   "el": "Η μπαλκονόπορτα είναι μεγάλη.",
+   "en": "The balcony door is big.",
+   "tr": "Balkon kapısı büyük."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-v-toso",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A1",
+  "el": "τόσο",
+  "pos": "adv",
+  "lemma": "τόσο",
+  "en": "so; so much; (not) so",
+  "tr": "o kadar; bu kadar",
+  "example": {
+   "el": "Δεν μιλάω τόσο καλά.",
+   "en": "I don't speak so well.",
+   "tr": "O kadar iyi konuşmuyorum."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-b2-table",
+  "type": "table_fill",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω τον πίνακα.",
+   "en": "Complete the table.",
+   "tr": "Tabloyu doldur."
+  },
+  "stimulus": {
+   "text": "εγώ μιλάω, εσύ μιλάς\nεγώ μπορώ, εσύ μπορείς"
+  },
+  "columns": [
+   "μιλάω",
+   "μπορώ"
+  ],
+  "rows": [
+   "αυτός / αυτή",
+   "εμείς",
+   "εσείς",
+   "αυτοί / αυτές"
+  ],
+  "answer": [
+   [
+    [
+     "μιλάει",
+     "μιλά"
+    ],
+    [
+     "μπορεί"
+    ]
+   ],
+   [
+    [
+     "μιλάμε",
+     "μιλούμε"
+    ],
+    [
+     "μπορούμε"
+    ]
+   ],
+   [
+    [
+     "μιλάτε"
+    ],
+    [
+     "μπορείτε"
+    ]
+   ],
+   [
+    [
+     "μιλάνε",
+     "μιλάν",
+     "μιλούν",
+     "μιλούνε"
+    ],
+    [
+     "μπορούν",
+     "μπορούνε"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "There are two patterns. μιλάω: μιλάει, μιλάμε, μιλάτε, μιλάνε. μπορώ (can): μπορεί, μπορούμε, μπορείτε, μπορούν.",
+   "tr": "İki ayrı kalıp var. μιλάω: μιλάει, μιλάμε, μιλάτε, μιλάνε. μπορώ (-ebilmek): μπορεί, μπορούμε, μπορείτε, μπορούν."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-b2-boro",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "verb.class_b"
+  ],
+  "text": "— Νίκο, {1} το Σάββατο; — Όχι, το Σάββατο δεν {2}. Δουλεύω.",
+  "answer": {
+   "1": [
+    "μπορείς"
+   ],
+   "2": [
+    "μπορώ"
+   ]
+  },
+  "options": {
+   "1": [
+    "μπορείς",
+    "μπορώ",
+    "μπορεί"
+   ],
+   "2": [
+    "μπορώ",
+    "μπορείς",
+    "μπορεί"
+   ]
+  },
+  "translation": {
+   "en": "— Nikos, can you make it on Saturday? — No, I can't on Saturday. I'm working.",
+   "tr": "— Nikos, cumartesi müsait misin? — Hayır, cumartesi müsait değilim. Çalışıyorum."
+  },
+  "explain": {
+   "en": "μπορώ takes -είς for εσύ and -ώ for εγώ: μπορείς, δεν μπορώ.",
+   "tr": "μπορώ fiili εσύ için -είς, εγώ için -ώ alır: μπορείς, δεν μπορώ."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-b2-zo",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "verb.class_b"
+  ],
+  "text": "Εγώ {1} στην Αθήνα. Τα πεθερικά μου {2} στην Πάτρα. Εσύ πού {3};",
+  "answer": {
+   "1": [
+    "ζω"
+   ],
+   "2": [
+    "ζουν",
+    "ζούνε"
+   ],
+   "3": [
+    "ζεις"
+   ]
+  },
+  "options": {
+   "1": [
+    "ζω",
+    "ζεις",
+    "ζει"
+   ],
+   "2": [
+    "ζουν",
+    "ζει",
+    "ζούμε"
+   ],
+   "3": [
+    "ζεις",
+    "ζείτε",
+    "ζει"
+   ]
+  },
+  "translation": {
+   "en": "I live in Athens. My parents-in-law live in Patras. Where do you live?",
+   "tr": "Ben Atina'da yaşıyorum. Kayınvalidemle kayınpederim Patras'ta yaşıyor. Sen nerede yaşıyorsun?"
+  },
+  "explain": {
+   "en": "ζω (to live) takes the same endings as μπορώ: ζω, ζεις, ζουν. These one-syllable forms have no accent mark.",
+   "tr": "ζω (yaşamak) μπορώ ile aynı ekleri alır: ζω, ζεις, ζουν. Bu tek heceli biçimlere vurgu işareti konmaz."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-b2-tilefono",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "verb.class_b"
+  ],
+  "text": "Η ξαδέλφη μου {1} στη μητέρα της κάθε βράδυ. Εμείς {2} στον εγγονό μας κάθε Σάββατο.",
+  "answer": {
+   "1": [
+    "τηλεφωνεί"
+   ],
+   "2": [
+    "τηλεφωνούμε"
+   ]
+  },
+  "options": {
+   "1": [
+    "τηλεφωνεί",
+    "τηλεφωνούν",
+    "τηλεφωνείς"
+   ],
+   "2": [
+    "τηλεφωνούμε",
+    "τηλεφωνείτε",
+    "τηλεφωνούν"
+   ]
+  },
+  "translation": {
+   "en": "My cousin phones her mother every evening. We phone our grandson every Saturday.",
+   "tr": "Kuzenim her akşam annesine telefon ediyor. Biz her cumartesi torunumuza telefon ediyoruz."
+  },
+  "explain": {
+   "en": "τηλεφωνώ (to phone) goes like μπορώ: αυτή τηλεφωνεί, εμείς τηλεφωνούμε. The person you phone comes after σε.",
+   "tr": "τηλεφωνώ (telefon etmek) μπορώ gibi çekilir: αυτή τηλεφωνεί, εμείς τηλεφωνούμε. Aranan kişi σε'den sonra gelir."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-b2-odigo",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.present",
+   "verb.class_b"
+  ],
+  "text": "— Παιδιά, εσείς {1}; — Εγώ όχι. Αλλά ο πεθερός μου {2} πολύ καλά.",
+  "answer": {
+   "1": [
+    "οδηγείτε"
+   ],
+   "2": [
+    "οδηγεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "οδηγείτε",
+    "οδηγούμε",
+    "οδηγούν"
+   ],
+   "2": [
+    "οδηγεί",
+    "οδηγείς",
+    "οδηγούν"
+   ]
+  },
+  "translation": {
+   "en": "— Guys, do you drive? — I don't. But my father-in-law drives very well.",
+   "tr": "— Çocuklar, siz araba kullanıyor musunuz? — Ben kullanmıyorum. Ama kayınpederim çok iyi araba kullanıyor."
+  },
+  "explain": {
+   "en": "οδηγώ (to drive) goes like μπορώ: εσείς οδηγείτε, αυτός οδηγεί.",
+   "tr": "οδηγώ (araba kullanmak) μπορώ gibi çekilir: εσείς οδηγείτε, αυτός οδηγεί."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-b2-contrast",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "μιλάω → αυτοί μιλάνε. μπορώ → αυτοί …",
+   "en": "μιλάω → αυτοί μιλάνε. What is the αυτοί form of μπορώ?",
+   "tr": "μιλάω → αυτοί μιλάνε. μπορώ fiilinin αυτοί biçimi hangisi?"
+  },
+  "options": [
+   "μποράνε",
+   "μπορούν",
+   "μπορείτε"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "μπορώ does not follow the μιλάω pattern: αυτοί μπορούν. μπορείτε is the εσείς form.",
+   "tr": "μπορώ, μιλάω kalıbına uymaz: αυτοί μπορούν. μπορείτε ise εσείς biçimidir."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "μιλάω → αυτοί μιλάνε. What is the αυτοί form of μπορώ?",
+   "tr": "μιλάω → αυτοί μιλάνε. μπορώ fiilinin αυτοί biçimi hangisi?"
+  }
+ },
+ {
+  "id": "l05-b2-formal",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Κύριε Παππά, πού …;",
+   "en": "Mr Pappas, where do you live? (formal)",
+   "tr": "Bay Pappas, nerede yaşıyorsunuz? (resmî)"
+  },
+  "options": [
+   "ζεις",
+   "ζούμε",
+   "ζείτε"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "With «κύριε Παππά» you speak formally, so use the εσείς form: ζείτε.",
+   "tr": "«κύριε Παππά» resmî bir hitaptır, bu yüzden εσείς biçimi kullanılır: ζείτε."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Mr Pappas, where do you live? (formal)",
+   "tr": "Bay Pappas, nerede yaşıyorsunuz? (resmî)"
+  }
+ },
+ {
+  "id": "l05-deg-katholou",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.adverb",
+   "syntax.negation"
+  ],
+  "text": "— Ο πεθερός σου μιλάει ελληνικά; — Όχι, {1}. Μιλάει μόνο τουρκικά. — Και η νύφη σου; — Αυτή {2} μιλάει καθόλου τουρκικά!",
+  "answer": {
+   "1": [
+    "καθόλου"
+   ],
+   "2": [
+    "δεν"
+   ]
+  },
+  "options": {
+   "1": [
+    "καθόλου",
+    "τόσο",
+    "αρκετά"
+   ],
+   "2": [
+    "δεν",
+    "και",
+    "πολύ"
+   ]
+  },
+  "translation": {
+   "en": "— Does your father-in-law speak Greek? — No, not at all. He only speaks Turkish. — And your daughter-in-law? — She doesn't speak any Turkish at all!",
+   "tr": "— Kayınpederin Yunanca konuşuyor mu? — Hayır, hiç. Sadece Türkçe konuşuyor. — Ya gelinin? — O hiç Türkçe konuşmuyor!"
+  },
+  "explain": {
+   "en": "καθόλου means «not at all». It can stand alone in a short answer, but in a sentence with a verb it needs δεν: δεν μιλάει καθόλου.",
+   "tr": "καθόλου «hiç» demektir. Kısa cevapta tek başına kullanılabilir, ama fiilli cümlede δεν ister: δεν μιλάει καθόλου."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-deg-poly",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.adverb"
+  ],
+  "text": "Η ξαδέλφη μου τραγουδάει {1} καλά. Η κόρη μου είναι {2} μικρή.",
+  "answer": {
+   "1": [
+    "πολύ"
+   ],
+   "2": [
+    "πολύ"
+   ]
+  },
+  "options": {
+   "1": [
+    "πολύ",
+    "πολλή",
+    "πολλοί"
+   ],
+   "2": [
+    "πολλή",
+    "πολύ",
+    "πολλές"
+   ]
+  },
+  "translation": {
+   "en": "My cousin sings very well. My daughter is very young.",
+   "tr": "Kuzenim çok güzel şarkı söylüyor. Kızım çok küçük."
+  },
+  "explain": {
+   "en": "Before καλά or an adjective, πολύ means «very» and never changes, even when the person is a woman.",
+   "tr": "καλά ya da bir sıfattan önce gelen πολύ «çok» demektir ve kadından söz edilse bile hiç değişmez."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-deg-liga",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.adverb",
+   "syntax.agreement"
+  ],
+  "text": "Ο εγγονός μου μιλάει {1} τουρκικά, αλλά γελάει {2}!",
+  "answer": {
+   "1": [
+    "λίγα"
+   ],
+   "2": [
+    "πολύ"
+   ]
+  },
+  "options": {
+   "1": [
+    "λίγα",
+    "λίγες",
+    "λίγοι"
+   ],
+   "2": [
+    "πολύ",
+    "πολλή",
+    "πολλοί"
+   ]
+  },
+  "translation": {
+   "en": "My grandson speaks a little Turkish, but he laughs a lot!",
+   "tr": "Erkek torunum biraz Türkçe konuşuyor, ama çok gülüyor!"
+  },
+  "explain": {
+   "en": "Before a noun the word agrees with it: λίγα τουρκικά. After a verb, πολύ says how much and does not change: γελάει πολύ.",
+   "tr": "İsimden önce gelen sözcük isme uyar: λίγα τουρκικά. Fiilden sonra gelen πολύ ne kadar olduğunu söyler ve değişmez: γελάει πολύ."
+  },
+  "topics": [
+   "stage:lesson-05",
+   "family"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-deg-toso",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "— Μιλάς αγγλικά; — Μιλάω, αλλά όχι … καλά.",
+   "en": "— Do you speak English? — I do, but not so well.",
+   "tr": "— İngilizce konuşuyor musun? — Konuşuyorum, ama o kadar iyi değil."
+  },
+  "options": [
+   "τόσο",
+   "λίγα",
+   "πολλή"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«όχι τόσο καλά» means «not so well». λίγα and πολλή go with nouns, not with καλά.",
+   "tr": "«όχι τόσο καλά» «o kadar iyi değil» demektir. λίγα ve πολλή isimlerle kullanılır, καλά ile değil."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l05-deg-arketa",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A1",
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς λέμε στα ελληνικά «I speak Greek quite well»;",
+   "en": "How do you say «I speak Greek quite well»?",
+   "tr": "«Yunancayı oldukça iyi konuşuyorum» nasıl denir?"
+  },
+  "options": [
+   "Μιλάω πολύ καλά ελληνικά.",
+   "Δεν μιλάω τόσο καλά ελληνικά.",
+   "Μιλάω αρκετά καλά ελληνικά."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "αρκετά καλά is «quite well». πολύ καλά is «very well», and «δεν … τόσο καλά» is «not so well».",
+   "tr": "αρκετά καλά «oldukça iyi» demektir. πολύ καλά «çok iyi», «δεν … τόσο καλά» ise «o kadar iyi değil» demektir."
+  },
+  "topics": [
+   "stage:lesson-05"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-05",
+   "by": "sonnet-draft"
+  }
+ }
+]

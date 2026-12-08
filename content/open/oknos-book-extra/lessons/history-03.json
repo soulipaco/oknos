@@ -1,0 +1,393 @@
+{
+  "id": "oknos-book.history-03",
+  "curriculum": "oknos-book",
+  "stage": "history-03",
+  "level": "A2",
+  "title": {
+    "tr": "Modern Yunan devleti ve sırasıyla dönemler",
+    "en": "The modern Greek state, and the eras in order"
+  },
+  "minutes": 12,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde modern Yunanistan'ın önemli yıllarını ve tanınmış kişilerini Yunanca okuyacaksın. Sonunda bir kişiyi ya da olayı doğru döneme yerleştirebileceksin.\n\nAnahtar nokta: yıl için **το** (*το 1896*), gün için **στις** (*στις 28 Οκτωβρίου*), yüzyıl için **τον … αιώνα** (*τον 20ό αιώνα*).",
+          "en": "In this chapter you read in Greek about the key years and well-known people of modern Greece. At the end you can put a person or an event in the right era.\n\nThe key point: a year takes **το** (*το 1896*), a day takes **στις** (*στις 28 Οκτωβρίου*), and a century is **τον … αιώνα** (*τον 20ό αιώνα*)."
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Tarih müzesinde",
+        "en": "At the history museum"
+      },
+      "blocks": [
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Ayşe Atina'da bir tarih müzesini geziyor. Rehber yeni Yunan devletini anlatıyor.",
+            "en": "Ayşe is visiting a history museum in Athens. The guide is talking about the new Greek state."
+          },
+          "lines": [
+            {
+              "who": "Ξεναγός",
+              "el": "Καλημέρα σας! Σήμερα θα μιλήσουμε για το νέο ελληνικό κράτος. Η πρώτη πρωτεύουσα ήταν το Ναύπλιο. Το 1834 η Αθήνα έγινε η νέα πρωτεύουσα.",
+              "tr": "Günaydın! Bugün yeni Yunan devletinden söz edeceğiz. İlk başkent Nafplio'ydu. 1834'te Atina yeni başkent oldu.",
+              "en": "Good morning! Today we will talk about the new Greek state. The first capital was Nafplio. In 1834 Athens became the new capital."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Η Αθήνα ήταν μεγάλη πόλη τότε;",
+              "tr": "Atina o zaman büyük bir şehir miydi?",
+              "en": "Was Athens a big city then?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Όχι, ήταν μια μικρή πόλη με μεγάλο παρελθόν. Το 1896 έγιναν εκεί οι πρώτοι σύγχρονοι Ολυμπιακοί Αγώνες. Ο Σπύρος Λούης, ένας νέος από το Μαρούσι, κέρδισε τον μαραθώνιο. Για τους Έλληνες ήταν μεγάλη χαρά.",
+              "tr": "Hayır, büyük bir geçmişi olan küçük bir şehirdi. 1896'da ilk modern Olimpiyat Oyunları orada yapıldı. Marusili genç Spyros Louis maratonu kazandı. Yunanlar için büyük bir sevinçti.",
+              "en": "No, it was a small city with a great past. In 1896 the first modern Olympic Games were held there. Spyros Louis, a young man from Marousi, won the marathon. It was a great joy for the Greeks."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Η οικογένεια της γιαγιάς μου έφυγε από την Κρήτη και πήγε στην Τουρκία. Πότε έγινε αυτό;",
+              "tr": "Büyükannemin ailesi Girit'ten ayrılıp Türkiye'ye gitmiş. Bu ne zaman oldu?",
+              "en": "My grandmother's family left Crete and went to Turkey. When did that happen?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Μετά τον πόλεμο στη Μικρά Ασία. Το 1923, στη Λωζάννη, η Ελλάδα και η Τουρκία αποφάσισαν μια υποχρεωτική ανταλλαγή πληθυσμών.",
+              "tr": "Anadolu'daki savaştan sonra. 1923'te Lozan'da Yunanistan ve Türkiye zorunlu bir nüfus mübadelesine karar verdi.",
+              "en": "After the war in Asia Minor. In 1923, at Lausanne, Greece and Turkey agreed on a compulsory exchange of populations."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Εκείνα τα χρόνια πάνω από ένα εκατομμύριο χριστιανοί ήρθαν στην Ελλάδα και εκατοντάδες χιλιάδες μουσουλμάνοι πήγαν στην Τουρκία. Όλοι άφησαν τα σπίτια τους, πέρασαν τα σύνορα και έγιναν πρόσφυγες.",
+              "tr": "O yıllarda bir milyondan fazla Hristiyan Yunanistan'a geldi, yüz binlerce Müslüman da Türkiye'ye gitti. Hepsi evlerini bıraktı, sınırı geçti ve mülteci oldu.",
+              "en": "In those years more than a million Christians came to Greece, and hundreds of thousands of Muslims went to Turkey. They all left their homes, crossed the border and became refugees."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Ήταν δύσκολα χρόνια και για τις δύο πλευρές.",
+              "tr": "İki taraf için de zor yıllarmış.",
+              "en": "Those were hard years for both sides."
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Sonraki salonda: 20. yüzyıl ve bugün.",
+            "en": "In the next room: the 20th century and today."
+          },
+          "lines": [
+            {
+              "who": "Ξεναγός",
+              "el": "Στις 28 Οκτωβρίου 1940 η Ιταλία ζήτησε να μπει ο στρατός της στην Ελλάδα. Η Ελλάδα είπε «όχι» και άρχισε ο πόλεμος. Κάθε χρόνο στις 28 Οκτωβρίου έχουμε παρέλαση. Αυτή τη γιορτή την ονομάζουμε «Επέτειο του Όχι».",
+              "tr": "28 Ekim 1940'ta İtalya, ordusunun Yunanistan'a girmesini istedi. Yunanistan «hayır» dedi ve savaş başladı. Her yıl 28 Ekim'de geçit töreni yapılır. Bu bayrama «Hayır'ın Yıl Dönümü» (Ohi Günü) deriz.",
+              "en": "On 28 October 1940 Italy demanded that its army be let into Greece. Greece said «no» and the war began. Every year on 28 October we have a parade. We call this holiday the «Anniversary of the No» (Ohi Day)."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Από το 1941 μέχρι το 1944 η Ελλάδα έζησε την κατοχή των Γερμανών, των Ιταλών και των Βουλγάρων. Πολλοί άνθρωποι πείνασαν.",
+              "tr": "1941'den 1944'e kadar Yunanistan Alman, İtalyan ve Bulgar işgalini yaşadı. Pek çok insan aç kaldı.",
+              "en": "From 1941 to 1944 Greece lived under occupation by the Germans, the Italians and the Bulgarians. Many people went hungry."
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Το 1967 άρχισε μια δικτατορία. Τον Νοέμβριο του 1973 πολλοί φοιτητές έμειναν μέσα στο Πολυτεχνείο και ζήτησαν ελευθερία. Στις 17 Νοεμβρίου ένα τανκ του στρατού έσπασε την πόρτα. Το 1974 γύρισε η δημοκρατία.",
+              "tr": "1967'de bir diktatörlük başladı. Kasım 1973'te pek çok öğrenci Politeknik'in içinde kaldı ve özgürlük istedi. 17 Kasım'da ordunun bir tankı kapıyı kırdı. 1974'te demokrasi geri döndü.",
+              "en": "In 1967 a dictatorship began. In November 1973 many students stayed inside the Polytechnic and asked for freedom. On 17 November an army tank broke down the gate. In 1974 democracy returned."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Και μετά;",
+              "tr": "Ya sonra?",
+              "en": "And after that?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Το 1981 η Ελλάδα μπήκε στην ΕΟΚ, που σήμερα είναι η Ευρωπαϊκή Ένωση. Από το 2002 πληρώνουμε σε ευρώ, και το 2004 έγιναν πάλι Ολυμπιακοί Αγώνες στην Αθήνα.",
+              "tr": "1981'de Yunanistan, bugün Avrupa Birliği olan AET'ye girdi. 2002'den beri euro ile ödüyoruz ve 2004'te Atina'da yine Olimpiyat Oyunları yapıldı.",
+              "en": "In 1981 Greece joined the EEC, which today is the European Union. Since 2002 we have paid in euros, and in 2004 the Olympic Games were held in Athens again."
+            },
+            {
+              "who": "Αϊσέ",
+              "el": "Ποιοι Έλληνες από αυτή την εποχή είναι γνωστοί σε όλο τον κόσμο;",
+              "tr": "Bu dönemden hangi Yunanlar bütün dünyada tanınıyor?",
+              "en": "Which Greeks of this era are known all over the world?"
+            },
+            {
+              "who": "Ξεναγός",
+              "el": "Οι ποιητές Σεφέρης και Ελύτης πήραν το βραβείο Νόμπελ: ο Σεφέρης το 1963 και ο Ελύτης το 1979. Ο Σεφέρης ήταν από τα Βουρλά, κοντά στη Σμύρνη. Ο Καζαντζάκης έγραψε τον «Ζορμπά». Η Μαρία Κάλλας τραγούδησε όπερα και η Μελίνα Μερκούρη ήταν ηθοποιός και μετά υπουργός Πολιτισμού.",
+              "tr": "Şairler Seferis ile Elytis Nobel Ödülü'nü aldı: Seferis 1963'te, Elytis 1979'da. Seferis İzmir yakınındaki Urla'dandı. Kazancakis «Zorba» romanını yazdı. Maria Callas opera söyledi; Melina Mercouri ise oyuncuydu, sonra Kültür Bakanı oldu.",
+              "en": "The poets Seferis and Elytis won the Nobel Prize: Seferis in 1963 and Elytis in 1979. Seferis was from Vourla (Urla), near Smyrna. Kazantzakis wrote «Zorba». Maria Callas sang opera, and Melina Mercouri was an actress and later Minister of Culture."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Son olarak zaman çizelgesi. Sınavda bir kişinin ya da olayın dönemini bulman için beş dönemi sırasıyla öğren:",
+          "en": "Last, the timeline. To find the era of a person or an event in the exam, learn the five eras in order:"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Yunan tarihinin ana dönemleri",
+            "en": "The main eras of Greek history"
+          },
+          "head": [
+            {
+              "tr": "dönem",
+              "en": "era"
+            },
+            {
+              "tr": "ne zaman?",
+              "en": "when?"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "η αρχαία εποχή",
+              {
+                "tr": "MÖ 323'e kadar",
+                "en": "up to 323 BC"
+              },
+              "ο Περικλής, ο Σωκράτης"
+            ],
+            [
+              "η ελληνιστική και ρωμαϊκή εποχή",
+              {
+                "tr": "MÖ 323 – MS 330",
+                "en": "323 BC – AD 330"
+              },
+              "η βιβλιοθήκη της Αλεξάνδρειας, ο Αδριανός"
+            ],
+            [
+              "η βυζαντινή εποχή",
+              "330 – 1453",
+              "ο Ιουστινιανός, η Αγία Σοφία"
+            ],
+            [
+              "η οθωμανική εποχή",
+              "1453 – 1821",
+              "ο Ρήγας Φεραίος"
+            ],
+            [
+              "η νεότερη Ελλάδα",
+              {
+                "tr": "1821'den bugüne",
+                "en": "1821 to today"
+              },
+              "ο Καποδίστριας, ο Σεφέρης"
+            ]
+          ],
+          "note": {
+            "tr": "Hadrianus (*Αδριανός*), Atina'da yapılar yaptıran bir Roma imparatoruydu. Rigas Feraios (*Ρήγας Φεραίος*), 1821'den önce özgürlük üzerine yazan bir aydındı.",
+            "en": "Hadrian (*Αδριανός*) was a Roman emperor who put up buildings in Athens. Rigas Feraios (*Ρήγας Φεραίος*) was a thinker who wrote about freedom before 1821."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metinlere göre:",
+          "en": "According to the texts:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-book-extra/h03-q-capital",
+            "oknos-book-extra/h03-q-tf"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Ne zaman oldu? Yıllar, günler, yüzyıllar",
+        "en": "When did it happen? Years, days, centuries"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Tarih anlatırken fiil geçmiş zamandadır: *άρχισε*, *κέρδισε*, *ήρθαν*. *Ήταν* (idi) ile *έγινε / έγιναν* (oldu / oldular, yapıldı) biçimlerini şimdilik kalıp olarak öğren.\n\n«Ne zaman?» sorusunun cevabında zaman -i hâlindedir. Yılın önüne **το**, günün önüne **στις** gelir; ay adı da -in hâlinde olur: *Οκτωβρίου*, *Νοεμβρίου*.",
+          "en": "When you tell history, the verb is in the past: *άρχισε*, *κέρδισε*, *ήρθαν*. Learn *ήταν* (was, were) and *έγινε / έγιναν* (happened, became, were held) as set forms for now.\n\nIn the answer to «when?», the time phrase is in the accusative. A year takes **το** and a day takes **στις**, with the month in the genitive: *Οκτωβρίου*, *Νοεμβρίου*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ne anlatıyorsun",
+              "en": "what you mean"
+            },
+            {
+              "tr": "kalıp",
+              "en": "pattern"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yıl",
+                "en": "year"
+              },
+              "το …",
+              "το 1896"
+            ],
+            [
+              {
+                "tr": "gün",
+                "en": "day"
+              },
+              "στις …",
+              "στις 28 Οκτωβρίου"
+            ],
+            [
+              {
+                "tr": "süre",
+                "en": "period"
+              },
+              "από το … μέχρι το …",
+              "από το 1967 μέχρι το 1974"
+            ],
+            [
+              {
+                "tr": "yüzyıl",
+                "en": "century"
+              },
+              "τον … αιώνα",
+              "τον 19ο αιώνα"
+            ],
+            [
+              {
+                "tr": "MÖ / MS",
+                "en": "BC / AD"
+              },
+              "π.Χ. / μ.Χ.",
+              "τον 5ο αιώνα π.Χ."
+            ]
+          ],
+          "note": {
+            "tr": "*19ος* = δέκατος ένατος, *20ός* = εικοστός, *21ος* = εικοστός πρώτος. 1801–1900 arası 19. yüzyıl, 1901–2000 arası 20. yüzyıldır. Yıl, sıradan bir sayı gibi okunur: *το χίλια εννιακόσια σαράντα* (1940). Ayın ilk günü için *την πρώτη* denir.",
+            "en": "*19ος* = δέκατος ένατος, *20ός* = εικοστός, *21ος* = εικοστός πρώτος. 1801–1900 is the 19th century and 1901–2000 the 20th. A year is read as an ordinary number: *το χίλια εννιακόσια σαράντα* (1940). For the first day of a month you say *την πρώτη*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το 1834 η Αθήνα έγινε πρωτεύουσα.",
+              "tr": "1834'te Atina başkent oldu.",
+              "en": "In 1834 Athens became the capital."
+            },
+            {
+              "el": "Στις 17 Νοεμβρίου θυμόμαστε τους φοιτητές του Πολυτεχνείου.",
+              "tr": "17 Kasım'da Politeknik öğrencilerini anarız.",
+              "en": "On 17 November we remember the students of the Polytechnic."
+            },
+            {
+              "el": "Από το 1941 μέχρι το 1944 η ζωή ήταν πολύ δύσκολη.",
+              "tr": "1941'den 1944'e kadar hayat çok zordu.",
+              "en": "From 1941 to 1944 life was very hard."
+            },
+            {
+              "el": "Ο Παρθενώνας είναι από τον 5ο αιώνα π.Χ.",
+              "tr": "Parthenon MÖ 5. yüzyıldan kalmadır.",
+              "en": "The Parthenon is from the 5th century BC."
+            },
+            {
+              "el": "Τον 21ο αιώνα έγιναν Ολυμπιακοί Αγώνες στην Αθήνα.",
+              "tr": "21. yüzyılda Atina'da Olimpiyat Oyunları yapıldı.",
+              "en": "In the 21st century Olympic Games were held in Athens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümün yeni kelimeleri: devlet ve tarih sözcükleri, *ποιητής*, *γνωστός* ve *ονομάζω*.",
+          "en": "The new words of this chapter: words for the state and its history, plus *ποιητής*, *γνωστός* and *ονομάζω*."
+        },
+        {
+          "type": "words",
+          "items": [
+            "oknos-book-extra/h03-parelthon",
+            "oknos-book-extra/h03-synoro",
+            "oknos-book-extra/h03-prosfygas",
+            "oknos-book-extra/h03-antallagi",
+            "oknos-book-extra/h03-katochi",
+            "oknos-book-extra/h03-diktatoria",
+            "oknos-book-extra/h03-poiitis",
+            "oknos-book-extra/h03-gnostos",
+            "oknos-book-extra/h03-onomazo"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Türkçedeki «1923'te» Yunancada «το 1923» olur.** Ek yerine yılın önüne artikel gelir. Tanıdık sözcükler de var: *Λωζάννη* (Lozan), *τανκ* (tank), *Σμύρνη* (İzmir), *Βουρλά* (Urla).",
+          "en": "**English «in 1923» is «το 1923» in Greek.** There is no word for «in»: the article goes before the year. Some names are close to English: *Λωζάννη* (Lausanne), *τανκ* (tank), *Σμύρνη* (Smyrna)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Yılla «στο» kullanma.** *Το 1940* de, *στο 1940* değil. Gün söylerken ise *στις*: *στις 25 Μαρτίου*.",
+          "en": "**Do not use «στο» with a year.** Say *το 1940*, not *στο 1940*. With a day it is *στις*: *στις 25 Μαρτίου*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda dönem soruları.** Kişileri ve olayları dönemlerine ayırman istenir (a2ltr.history.era). Dört sınır yılını ezberle: *323 π.Χ.*, *330*, *1453*, *1821*. Bir yılı hatırlarsan dönemi de bulursun.",
+          "en": "**Era questions in the exam.** You are asked to put people and events in their era (a2ltr.history.era). Learn the four boundary years: *323 π.Χ.*, *330*, *1453*, *1821*. If you remember a year, you can find its era.",
+          "exam_task": "a2ltr.history.era"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi sen dene: yıllar ve günler, yüzyıllar, dönemler ve kişiler.",
+          "en": "Now you try: years and days, centuries, eras and people."
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-book-extra/h03-try-when",
+            "oknos-book-extra/h03-try-century",
+            "oknos-book-extra/h03-try-era",
+            "oknos-book-extra/h03-try-people",
+            "oknos-book-extra/h03-try-1923"
+          ]
+        }
+      ]
+    }
+  ]
+}

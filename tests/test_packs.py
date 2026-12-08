@@ -43,7 +43,8 @@ def _strings(value):
 @pytest.mark.parametrize("pack_dir", OPEN_PACKS, ids=lambda p: p.name)
 def test_greek_text_is_nfc_monotonic_with_final_sigma(pack_dir):
     # a word that ends in σ; the letter on its own («ζ → σ», «ends in ς, not σ») is the letter, not a word
-    medial_sigma_at_end = re.compile(r"(?<=[Ͱ-Ͽἀ-῿])σ(?![Ͱ-Ͽἀ-῿])")
+    # nor a σ before a blank (απάντησ_: the learner writes the ending), an elision (Δώσ' μου) or a hyphen (θά-λασ-σα)
+    medial_sigma_at_end = re.compile(r"(?<=[Ͱ-Ͽἀ-῿])σ(?![Ͱ-Ͽἀ-῿_'’-])")
     polytonic = re.compile(r"[ἀ-῿]")
     for file in [pack_dir / "pack.json", *sorted((pack_dir / "items").glob("*.json"))]:
         data = json.loads(file.read_text(encoding="utf-8"))
@@ -53,7 +54,9 @@ def test_greek_text_is_nfc_monotonic_with_final_sigma(pack_dir):
         for s in _strings(data):
             assert unicodedata.is_normalized("NFC", s), f"{file.name}: not NFC: {s!r}"
             assert not polytonic.search(s), f"{file.name}: polytonic character in {s!r}"
-            assert s in fragments or not medial_sigma_at_end.search(s), f"{file.name}: σ at the end of a word in {s!r}"
+            # the lint decides a word's end (a blank, an elision, a hyphen or a letter pair such as τσ is not one)
+            assert s in fragments or not medial_sigma_at_end.search(s) or not any(
+                "instead of ς" in p for p in lint.check_text(s)[0]), f"{file.name}: σ at the end of a word in {s!r}"
 
 
 @pytest.mark.parametrize("pack_dir", OPEN_PACKS, ids=lambda p: p.name)

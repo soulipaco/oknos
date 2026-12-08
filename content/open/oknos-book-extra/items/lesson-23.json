@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "l23-anergia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η ανεργία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ανεργία",
+  "en": "unemployment",
+  "tr": "işsizlik",
+  "example": {
+   "el": "Η ανεργία είναι μεγάλο πρόβλημα για τους νέους.",
+   "en": "Unemployment is a big problem for young people.",
+   "tr": "İşsizlik gençler için büyük bir sorun."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-dimosio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το Δημόσιο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "Δημόσιο",
+  "en": "the public sector; the State",
+  "tr": "kamu sektörü; devlet",
+  "example": {
+   "el": "Η αδελφή μου θέλει να δουλέψει στο Δημόσιο.",
+   "en": "My sister wants to work in the public sector.",
+   "tr": "Kız kardeşim kamu sektöründe çalışmak istiyor."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-thiteia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η θητεία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "θητεία",
+  "en": "military service; term of office",
+  "tr": "askerlik; görev süresi",
+  "example": {
+   "el": "Ο αδελφός μου θα κάνει τη θητεία του μετά το πανεπιστήμιο.",
+   "en": "My brother will do his military service after university.",
+   "tr": "Erkek kardeşim askerliğini üniversiteden sonra yapacak."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-fantaros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ο φαντάρος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "φαντάρος",
+  "en": "conscript; soldier doing military service (informal)",
+  "tr": "er; askerliğini yapan kişi (günlük dil)",
+  "example": {
+   "el": "Ο Νίκος είναι φαντάρος στη Ρόδο.",
+   "en": "Nikos is doing his military service on Rhodes.",
+   "tr": "Nikos Rodos'ta askerlik yapıyor."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-lykeio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το λύκειο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "λύκειο",
+  "en": "upper secondary school; high school",
+  "tr": "lise",
+  "example": {
+   "el": "Η κόρη μου πηγαίνει στο λύκειο.",
+   "en": "My daughter goes to upper secondary school.",
+   "tr": "Kızım liseye gidiyor."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-gymnasio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το γυμνάσιο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "γυμνάσιο",
+  "en": "lower secondary school",
+  "tr": "ortaokul",
+  "example": {
+   "el": "Μετά το δημοτικό τα παιδιά πάνε στο γυμνάσιο.",
+   "en": "After primary school, children go to lower secondary school.",
+   "tr": "İlkokuldan sonra çocuklar ortaokula gider."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-dimotiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το δημοτικό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δημοτικό",
+  "en": "primary school",
+  "tr": "ilkokul",
+  "example": {
+   "el": "Ο γιος μου είναι επτά χρονών και πηγαίνει στο δημοτικό.",
+   "en": "My son is seven years old and goes to primary school.",
+   "tr": "Oğlum yedi yaşında ve ilkokula gidiyor."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-ypochreotikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "υποχρεωτικός, -ή, -ό",
+  "pos": "adj",
+  "lemma": "υποχρεωτικός",
+  "en": "compulsory; mandatory",
+  "tr": "zorunlu",
+  "example": {
+   "el": "Στην Ελλάδα το γυμνάσιο είναι υποχρεωτικό.",
+   "en": "In Greece, lower secondary school is compulsory.",
+   "tr": "Yunanistan'da ortaokul zorunludur."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-anoteros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ανώτερος, -η, -ο",
+  "pos": "adj",
+  "lemma": "ανώτερος",
+  "en": "higher (in level or rank); superior (to)",
+  "tr": "yüksek, üst (düzeyde); üstün",
+  "example": {
+   "el": "Μετά το λύκειο θέλω να κάνω ανώτερες σπουδές.",
+   "en": "After upper secondary school I want to go on to higher education.",
+   "tr": "Liseden sonra yükseköğrenim görmek istiyorum."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-xenoglossos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ξενόγλωσσος, -η, -ο",
+  "pos": "adj",
+  "lemma": "ξενόγλωσσος",
+  "en": "foreign-language (taught or written in a foreign language)",
+  "tr": "yabancı dilde olan",
+  "example": {
+   "el": "Το πανεπιστήμιο έχει και ξενόγλωσσα προγράμματα.",
+   "en": "The university also has programmes taught in foreign languages.",
+   "tr": "Üniversitenin yabancı dilde programları da var."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-dynatotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η δυνατότητα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δυνατότητα",
+  "en": "opportunity; possibility",
+  "tr": "olanak; imkân",
+  "example": {
+   "el": "Σε αυτή τη δουλειά έχω τη δυνατότητα να μάθω πολλά.",
+   "en": "In this job I have the opportunity to learn a lot.",
+   "tr": "Bu işte çok şey öğrenme imkânım var."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-ascholoumai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ασχολούμαι (με)",
+  "pos": "verb",
+  "lemma": "ασχολούμαι",
+  "en": "to deal with; to work on; to be busy with",
+  "tr": "(-le) uğraşmak; ilgilenmek",
+  "example": {
+   "el": "Στη δουλειά μου ασχολούμαι με υπολογιστές.",
+   "en": "In my job I work with computers.",
+   "tr": "İşimde bilgisayarlarla uğraşıyorum."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-apopsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η άποψη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "άποψη",
+  "en": "opinion; point of view",
+  "tr": "görüş; fikir",
+  "example": {
+   "el": "Ποια είναι η άποψή σου για τη νέα δουλειά;",
+   "en": "What is your opinion of the new job?",
+   "tr": "Yeni iş hakkında görüşün ne?"
+  },
+  "topics": [
+   "stage:lesson-23",
+   "opinions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-borei",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "μπορεί (να)",
+  "pos": "verb",
+  "lemma": "μπορεί",
+  "en": "maybe; it is possible that",
+  "tr": "belki; olabilir",
+  "example": {
+   "el": "Μπορεί να πάρω τη δεύτερη δουλειά.",
+   "en": "I may take the second job.",
+   "tr": "Belki ikinci işi kabul ederim."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "opinions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-analoga",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ανάλογα (με)",
+  "pos": "adv",
+  "lemma": "ανάλογα",
+  "en": "depending (on)",
+  "tr": "(-e) göre; duruma göre",
+  "example": {
+   "el": "Θα πάω με το μετρό ή με τα πόδια, ανάλογα με τον καιρό.",
+   "en": "I will go by metro or on foot, depending on the weather.",
+   "tr": "Havaya göre metroyla ya da yürüyerek gideceğim."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "opinions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-periptosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η περίπτωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "περίπτωση",
+  "en": "case; situation",
+  "tr": "durum; hâl",
+  "example": {
+   "el": "Σε αυτή την περίπτωση θα πάρω την πρώτη δουλειά.",
+   "en": "In that case I will take the first job.",
+   "tr": "Bu durumda ilk işi kabul edeceğim."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "opinions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-pantos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "πάντως",
+  "pos": "adv",
+  "lemma": "πάντως",
+  "en": "still; in any case",
+  "tr": "yine de; her hâlükârda",
+  "example": {
+   "el": "Ο μισθός δεν είναι μεγάλος. Πάντως, το ωράριο είναι καλό.",
+   "en": "The salary is not high. Still, the working hours are good.",
+   "tr": "Maaş yüksek değil. Yine de çalışma saatleri iyi."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "opinions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-alloste",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "άλλωστε",
+  "pos": "adv",
+  "lemma": "άλλωστε",
+  "en": "besides; after all",
+  "tr": "zaten; ayrıca",
+  "example": {
+   "el": "Θα πάρω τη δεύτερη δουλειά. Άλλωστε, είναι πιο κοντά στο σπίτι μου.",
+   "en": "I will take the second job. Besides, it is closer to my home.",
+   "tr": "İkinci işi kabul edeceğim. Zaten evime daha yakın."
+  },
+  "topics": [
+   "stage:lesson-23",
+   "opinions"
+  ],
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-link-ginei",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.nominative"
+  ],
+  "text": "Ο αδελφός μου θέλει να γίνει {1}. Η αδελφή μου θέλει να γίνει {2}.",
+  "answer": {
+   "1": [
+    "καθηγητής"
+   ],
+   "2": [
+    "νοσηλεύτρια"
+   ]
+  },
+  "options": {
+   "1": [
+    "καθηγητής",
+    "καθηγητή",
+    "καθηγήτρια"
+   ],
+   "2": [
+    "νοσηλεύτρια",
+    "νοσηλεύτριας",
+    "νοσηλεύτριες"
+   ]
+  },
+  "translation": {
+   "en": "My brother wants to become a teacher. My sister wants to become a nurse.",
+   "tr": "Erkek kardeşim öğretmen olmak istiyor. Kız kardeşim hemşire olmak istiyor."
+  },
+  "explain": {
+   "en": "After γίνομαι the job is in the nominative, like the subject: καθηγητής, νοσηλεύτρια. καθηγήτρια is the feminine form, and νοσηλεύτριες is plural.",
+   "tr": "γίνομαι'den sonra meslek, özne gibi yalın hâldedir: καθηγητής, νοσηλεύτρια. καθηγήτρια dişil biçim, νοσηλεύτριες ise çoğuldur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-link-adj",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.nominative",
+   "syntax.agreement"
+  ],
+  "text": "Η δουλειά της Ελένης είναι {1}, αλλά οι συνάδελφοί της είναι πολύ {2}.",
+  "answer": {
+   "1": [
+    "δύσκολη"
+   ],
+   "2": [
+    "καλοί"
+   ]
+  },
+  "options": {
+   "1": [
+    "δύσκολη",
+    "δύσκολο",
+    "δύσκολα"
+   ],
+   "2": [
+    "καλοί",
+    "καλούς",
+    "καλός"
+   ]
+  },
+  "translation": {
+   "en": "Eleni's job is difficult, but her colleagues are very nice.",
+   "tr": "Eleni'nin işi zor, ama iş arkadaşları çok iyi."
+  },
+  "explain": {
+   "en": "An adjective after είμαι agrees with the subject and stays in the nominative: η δουλειά είναι δύσκολη, οι συνάδελφοι είναι καλοί.",
+   "tr": "είμαι'den sonraki sıfat özneye uyar ve yalın hâlde kalır: η δουλειά είναι δύσκολη, οι συνάδελφοι είναι καλοί."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-link-egine",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.aorist",
+   "case.nominative"
+  ],
+  "text": "Ο Πέτρος τελείωσε το πανεπιστήμιο πέρσι και {1} {2}.",
+  "answer": {
+   "1": [
+    "έγινε"
+   ],
+   "2": [
+    "μηχανικός"
+   ]
+  },
+  "options": {
+   "1": [
+    "έγινε",
+    "γίνει",
+    "έγιναν"
+   ],
+   "2": [
+    "μηχανικός",
+    "μηχανικό",
+    "μηχανικού"
+   ]
+  },
+  "translation": {
+   "en": "Petros finished university last year and became an engineer.",
+   "tr": "Petros geçen yıl üniversiteyi bitirdi ve mühendis oldu."
+  },
+  "explain": {
+   "en": "The past of γίνομαι for one person (he) is έγινε. The noun after it is in the nominative: μηχανικός.",
+   "tr": "γίνομαι'nin tekil üçüncü kişi geçmişi έγινε'dir. Ardından gelen isim yalın hâldedir: μηχανικός."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-link-q-giatros",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "— Τι θέλεις να γίνεις; — …",
+   "en": "— What do you want to become? — …",
+   "tr": "— Ne olmak istiyorsun? — …"
+  },
+  "options": [
+   "Θέλω να γίνω γιατρό.",
+   "Θέλω να γίνω γιατρός.",
+   "Θέλω γίνω γιατρός."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The job after γίνω is in the nominative (γιατρός, not γιατρό), and θέλω needs να before the next verb.",
+   "tr": "γίνω'dan sonra meslek yalın hâldedir (γιατρό değil γιατρός); θέλω'dan sonraki fiilin önüne να gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-link-q-daskales",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Η Άννα και η Σοφία σπουδάζουν, γιατί θέλουν να …",
+   "en": "Anna and Sofia are studying because they want to …",
+   "tr": "Anna ile Sofia okuyor, çünkü … istiyorlar."
+  },
+  "options": [
+   "γίνει δασκάλες.",
+   "γίνουν δασκάλα.",
+   "γίνουν δασκάλες."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "There are two people, so both the verb and the noun are plural: να γίνουν δασκάλες.",
+   "tr": "İki kişi var, bu yüzden fiil de isim de çoğul olur: να γίνουν δασκάλες."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-conj-oute",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.coordination",
+   "syntax.negation"
+  ],
+  "text": "Δε θέλω αυτή τη δουλειά, γιατί δεν έχει ούτε καλό μισθό {1} καλό ωράριο.",
+  "answer": {
+   "1": [
+    "ούτε"
+   ]
+  },
+  "options": {
+   "1": [
+    "ούτε",
+    "όμως",
+    "αλλά"
+   ]
+  },
+  "translation": {
+   "en": "I don't want this job, because it has neither a good salary nor good hours.",
+   "tr": "Bu işi istemiyorum, çünkü ne maaşı iyi ne de çalışma saatleri."
+  },
+  "explain": {
+   "en": "«Neither … nor» is ούτε … ούτε. When ούτε comes after the verb, the verb also takes δεν.",
+   "tr": "«Ne … ne de» Yunancada ούτε … ούτε'dir. ούτε fiilden sonra geliyorsa fiil ayrıca δεν alır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-conj-i",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.coordination"
+  ],
+  "text": "Θα πάρω {1} την πρώτη δουλειά ή τη δεύτερη. Δεν μπορώ να κάνω και τις δύο.",
+  "answer": {
+   "1": [
+    "ή"
+   ]
+  },
+  "options": {
+   "1": [
+    "ή",
+    "η",
+    "ούτε"
+   ]
+  },
+  "translation": {
+   "en": "I will take either the first job or the second. I can't do both.",
+   "tr": "Ya birinci işi kabul edeceğim ya da ikincisini. İkisini birden yapamam."
+  },
+  "explain": {
+   "en": "«Either … or» is ή … ή. The conjunction ή has an accent; η without it is the article.",
+   "tr": "«Ya … ya da» Yunancada ή … ή'dir. Bağlaç olan ή vurgu işareti alır; işaretsiz η artikeldir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-conj-omos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.coordination"
+  ],
+  "text": "Η δεύτερη δουλειά είναι μακριά. Ο μισθός {1} είναι πολύ καλός.",
+  "answer": {
+   "1": [
+    "όμως"
+   ]
+  },
+  "options": {
+   "1": [
+    "όμως",
+    "αλλά",
+    "ή"
+   ]
+  },
+  "translation": {
+   "en": "The second job is far away. The salary, however, is very good.",
+   "tr": "İkinci iş uzakta. Maaşı ise çok iyi."
+  },
+  "explain": {
+   "en": "όμως can come after a word inside the sentence (ο μισθός όμως). αλλά comes only before the part that shows the contrast.",
+   "tr": "όμως cümlede bir sözcükten sonra gelebilir (ο μισθός όμως). αλλά ise yalnızca karşıtlık bildiren bölümün başına gelir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-conj-bank-choice",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω. Δύο λέξεις περισσεύουν.",
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  },
+  "text": "Η πρώτη δουλειά έχει καλό μισθό. Είναι {1} πολύ μακριά. Στη δεύτερη δεν έχω ούτε άδεια {2} σεμινάρια. Πρέπει να διαλέξω ή τη μία {3} την άλλη. Θα πάρω την πρώτη, {4} χρειάζομαι χρήματα.",
+  "bank": [
+   "όμως",
+   "ούτε",
+   "ή",
+   "γιατί",
+   "για να",
+   "πριν"
+  ],
+  "answer": {
+   "1": "όμως",
+   "2": "ούτε",
+   "3": "ή",
+   "4": "γιατί"
+  },
+  "translation": {
+   "en": "The first job has a good salary. It is, however, very far away. In the second I have neither leave nor seminars. I must choose either one or the other. I will take the first, because I need money.",
+   "tr": "İlk işin maaşı iyi. Ama çok uzak. İkincisinde ne izin var ne de seminer. Ya birini ya da ötekini seçmeliyim. İlkini kabul edeceğim, çünkü paraya ihtiyacım var."
+  },
+  "explain": {
+   "en": "Only όμως can stand inside a clause (Είναι όμως …) to show a contrast. ούτε … ούτε means «neither … nor», ή … ή means «either … or», and γιατί gives the reason.",
+   "tr": "Karşıtlık bildirmek için cümlenin içinde (Είναι όμως …) yalnızca όμως durabilir. ούτε … ούτε «ne … ne de», ή … ή «ya … ya da» demektir; γιατί ise nedeni verir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  }
+ },
+ {
+  "id": "l23-conj-bank-companies",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω. Δύο λέξεις περισσεύουν.",
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  },
+  "text": "Στην πρώτη εταιρεία το ωράριο είναι καλό. Ο μισθός {1} είναι μικρός. Στη δεύτερη εταιρεία δε μου αρέσει ούτε ο μισθός {2} το ωράριο. Για να πάω στην πρώτη, μπορώ να πάρω ή το μετρό {3} το λεωφορείο.",
+  "bank": [
+   "όμως",
+   "ούτε",
+   "ή",
+   "αλλά",
+   "επειδή"
+  ],
+  "answer": {
+   "1": "όμως",
+   "2": "ούτε",
+   "3": "ή"
+  },
+  "translation": {
+   "en": "At the first company the hours are good. The salary, however, is low. At the second company I like neither the salary nor the hours. To get to the first one, I can take either the metro or the bus.",
+   "tr": "İlk şirkette çalışma saatleri iyi. Maaş ise düşük. İkinci şirkette ne maaşı beğeniyorum ne de çalışma saatlerini. İlkine gitmek için ya metroya ya da otobüse binebilirim."
+  },
+  "explain": {
+   "en": "Only όμως can follow «ο μισθός» to show a contrast. ούτε goes with ούτε, and ή with ή.",
+   "tr": "Karşıtlık için «ο μισθός»tan sonra yalnızca όμως gelebilir. ούτε, ούτε ile; ή de ή ile eşleşir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Fill in the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  }
+ },
+ {
+  "id": "l23-email-gap",
+  "type": "gap_bank",
+  "skill": "writing",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε το email με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Complete the e-mail with words from the box. Two words are not needed.",
+   "tr": "E-postayı kutudaki kelimelerle tamamlayın. İki kelime fazladır."
+  },
+  "text": "Αγαπητοί κύριοι,\nΟνομάζομαι Ντενίζ Αρσλάν και μένω στην Αθήνα. Θέλω να κάνω {1} ελληνικών στη σχολή σας {2} να βρω καλύτερη δουλειά. Δουλεύω μέχρι τις πέντε και μπορώ να έρθω μόνο το {3}. Πόσες {4} την εβδομάδα είναι τα μαθήματα; Ποια είναι η {5} για έναν μήνα; Σας ευχαριστώ και περιμένω {6}.\nΜε εκτίμηση,\nΝτενίζ Αρσλάν",
+  "bank": [
+   "μαθήματα",
+   "για",
+   "βράδυ",
+   "ώρες",
+   "τιμή",
+   "απάντηση",
+   "μισθός",
+   "συνάδελφος"
+  ],
+  "answer": {
+   "1": "μαθήματα",
+   "2": "για",
+   "3": "βράδυ",
+   "4": "ώρες",
+   "5": "τιμή",
+   "6": "απάντηση"
+  },
+  "translation": {
+   "en": "Dear Sirs, My name is Deniz Arslan and I live in Athens. I want to take Greek lessons at your school in order to find a better job. I work until five and can only come in the evening. How many hours a week are the lessons? What is the price for one month? Thank you, and I look forward to a reply. Yours faithfully, Deniz Arslan",
+   "tr": "Sayın yetkililer, Adım Deniz Arslan, Atina'da oturuyorum. Daha iyi bir iş bulmak için okulunuzda Yunanca dersleri almak istiyorum. Saat beşe kadar çalışıyorum ve yalnızca akşam gelebilirim. Dersler haftada kaç saat? Bir aylık ücret ne kadar? Teşekkür ederim, cevabınızı bekliyorum. Saygılarımla, Deniz Arslan"
+  },
+  "explain": {
+   "en": "A formal e-mail opens with «Αγαπητοί κύριοι», says who you are and why you are writing, asks its questions politely with the plural (σας), and closes with «Με εκτίμηση». «Για να» gives the purpose. Πόσες needs a feminine plural noun (ώρες), and «η …» a feminine singular one (τιμή).",
+   "tr": "Resmî bir e-posta «Αγαπητοί κύριοι» ile başlar, kim olduğunu ve neden yazdığını söyler, sorularını nazik çoğul biçimle (σας) sorar ve «Με εκτίμηση» ile biter. «Για να» amacı bildirir. Πόσες dişil çoğul bir isim (ώρες), «η …» ise dişil tekil bir isim (τιμή) ister."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l23-email-write",
+  "type": "write",
+  "skill": "writing",
+  "level": "A2",
+  "exam_task": "a2ltr.writing.email_formal",
+  "topics": [
+   "stage:lesson-23",
+   "education"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα email (50–70 λέξεις).",
+   "en": "Write an e-mail (50–70 words).",
+   "tr": "Bir e-posta yazın (50–70 kelime)."
+  },
+  "prompt": {
+   "el": "Θέλετε να μάθετε αγγλικά για τη δουλειά σας. Γράψτε ένα email σε μια σχολή γλωσσών. Πείτε ποιοι είστε και γιατί θέλετε να μάθετε αγγλικά. Ρωτήστε τι μαθήματα έχει η σχολή, ποιες μέρες και ώρες γίνονται και πόσο κοστίζουν.",
+   "en": "You want to learn English for your job. Write an e-mail to a language school. Say who you are and why you want to learn English. Ask what courses the school has, on which days and at what times they take place, and how much they cost.",
+   "tr": "İşiniz için İngilizce öğrenmek istiyorsunuz. Bir dil okuluna e-posta yazın. Kim olduğunuzu ve neden İngilizce öğrenmek istediğinizi söyleyin. Okulda hangi kursların olduğunu, hangi gün ve saatlerde yapıldığını ve ücretini sorun."
+  },
+  "words": [
+   50,
+   70
+  ],
+  "must_include": [
+   {
+    "en": "who you are and why you want to learn English",
+    "tr": "kim olduğunuz ve neden İngilizce öğrenmek istediğiniz"
+   },
+   {
+    "en": "a question about the courses",
+    "tr": "kurslarla ilgili bir soru"
+   },
+   {
+    "en": "a question about the days and hours",
+    "tr": "gün ve saatlerle ilgili bir soru"
+   },
+   {
+    "en": "a question about the price",
+    "tr": "ücretle ilgili bir soru"
+   },
+   {
+    "en": "a polite greeting and closing",
+    "tr": "nazik bir selamlama ve kapanış"
+   }
+  ],
+  "explain": {
+   "en": "Open with «Αγαπητοί κύριοι», give your reason with «γιατί» or «για να», ask each question clearly using «σας» or the plural (έχετε), and close with «Με εκτίμηση» and your name.",
+   "tr": "«Αγαπητοί κύριοι» ile başlayın, nedeninizi «γιατί» ya da «για να» ile söyleyin, her soruyu «σας» ya da çoğul biçimle (έχετε) açıkça sorun ve «Με εκτίμηση» ile adınızı yazarak bitirin."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-23",
+   "by": "sonnet-draft",
+   "model_answer": "Αγαπητοί κύριοι,\nΟνομάζομαι Εμρέ Γιλμάζ και δουλεύω σε μια εταιρεία στη Θεσσαλονίκη. Θέλω να μάθω αγγλικά, γιατί τα χρειάζομαι στη δουλειά μου. Τι μαθήματα αγγλικών έχετε; Ποιες μέρες και ώρες γίνονται; Τελειώνω τη δουλειά στις έξι και θέλω μαθήματα το βράδυ. Πόσο κοστίζουν τα μαθήματα τον μήνα; Σας ευχαριστώ πολύ.\nΜε εκτίμηση,\nΕμρέ Γιλμάζ"
+  }
+ }
+]

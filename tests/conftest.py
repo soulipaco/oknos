@@ -5,7 +5,7 @@ from fastapi.testclient import TestClient
 
 OPEN_BOOK = "open-book"
 # The books whose chapters gate every stage: left out of the default test content.
-BOOKS = {OPEN_BOOK, "oknos-book", "oknos-b1", "oknos-b2"}
+BOOKS = {OPEN_BOOK, "oknos-book", "oknos-book-extra", "oknos-b1", "oknos-b2"}
 # The level tests' pack carries its own mocks (mock_only): left out too, so the mock and report tests
 # start from no mock at all. Tests of it use the full catalog (tests/test_levels.py).
 LEFT_OUT = BOOKS | {"level-tests"}

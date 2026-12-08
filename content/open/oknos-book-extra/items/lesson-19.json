@@ -1,0 +1,1476 @@
+[
+ {
+  "id": "l19-v-telika",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "τελικά",
+  "pos": "adv",
+  "en": "in the end; finally",
+  "tr": "sonunda",
+  "lemma": "τελικά",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Τελικά δεν πήγα στην παραλία, έμεινα στο σπίτι.",
+   "en": "In the end I didn't go to the beach; I stayed at home.",
+   "tr": "Sonunda plaja gitmedim, evde kaldım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-xafnika",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ξαφνικά",
+  "pos": "adv",
+  "en": "suddenly",
+  "tr": "birdenbire; aniden",
+  "lemma": "ξαφνικά",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Ξαφνικά ήρθε ο Νίκος.",
+   "en": "Suddenly Nikos came.",
+   "tr": "Birdenbire Nikos geldi."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-viastika",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "βιαστικά",
+  "pos": "adv",
+  "en": "in a hurry; hurriedly",
+  "tr": "aceleyle",
+  "lemma": "βιαστικά",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Το πρωί έφαγα βιαστικά και έφυγα.",
+   "en": "In the morning I ate in a hurry and left.",
+   "tr": "Sabah aceleyle yedim ve çıktım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-idi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "ήδη",
+  "pos": "adv",
+  "en": "already",
+  "tr": "çoktan; zaten",
+  "lemma": "ήδη",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Όχι, ευχαριστώ, έφαγα ήδη.",
+   "en": "No, thank you, I've already eaten.",
+   "tr": "Hayır, teşekkürler, zaten yedim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-kiolas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "κιόλας",
+  "pos": "adv",
+  "en": "already (so soon)",
+  "tr": "bile; şimdiden",
+  "lemma": "κιόλας",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Έφτασες κιόλας;",
+   "en": "Have you arrived already?",
+   "tr": "Vardın bile mi?"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-pia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "πια",
+  "pos": "adv",
+  "en": "anymore; by now",
+  "tr": "artık",
+  "lemma": "πια",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Δεν μένω πια στην Αθήνα.",
+   "en": "I don't live in Athens anymore.",
+   "tr": "Artık Atina'da oturmuyorum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-proigoumenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "προηγούμενος, -η, -ο",
+  "pos": "adj",
+  "en": "previous; the one before",
+  "tr": "önceki",
+  "lemma": "προηγούμενος",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Ήρθα την Τρίτη. Την προηγούμενη μέρα ήμουν στη Σύρο.",
+   "en": "I came on Tuesday. The day before I was on Syros.",
+   "tr": "Salı günü geldim. Önceki gün Siros'taydım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-pouthena",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "πουθενά",
+  "pos": "adv",
+  "en": "nowhere; (not) anywhere",
+  "tr": "hiçbir yere; hiçbir yerde",
+  "lemma": "πουθενά",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Χθες δεν πήγα πουθενά.",
+   "en": "Yesterday I didn't go anywhere.",
+   "tr": "Dün hiçbir yere gitmedim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-nea",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "τα νέα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "news",
+  "tr": "haberler",
+  "lemma": "νέα",
+  "topics": [
+   "stage:lesson-19",
+   "media"
+  ],
+  "example": {
+   "el": "Χθες είπα τα νέα στη μητέρα μου.",
+   "en": "Yesterday I told my mother the news.",
+   "tr": "Dün haberleri anneme anlattım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-eidisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η είδηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "news item; piece of news",
+  "tr": "haber",
+  "lemma": "είδηση",
+  "topics": [
+   "stage:lesson-19",
+   "media"
+  ],
+  "example": {
+   "el": "Διάβασα μια είδηση για το νησί.",
+   "en": "I read a news item about the island.",
+   "tr": "Adayla ilgili bir haber okudum."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-serial",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "το σίριαλ",
+  "pos": "noun",
+  "gender": "n",
+  "en": "TV series",
+  "tr": "dizi",
+  "lemma": "σίριαλ",
+  "topics": [
+   "stage:lesson-19",
+   "media"
+  ],
+  "example": {
+   "el": "Χθες το βράδυ είδα ένα σίριαλ.",
+   "en": "Last night I watched a TV series.",
+   "tr": "Dün akşam bir dizi izledim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-ekpompi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η εκπομπή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "programme; broadcast",
+  "tr": "program (televizyon, radyo)",
+  "lemma": "εκπομπή",
+  "topics": [
+   "stage:lesson-19",
+   "media"
+  ],
+  "example": {
+   "el": "Μου άρεσε πολύ η εκπομπή.",
+   "en": "I liked the programme very much.",
+   "tr": "Programı çok beğendim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-diigoumai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "διηγούμαι",
+  "pos": "verb",
+  "en": "to tell (a story); to narrate",
+  "tr": "anlatmak",
+  "lemma": "διηγούμαι",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Το βράδυ θα σου διηγηθώ τι έγινε στο ταξίδι.",
+   "en": "This evening I'll tell you what happened on the trip.",
+   "tr": "Akşam sana yolculukta neler olduğunu anlatacağım."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-perigrafo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "περιγράφω",
+  "pos": "verb",
+  "en": "to describe",
+  "tr": "tarif etmek; betimlemek",
+  "lemma": "περιγράφω",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Μπορείς να περιγράψεις το σπίτι;",
+   "en": "Can you describe the house?",
+   "tr": "Evi tarif edebilir misin?"
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-travao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "τραβάω",
+  "pos": "verb",
+  "en": "to pull; to take (a photo)",
+  "tr": "çekmek",
+  "lemma": "τραβάω",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "example": {
+   "el": "Τράβηξα πολλές φωτογραφίες στην παραλία.",
+   "en": "I took a lot of photos on the beach.",
+   "tr": "Plajda çok fotoğraf çektim."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-chalao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "χαλάω",
+  "pos": "verb",
+  "en": "to break (down); to spoil",
+  "tr": "bozulmak; bozmak",
+  "lemma": "χαλάω",
+  "topics": [
+   "stage:lesson-19",
+   "emergencies"
+  ],
+  "example": {
+   "el": "Χάλασε το αυτοκίνητο και πήραμε το λεωφορείο.",
+   "en": "The car broke down and we took the bus.",
+   "tr": "Araba bozuldu, biz de otobüse bindik."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-v-diarrixi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "A2",
+  "el": "η διάρρηξη",
+  "pos": "noun",
+  "gender": "f",
+  "en": "burglary; break-in",
+  "tr": "hırsızlık (zorla içeri girme)",
+  "lemma": "διάρρηξη",
+  "topics": [
+   "stage:lesson-19",
+   "emergencies"
+  ],
+  "example": {
+   "el": "Την περασμένη εβδομάδα είχαμε διάρρηξη στο γραφείο.",
+   "en": "Last week there was a break-in at the office.",
+   "tr": "Geçen hafta ofise hırsız girdi."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-sikothika",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.aorist.simple"
+  ],
+  "text": "Χθες εγώ {1} στις επτά και μετά πήγα στην παραλία.",
+  "answer": {
+   "1": [
+    "σηκώθηκα"
+   ]
+  },
+  "options": {
+   "1": [
+    "σηκώθηκα",
+    "σηκώθηκες",
+    "σηκώθηκε"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday I got up at seven and then went to the beach.",
+   "tr": "Dün saat yedide kalktım, sonra plaja gittim."
+  },
+  "explain": {
+   "en": "Σηκώθηκα (I got up) is the past of σηκώνομαι; learn it as a set phrase. With εγώ it ends in -ηκα.",
+   "tr": "Σηκώθηκα (kalktım), σηκώνομαι fiilinin geçmişidir; kalıp olarak öğren. εγώ ile -ηκα ile biter."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-kourastikame",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.aorist.simple"
+  ],
+  "text": "Χθες εμείς κάναμε μια μεγάλη βόλτα και {1} πολύ.",
+  "answer": {
+   "1": [
+    "κουραστήκαμε"
+   ]
+  },
+  "options": {
+   "1": [
+    "κουραστήκαμε",
+    "κουραστήκατε",
+    "κουράστηκαν"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday we went for a long walk and got very tired.",
+   "tr": "Dün uzun bir yürüyüş yaptık ve çok yorulduk."
+  },
+  "explain": {
+   "en": "Κουράστηκα means \"I got tired\". With εμείς the form is κουραστήκαμε, and the stress moves.",
+   "tr": "Κουράστηκα \"yoruldum\" demektir. εμείς ile biçim κουραστήκαμε olur ve vurgu kayar."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-kathise",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.aorist.irregular"
+  ],
+  "text": "Χθες στην ταβέρνα η Μαρία {1} δίπλα στον Νίκο.",
+  "answer": {
+   "1": [
+    "κάθισε"
+   ]
+  },
+  "options": {
+   "1": [
+    "κάθισε",
+    "κάθισα",
+    "καθίσαμε"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday at the taverna Maria sat next to Nikos.",
+   "tr": "Dün tavernada Maria, Nikos'un yanına oturdu."
+  },
+  "explain": {
+   "en": "Κάθομαι has a past with active endings: κάθισα, κάθισες, κάθισε. Η Μαρία is \"she\": κάθισε.",
+   "tr": "Κάθομαι'nin geçmişi etken eklerle kurulur: κάθισα, κάθισες, κάθισε. Η Μαρία \"o\" demek: κάθισε."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-koimithikan",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Χθες το βράδυ τα παιδιά … νωρίς.",
+   "en": "Last night the children … early.",
+   "tr": "Dün akşam çocuklar erken …"
+  },
+  "options": [
+   "κοιμούνται",
+   "κοιμήθηκαν",
+   "κοιμήθηκε"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Χθες το βράδυ needs the past, and τα παιδιά is \"they\": κοιμήθηκαν (slept). Κοιμούνται is the present.",
+   "tr": "Χθες το βράδυ geçmiş zaman ister; τα παιδιά \"onlar\" demek: κοιμήθηκαν (uyudular). Κοιμούνται şimdiki zamandır."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-charika",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Χθες ήρθε ο Νίκος στο σπίτι μου και εγώ … πολύ.",
+   "en": "Yesterday Nikos came to my house and I … very much.",
+   "tr": "Dün Nikos evime geldi ve ben çok …"
+  },
+  "options": [
+   "χάρηκε",
+   "χαρήκατε",
+   "χάρηκα"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "Χάρηκα means \"I was glad\" (from χαίρομαι). With εγώ the ending is -ηκα.",
+   "tr": "Χάρηκα \"sevindim\" demektir (χαίρομαι fiilinden). εγώ ile ek -ηκα olur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-eimai-table",
+  "type": "table_fill",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τον πίνακα με το ρήμα «είμαι».",
+   "en": "Complete the table with the verb «είμαι»: the past under Χθες, the future under Αύριο.",
+   "tr": "Tabloyu «είμαι» fiiliyle doldur: Χθες sütununa geçmiş, Αύριο sütununa gelecek zaman."
+  },
+  "stimulus": {
+   "text": "είμαι: χθες και αύριο"
+  },
+  "columns": [
+   "Χθες",
+   "Αύριο"
+  ],
+  "rows": [
+   "εγώ",
+   "εσύ",
+   "αυτός / αυτή",
+   "εμείς",
+   "εσείς",
+   "αυτοί / αυτές"
+  ],
+  "answer": [
+   [
+    [
+     "ήμουν",
+     "ήμουνα"
+    ],
+    [
+     "θα είμαι"
+    ]
+   ],
+   [
+    [
+     "ήσουν",
+     "ήσουνα"
+    ],
+    [
+     "θα είσαι"
+    ]
+   ],
+   [
+    [
+     "ήταν",
+     "ήτανε"
+    ],
+    [
+     "θα είναι"
+    ]
+   ],
+   [
+    [
+     "ήμασταν",
+     "ήμαστε"
+    ],
+    [
+     "θα είμαστε"
+    ]
+   ],
+   [
+    [
+     "ήσασταν",
+     "ήσαστε"
+    ],
+    [
+     "θα είστε",
+     "θα είσαστε"
+    ]
+   ],
+   [
+    [
+     "ήταν",
+     "ήτανε"
+    ],
+    [
+     "θα είναι"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "The past of είμαι has its own forms (ήμουν, ήσουν, ήταν…). The future is θα plus the present.",
+   "tr": "είμαι'nin geçmişinin kendine özgü biçimleri vardır (ήμουν, ήσουν, ήταν…). Gelecek zaman θα ve şimdiki zaman biçimiyle kurulur."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Complete the table with the verb «είμαι»: the past under Χθες, the future under Αύριο.",
+   "tr": "Tabloyu «είμαι» fiiliyle doldur: Χθες sütununa geçmiş, Αύριο sütununa gelecek zaman."
+  }
+ },
+ {
+  "id": "l19-g-echo-table",
+  "type": "table_fill",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τον πίνακα με το ρήμα «έχω».",
+   "en": "Complete the table with the verb «έχω»: the past under Χθες, the future under Αύριο.",
+   "tr": "Tabloyu «έχω» fiiliyle doldur: Χθες sütununa geçmiş, Αύριο sütununa gelecek zaman."
+  },
+  "stimulus": {
+   "text": "έχω: χθες και αύριο"
+  },
+  "columns": [
+   "Χθες",
+   "Αύριο"
+  ],
+  "rows": [
+   "εγώ",
+   "εσύ",
+   "αυτός / αυτή",
+   "εμείς",
+   "εσείς",
+   "αυτοί / αυτές"
+  ],
+  "answer": [
+   [
+    [
+     "είχα"
+    ],
+    [
+     "θα έχω"
+    ]
+   ],
+   [
+    [
+     "είχες"
+    ],
+    [
+     "θα έχεις"
+    ]
+   ],
+   [
+    [
+     "είχε"
+    ],
+    [
+     "θα έχει"
+    ]
+   ],
+   [
+    [
+     "είχαμε"
+    ],
+    [
+     "θα έχουμε",
+     "θα έχομε"
+    ]
+   ],
+   [
+    [
+     "είχατε"
+    ],
+    [
+     "θα έχετε"
+    ]
+   ],
+   [
+    [
+     "είχαν",
+     "είχανε"
+    ],
+    [
+     "θα έχουν",
+     "θα έχουνε"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "The past of έχω is είχα, είχες, είχε… The future is θα plus the present: θα έχω.",
+   "tr": "έχω'nun geçmişi είχα, είχες, είχε… biçimindedir. Gelecek zaman θα ve şimdiki zamanla kurulur: θα έχω."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "Complete the table with the verb «έχω»: the past under Χθες, the future under Αύριο.",
+   "tr": "Tabloyu «έχω» fiiliyle doldur: Χθες sütununa geçmiş, Αύριο sütununa gelecek zaman."
+  }
+ },
+ {
+  "id": "l19-g-imastan",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperfect.irregular"
+  ],
+  "text": "Πέρσι το καλοκαίρι εμείς {1} σε ένα νησί. Ο καιρός {2} τέλειος.",
+  "answer": {
+   "1": [
+    "ήμασταν"
+   ],
+   "2": [
+    "ήταν"
+   ]
+  },
+  "options": {
+   "1": [
+    "ήμασταν",
+    "ήσασταν",
+    "ήταν"
+   ],
+   "2": [
+    "ήταν",
+    "ήμουν",
+    "ήσουν"
+   ]
+  },
+  "translation": {
+   "en": "Last summer we were on an island. The weather was perfect.",
+   "tr": "Geçen yaz bir adadaydık. Hava harikaydı."
+  },
+  "explain": {
+   "en": "Εμείς takes ήμασταν. Ο καιρός is one thing (\"it\"): ήταν.",
+   "tr": "Εμείς ile ήμασταν gelir. Ο καιρός tek bir şey (\"o\"): ήταν."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-eicha",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperfect.irregular"
+  ],
+  "text": "Στο νησί εγώ {1} ένα μικρό δωμάτιο και οι φίλοι μου {2} ένα μεγάλο διαμέρισμα.",
+  "answer": {
+   "1": [
+    "είχα"
+   ],
+   "2": [
+    "είχαν"
+   ]
+  },
+  "options": {
+   "1": [
+    "είχα",
+    "είχε",
+    "είχαν"
+   ],
+   "2": [
+    "είχαν",
+    "είχε",
+    "είχαμε"
+   ]
+  },
+  "translation": {
+   "en": "On the island I had a small room and my friends had a big flat.",
+   "tr": "Adada benim küçük bir odam, arkadaşlarımın ise büyük bir dairesi vardı."
+  },
+  "explain": {
+   "en": "Εγώ takes είχα. Οι φίλοι μου is \"they\": είχαν.",
+   "tr": "Εγώ ile είχα gelir. Οι φίλοι μου \"onlar\" demek: είχαν."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-tha-eimaste",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future.simple"
+  ],
+  "text": "Αύριο το πρωί εμείς {1} στην παραλία. Εσύ πού {2} αύριο;",
+  "answer": {
+   "1": [
+    "θα είμαστε"
+   ],
+   "2": [
+    "θα είσαι"
+   ]
+  },
+  "options": {
+   "1": [
+    "θα είμαστε",
+    "ήμασταν",
+    "θα είστε"
+   ],
+   "2": [
+    "θα είσαι",
+    "ήσουν",
+    "θα είμαι"
+   ]
+  },
+  "translation": {
+   "en": "Tomorrow morning we will be on the beach. Where will you be tomorrow?",
+   "tr": "Yarın sabah plajda olacağız. Sen yarın nerede olacaksın?"
+  },
+  "explain": {
+   "en": "Αύριο needs the future: θα + the present of είμαι. Εμείς: θα είμαστε; εσύ: θα είσαι.",
+   "tr": "Αύριο gelecek zaman ister: θα + είμαι'nin şimdiki zamanı. Εμείς: θα είμαστε; εσύ: θα είσαι."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-tha-echo",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future.simple"
+  ],
+  "text": "Αύριο εγώ δεν δουλεύω, γι’ αυτό {1} πολύ χρόνο. Η Ελένη όμως {2} πολλή δουλειά.",
+  "answer": {
+   "1": [
+    "θα έχω"
+   ],
+   "2": [
+    "θα έχει"
+   ]
+  },
+  "options": {
+   "1": [
+    "θα έχω",
+    "είχα",
+    "θα έχει"
+   ],
+   "2": [
+    "θα έχει",
+    "είχε",
+    "θα έχουν"
+   ]
+  },
+  "translation": {
+   "en": "Tomorrow I am not working, so I will have a lot of time. Eleni, though, will have a lot of work.",
+   "tr": "Yarın çalışmıyorum, bu yüzden çok zamanım olacak. Ama Eleni'nin çok işi olacak."
+  },
+  "explain": {
+   "en": "Αύριο needs θα + έχω. Εγώ: θα έχω; η Ελένη (she): θα έχει.",
+   "tr": "Αύριο ile θα + έχω gerekir. Εγώ: θα έχω; η Ελένη (o): θα έχει."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-arese-nisi",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.agreement",
+   "verb.aorist.simple"
+  ],
+  "text": "Πήγαμε στην Πάρο. Μου {1} πολύ το νησί και μου {2} και οι παραλίες.",
+  "answer": {
+   "1": [
+    "άρεσε"
+   ],
+   "2": [
+    "άρεσαν"
+   ]
+  },
+  "options": {
+   "1": [
+    "άρεσε",
+    "άρεσαν"
+   ],
+   "2": [
+    "άρεσαν",
+    "άρεσε"
+   ]
+  },
+  "translation": {
+   "en": "We went to Paros. I liked the island a lot and I liked the beaches too.",
+   "tr": "Paros'a gittik. Adayı çok beğendim, plajları da beğendim."
+  },
+  "explain": {
+   "en": "The verb agrees with the thing liked: το νησί (one) → άρεσε; οι παραλίες (many) → άρεσαν.",
+   "tr": "Fiil beğenilen şeye uyar: το νησί (tekil) → άρεσε; οι παραλίες (çoğul) → άρεσαν."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-aresan-ekpompes",
+  "type": "form",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "media"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.agreement",
+   "verb.aorist.simple"
+  ],
+  "text": "Σου {1} οι εκπομπές χθες το βράδυ;",
+  "answer": {
+   "1": [
+    "άρεσαν"
+   ]
+  },
+  "options": {
+   "1": [
+    "άρεσαν",
+    "άρεσε",
+    "άρεσες"
+   ]
+  },
+  "translation": {
+   "en": "Did you like the programmes last night?",
+   "tr": "Dün akşamki programları beğendin mi?"
+  },
+  "explain": {
+   "en": "Οι εκπομπές is plural, so the verb is άρεσαν. The person who likes is σου, not the subject.",
+   "tr": "Οι εκπομπές çoğul olduğu için fiil άρεσαν olur. Beğenen kişi σου ile gösterilir; özne o değildir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-arese-serial",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "media"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ο Νίκος είδε χθες ένα σίριαλ. Ήταν πολύ ωραίο. Τι λέει ο Νίκος;",
+   "en": "Yesterday Nikos watched a series. It was very good. What does Nikos say?",
+   "tr": "Nikos dün bir dizi izledi. Çok güzeldi. Nikos ne diyor?"
+  },
+  "options": [
+   "Άρεσα το σίριαλ.",
+   "Μου άρεσε το σίριαλ.",
+   "Μου άρεσαν το σίριαλ."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The series is the subject (one thing → άρεσε) and the person who likes it is μου.",
+   "tr": "Özne dizidir (tek şey → άρεσε), beğenen kişi ise μου ile gösterilir."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-g-tis-aresan",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Διαλέγω το σωστό.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Η Ελένη πήγε σε δύο νησιά. Τα νησιά … πολύ.",
+   "en": "Eleni went to two islands. She … the islands very much.",
+   "tr": "Eleni iki adaya gitti. Adaları çok …"
+  },
+  "options": [
+   "της άρεσαν",
+   "της άρεσε",
+   "την άρεσαν"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Τα νησιά is plural → άρεσαν. With αρέσει, \"she\" is της, not την.",
+   "tr": "Τα νησιά çoğul → άρεσαν. αρέσει ile \"o (kadın)\" için της kullanılır, την değil."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-read-blog",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "{1} το καλοκαίρι πήγα με τον αδελφό μου στη Σύρο. Πήραμε το πλοίο από τον Πειραιά το πρωί και {2} στο νησί το μεσημέρι. Την πρώτη μέρα πήγαμε στην παραλία και εγώ {3} πολλές φωτογραφίες. Το βράδυ γυρίσαμε στο δωμάτιο και {4} αμέσως, γιατί ήμασταν πολύ κουρασμένοι. Τη δεύτερη μέρα {5} το λεωφορείο και δεν πήγαμε {6}. Τελικά περάσαμε τέλεια!",
+  "bank": [
+   "Πέρσι",
+   "φτάσαμε",
+   "τράβηξα",
+   "κοιμηθήκαμε",
+   "χάλασε",
+   "πουθενά",
+   "Αύριο",
+   "έγραψε"
+  ],
+  "answer": {
+   "1": "Πέρσι",
+   "2": "φτάσαμε",
+   "3": "τράβηξα",
+   "4": "κοιμηθήκαμε",
+   "5": "χάλασε",
+   "6": "πουθενά"
+  },
+  "translation": {
+   "en": "Last summer I went to Syros with my brother. We took the boat from Piraeus in the morning and arrived on the island at midday. On the first day we went to the beach and I took a lot of photos. In the evening we went back to the room and fell asleep straight away, because we were very tired. On the second day the bus broke down and we didn't go anywhere. In the end we had a wonderful time!",
+   "tr": "Geçen yaz erkek kardeşimle Siros'a gittim. Sabah Pire'den gemiye bindik ve öğlen adaya vardık. İlk gün plaja gittik, ben çok fotoğraf çektim. Akşam odaya döndük ve hemen uyuduk, çünkü çok yorgunduk. İkinci gün otobüs bozuldu ve hiçbir yere gitmedik. Sonunda harika vakit geçirdik!"
+  },
+  "explain": {
+   "en": "The story is in the past, so it starts with «Πέρσι», not «Αύριο». You take the boat in the morning and arrive at midday (φτάσαμε), take photos (τράβηξα), and tired people fall asleep (κοιμηθήκαμε). The bus breaks down (χάλασε), so «δεν πήγαμε πουθενά». «έγραψε» (wrote) fits nowhere.",
+   "tr": "Hikâye geçmişte, bu yüzden «Αύριο» değil «Πέρσι» ile başlar. Sabah gemiye binilir, öğlen varılır (φτάσαμε), fotoğraf çekilir (τράβηξα), yorgun insanlar uyur (κοιμηθήκαμε). Otobüs bozulur (χάλασε), bu yüzden «δεν πήγαμε πουθενά». «έγραψε» (yazdı) hiçbir yere uymaz."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-listen-trip-q1",
+  "type": "mcq",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.mcq",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Γεια σου, Δημήτρη! Πού ήσουν την περασμένη εβδομάδα; Στη Ρόδο; — Γεια σου, Κατερίνα! Όχι, στη Ρόδο πήγα πέρσι. Φέτος ήμουν στην Κρήτη με τον αδελφό μου. — Πήγατε με το αεροπλάνο; — Όχι, πήγαμε με το πλοίο, γιατί πήραμε μαζί μας και το αυτοκίνητο. — Και πού μείνατε; Σε ξενοδοχείο; — Όχι, μείναμε στη γιαγιά μας, σε ένα μικρό χωριό. — Τι κάνατε εκεί; — Το πρωί κάναμε κολύμπι και το απόγευμα βόλτες. — Όλα πήγαν καλά; — Όχι όλα. Την Τρίτη χάλασε το κινητό μου. Το αυτοκίνητο, ευτυχώς, δεν χάλασε! — Και ο καιρός; — Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος. — Πότε γυρίσατε; — Χθες το βράδυ. — Χαίρομαι που πέρασες καλά!",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πού ήταν ο Δημήτρης την περασμένη εβδομάδα;",
+   "en": "Where was Dimitris last week?",
+   "tr": "Dimitris geçen hafta neredeydi?"
+  },
+  "options": [
+   "Στην Κρήτη.",
+   "Στη Ρόδο.",
+   "Στην Αθήνα."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Dimitris says «Φέτος ήμουν στην Κρήτη». The trip to Rhodes was last year (πέρσι).",
+   "tr": "Dimitris «Φέτος ήμουν στην Κρήτη» diyor. Rodos'a geçen yıl (πέρσι) gitmiş."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-listen-trip-q2",
+  "type": "mcq",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.mcq",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Γεια σου, Δημήτρη! Πού ήσουν την περασμένη εβδομάδα; Στη Ρόδο; — Γεια σου, Κατερίνα! Όχι, στη Ρόδο πήγα πέρσι. Φέτος ήμουν στην Κρήτη με τον αδελφό μου. — Πήγατε με το αεροπλάνο; — Όχι, πήγαμε με το πλοίο, γιατί πήραμε μαζί μας και το αυτοκίνητο. — Και πού μείνατε; Σε ξενοδοχείο; — Όχι, μείναμε στη γιαγιά μας, σε ένα μικρό χωριό. — Τι κάνατε εκεί; — Το πρωί κάναμε κολύμπι και το απόγευμα βόλτες. — Όλα πήγαν καλά; — Όχι όλα. Την Τρίτη χάλασε το κινητό μου. Το αυτοκίνητο, ευτυχώς, δεν χάλασε! — Και ο καιρός; — Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος. — Πότε γυρίσατε; — Χθες το βράδυ. — Χαίρομαι που πέρασες καλά!",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πώς πήγαν στην Κρήτη;",
+   "en": "How did they get to Crete?",
+   "tr": "Girit'e nasıl gittiler?"
+  },
+  "options": [
+   "Με το αεροπλάνο.",
+   "Με το πλοίο.",
+   "Με το λεωφορείο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Όχι, πήγαμε με το πλοίο»: not by plane.",
+   "tr": "«Όχι, πήγαμε με το πλοίο»: uçakla değil, gemiyle."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-listen-trip-q3",
+  "type": "mcq",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.mcq",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Γεια σου, Δημήτρη! Πού ήσουν την περασμένη εβδομάδα; Στη Ρόδο; — Γεια σου, Κατερίνα! Όχι, στη Ρόδο πήγα πέρσι. Φέτος ήμουν στην Κρήτη με τον αδελφό μου. — Πήγατε με το αεροπλάνο; — Όχι, πήγαμε με το πλοίο, γιατί πήραμε μαζί μας και το αυτοκίνητο. — Και πού μείνατε; Σε ξενοδοχείο; — Όχι, μείναμε στη γιαγιά μας, σε ένα μικρό χωριό. — Τι κάνατε εκεί; — Το πρωί κάναμε κολύμπι και το απόγευμα βόλτες. — Όλα πήγαν καλά; — Όχι όλα. Την Τρίτη χάλασε το κινητό μου. Το αυτοκίνητο, ευτυχώς, δεν χάλασε! — Και ο καιρός; — Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος. — Πότε γυρίσατε; — Χθες το βράδυ. — Χαίρομαι που πέρασες καλά!",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πού έμειναν;",
+   "en": "Where did they stay?",
+   "tr": "Nerede kaldılar?"
+  },
+  "options": [
+   "Σε ένα ξενοδοχείο.",
+   "Σε ένα διαμέρισμα.",
+   "Στη γιαγιά τους."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Όχι, μείναμε στη γιαγιά μας»: they stayed at their grandmother's, not in a hotel.",
+   "tr": "«Όχι, μείναμε στη γιαγιά μας»: otelde değil, büyükannelerinde kaldılar."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-listen-trip-q4",
+  "type": "mcq",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.mcq",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Γεια σου, Δημήτρη! Πού ήσουν την περασμένη εβδομάδα; Στη Ρόδο; — Γεια σου, Κατερίνα! Όχι, στη Ρόδο πήγα πέρσι. Φέτος ήμουν στην Κρήτη με τον αδελφό μου. — Πήγατε με το αεροπλάνο; — Όχι, πήγαμε με το πλοίο, γιατί πήραμε μαζί μας και το αυτοκίνητο. — Και πού μείνατε; Σε ξενοδοχείο; — Όχι, μείναμε στη γιαγιά μας, σε ένα μικρό χωριό. — Τι κάνατε εκεί; — Το πρωί κάναμε κολύμπι και το απόγευμα βόλτες. — Όλα πήγαν καλά; — Όχι όλα. Την Τρίτη χάλασε το κινητό μου. Το αυτοκίνητο, ευτυχώς, δεν χάλασε! — Και ο καιρός; — Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος. — Πότε γυρίσατε; — Χθες το βράδυ. — Χαίρομαι που πέρασες καλά!",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Τι χάλασε την Τρίτη;",
+   "en": "What broke on Tuesday?",
+   "tr": "Salı günü ne bozuldu?"
+  },
+  "options": [
+   "Το κινητό.",
+   "Το αυτοκίνητο.",
+   "Το πλοίο."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Την Τρίτη χάλασε το κινητό μου». The car did not break down.",
+   "tr": "«Την Τρίτη χάλασε το κινητό μου». Araba bozulmadı."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-listen-trip-q5",
+  "type": "mcq",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.mcq",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Γεια σου, Δημήτρη! Πού ήσουν την περασμένη εβδομάδα; Στη Ρόδο; — Γεια σου, Κατερίνα! Όχι, στη Ρόδο πήγα πέρσι. Φέτος ήμουν στην Κρήτη με τον αδελφό μου. — Πήγατε με το αεροπλάνο; — Όχι, πήγαμε με το πλοίο, γιατί πήραμε μαζί μας και το αυτοκίνητο. — Και πού μείνατε; Σε ξενοδοχείο; — Όχι, μείναμε στη γιαγιά μας, σε ένα μικρό χωριό. — Τι κάνατε εκεί; — Το πρωί κάναμε κολύμπι και το απόγευμα βόλτες. — Όλα πήγαν καλά; — Όχι όλα. Την Τρίτη χάλασε το κινητό μου. Το αυτοκίνητο, ευτυχώς, δεν χάλασε! — Και ο καιρός; — Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος. — Πότε γυρίσατε; — Χθες το βράδυ. — Χαίρομαι που πέρασες καλά!",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πώς ήταν ο καιρός;",
+   "en": "What was the weather like?",
+   "tr": "Hava nasıldı?"
+  },
+  "options": [
+   "Όλη την εβδομάδα είχε αέρα.",
+   "Στην αρχή είχε αέρα και μετά ήταν τέλειος.",
+   "Στην αρχή ήταν τέλειος και μετά είχε αέρα."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος»: windy first, perfect afterwards.",
+   "tr": "«Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος»: önce rüzgârlı, sonra harika."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  }
+ },
+ {
+  "id": "l19-x-listen-trip-q6",
+  "type": "mcq",
+  "skill": "listening",
+  "exam_task": "a2ltr.listening.mcq",
+  "level": "A2",
+  "topics": [
+   "stage:lesson-19",
+   "holiday"
+  ],
+  "rubric": {
+   "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the dialogue twice and choose the right answer.",
+   "tr": "Diyaloğu iki kez dinle ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "tts": "— Γεια σου, Δημήτρη! Πού ήσουν την περασμένη εβδομάδα; Στη Ρόδο; — Γεια σου, Κατερίνα! Όχι, στη Ρόδο πήγα πέρσι. Φέτος ήμουν στην Κρήτη με τον αδελφό μου. — Πήγατε με το αεροπλάνο; — Όχι, πήγαμε με το πλοίο, γιατί πήραμε μαζί μας και το αυτοκίνητο. — Και πού μείνατε; Σε ξενοδοχείο; — Όχι, μείναμε στη γιαγιά μας, σε ένα μικρό χωριό. — Τι κάνατε εκεί; — Το πρωί κάναμε κολύμπι και το απόγευμα βόλτες. — Όλα πήγαν καλά; — Όχι όλα. Την Τρίτη χάλασε το κινητό μου. Το αυτοκίνητο, ευτυχώς, δεν χάλασε! — Και ο καιρός; — Στην αρχή είχε πολύ αέρα, αλλά μετά ήταν τέλειος. — Πότε γυρίσατε; — Χθες το βράδυ. — Χαίρομαι που πέρασες καλά!",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Πότε γύρισαν;",
+   "en": "When did they get back?",
+   "tr": "Ne zaman döndüler?"
+  },
+  "options": [
+   "Την Τρίτη.",
+   "Σήμερα το πρωί.",
+   "Χθες το βράδυ."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Πότε γυρίσατε; — Χθες το βράδυ». Tuesday is the day the phone broke.",
+   "tr": "«Πότε γυρίσατε; — Χθες το βράδυ». Salı, telefonun bozulduğu gün."
+  },
+  "source": {
+   "doc": "extra",
+   "stage": "lesson-19",
+   "by": "sonnet-draft"
+  },
+  "ask": {
+   "en": "When did they get back?",
+   "tr": "Ne zaman döndüler?"
+  }
+ }
+]

@@ -8,6 +8,11 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Added
 
+- **Extra A1–A2 practice for the Oknos book** (`content/open/oknos-book-extra`, CC BY-SA 4.0):
+  - **What it adds:** 601 items in 20 of the book's lessons. That is 332 new words; small grammar points the book left out (ordinals, months and dates, numbers past 100, question words, negation, εδώ και); and A2 + history exam practice (37 listening items, the history units, a reading gap text).
+  - **How the items reach the learner:** each joins its lesson through its `stage:` topic, and the book itself is unchanged.
+  - **How it was made:** in the Greek_Helper workshop from a comparison with four A1–A2 coursebooks (Sonnet drafts, Opus review). Overlap with them: at most 0.18% six-word runs, and no eight-word runs.
+- **Optional stages:** a stage may be `optional`. It never blocks the next one; it shows as "Optional" on the Book screen once reached, and its items join practice once its chapter is read. The book gets three, each a short A2 history chapter: after lesson 19, after lesson 22 and after lesson 23.
 - **Two new courses, Oknos B1 and Oknos B2** (`content/open/oknos-b1`, `content/open/oknos-b2`, `curricula/oknos-b1.json`, `curricula/oknos-b2.json`, CC BY-SA 4.0): 13 chapters each, with their words, verb forms and exam-format tasks.
   - **How they were made:** in a separate workshop from the B1 and B2 syllabi and the Centre for the Greek Language's programme: a golden chapter, Sonnet drafts, an Opus review of every chapter.
   - **Overlap check:** against every source text, six-word runs came to 0.24% for B1 and 0.06% for B2, and the only eight-word runs are letter lists, a noun paradigm and the Easter greetings.

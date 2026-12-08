@@ -1,0 +1,979 @@
+[
+  {
+    "id": "l13-v-kostoumi",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το κοστούμι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "κοστούμι",
+    "en": "suit; costume",
+    "tr": "takım elbise; kostüm",
+    "example": {
+      "el": "Ο Νίκος δοκιμάζει ένα γκρι κοστούμι.",
+      "en": "Nikos is trying on a grey suit.",
+      "tr": "Nikos gri bir takım elbise deniyor."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-mallinos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "μάλλινος, -η, -ο",
+    "pos": "adj",
+    "lemma": "μάλλινος",
+    "en": "woollen",
+    "tr": "yünlü; yün",
+    "example": {
+      "el": "Θέλω ένα μάλλινο πουλόβερ.",
+      "en": "I want a woollen jumper.",
+      "tr": "Yün bir kazak istiyorum."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-vamvakeros",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "βαμβακερός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "βαμβακερός",
+    "en": "cotton (made of cotton)",
+    "tr": "pamuklu",
+    "example": {
+      "el": "Αυτά τα πουκάμισα είναι βαμβακερά.",
+      "en": "These shirts are cotton.",
+      "tr": "Bu gömlekler pamuklu."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-metaxotos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "μεταξωτός, -ή, -ό",
+    "pos": "adj",
+    "lemma": "μεταξωτός",
+    "en": "silk (made of silk)",
+    "tr": "ipekli; ipek",
+    "example": {
+      "el": "Η Αϊσέ φοράει μια μεταξωτή μπλούζα.",
+      "en": "Ayşe is wearing a silk blouse.",
+      "tr": "Ayşe ipek bir bluz giyiyor."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-vamvaki",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "το βαμβάκι",
+    "pos": "noun",
+    "gender": "n",
+    "lemma": "βαμβάκι",
+    "en": "cotton; cotton wool",
+    "tr": "pamuk",
+    "example": {
+      "el": "Αυτό το πουκάμισο είναι από βαμβάκι.",
+      "en": "This shirt is made of cotton.",
+      "tr": "Bu gömlek pamuktan."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-gynaikeios",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "γυναικείος, -α, -ο",
+    "pos": "adj",
+    "lemma": "γυναικείος",
+    "en": "women's; female",
+    "tr": "kadın (için); kadınlara ait",
+    "example": {
+      "el": "Τα γυναικεία παπούτσια είναι εδώ.",
+      "en": "The women's shoes are here.",
+      "tr": "Kadın ayakkabıları burada."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "shops"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-platys",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "πλατύς, -ιά, -ύ",
+    "pos": "adj",
+    "lemma": "πλατύς",
+    "en": "wide; broad",
+    "tr": "geniş",
+    "example": {
+      "el": "Φοράω μια πλατιά ζώνη.",
+      "en": "I'm wearing a wide belt.",
+      "tr": "Geniş bir kemer takıyorum."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-ntyno",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ντύνω",
+    "pos": "verb",
+    "lemma": "ντύνω",
+    "en": "to dress (someone)",
+    "tr": "giydirmek",
+    "example": {
+      "el": "Το πρωί ντύνω το παιδί.",
+      "en": "In the morning I dress the child.",
+      "tr": "Sabah çocuğu giydiriyorum."
+    },
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-fainomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "φαίνομαι",
+    "pos": "verb",
+    "lemma": "φαίνομαι",
+    "en": "to look, to seem; to be visible",
+    "tr": "görünmek",
+    "example": {
+      "el": "Αυτό το παντελόνι φαίνεται μικρό για σένα.",
+      "en": "These trousers look small for you.",
+      "tr": "Bu pantolon sana küçük görünüyor."
+    },
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-sikonomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "σηκώνομαι",
+    "pos": "verb",
+    "lemma": "σηκώνομαι",
+    "en": "to get up; to stand up",
+    "tr": "kalkmak; ayağa kalkmak",
+    "example": {
+      "el": "Σηκώνομαι στις εφτά το πρωί.",
+      "en": "I get up at seven in the morning.",
+      "tr": "Sabah saat yedide kalkıyorum."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "daily-routine"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-xyrizomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "ξυρίζομαι",
+    "pos": "verb",
+    "lemma": "ξυρίζομαι",
+    "en": "to shave (oneself)",
+    "tr": "tıraş olmak",
+    "example": {
+      "el": "Ο Νίκος ξυρίζεται κάθε πρωί.",
+      "en": "Nikos shaves every morning.",
+      "tr": "Nikos her sabah tıraş oluyor."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "daily-routine"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-chtenizomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "χτενίζομαι",
+    "pos": "verb",
+    "lemma": "χτενίζομαι",
+    "en": "to comb one's hair",
+    "tr": "saçını taramak",
+    "example": {
+      "el": "Χτενίζομαι και μετά φεύγω.",
+      "en": "I comb my hair and then I leave.",
+      "tr": "Saçımı tarıyorum, sonra çıkıyorum."
+    },
+    "topics": [
+      "stage:lesson-13",
+      "daily-routine"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-aisthanomai",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "αισθάνομαι",
+    "pos": "verb",
+    "lemma": "αισθάνομαι",
+    "en": "to feel",
+    "tr": "hissetmek",
+    "example": {
+      "el": "Σήμερα αισθάνομαι πολύ καλά.",
+      "en": "Today I feel very well.",
+      "tr": "Bugün kendimi çok iyi hissediyorum."
+    },
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-kapoios",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "κάποιος, -α, -ο",
+    "pos": "pron",
+    "lemma": "κάποιος",
+    "en": "someone; some, a certain",
+    "tr": "biri; birisi; bir",
+    "example": {
+      "el": "Κάποιος δοκιμάζει το μαύρο παντελόνι.",
+      "en": "Someone is trying on the black trousers.",
+      "tr": "Biri siyah pantolonu deniyor."
+    },
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-pragmatika",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "πραγματικά",
+    "pos": "adv",
+    "lemma": "πραγματικά",
+    "en": "really; truly",
+    "tr": "gerçekten",
+    "example": {
+      "el": "Αυτό το φόρεμα είναι πραγματικά ωραίο.",
+      "en": "This dress is really nice.",
+      "tr": "Bu elbise gerçekten güzel."
+    },
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-v-olos",
+    "type": "vocab",
+    "skill": "vocab",
+    "level": "A2",
+    "el": "όλος, -η, -ο",
+    "pos": "adj",
+    "lemma": "όλος",
+    "en": "all; the whole",
+    "tr": "bütün; tüm; hepsi",
+    "example": {
+      "el": "Δουλεύω όλη τη μέρα.",
+      "en": "I work all day.",
+      "tr": "Bütün gün çalışıyorum."
+    },
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-material-1",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.agreement"
+    ],
+    "text": "Θέλω ένα {1} πουλόβερ και μια {2} μπλούζα.",
+    "answer": {
+      "1": [
+        "μάλλινο"
+      ],
+      "2": [
+        "μεταξωτή"
+      ]
+    },
+    "options": {
+      "1": [
+        "μάλλινο",
+        "μάλλινος",
+        "μαλλί"
+      ],
+      "2": [
+        "μεταξωτή",
+        "μεταξωτό",
+        "μετάξι"
+      ]
+    },
+    "translation": {
+      "en": "I want a woollen jumper and a silk blouse.",
+      "tr": "Yün bir kazak ve ipek bir bluz istiyorum."
+    },
+    "explain": {
+      "en": "Before a noun you need the adjective, not the material noun (μαλλί, μετάξι). It agrees with the piece of clothing: το πουλόβερ → μάλλινο, η μπλούζα → μεταξωτή.",
+      "tr": "İsimden önce malzeme adı (μαλλί, μετάξι) değil, sıfat gelir. Sıfat giysiye uyar: το πουλόβερ → μάλλινο, η μπλούζα → μεταξωτή."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-material-2",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.agreement",
+      "number.plural"
+    ],
+    "text": "Τα πουκάμισα είναι {1} και η φούστα είναι {2}.",
+    "answer": {
+      "1": [
+        "βαμβακερά"
+      ],
+      "2": [
+        "μάλλινη"
+      ]
+    },
+    "options": {
+      "1": [
+        "βαμβακερά",
+        "βαμβακεροί",
+        "βαμβακερό"
+      ],
+      "2": [
+        "μάλλινη",
+        "μάλλινο",
+        "μάλλινες"
+      ]
+    },
+    "translation": {
+      "en": "The shirts are cotton and the skirt is woollen.",
+      "tr": "Gömlekler pamuklu, etek de yünlü."
+    },
+    "explain": {
+      "en": "The adjective agrees after είναι too: τα πουκάμισα is neuter plural (βαμβακερά), η φούστα is feminine singular (μάλλινη).",
+      "tr": "Sıfat είναι'den sonra da uyum gösterir: τα πουκάμισα nötr çoğul (βαμβακερά), η φούστα dişil tekil (μάλλινη)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-material-3",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.agreement",
+      "case.accusative"
+    ],
+    "text": "Τα πουκάμισα είναι από βαμβάκι. Θέλω δύο {1} πουκάμισα. Οι μπλούζες είναι από μετάξι. Θέλω τις {2} μπλούζες.",
+    "answer": {
+      "1": [
+        "βαμβακερά"
+      ],
+      "2": [
+        "μεταξωτές"
+      ]
+    },
+    "options": {
+      "1": [
+        "βαμβακερά",
+        "βαμβακερούς",
+        "βαμβάκι"
+      ],
+      "2": [
+        "μεταξωτές",
+        "μεταξωτή",
+        "μεταξωτά"
+      ]
+    },
+    "translation": {
+      "en": "The shirts are made of cotton. I want two cotton shirts. The blouses are made of silk. I want the silk blouses.",
+      "tr": "Gömlekler pamuktan. İki pamuklu gömlek istiyorum. Bluzlar ipekten. İpek bluzları istiyorum."
+    },
+    "explain": {
+      "en": "«Από βαμβάκι» becomes the adjective βαμβακερός, «από μετάξι» becomes μεταξωτός. The accusative plural is βαμβακερά (neuter) and μεταξωτές (feminine).",
+      "tr": "«Από βαμβάκι» βαμβακερός sıfatı, «από μετάξι» μεταξωτός sıfatı olur. -i hâli çoğulu: βαμβακερά (nötr), μεταξωτές (dişil)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-material-4",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.agreement",
+      "case.accusative"
+    ],
+    "text": "Η Αϊσέ έχει δύο {1} φούστες. Ο Νίκος φοράει ένα {2} κοστούμι.",
+    "answer": {
+      "1": [
+        "βαμβακερές"
+      ],
+      "2": [
+        "μάλλινο"
+      ]
+    },
+    "options": {
+      "1": [
+        "βαμβακερές",
+        "βαμβακερά",
+        "βαμβακερή"
+      ],
+      "2": [
+        "μάλλινο",
+        "μάλλινη",
+        "μαλλί"
+      ]
+    },
+    "translation": {
+      "en": "Ayşe has two cotton skirts. Nikos is wearing a woollen suit.",
+      "tr": "Ayşe'nin iki pamuklu eteği var. Nikos yün bir takım elbise giyiyor."
+    },
+    "explain": {
+      "en": "The adjective follows the clothing, not the material: φούστες is feminine plural (βαμβακερές), το κοστούμι is neuter (μάλλινο).",
+      "tr": "Sıfat malzemeye değil giysiye uyar: φούστες dişil çoğul (βαμβακερές), το κοστούμι nötr (μάλλινο)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-material-sort",
+    "type": "categorise",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "clothes"
+    ],
+    "rubric": {
+      "el": "Βάζω κάθε λέξη στη σωστή ομάδα.",
+      "en": "Put each adjective with the clothing it can describe.",
+      "tr": "Her sıfatı niteleyebileceği giysinin yanına koy."
+    },
+    "categories": [
+      "ένα πουλόβερ",
+      "μια φούστα",
+      "δύο πουκάμισα"
+    ],
+    "items": [
+      "μάλλινη",
+      "βαμβακερά",
+      "μάλλινο",
+      "μεταξωτή",
+      "μεταξωτά",
+      "βαμβακερό"
+    ],
+    "answer": [
+      1,
+      2,
+      0,
+      1,
+      2,
+      0
+    ],
+    "explain": {
+      "en": "-ο goes with a neuter singular noun (ένα πουλόβερ), -η with a feminine singular noun (μια φούστα), -α with a neuter plural noun (δύο πουκάμισα).",
+      "tr": "-ο nötr tekil isimle (ένα πουλόβερ), -η dişil tekil isimle (μια φούστα), -α nötr çoğul isimle (δύο πουκάμισα) kullanılır."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-olos-1",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.agreement",
+      "syntax.article"
+    ],
+    "text": "Η πωλήτρια δουλεύει {1} τη μέρα. {2} τα παντελόνια είναι στενά.",
+    "answer": {
+      "1": [
+        "όλη"
+      ],
+      "2": [
+        "Όλα"
+      ]
+    },
+    "options": {
+      "1": [
+        "όλη",
+        "όλο",
+        "όλες"
+      ],
+      "2": [
+        "Όλα",
+        "Όλοι",
+        "Όλες"
+      ]
+    },
+    "translation": {
+      "en": "The shop assistant works all day. All the trousers are tight.",
+      "tr": "Satış görevlisi bütün gün çalışıyor. Pantolonların hepsi dar."
+    },
+    "explain": {
+      "en": "όλος comes before the article and agrees with the noun: όλη τη μέρα (feminine singular), όλα τα παντελόνια (neuter plural).",
+      "tr": "όλος artikelden önce gelir ve isme uyar: όλη τη μέρα (dişil tekil), όλα τα παντελόνια (nötr çoğul)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-olos-2",
+    "type": "form",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω.",
+      "en": "Fill in the gaps.",
+      "tr": "Boşlukları doldur."
+    },
+    "grammar": [
+      "syntax.agreement",
+      "case.accusative"
+    ],
+    "text": "Το Σάββατο βλέπω {1} τους φίλους μου. {2} οι φίλοι μου μένουν στην Αθήνα.",
+    "answer": {
+      "1": [
+        "όλους"
+      ],
+      "2": [
+        "Όλοι"
+      ]
+    },
+    "options": {
+      "1": [
+        "όλους",
+        "όλοι",
+        "όλες"
+      ],
+      "2": [
+        "Όλοι",
+        "Όλους",
+        "Όλα"
+      ]
+    },
+    "translation": {
+      "en": "On Saturday I'm seeing all my friends. All my friends live in Athens.",
+      "tr": "Cumartesi bütün arkadaşlarımı görüyorum. Arkadaşlarımın hepsi Atina'da oturuyor."
+    },
+    "explain": {
+      "en": "όλος takes the same case as the article: the object is όλους τους φίλους (accusative), the subject is όλοι οι φίλοι (nominative).",
+      "tr": "όλος artikelle aynı hâli alır: nesne όλους τους φίλους (-i hâli), özne όλοι οι φίλοι (yalın hâl)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-olos-correct",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Ποια πρόταση είναι σωστή;",
+      "en": "Which sentence is correct?",
+      "tr": "Hangi cümle doğru?"
+    },
+    "options": [
+      "Όλοι πελάτες είναι στο μαγαζί.",
+      "Όλοι οι πελάτες είναι στο μαγαζί.",
+      "Όλους τους πελάτες είναι στο μαγαζί.",
+      "Οι όλοι πελάτες είναι στο μαγαζί."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "όλοι comes first, then the article (οι), and the subject is in the nominative: όλοι οι πελάτες. Not «οι όλοι πελάτες» and not without the article.",
+      "tr": "Önce όλοι, sonra artikel (οι) gelir ve özne yalın hâldedir: όλοι οι πελάτες. «Οι όλοι πελάτες» ya da artikelsiz kullanım yanlış."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-g-olos-week",
+    "type": "mcq",
+    "skill": "grammar",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13"
+    ],
+    "rubric": {
+      "el": "Διαλέγω το σωστό.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seç."
+    },
+    "prompt": {
+      "el": "Αυτή την εβδομάδα είμαι στην Αθήνα από τη Δευτέρα μέχρι την Κυριακή. Ποια πρόταση λέει αυτό;",
+      "en": "This week I am in Athens from Monday to Sunday. Which sentence says this?",
+      "tr": "Bu hafta pazartesiden pazara kadar Atina'dayım. Hangi cümle bunu söylüyor?"
+    },
+    "options": [
+      "Είμαι στην Αθήνα κάθε εβδομάδα.",
+      "Είμαι στην Αθήνα όλες τις εβδομάδες.",
+      "Είμαι στην Αθήνα όλη την εβδομάδα."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "In the singular, όλη την εβδομάδα means \"the whole week\" (Monday to Sunday). κάθε εβδομάδα means \"every week\" and όλες τις εβδομάδες means \"all the weeks\".",
+      "tr": "Tekilde όλη την εβδομάδα «bütün hafta» (pazartesiden pazara) demektir. κάθε εβδομάδα «her hafta», όλες τις εβδομάδες ise «bütün haftalar» demektir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-x-email-gaps",
+    "type": "gap_bank",
+    "skill": "writing",
+    "level": "A2",
+    "topics": [
+      "stage:lesson-13",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Συμπληρώνω το email. Δύο λέξεις περισσεύουν.",
+      "en": "Complete the e-mail. Two words are not needed.",
+      "tr": "E-postayı tamamla. İki kelime fazla."
+    },
+    "text": "Θέμα: Ένα παντελόνι\n\n{1} κύριοι,\nΜε λένε Ελένη Παππά. Έχω ένα καινούριο μαύρο παντελόνι από το μαγαζί σας, αλλά δεν μου {2}. Είναι πολύ {3}. Το παντελόνι είναι νούμερο 40, αλλά εγώ {4} το 42. Είναι δυνατή η {5};\nΣας ευχαριστώ.\nΜε {6},\nΕλένη Παππά",
+    "bank": [
+      "εκτίμηση",
+      "στενό",
+      "Γεια",
+      "κάνει",
+      "αλλαγή",
+      "Αγαπητοί",
+      "αρέσουν",
+      "χρειάζομαι"
+    ],
+    "answer": {
+      "1": "Αγαπητοί",
+      "2": "κάνει",
+      "3": "στενό",
+      "4": "χρειάζομαι",
+      "5": "αλλαγή",
+      "6": "εκτίμηση"
+    },
+    "translation": {
+      "en": "Subject: A pair of trousers. Dear Sir or Madam, my name is Eleni Pappa. I have a new pair of black trousers from your shop, but they don't fit me. They are very tight. The trousers are size 40, but I need a 42. Is an exchange possible? Thank you. Yours faithfully, Eleni Pappa",
+      "tr": "Konu: Bir pantolon. Sayın yetkililer, adım Eleni Pappa. Mağazanızdan yeni, siyah bir pantolon aldım ama bana olmuyor. Çok dar. Pantolon 40 beden, ama bana 42 lazım. Değişim mümkün mü? Teşekkür ederim. Saygılarımla, Eleni Pappa"
+    },
+    "explain": {
+      "en": "A polite e-mail to a shop opens with «Αγαπητοί κύριοι» and closes with «Με εκτίμηση». «Δεν μου κάνει» is about size (αρέσουν is plural and does not agree with one pair, το παντελόνι); the adjective is neuter (στενό). «Γεια» is too informal here.",
+      "tr": "Mağazaya yazılan kibar bir e-posta «Αγαπητοί κύριοι» ile başlar, «Με εκτίμηση» ile biter. «Δεν μου κάνει» beden içindir (αρέσουν çoğuldur, tekil το παντελόνι ile uymaz); sıfat nötrdür (στενό). «Γεια» burada fazla samimi."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  },
+  {
+    "id": "l13-x-email-write",
+    "type": "write",
+    "skill": "writing",
+    "level": "A2",
+    "exam_task": "a2ltr.writing.email_formal",
+    "topics": [
+      "stage:lesson-13",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Γράφω ένα email (40–60 λέξεις).",
+      "en": "Write an e-mail (40–60 words).",
+      "tr": "Bir e-posta yaz (40–60 kelime)."
+    },
+    "prompt": {
+      "el": "Έχετε ένα καινούριο παντελόνι από ένα μαγαζί στην Ερμού, αλλά δεν σας κάνει. Γράψτε ένα email στο μαγαζί. Γράψτε ποιο παντελόνι έχετε (χρώμα και νούμερο), ποιο είναι το πρόβλημα και τι θέλετε.",
+      "en": "You have a new pair of trousers from a shop on Ermou Street, but they don't fit you. Write an e-mail to the shop. Say which trousers you have (colour and size), what the problem is and what you would like.",
+      "tr": "Ermou Caddesi'ndeki bir mağazadan aldığın yeni bir pantolon var ama sana olmuyor. Mağazaya bir e-posta yaz. Hangi pantolon olduğunu (renk ve beden), sorunun ne olduğunu ve ne istediğini yaz."
+    },
+    "words": [
+      40,
+      60
+    ],
+    "must_include": [
+      {
+        "en": "which trousers: colour and size",
+        "tr": "hangi pantolon: rengi ve bedeni"
+      },
+      {
+        "en": "what the problem is",
+        "tr": "sorunun ne olduğu"
+      },
+      {
+        "en": "what you would like (for example another size)",
+        "tr": "ne istediğin (örneğin başka bir beden)"
+      }
+    ],
+    "explain": {
+      "en": "Open with «Αγαπητοί κύριοι», describe the trousers, say the problem («Είναι πολύ φαρδύ / μακρύ»), ask politely («Θα ήθελα ένα άλλο νούμερο») and close with «Με εκτίμηση» and your name.",
+      "tr": "«Αγαπητοί κύριοι» ile başla, pantolonu anlat, sorunu söyle («Είναι πολύ φαρδύ / μακρύ»), kibarca iste («Θα ήθελα ένα άλλο νούμερο») ve «Με εκτίμηση» ile adını yazarak bitir."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft",
+      "model_answer": "Αγαπητοί κύριοι,\nΜε λένε Μεχμέτ Γιλμάζ. Έχω ένα μπλε παντελόνι από το μαγαζί σας στην Ερμού, νούμερο 46. Δυστυχώς είναι πολύ φαρδύ και πολύ μακρύ. Θα ήθελα ένα άλλο νούμερο, το 44. Είναι δυνατή η αλλαγή;\nΣας ευχαριστώ.\nΜε εκτίμηση,\nΜεχμέτ Γιλμάζ"
+    }
+  },
+  {
+    "id": "l13-x-listen-places",
+    "type": "match",
+    "skill": "listening",
+    "level": "A2",
+    "exam_task": "a2ltr.listening.places",
+    "topics": [
+      "stage:lesson-13",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Ακούω τους διαλόγους δύο φορές. Πού γίνεται κάθε διάλογος;",
+      "en": "Listen to the dialogues twice. Where does each one happen?",
+      "tr": "Diyalogları iki kez dinle. Her diyalog nerede geçiyor?"
+    },
+    "stimulus": {
+      "tts": "Διάλογος ένα. — Αυτά τα μαύρα παπούτσια είναι πολύ στενά. — Τι νούμερο είναι; — Τριάντα οχτώ. Έχετε τριάντα εννιά; — Βεβαίως. Διάλογος δύο. — Καλημέρα. Δεν αισθάνομαι καλά. Θέλω ένα φάρμακο, παρακαλώ. — Ορίστε. Διάλογος τρία. — Καλησπέρα. Χρειάζομαι ένα κοστούμι και δύο πουκάμισα. — Τι χρώμα θέλετε, κύριε; — Γκρι ή μπλε. Διάλογος τέσσερα. — Καλησπέρα. Καθόμαστε εδώ; — Βεβαίως. Τι θέλετε; — Δύο καφέδες και ένα νερό, παρακαλώ. Διάλογος πέντε. — Καλημέρα. Θέλω μια φούστα και μια μεταξωτή μπλούζα. — Τι νούμερο φοράτε, κυρία; — Σαράντα δύο. Διάλογος έξι. — Ένα ψωμί και δύο τυρόπιτες, παρακαλώ. — Ορίστε. Πέντε ευρώ.",
+      "plays": 2
+    },
+    "left": [
+      "Διάλογος 1",
+      "Διάλογος 2",
+      "Διάλογος 3",
+      "Διάλογος 4",
+      "Διάλογος 5",
+      "Διάλογος 6"
+    ],
+    "right": [
+      "στον φούρνο",
+      "στα ανδρικά ρούχα",
+      "στο φαρμακείο",
+      "στα παπούτσια",
+      "στην καφετέρια",
+      "στα γυναικεία ρούχα"
+    ],
+    "answer": [
+      3,
+      2,
+      1,
+      4,
+      5,
+      0
+    ],
+    "explain": {
+      "en": "1: «παπούτσια … στενά» (shoes). 2: «Θέλω ένα φάρμακο» (pharmacy). 3: «ένα κοστούμι», «κύριε» (men's clothes). 4: «Καθόμαστε εδώ;», «Δύο καφέδες» (café). 5: «μια φούστα και μια μεταξωτή μπλούζα», «κυρία» (women's clothes). 6: «Ένα ψωμί και δύο τυρόπιτες» (bakery).",
+      "tr": "1: «παπούτσια … στενά» (ayakkabı). 2: «Θέλω ένα φάρμακο» (eczane). 3: «ένα κοστούμι», «κύριε» (erkek giyim). 4: «Καθόμαστε εδώ;», «Δύο καφέδες» (kafe). 5: «μια φούστα και μια μεταξωτή μπλούζα», «κυρία» (kadın giyim). 6: «Ένα ψωμί και δύο τυρόπιτες» (fırın)."
+    },
+    "source": {
+      "doc": "extra",
+      "stage": "lesson-13",
+      "by": "sonnet-draft"
+    }
+  }
+]
