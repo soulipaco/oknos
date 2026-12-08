@@ -191,7 +191,9 @@ button:disabled { cursor: default; }
   display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); padding: 6px 12px;
   font-size: var(--t-sm); font-weight: 600; background: var(--surface); color: var(--ink);
 }
-.choice:hover:not(:disabled), .rep-chip:hover:not(:disabled), .chat-chip:hover { border-color: var(--ink); }
+@media (hover: hover) {
+  .choice:hover:not(:disabled), .rep-chip:hover:not(:disabled), .chat-chip:hover { border-color: var(--ink); }
+}
 .choice[aria-pressed="true"], .rep-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 
 /* the segmented control: one outlined row, the chosen one in ink */
@@ -334,7 +336,11 @@ button:disabled { cursor: default; }
   flex: none; width: 26px; height: 26px; border-radius: var(--r-xs); display: grid; place-items: center;
   font-size: var(--t-xs); color: var(--muted); border: 1px solid var(--line); font-family: var(--font-ui); }
 .option.el { font-family: var(--font-greek); font-size: var(--t-read); }
-.option:not(:disabled):hover { border-color: var(--accent); background: var(--accent-soft); }
+/* Only where there is a real pointer: on a touch screen (iOS Safari above all) :hover sticks to the spot
+   last tapped, so the next question's option in that place looked chosen before any tap. */
+@media (hover: hover) {
+  .option:not(:disabled):hover { border-color: var(--accent); background: var(--accent-soft); }
+}
 .option.right { border-color: var(--good); background: var(--good-soft); }
 .option.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .option:disabled:not(.right):not(.wrong) { opacity: .6; }
