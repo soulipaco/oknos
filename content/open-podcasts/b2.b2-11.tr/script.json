@@ -1,0 +1,725 @@
+{
+ "id": "b2.b2-11.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-11",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 11: İnternette ve hayatta arkadaşlar: karşılaştırma ve hitap",
+  "en": "B2 · 11: Friends online and off: comparing and addressing people"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-11"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "danai",
+   "name": "Δανάη",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "30",
+   "manner": "organiser of the clean-up, energetic, quick to take offence, warm underneath"
+  },
+  {
+   "id": "lefteris",
+   "name": "Λευτέρης",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "cheerful volunteer, jokes, the peacemaker of the group"
+  },
+  {
+   "id": "petros",
+   "name": "Πέτρος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "40",
+   "manner": "quiet, reserved, short with words when stressed, kind"
+  },
+  {
+   "id": "varvara",
+   "name": "Βαρβάρα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "70",
+   "manner": "retired neighbour, warm, motherly, a little nosy"
+  },
+  {
+   "id": "servitoros",
+   "name": "Σερβιτόρος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "35",
+   "manner": "waiter, polite, brisk"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, θα φέρεις κι εσύ γάντια, όπως πέρσι;",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Ό,τι θες.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Τι θα πει «ό,τι θες»; Αν δεν θέλεις να έρθεις, καλύτερα να το πεις καθαρά παρά να απαντάς έτσι.",
+   "who": "danai"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede «açıkça söylemek daha iyi, böyle cevap vermektense» diyoruz. Yunancada o «-den» dört ayrı yoldan geliyor. Hangisi ne zaman?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün insanları ve arkadaşlıkları karşılaştırıyoruz. Ekranda yazışmak mı iyi, yüz yüze konuşmak mı?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Ben yazışmayı seçerim, çünkü arada bir cevap vermeyebilirim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bunu bölümün sonunda tartışırız. Bugün öğreneceğin şeyler: daha, en, kadar, ne kadar o kadar ve birine nasıl seslenileceği. Atina'da bir plaj temizliği var, mesajlaşma grubu da.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Καλησπέρα σε όλους! Αύριο στις δέκα έχουμε καθαρισμό στην πολυαγαπημένη μας παραλία, στη Βάρκιζα. Φέτος η ομάδα εθελοντών είναι μεγαλύτερη από ποτέ: δεκαοχτώ άτομα!",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, θα φέρεις κι εσύ γάντια, όπως πέρσι;",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Ό,τι θες.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Τι θα πει «ό,τι θες»; Αν δεν θέλεις να έρθεις, καλύτερα να το πεις καθαρά παρά να απαντάς έτσι.",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Παιδιά, ηρεμία! Στην οθόνη όλα ακούγονται χειρότερα απ' ό,τι είναι.",
+   "who": "lefteris"
+  },
+  {
+   "lang": "tr",
+   "say": "Petros bir daha yazmıyor. Ertesi sabah plajda yüz yüze geliyorlar.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καλημέρα. Έφερα τα γάντια.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Ευχαριστώ. Νόμιζα ότι δεν θα έρθεις. Πώς είσαι;",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Τώρα καλύτερα. Χθες, όταν σου έγραψα, ήμουν στο νοσοκομείο με τον πατέρα μου. Δεν ήταν κάτι σοβαρό και έχει ήδη γυρίσει σπίτι.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Στο νοσοκομείο; Και γιατί δεν μου είπες τίποτα; Είσαι ο πιο κοντινός μου φίλος!",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν ήθελα να ανησυχήσεις. Και όσο πιο αγχωμένος είμαι, τόσο λιγότερο γράφω.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Κι εγώ διάβασα το μήνυμά σου με τον χειρότερο τόνο που μπορούσα να φανταστώ. Συγγνώμη.",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη κι από μένα. Από κοντά βλέπεις το πρόσωπο του άλλου, ακούς τη φωνή του. Στην οθόνη δεν έχεις τίποτα από αυτά.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Τότε πρέπει να βρισκόμαστε συχνότερα. Τι λες να πάμε για καφέ μετά;",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Με μεγάλη μου ευχαρίστηση. Και κερνάω εγώ.",
+   "who": "petros"
+  },
+  {
+   "lang": "tr",
+   "say": "Petros'un babası hastanedeymiş, haberi yokmuş kimsenin. Ne kadar gergin olursa o kadar az yazıyor. İkisi de özür diliyor, sonra kahveye gidiyorlar. Şimdi üç anahtar cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Είσαι ο πιο κοντινός μου φίλος!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Όσο πιο αγχωμένος είμαι, τόσο λιγότερο γράφω.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη κι από μένα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Πιο mu, -τερος mu?"
+  },
+  {
+   "lang": "tr",
+   "say": "İlk nokta, daha ve en. Yunancada iki yol var: πιο ψηλός ya da tek kelime, ψηλότερος. Mert, daha iyi demek için hangisini seçeceksin?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Hepsini birden koyayım, garanti olsun: πιο καλύτερος.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Garanti olmaz, Türkçede daha daha iyi demek gibi olur. Ya πιο καλός ya καλύτερος. İkisini birlikte kullanmazsın. En için de başa artikel koyarsın: ο πιο καλός ya da ο καλύτερος.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "ο πιο ψηλός, ο ψηλότερος. ο πιο κοντινός, ο καλύτερος της τάξης, ο καλύτερος απ' όλους.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Tek kelimelik biçimin eki sıfatın sonuna bağlı: -ος olanlar -ότερος alır, -ύς olanlar -ύτερος, -ής olanlar -έστερος. Birkaç tane de düzensiz. İyi, kötü, büyük, küçük, az. Bunları bilmeden olmaz.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "καλός, καλύτερος. κακός, χειρότερος. μεγάλος, μεγαλύτερος. μικρός, μικρότερος. λίγος, λιγότερος.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Çok, son derece demek için de iki yol var: πολύ ωραίος ya da tek kelimeyle ωραιότατος. Zarflar da derecelenir, ve en çok işine yarayanlar düzensiz. Daha iyi ve daha kötü zarf olarak da καλύτερα ve χειρότερα.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αυτή ήταν η χειρότερη εβδομάδα του μήνα. Σήμερα η Δανάη νιώθει πολύ καλύτερα. Φέτος βγαίνουμε πιο συχνά απ' ό,τι πέρσι.",
+   "who": "katerina"
+  },
+  {
+   "part": "Dört yoldan «-den»"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta. Daha dediğin zaman ikinci tarafı da söylemek gerek. Mert, benden uzun diyeceksin. Yunancada?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Πιο ψηλός από εγώ. Türkçedeki ablatif gibi, από.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Από doğru, ama zamirden önce εγώ olmaz. Ad ya da zamir geliyorsa από ve belirtme hâli: από μένα, από τον Πέτρο.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "πιο ψηλός από μένα. καλύτερος από τον Νίκο. Η Δανάη είναι δύο χρόνια μεγαλύτερή μου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Ama arkasından bir cümle, edatlı bir söz ya da zarf geliyorsa από ό,τι gerekir, kısaca απ' ό,τι. Sandığımdan daha kolay, Atina'dakinden daha sıcak, geçen yıldan daha sık. Ve ό,τι virgüllü yazılır. Virgülsüz ότι başka bir şey.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Οι διαπροσωπικές σχέσεις είναι πιο δύσκολες απ' ό,τι νομίζουμε.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü yol, iki eylemi karşılaştırınca: παρά να. Türkçede -mektense. Dördüncü ise eşitlik ve orantı: τόσο όσο, kadar; όσο τόσο, ne kadar o kadar.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Προτιμώ να σου τηλεφωνήσω παρά να γράφω μια ώρα. Ένα μήνυμα δεν είναι τόσο ζεστό όσο μια αγκαλιά. Όσο περισσότερο μιλάμε, τόσο καλύτερα καταλαβαινόμαστε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Πέτρο! Φίλε μου!"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta, seslenmek. Danai Petros'a seslenirken ne diyor, Mert?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ο Πέτρος, τι έχεις? Tabii adın başına artikel koyarım.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Seslenirken artikel yok. Seslenme hâli: Πέτρο, Γιώργο, φίλε μου, καλή μου. Sondaki μου sıcaklık katar. Ama ses sertse φίλε μου soğuk, hatta alaycı olabilir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, τι έχεις; Δανάη, χρυσή μου, τι έχεις; Πέτρο, φίλε μου, επιτέλους!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de fiilin kişisi bazen kimden söz ettiğini göstermez. Varvara Hanım Danai'ye «nasılız bakalım?» diyor, yani nasılsın. Μαλώνεις aslında insan kavga eder. Λένε derler.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δανάη, καλή μου, πώς είμαστε σήμερα; Λένε ότι με τα μηνύματα μαλώνεις πολύ πιο εύκολα παρά από κοντά.",
+   "who": "varvara"
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Plaj gerçekten güzel. Bir de bir önek konusu var, Mert. Plaj çok güzel dersek ne diyeceksin?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Πολύ πανέμορφη, elbette. Çok demeyi unutmam.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İşte tuzak. Πανέμορφος zaten çok güzel demek, παν- öneki bunu içinde taşıyor. Önüne πολύ ya da πιο koymazsın. Birkaç örnek: ολο- yepyeni, κατα- kıpkırmızı, πολυ- çok sevilen.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η παραλία είναι πανέμορφη. Τα χέρια μου ήταν κατακόκκινα. Πήρα ένα ολοκαίνουργιο κινητό. Η Βαρβάρα είναι η πολυαγαπημένη γειτόνισσα όλων μας.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Sen benim en yakın arkadaşımsın.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Είσαι ο πιο κοντινός μου φίλος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Είσαι ο πιο κοντινός μου φίλος.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Ekranda her şey olduğundan daha kötü geliyor kulağa.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Στην οθόνη όλα ακούγονται χειρότερα από τι είναι. Olmadı galiba, ό,τι olacak.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Στην οθόνη όλα ακούγονται χειρότερα απ' ό,τι είναι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Ne kadar çok konuşursak o kadar iyi anlaşırız.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Όσο περισσότερο μιλάμε, τόσο καλύτερα καταλαβαινόμαστε.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Bir saat yazmaktansa seni aramayı tercih ederim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Προτιμώ να σου τηλεφωνήσω παρά να γράφω μια ώρα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci, arkadaşına seslen: «Petro, ne oluyor, neyin var?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, τι έχεις;",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, τι έχεις;",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Πιο kelime oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina πιο ile söylüyor, Mert tek kelimelik biçimi buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "πιο καλός",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "καλύτερος",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "πιο κακός",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Κακότερος... yok, χειρότερος!",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "πιο μεγάλος",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "μεγαλύτερος",
+   "who": "mert"
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki mesajlaşmayı bir daha dinle. Bu sefer her kelimesini anlayacaksın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, θα φέρεις κι εσύ γάντια, όπως πέρσι;",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Ό,τι θες.",
+   "who": "petros"
+  },
+  {
+   "lang": "el",
+   "say": "Τι θα πει «ό,τι θες»; Αν δεν θέλεις να έρθεις, καλύτερα να το πεις καθαρά παρά να απαντάς έτσι.",
+   "who": "danai"
+  },
+  {
+   "lang": "el",
+   "say": "Παιδιά, ηρεμία! Στην οθόνη όλα ακούγονται χειρότερα απ' ό,τι είναι.",
+   "who": "lefteris"
+  },
+  {
+   "part": "Köşe: Garson ne diyor?"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde bir kafe var. Temizlikten sonra herkes bir yere oturuyor. Garsonun dediğine dikkat et.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καλησπέρα σας. Τι θα πάρει η κυρία;",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Έναν ελληνικό μέτριο, αγόρι μου.",
+   "who": "varvara"
+  },
+  {
+   "lang": "tr",
+   "say": "Garson ona üçüncü kişiyle sesleniyor: ne alacak hanımefendi. Tıpkı Türkçedeki hanımefendi ne alırlar gibi. Varvara Hanım da garsona evladım gibi bir şey diyor: αγόρι μου. Hitap yaşa ve sıcaklığa göre değişiyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina plaj gününü bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η Δανάη και ο Πέτρος είναι αχώριστοι φίλοι. Ένα βράδυ γράφουν στην ομαδική συνομιλία για τον καθαρισμό της παραλίας. Ο Πέτρος απαντά σύντομα: «Ό,τι θες». Η Δανάη διαβάζει το μήνυμα με κακό τόνο και θυμώνει.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Την άλλη μέρα όλοι πάνε στην παραλία. Ο Πέτρος φέρνει τα γάντια. Ο πατέρας του ήταν στο νοσοκομείο, αλλά τώρα είναι ήδη σπίτι. Ο Πέτρος δεν ήθελε να ανησυχήσει τη φίλη του.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Και οι δύο ζητούν συγγνώμη. Από κοντά βλέπεις το πρόσωπο του άλλου και ακούς τη φωνή του. Μετά ο Πέτρος κερνάει καφέ. Η παραλία είναι πανέμορφη και η κυρία Βαρβάρα λέει: «Και του χρόνου, παιδιά μου!»",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Hristina Kandiye'de genç bir inşaat mühendisi. Elinde iki iş teklifi var, hangisini seçeceğini bilmiyor. Teyzesiyle balkonda konuşuyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Benim tek teklifim uyumak. Ben ona dönerim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin, görüşmek üzere!",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Είσαι ο πιο κοντινός μου φίλος!",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Όσο πιο αγχωμένος είμαι, τόσο λιγότερο γράφω.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Στην οθόνη όλα ακούγονται χειρότερα απ' ό,τι είναι.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη κι από μένα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Πέτρο, φίλε μου, επιτέλους!",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Hoşça kal!",
+   "who": "ada"
+  }
+ ]
+}

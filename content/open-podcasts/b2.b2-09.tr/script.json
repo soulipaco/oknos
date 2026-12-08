@@ -1,0 +1,721 @@
+{
+ "id": "b2.b2-09.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-09",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 9: Konuşan duvarlar: sokak sanatı, ortaçlar ve ilgi cümleleri",
+  "en": "B2 · 9: Walls that speak: street art, participles and relative clauses"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-09"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "stella",
+   "name": "Στέλλα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "morning radio host in Larnaca, bright, quick, friendly"
+  },
+  {
+   "id": "pantelis",
+   "name": "Παντελής",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "55",
+   "manner": "shop owner, practical, a little grumpy, but fair"
+  },
+  {
+   "id": "myrto",
+   "name": "Μυρτώ",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "30",
+   "manner": "art student, passionate, direct, polite"
+  },
+  {
+   "id": "charalambous",
+   "name": "Χαραλάμπους",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "50",
+   "manner": "town councillor, calm, formal, measured"
+  },
+  {
+   "id": "kallitechnis",
+   "name": "Καλλιτέχνης",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "30",
+   "manner": "anonymous painter, quiet, moved, writes carefully"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες το πρωί, ανοίγοντας τα παράθυρά τους, οι κάτοικοι είδαν κάτι που δεν περίμεναν: μια τεράστια τοιχογραφία στον τοίχο του παλιού εργοστασίου.",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Βλέποντάς το, έμεινα με το στόμα ανοιχτό.",
+   "who": "pantelis"
+  },
+  {
+   "lang": "tr",
+   "say": "Ανοίγοντας, βλέποντάς το. Türkçede «açınca», «görünce», «dinleyerek» derdik, üç ayrı ek. Yunancada hepsini tek bir son ek yapıyor. Nasıl?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün Kıbrıs'ta Larnaka'dayız, sabah radyo programındayız. Bir gecede eski bir fabrikanın duvarında dev bir resim belirmiş.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Ben bir gecede bir tabak bulaşık bile yıkayamıyorum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümün sonunda şunları yapabileceksin: bir duvar resmini betimlemek, sokak sanatı hakkında kibarca itiraz etmek, neyin serbest, neyin yasak olduğunu söylemek. Bir de uzun cümleler kurmak.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Κύριε Παντελή, τι απεικονίζει;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Μια γυναίκα με μπλε ποδιά, η οποία ράβει σε μια παλιά ραπτομηχανή. Το ύφασμα που βγαίνει από τα χέρια της γίνεται θάλασσα, όπου στέκονται φλαμίνγκο. Βλέποντάς το, έμεινα με το στόμα ανοιχτό.",
+   "who": "pantelis"
+  },
+  {
+   "lang": "el",
+   "say": "Άρα σας αρέσει;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Από τη μία είναι όμορφο, από την άλλη είναι παράνομο. Κανείς δεν ζήτησε άδεια.",
+   "who": "pantelis"
+  },
+  {
+   "lang": "el",
+   "say": "Με όλο τον σεβασμό, άλλο η τοιχογραφία και άλλο η μουτζούρα. Αυτός ο τοίχος ήταν χρόνια γεμάτος συνθήματα γραμμένα βιαστικά. Τώρα οι περαστικοί σταματούν και ρωτούν ποια είναι η γυναίκα.",
+   "who": "myrto"
+  },
+  {
+   "lang": "el",
+   "say": "Η ζωγραφική σε τοίχους χωρίς άδεια απαγορεύεται. Το εργοστάσιο όμως, το οποίο είναι κλειστό εδώ και είκοσι χρόνια, ανήκει στον δήμο. Μπορούμε λοιπόν να δώσουμε την άδεια εκ των υστέρων.",
+   "who": "charalambous"
+  },
+  {
+   "lang": "el",
+   "say": "Προτείνω το εξής: η τοιχογραφία θα μείνει για έναν χρόνο και μετά, έχοντας ακούσει τους κατοίκους, θα αποφασίσουμε.",
+   "who": "charalambous"
+  },
+  {
+   "lang": "el",
+   "say": "Μη θέλοντας να φανώ στενόμυαλος, δέχομαι. Αρκεί να μη γεμίσει μουτζούρες ο υπόλοιπος τοίχος.",
+   "who": "pantelis"
+  },
+  {
+   "lang": "el",
+   "say": "Το δημιούργημα αυτό είναι αφιερωμένο στις γυναίκες του εργοστασίου, ανάμεσα στις οποίες ήταν και η γιαγιά μου. Την έμπνευση μού την έδωσε μια φωτογραφία της, ξεχασμένη σε ένα συρτάρι.",
+   "who": "kallitechnis"
+  },
+  {
+   "lang": "el",
+   "say": "Το εργοστάσιο, όπου ράβονταν κάποτε χιλιάδες πουκάμισα, κινδυνεύει να ξεχαστεί. Ζωγραφίζοντάς το, ήθελα να θυμίσω στην πόλη την ιστορία της.",
+   "who": "kallitechnis"
+  },
+  {
+   "lang": "tr",
+   "say": "Özetle: Pandelis duvar resmini hem güzel hem yasa dışı buluyor. Resim öğrencisi Myrto karalama ile sanat arasındaki farkı anlatıyor. Meclis üyesi bir yıl bekleyip sakinleri dinlemeyi öneriyor. Sonunda ressamın kendi mesajı geliyor: resim, fabrikanın kadınlarına adanmış.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Βλέποντάς το, έμεινα με το στόμα ανοιχτό.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Άλλο η τοιχογραφία και άλλο η μουτζούρα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μια γυναίκα με μπλε ποδιά, η οποία ράβει σε μια παλιά ραπτομηχανή.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Tek ek, üç iş: -οντας"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Mert, Pandelis «resme bakınca ağzım açık kaldı» diyor. Türkçede -ince. Ama «müzik dinleyerek çalıştı» desen?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "-erek. Demek ki Yunancada ikisi iki ayrı ek olmalı. Ya da... hayır, aynı mı?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Aynı. Şimdiki zaman gövdesine -οντας eklersin. Fiil -ώ ya da -άω ile bitiyorsa -ώντας. Hiç değişmez. Anlamı ise bağlama göre: nasıl, ne zaman ya da neden.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δούλευε όλη τη νύχτα, ακούγοντας μουσική. Γυρίζοντας από τη δουλειά, είδα την τοιχογραφία.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "İlki nasıl, ikincisi ne zaman. Üçüncüsü neden: bilmediği için.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μην ξέροντας ποιος τη ζωγράφισε, ο δήμος δεν έβαλε πρόστιμο σε κανέναν.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Olumsuzda δεν olmaz, μη ya da μην gelir. Daha önce bitmiş bir eylem için de έχοντας ve aoristin gövdesinden gelen o değişmez parça.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχοντας δει το έργο από κοντά, άλλαξα γνώμη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Peki «onu görünce» demek istersem zamir nereye gider, Mert?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Zamir önce gelir diye öğrendim. Τον βλέποντας?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu sefer ters. Zamir ortacın arkasına gelir ve ikinci bir vurgu alır: βλέποντάς τον. Ama ρωτώντας τον, çünkü vurgu sondan ikinci hecede. Bir de özne ana cümlenin öznesiyle aynı olmalı. Değilse όταν ile cümle kurarsın: Όταν ήρθα, εκείνος έφυγε.",
+   "who": "ada"
+  },
+  {
+   "part": "Yorgun mu, yorucu mu? -μένος ve -τικός"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta: sıfat gibi çalışan ortaçlar. Fabrikada ne vardı? Aceleyle yazılmış sloganlar.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αυτός ο τοίχος ήταν γεμάτος συνθήματα γραμμένα βιαστικά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Γραμμένα, yazılmış. Edilgen aoristin gövdesinden: γράφτηκε, γραμμένος. Ses değişimi var: φτ, μμ olur. Ses değişimi şöyle: στ, σμ olur. Mesela ζωγραφίστηκε, ζωγραφισμένος; αγαπήθηκε, αγαπημένος. Hepsi -ος, -η, -ο alır, isimle uyuşur.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "γραμμένος, ζωγραφισμένος, κλεισμένος, απαγορευμένος, αγαπημένος.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Peki κουρασμένος ve κουραστικός? İkisi de yorgunluk gibi duruyor.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İşte asıl nokta. -μένος yaşayanı anlatır: κουρασμένος, yorgun. -τικός yaratanı: κουραστικός, yorucu. Hisseden ve hissettiren.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "κουρασμένος, κουραστικός. απογοητευμένος, απογοητευτικός. συγκινημένος, συγκινητικός.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Sınavda şu da işine yarar: ortacı çoğu zaman που cümlesine çevirebilirsin. Ο ζωγραφισμένος τοίχος, ο τοίχος που έχει ζωγραφιστεί.",
+   "who": "ada"
+  },
+  {
+   "part": "Ben, o, onun: ilgi cümleleri"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta, belki de en büyük. Türkçede «boyadıkları duvar» deriz: önce cümle, sonra isim. Yunancada tersi: isim önce. Mert, «dün gördüğüm duvar resmi»?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Η που είδα χθες τοιχογραφία?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra ters. İsim önce, που hemen arkasından: η τοιχογραφία που είδα χθες.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η τοιχογραφία που είδα χθες είναι υπέροχη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Που hiç değişmez, günlük dilde en çok bunu duyarsın. Daha resmî dil ο οποίος kullanır: cinsiyeti ve sayıyı isimden, durumu cümlesindeki işinden alır. Edattan sonra ο οποίος zorunlu: με την οποία, για τον οποίο. Με που olmaz.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Το εργοστάσιο, το οποίο είναι κλειστό, ανήκει στον δήμο. Οι γυναίκες, ανάμεσα στις οποίες ήταν η γιαγιά μου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, bir Türk olarak şimdi hangi tuzağa düşeceksin?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yorgunum demek isterken söylüyorum: Είμαι κουραστικός.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "O zaman «ben yorucu biriyim» demiş oluyorsun. Yorgunsan κουρασμένος, kadınsan κουρασμένη.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Είμαι πολύ κουρασμένη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de «kendisiyle konuştuğum kadın» derken: η γυναίκα με που μίλησα.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Edattan sonra που olmaz. Η γυναίκα με την οποία μίλησα.",
+   "who": "ada"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Resme bakarken ağzım açık kaldı.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Κοιτάζοντας την τοιχογραφία, έμεινα με το στόμα ανοιχτό.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Eseri yakından gördükten sonra fikrimi değiştirdim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Βλέποντας το έργο από κοντά, άλλαξα γνώμη.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Dilbilgisi olarak doğru ama «gördükten sonra» daha önce bitmiş bir eylem, o yüzden έχοντας.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχοντας δει το έργο από κοντά, άλλαξα γνώμη.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Dün gördüğüm duvar resmi harika.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Η τοιχογραφία που είδα χθες είναι υπέροχη.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Çok yorgunum.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Είμαι πολύ κουρασμένος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Είμαι πολύ κουρασμένη.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Hakkında konuştuğumuz sanatçı bir mesaj gönderdi.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Ο καλλιτέχνης για τον οποίο μιλήσαμε έστειλε ένα μήνυμα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Hisseden mi, hissettiren mi oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir sıfat söylüyor, Mert hisseden mi, hissettiren mi, anlamıyla birlikte söylüyor. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "κουρασμένος",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Hisseden. Yorgun.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "συγκινητικός",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Hissettiren. Dokunaklı.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "απογοητευτικός",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Hissettiren. Hayal kırıklığı yaratan.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "απογοητευμένος",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Hisseden. Hayal kırıklığına uğramış. Bu oyun kolaymış.",
+   "who": "mert"
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer ortaçların izini sür.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες το πρωί, ανοίγοντας τα παράθυρά τους, οι κάτοικοι είδαν κάτι που δεν περίμεναν: μια τεράστια τοιχογραφία στον τοίχο του παλιού εργοστασίου.",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Μια γυναίκα με μπλε ποδιά, η οποία ράβει σε μια παλιά ραπτομηχανή. Το ύφασμα που βγαίνει από τα χέρια της γίνεται θάλασσα, όπου στέκονται φλαμίνγκο. Βλέποντάς το, έμεινα με το στόμα ανοιχτό.",
+   "who": "pantelis"
+  },
+  {
+   "part": "Köşe: ressam kimdir?"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümdeki iki sözcük aynı kökü paylaşıyor: τοιχογραφία, duvar resmi, ve ζωγραφίζω, resim yapmak. İkisinde de γράφω, yazmak, çizmek var.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani τοίχος artı yazmak, duvara yazılmış bir şey.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Doğru. Ζωγράφος ise eski Yunancada ζῷον, yani canlı varlık, artı γράφω'dan geliyor. Ressam, canlı olanı çizen kişi. Sanatçı da adını değil, büyükannesinin yüzünü öne çıkarmak istiyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina sabahı bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα πρωί στη Λάρνακα, οι κάτοικοι ανοίγουν τα παράθυρά τους και βλέπουν μια τεράστια τοιχογραφία στον τοίχο του παλιού εργοστασίου. Η τοιχογραφία δείχνει μια γυναίκα με μπλε ποδιά. Η γυναίκα ράβει σε μια ραπτομηχανή, και το ύφασμα γίνεται θάλασσα με φλαμίνγκο. Κανείς δεν ξέρει ποιος τη ζωγράφισε.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Στο ραδιόφωνο μιλούν τρεις άνθρωποι. Ο Παντελής έχει ένα μαγαζί απέναντι από το εργοστάσιο. Λέει ότι η τοιχογραφία είναι όμορφη, αλλά είναι παράνομη. Η Μυρτώ σπουδάζει ζωγραφική. Λέει ότι η τοιχογραφία δεν είναι μουτζούρα, γιατί οι περαστικοί σταματούν και τη βλέπουν. Η κυρία Χαραλάμπους είναι μέλος του δημοτικού συμβουλίου. Λέει ότι το εργοστάσιο ανήκει στον δήμο, και ότι μπορούν να δώσουν την άδεια μετά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Στο τέλος έρχεται ένα μήνυμα από τον άνθρωπο που ζωγράφισε τον τοίχο. Δεν θέλει να πει το όνομά του. Η τοιχογραφία είναι για τις γυναίκες του εργοστασίου, και μία από αυτές ήταν η γιαγιά του. Στο εργοστάσιο ράβονταν κάποτε χιλιάδες πουκάμισα. Ο ζωγράφος ήθελε να θυμίσει στην πόλη την ιστορία της. Την Παρασκευή θα γίνει ψηφοφορία στο συμβούλιο.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde bir portre yazısı okuyoruz: «Denizden tuvale». Midilli'de elli yaşına kadar balıkçılık yapmış bir adam, şimdi ödüllü bir ressam. İki arkadaş Atina'da bir kafede bu yazıyı konuşuyor ve biri ötekini sergi açılışına davet ediyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Davetten kaçmak için bahane bulurum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek haftaya kadar bir duvar resmi ya da bir portre seç ve üç sözcükle betimle. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Βλέποντάς το, έμεινα με το στόμα ανοιχτό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Έχοντας δει το έργο από κοντά, άλλαξα γνώμη.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Η τοιχογραφία που είδα χθες είναι υπέροχη.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Το εργοστάσιο, το οποίο είναι κλειστό, ανήκει στον δήμο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Με όλο τον σεβασμό, άλλο η τοιχογραφία και άλλο η μουτζούρα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "id": "b2.b2-12.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 12: Meslek seçimi: να, ότι, μακάρι ve ας",
+  "en": "B2 · 12: Choosing a career: να, ότι, μακάρι and ας"
+ },
+ "curriculum": "oknos-b2",
+ "stage": "b2-12",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:43:12",
+ "seconds": 941.2,
+ "script": "29cca2eaadb1",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 38.1,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 64.12,
+   "title": "Sahne"
+  },
+  {
+   "t": 211.41,
+   "title": "Mastar yok, να var"
+  },
+  {
+   "t": 310.1,
+   "title": "Bir kerelik mi, sürekli mi?"
+  },
+  {
+   "t": 447.28,
+   "title": "Ότι mi, να mı?"
+  },
+  {
+   "t": 527.12,
+   "title": "İnşallah mı, keşke mi?"
+  },
+  {
+   "t": 624.94,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 721.94,
+   "title": "Düzensiz fiil oyunu"
+  },
+  {
+   "t": 749.57,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 774.61,
+   "title": "Köşe: iş seni boğuyor"
+  },
+  {
+   "t": 807.17,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 867.7,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 883.25,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Θεία, πρέπει να σου πω κάτι. Έχω δύο προτάσεις για δουλειά και δεν ξέρω ποια να διαλέξω.",
+   "who": "christina"
+  },
+  {
+   "t": 11.77,
+   "lang": "el",
+   "say": "Δύο; Μπράβο σου! Με την αγορά εργασίας όπως είναι σήμερα, δεν είναι και λίγο. Θέλω να τα ακούσω όλα.",
+   "who": "foteini"
+  },
+  {
+   "t": 22.58,
+   "lang": "tr",
+   "say": "«Hangisini seçeceğimi bilmiyorum» derken Yunancada «ποια να διαλέξω» diyor, yani hangisini seçeyim. Yunancada mastar yok. Peki gitmek istiyorum, gitmeliyim, gidebilirim nasıl söyleniyor?",
+   "who": "ada"
+  },
+  {
+   "t": 38.1,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün iş seçmeyi konuşuyoruz: ne yapabildiğini, neyin gerektiğini, neyi istediğini söyleyeceksin. Birine öğüt vermeyi ve iyi dilekte bulunmayı da öğreneceksin.",
+   "who": "ada"
+  },
+  {
+   "t": 50.15,
+   "lang": "tr",
+   "say": "Ben Mert. Bana iş teklif eden olmadı, ama ben de bekliyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 54.28,
+   "lang": "tr",
+   "say": "Girit'te genç bir inşaat mühendisi var, Hristina. İki teklifi var ve pazar öğleden sonrası teyzesinin balkonunda konuşuyorlar.",
+   "who": "ada"
+  },
+  {
+   "t": 64.12,
+   "lang": "el",
+   "say": "Πέρασα στον διαγωνισμό της Περιφέρειας Κρήτης. Είναι μόνιμη θέση με σταθερό ωράριο. Τα καθήκοντά μου θα είναι να ελέγχω μελέτες και να επιβλέπω έργα σε δρόμους και σχολεία.",
+   "who": "christina"
+  },
+  {
+   "t": 79.35,
+   "lang": "el",
+   "say": "Καθόλου άσχημα. Και η άλλη;",
+   "who": "foteini"
+  },
+  {
+   "t": 83.38,
+   "lang": "el",
+   "say": "Είναι μια νεοφυής επιχείρηση στη Λευκωσία, που βάζει φωτοβολταϊκά σε σχολεία και νοσοκομεία. Εκεί θέλουν να αναλάβω ολόκληρα έργα: να κάνω τον σχεδιασμό, να μιλάω με τους πελάτες και να πηγαίνω στο εργοτάξιο.",
+   "who": "christina"
+  },
+  {
+   "t": 99.3,
+   "lang": "el",
+   "say": "Μεγάλη ευθύνη! Πιστεύεις ότι είσαι έτοιμη;",
+   "who": "foteini"
+  },
+  {
+   "t": 103.42,
+   "lang": "el",
+   "say": "Πιστεύω ότι έχω τα προσόντα: πτυχίο, μεταπτυχιακό στην ενέργεια και καλά αγγλικά. Ξέρω να δουλεύω με σχεδιαστικά προγράμματα. Η εμπειρία εργασίας μου όμως είναι μικρή, μόνο δύο χρόνια.",
+   "who": "christina"
+  },
+  {
+   "t": 120.27,
+   "lang": "el",
+   "say": "Εσύ τι θέλεις; Όχι η μαμά σου, εσύ.",
+   "who": "foteini"
+  },
+  {
+   "t": 123.94,
+   "lang": "el",
+   "say": "Θέλω να μαθαίνω συνέχεια και να βλέπω ότι η δουλειά μου αλλάζει κάτι. Η μαμά όμως θέλει να μείνω κοντά της.",
+   "who": "christina"
+  },
+  {
+   "t": 132.99,
+   "lang": "el",
+   "say": "Στη θέση σου θα ζητούσα να δω τη σύμβαση και θα μιλούσα με κάποιον που δουλεύει ήδη εκεί. Δεν πρέπει να αποφασίσεις βιαστικά, αλλά ούτε και να το σκέφτεσαι μήνες.",
+   "who": "foteini"
+  },
+  {
+   "t": 145.13,
+   "lang": "el",
+   "say": "Έχεις δίκιο. Μήπως να τους ζητήσω λίγες μέρες ακόμα;",
+   "who": "christina"
+  },
+  {
+   "t": 150.91,
+   "lang": "el",
+   "say": "Να τους ζητήσεις! Και ας μη φοβόμαστε τις αλλαγές. Μακάρι να είχα τολμήσει κι εγώ στην ηλικία σου! Να πάνε όλα καλά και καλή σταδιοδρομία!",
+   "who": "foteini"
+  },
+  {
+   "t": 163.35,
+   "lang": "tr",
+   "say": "Kadrolu, sabit saatli, ama düşük maaşlı bir iş ile daha iyi ödeyen, esnek ama riskli bir iş. Hristina'nın endişesi hayır diyememek. Teyzesi acele etme diyor ama bekleme de diyor. Şimdi üç anahtar cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 180.46,
+   "lang": "el",
+   "say": "Ξέρω να δουλεύω με σχεδιαστικά προγράμματα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 190.93,
+   "lang": "el",
+   "say": "Στη θέση σου θα ζητούσα να δω τη σύμβαση.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 200.55,
+   "lang": "el",
+   "say": "Να πάνε όλα καλά και καλή σταδιοδρομία!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 211.41,
+   "lang": "tr",
+   "say": "İlk nokta, açılıştaki soru. Türkçede istemek, gerekmek, yapabilmek ayrı ekler ister. Yunancada hepsi aynı kalıp: önce bir fiil, sonra να, sonra çekimli bir fiil. Mert, ben gitmek istiyorum ve ben senin gitmeni istiyorum arasında ne değişir?",
+   "who": "ada"
+  },
+  {
+   "t": 231.86,
+   "lang": "tr",
+   "say": "Gitmek istiyorum, θέλω να πάω. Gitmeni istiyorum, θέλω να πας, bir de ikinci fiil artık senin kişin.",
+   "who": "mert"
+  },
+  {
+   "t": 238.46,
+   "lang": "tr",
+   "say": "Tam isabet. İkinci fiil kendi öznesine göre çekilir. İstemek, gerekmek, yapabilmek, hepsi aynı.",
+   "who": "ada"
+  },
+  {
+   "t": 246.34,
+   "lang": "el",
+   "say": "θέλω να μείνω, θέλω να μείνεις. πρέπει να φύγω. μπορώ να βοηθήσω. ας πάμε. ας πάει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 279.16,
+   "lang": "tr",
+   "say": "Olumsuz ise δεν ile değil, μη ya da μην ile. Mert, geç kalma nasıl dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 288.69,
+   "lang": "tr",
+   "say": "Να δεν αργήσεις?",
+   "who": "mert"
+  },
+  {
+   "t": 290.26,
+   "lang": "tr",
+   "say": "Hayır, να sonrası δεν yok. Μην var: να μην αργήσεις.",
+   "who": "ada"
+  },
+  {
+   "t": 298.68,
+   "lang": "el",
+   "say": "Να μην αργήσεις. Μήπως να μην απαντήσεις αμέσως; Δεν χρειάζεται να έρθεις. Δεν μπορώ να περιμένω.",
+   "who": "katerina"
+  },
+  {
+   "t": 310.1,
+   "lang": "tr",
+   "say": "İkinci nokta, να ardından gelen biçim. Yunanca iki şeyi ayırır: eylem sürüyor mu, yoksa bir kerede bitiyor mu? Bugün cevabımı göndermek istiyorum ile her cuma rapor göndermek istiyorum aynı olur mu, Mert?",
+   "who": "ada"
+  },
+  {
+   "t": 325.14,
+   "lang": "tr",
+   "say": "Aynı olmaz herhalde. Birincisi bir kez, ikincisi her hafta. Ama geçmiş zaman gibi başa ε- koymam gerekir, να έγραψα.",
+   "who": "mert"
+  },
+  {
+   "t": 333.71,
+   "lang": "tr",
+   "say": "Hayır, ε- atılır. Bir kerelik için αόριστος gövdesinden kurulur: έγραψα, να γράψω. Edilgende vurgu hep ektedir: γράφτηκα, να γραφτώ. Sürekli ya da tekrarlanan için şimdiki zaman aynen kalır: να γράφω.",
+   "who": "ada"
+  },
+  {
+   "t": 353.76,
+   "lang": "el",
+   "say": "Θέλω να στείλω την απάντησή μου σήμερα. Θέλω να στέλνω κάθε Παρασκευή μια σύντομη αναφορά. Οι αιτήσεις πρέπει να σταλούν ως την Παρασκευή. Ελπίζω να προσληφθώ πριν από το καλοκαίρι.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 401.93,
+   "lang": "tr",
+   "say": "Bir de sıkça kullanılan düzensizler var. Bunları ezberlemek gerek. Söylemek, görmek, bulmak, gelmek, olmak, bulunmak. Ve başlamak, devam etmek, durdurmak fiillerinden sonra hep sürekli biçim gelir.",
+   "who": "ada"
+  },
+  {
+   "t": 416.2,
+   "lang": "el",
+   "say": "να πω, να δω, να βρω, να έρθω, να γίνω, να βρεθώ. Άρχισα να δουλεύω. Συνεχίζω να στέλνω βιογραφικά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 447.28,
+   "lang": "tr",
+   "say": "Üçüncü nokta, bölümün asıl düğümü. Ότι bir bilgiyi, bir fikri getirir ve fiil herhangi bir zamanda olabilir. Να ise istenen, gereken ya da bir beceriyi getirir. Hristina araba kullanmayı biliyor derken Mert hangisini kullanacak?",
+   "who": "ada"
+  },
+  {
+   "t": 464.6,
+   "lang": "tr",
+   "say": "Biliyor ya, ξέρει ότι οδηγεί.",
+   "who": "mert"
+  },
+  {
+   "t": 467.05,
+   "lang": "tr",
+   "say": "O zaman cümle şu olur: kullandığını biliyor. Sanki kendi kullandığından haberi yokmuş gibi. Beceri için να gerek: ξέρει να οδηγεί. Aynı fiil, iki ayrı anlam, tıpkı Türkçedeki bilmek fiilinin -diğini ve -meyi ile kullanılması gibi.",
+   "who": "ada"
+  },
+  {
+   "t": 485.3,
+   "lang": "el",
+   "say": "Ξέρω ότι η Χριστίνα οδηγεί. Η Χριστίνα ξέρει να οδηγεί.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 501.02,
+   "lang": "tr",
+   "say": "Aynısı hatırlamak ve söylemek fiillerinde de var. Özgeçmişi gönderdiğimi hatırlıyorum, ama fotoğrafı göndermeyi unutmamalıyım. Teyzem işin iyi olduğunu söylüyor, ama acele etmememi de söylüyor.",
+   "who": "ada"
+  },
+  {
+   "t": 513.47,
+   "lang": "el",
+   "say": "Θυμάμαι ότι έστειλα το βιογραφικό. Πρέπει να θυμηθώ να στείλω και τη φωτογραφία. Η θεία μου λέει ότι η θέση είναι καλή. Μου λέει όμως να μη βιαστώ.",
+   "who": "katerina"
+  },
+  {
+   "t": 527.12,
+   "lang": "tr",
+   "say": "Son nokta, teyzenin son sözleri: keşke ben de cesaret etseydim. Μακάρι iki Türkçe kelimeyi karşılıyor, inşallah ve keşke. Hangisi olduğunu arkasından gelen fiil gösterir. Mert, inşallah işi alırsın nasıl denir?",
+   "who": "ada"
+  },
+  {
+   "t": 543.78,
+   "lang": "tr",
+   "say": "Μακάρι να θα πάρεις τη θέση?",
+   "who": "mert"
+  },
+  {
+   "t": 545.75,
+   "lang": "tr",
+   "say": "Μακάρι ve να, ikisinin ardından da θα gelmez. Hiçbir dilek kalıbından sonra θα yok. Arkasından υποτακτική gelirse dilek hâlâ gerçekleşebilir, yani inşallah.",
+   "who": "ada"
+  },
+  {
+   "t": 563.37,
+   "lang": "el",
+   "say": "Μακάρι να πάρεις τη θέση! Μακάρι να μη σε στείλουν μακριά!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 579.93,
+   "lang": "tr",
+   "say": "Şimdiye dair keşke için παρατατικός. Geçmişe dair pişmanlık için υπερσυντέλικος, yani είχα ile. Ας ise elim ya da sin demek.",
+   "who": "ada"
+  },
+  {
+   "t": 592.92,
+   "lang": "el",
+   "say": "Μακάρι να ήξερα! Μακάρι να είχα περισσότερη εμπειρία. Ας περιμένουμε λίγο. Ας περιμένουν.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 624.94,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Cevabımı bugün göndermek istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 636.58,
+   "lang": "el",
+   "say": "Θέλω να στείλω την απάντησή μου σήμερα.",
+   "who": "mert"
+  },
+  {
+   "t": 638.97,
+   "lang": "el",
+   "say": "Θέλω να στείλω την απάντησή μου σήμερα.",
+   "who": "katerina"
+  },
+  {
+   "t": 646.28,
+   "lang": "tr",
+   "say": "İkinci: «Her cuma kısa bir rapor göndermek istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 655.73,
+   "lang": "tr",
+   "say": "Θέλω να στείλω κάθε Παρασκευή μια σύντομη αναφορά. Ama her cuma, yani sürekli, να στέλνω olacak.",
+   "who": "mert"
+  },
+  {
+   "t": 663.16,
+   "lang": "el",
+   "say": "Θέλω να στέλνω κάθε Παρασκευή μια σύντομη αναφορά.",
+   "who": "katerina"
+  },
+  {
+   "t": 672.94,
+   "lang": "tr",
+   "say": "Üçüncü: «Hristina araba kullanmayı biliyor.»",
+   "who": "ada"
+  },
+  {
+   "t": 681.13,
+   "lang": "el",
+   "say": "Η Χριστίνα ξέρει να οδηγεί.",
+   "who": "katerina"
+  },
+  {
+   "t": 688.17,
+   "lang": "tr",
+   "say": "Dördüncü, öğüt: «Senin yerinde olsam sözleşmeyi görmek isterdim.»",
+   "who": "ada"
+  },
+  {
+   "t": 697.76,
+   "lang": "el",
+   "say": "Στη θέση σου θα ζητούσα να δω τη σύμβαση.",
+   "who": "katerina"
+  },
+  {
+   "t": 705.32,
+   "lang": "tr",
+   "say": "Beşinci, bir keşke: «Keşke daha fazla deneyimim olsa.»",
+   "who": "ada"
+  },
+  {
+   "t": 714.48,
+   "lang": "el",
+   "say": "Μακάρι να είχα περισσότερη εμπειρία.",
+   "who": "katerina"
+  },
+  {
+   "t": 721.94,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina şimdiki zamanı söylüyor, Mert bir kerelik biçimi buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 728.38,
+   "lang": "el",
+   "say": "λέω",
+   "who": "katerina"
+  },
+  {
+   "t": 733.21,
+   "lang": "el",
+   "say": "να πω",
+   "who": "mert"
+  },
+  {
+   "t": 734.12,
+   "lang": "el",
+   "say": "βλέπω",
+   "who": "katerina"
+  },
+  {
+   "t": 738.87,
+   "lang": "tr",
+   "say": "Να βλέψω... hayır, να δω!",
+   "who": "mert"
+  },
+  {
+   "t": 742.04,
+   "lang": "el",
+   "say": "έρχομαι",
+   "who": "katerina"
+  },
+  {
+   "t": 746.91,
+   "lang": "el",
+   "say": "να έρθω",
+   "who": "mert"
+  },
+  {
+   "t": 749.57,
+   "lang": "tr",
+   "say": "Sahnenin sonunu bir daha dinle. Dilekleri ve öğüdü şimdi yakalayacaksın.",
+   "who": "ada"
+  },
+  {
+   "t": 755.1,
+   "lang": "el",
+   "say": "Έχεις δίκιο. Μήπως να τους ζητήσω λίγες μέρες ακόμα;",
+   "who": "christina"
+  },
+  {
+   "t": 760.88,
+   "lang": "el",
+   "say": "Να τους ζητήσεις! Και ας μη φοβόμαστε τις αλλαγές. Μακάρι να είχα τολμήσει κι εγώ στην ηλικία σου! Να πάνε όλα καλά και καλή σταδιοδρομία!",
+   "who": "foteini"
+  },
+  {
+   "t": 774.61,
+   "lang": "tr",
+   "say": "Bu bölümün köşesi Hristina'nın arkadaşına yazdığı e-postadan. Umarım iyisindir ve işten başını kaldırabiliyorsundur diyor. Yunancasında iş sizi boğmasın diyor.",
+   "who": "ada"
+  },
+  {
+   "t": 785.52,
+   "lang": "tr",
+   "say": "Boğmak mı? Yani iş seni suda boğuyor gibi.",
+   "who": "mert"
+  },
+  {
+   "t": 788.71,
+   "lang": "tr",
+   "say": "Aynen. Σε πνίγει η δουλειά. Türkçede biz başımızı kaldıramıyoruz diyoruz, Yunanca ise boğuluyoruz diyor. Resim biraz farklı, ama aynı yük.",
+   "who": "ada"
+  },
+  {
+   "t": 798.26,
+   "lang": "el",
+   "say": "Δανάη μου, τι κάνεις; Ελπίζω να είσαι καλά και να μη σε πνίγει η δουλειά.",
+   "who": "christina"
+  },
+  {
+   "t": 807.17,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Hristina'nın kararını anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 812.78,
+   "lang": "el",
+   "say": "Η Χριστίνα είναι νέα πολιτικός μηχανικός στο Ηράκλειο. Έχει δύο προτάσεις για δουλειά. Η πρώτη είναι στην Περιφέρεια Κρήτης: μόνιμη θέση με σταθερό ωράριο. Η δεύτερη είναι σε μια νεοφυή επιχείρηση στη Λευκωσία.",
+   "who": "katerina"
+  },
+  {
+   "t": 830.26,
+   "lang": "el",
+   "say": "Η εταιρεία πληρώνει καλύτερα και δίνει ευελιξία. Η Χριστίνα όμως έχει μικρή εμπειρία και φοβάται ότι δεν θα προλάβει όλα τα έργα. Η θεία της λέει να μη βιαστεί. Να δει τη σύμβαση και να μιλήσει με κάποιον που δουλεύει ήδη εκεί.",
+   "who": "katerina"
+  },
+  {
+   "t": 848.04,
+   "lang": "el",
+   "say": "Μια εβδομάδα μετά η Χριστίνα έχει νέα. Διάβασε τη σύμβαση και μίλησε με μια συνάδελφο. Αποφάσισε να πάει στη Λευκωσία. Ξέρει ότι δεν είναι η πιο σίγουρη λύση, αλλά θέλει να δοκιμάσει τις δυνάμεις της.",
+   "who": "katerina"
+  },
+  {
+   "t": 867.7,
+   "lang": "tr",
+   "say": "Gelecek bölümde Lefkoşa'da bir kariyer fuarındayız. Son sınıf öğrencisi Andreas bir standın önünde duruyor. Marina ile Stelios Kıbrıs zeytinyağından doğal sabun üretiyor ve ona işi nasıl kurduklarını anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 880.24,
+   "lang": "tr",
+   "say": "Görüşmek üzere!",
+   "who": "ada"
+  },
+  {
+   "t": 883.25,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 888.11,
+   "lang": "el",
+   "say": "Ξέρω να δουλεύω με σχεδιαστικά προγράμματα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 899.14,
+   "lang": "el",
+   "say": "Θέλω να μαθαίνω συνέχεια.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 906.26,
+   "lang": "el",
+   "say": "Στη θέση σου θα ζητούσα να δω τη σύμβαση.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 916.42,
+   "lang": "el",
+   "say": "Μακάρι να είχα τολμήσει κι εγώ στην ηλικία σου!",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 927.3,
+   "lang": "el",
+   "say": "Να πάνε όλα καλά και καλή σταδιοδρομία!",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 936.74,
+   "lang": "tr",
+   "say": "Başarılar!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "christina": {
+   "name": "Χριστίνα",
+   "voice": "Laomedeia"
+  },
+  "foteini": {
+   "name": "Φωτεινή",
+   "voice": "Kore"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

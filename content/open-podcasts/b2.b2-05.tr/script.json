@@ -1,0 +1,722 @@
+{
+ "id": "b2.b2-05.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-05",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 5: Yolculuktaki kuşlar: bileşik kelimeler, zıt anlamlılar ve sürülerle uyum",
+  "en": "B2 · 5: Birds on a journey: compound words, opposites and agreement with flocks"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-05"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "stelios",
+   "name": "Στέλιος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "40",
+   "manner": "park ranger at Lake Kerkini, friendly, knowledgeable, patient"
+  },
+  {
+   "id": "melina",
+   "name": "Μελίνα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "16",
+   "manner": "school student from Serres, quick, curious, helpful"
+  },
+  {
+   "id": "stavros",
+   "name": "Σταύρος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "16",
+   "manner": "school student from Serres, curious, a bit sleepy, jokes"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν είναι σύννεφο. Είναι ένα σμήνος από πελεκάνους.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Κι εκείνα τα μαύρα ζώα στη λίμνη;",
+   "who": "stavros"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα κοπάδι από νεροβούβαλους. «Νερό» και «βούβαλος», επειδή αγαπούν το νερό.",
+   "who": "melina"
+  },
+  {
+   "lang": "tr",
+   "say": "Duydun mu? Önce σμήνος, sonra κοπάδι: ikisi de «sürü» demek. Üstelik νεροβούβαλος iki kelimenin yapışmış hâli gibi. Yunanca uzun kelimeleri nasıl kuruyor, sürünün de kaç adı var?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün kuşlar, göller ve yolculuklar var. Bir kelimenin anlamını sormayı, bir hayvanı anlatmayı, doğa karşısında şaşırmayı öğreneceksin.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Ben de kuş gibi uyurum. Her yerde, her zaman.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölüm sonunda kelime yapmakta kuş kadar hızlı olacaksın. Kerkini Gölü'ndeyiz, bir nisan sabahı. Serez'den bir grup öğrenci geldi ve onları korucu Stelios bekliyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Καλημέρα, παιδιά! Πρώτα θα ξεφορτώσουμε από το αυτοκίνητό μου τα κουτιά με τα κιάλια. Μελίνα, μπορείς να ξεκλειδώσεις την πίσω πόρτα;",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Αμέσως. Κύριε Στέλιο, τι είναι εκείνο το άσπρο σύννεφο πάνω από το νερό;",
+   "who": "melina"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν είναι σύννεφο. Είναι ένα σμήνος από πελεκάνους. Το σμήνος πετάει χαμηλά, γιατί ψάχνει για ψάρια.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Μελίνα, τι σημαίνει «σμήνος»;",
+   "who": "stavros"
+  },
+  {
+   "lang": "el",
+   "say": "Πολλά πουλιά ή έντομα που πετάνε μαζί. Για τα πρόβατα λέμε «κοπάδι» και για τους λύκους «αγέλη».",
+   "who": "melina"
+  },
+  {
+   "lang": "el",
+   "say": "Κι εκείνα τα μαύρα ζώα στη λίμνη;",
+   "who": "stavros"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα κοπάδι από νεροβούβαλους. «Νερό» και «βούβαλος», επειδή αγαπούν το νερό.",
+   "who": "melina"
+  },
+  {
+   "lang": "el",
+   "say": "Τώρα κοιτάξτε αριστερά, πάνω στην κολόνα. Τι βλέπετε;",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα μεγάλο ασπρόμαυρο πουλί με κόκκινο ράμφος και κόκκινα πόδια. Στέκεται εντελώς ακίνητο.",
+   "who": "stavros"
+  },
+  {
+   "lang": "el",
+   "say": "Είναι πελαργός. Ο πελαργός και ο πορφυρός ερωδιός περνούν τον χειμώνα στην Αφρική. Είναι αποδημητικά πουλιά, και κάθε άνοιξη φτάνουν εδώ ολόκληρα σμήνη.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Αλήθεια; Από τόσο μακριά;",
+   "who": "melina"
+  },
+  {
+   "lang": "el",
+   "say": "Μερικοί πελαργοί ταξιδεύουν ως και δέκα χιλιάδες χιλιόμετρα. Πετούν με τη βοήθεια των ζεστών ρευμάτων αέρα. Πάνω από τη θάλασσα τέτοια ρεύματα σχεδόν δεν υπάρχουν, γι' αυτό περνούν από τον Βόσπορο.",
+   "who": "stelios"
+  },
+  {
+   "lang": "tr",
+   "say": "Özet: Bulut sandıkları şey bir pelikan sürüsü. Kuşlar için σμήνος, koyunlar için κοπάδι, kurtlar için αγέλη. Direkteki siyah beyaz kuş bir leylek ve leylekler kışı Afrika'da geçirip Boğaz'dan dönüyor. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα κοπάδι από νεροβούβαλους.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Στέκεται εντελώς ακίνητο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε άνοιξη φτάνουν εδώ ολόκληρα σμήνη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Araya -ο- girer"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, «gece kuşu» diye bir kelime kurmak istesen? Gece, νύχτα. Kuş, πουλί.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçe gibi iki kelime yan yana: νύχτα πουλί.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yunanca tek kelime yapar. İlk kelimenin sonunu atar, araya -ο- koyar, ikinciyi ekler. Bileşik kelime tek vurgu alır ve son parçası gibi çekilir. Aynı yolla νεροβούβαλος, yani su manda.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "η νύχτα, το πουλί, το νυχτοπούλι. άσπρος, μαύρος, ασπρόμαυρος. Ο πελαργός έχει ασπρόμαυρα φτερά.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "İki fiili de birleştirebilirsin, gidip gelen hareket olur. Açıp kapamak, ανοίγω ve κλείνω, tek kelime: ανοιγοκλείνω. Geçmişte vurgu geriye gider. Bir de σιγά, yavaşça, fiile eklenince alçak sesle yapılan iş olur.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "ανοιγοκλείνω, ανοιγόκλεισα. Η Μελίνα σιγοτραγουδούσε στο λεωφορείο.",
+   "who": "katerina"
+  },
+  {
+   "part": "Başa α- ve ξε- gelince"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci hile. Türkçede -sız eki sona gelir: tehlikesiz. Yunancada aynı iş başa α- koyarak yapılır.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "κίνδυνος, tehlike. Yani ακίνδυνος, tehlikesiz.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Evet. Ünlüyle başlayan kelimelerde α- yerine αν- gelir. Vurgu da sık sık geriye gider.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "ο κίνδυνος, ακίνδυνος. βέβαιος, αβέβαιος. γνωστός, άγνωστος. ικανός, ανίκανος.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Her kelimeye α- ekleyebilir miyim?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Yeni biçim uydurma, gördükçe öğren.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Το νερόφιδο είναι ακίνδυνο για τον άνθρωπο. Είναι ασυνήθιστο να βλέπεις πελαργό τον Ιανουάριο.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü hile fiillerde: başa ξε- gelince yapılan işi geri alırsın. Kilitlemek, κλειδώνω. Kilidi açmak, ξεκλειδώνω. Bağlamak, çözmek. Yüklemek, indirmek. Öğrenmek, unutmak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "κλειδώνω, ξεκλειδώνω. δένω, ξεδένω. φορτώνω, ξεφορτώνω. μαθαίνω, ξεμαθαίνω.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Dikkat: ξεκινάω yola çıkmak demek, işi geri almıyor. Geçmişte de ε- gelmez, gerekirse vurgu ξε- üstüne gider.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ξεδέσαμε τη βάρκα και βγήκαμε στη λίμνη. Σχεδόν ξέμαθα να οδηγώ.",
+   "who": "katerina"
+  },
+  {
+   "part": "Sürü tekil, ve çoğul"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta uyum. Mert, σμήνος çok kuş demek. Fiil tekil mi olur çoğul mu?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Çok kuş, o halde çoğul: το σμήνος πετούν.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Dilbilgisinde tek bir isim, tekil: το σμήνος πετάει, ο κόσμος περιμένει. Aynı şey κοπάδι ve αγέλη için de geçerli.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ama και ile bağlanan iki özne çoğul fiil ister, her biri tekil olsa da. İçinde εγώ varsa «biz», εσύ varsa «siz» olur.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο πελαργός και ο ερωδιός μεταναστεύουν. Εγώ και ο Σταύρος θα γράψουμε. Εσύ και ο αδελφός σου θα ενθουσιαστείτε.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıfat da uyar. Bir erkek ve bir kadın için eril çoğul.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η Μελίνα και ο Σταύρος ήταν κουρασμένοι αλλά ευχαριστημένοι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Ερωδιός ne demek?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Τι σημαίνει «ερωδιός»;",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Τι σημαίνει «ερωδιός»;",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Yılan insan için tehlikesiz.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Ανκίνδυνο? Yok, ünlü yok, ακίνδυνο.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu sefer düzelttin. Katerina'dan dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Το νερόφιδο είναι ακίνδυνο για τον άνθρωπο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Kayığı çözdük.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Εξεδέσαμε τη βάρκα? Hayır, ε- yok, ξεδέσαμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Ξεδέσαμε τη βάρκα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Sürü yavaş yavaş suya giriyordu.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Το κοπάδι έμπαινε σιγά σιγά στο νερό.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Melina ile Stavros yorgun ama memnundu.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Η Μελίνα και ο Σταύρος ήταν κουρασμένοι αλλά ευχαριστημένοι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, Türkçede «Nikos ve Eleni geldi» diyoruz. Yunancada söyle bakalım.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ο Νίκος και η Ελένη ήρθε. Fiil tek, çünkü Türkçede de tek.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yunancada fiil çoğul olmalı. Türkçedeki alışkanlık seni tuzağa düşürüyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Νίκος και η Ελένη ήρθαν.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "O zaman σμήνος için de çoğul diyeyim. Ο κόσμος περιμένουν.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır, tersi. Topluluk adı tekil: ο κόσμος περιμένει.",
+   "who": "ada"
+  },
+  {
+   "part": "Zıt oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir kelime söylüyor, Mert zıttını buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "βέβαιος",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "αβέβαιος",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "γνωστός",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "άγνωστος",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "δένω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "ξεδένω",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ήσυχος",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Άησυχος? Ünlü var, αν- olmalı. ανήσυχος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ανήσυχος",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer σμήνος, κοπάδι ve νεροβούβαλος'a kulak ver.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν είναι σύννεφο. Είναι ένα σμήνος από πελεκάνους. Το σμήνος πετάει χαμηλά, γιατί ψάχνει για ψάρια.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Κι εκείνα τα μαύρα ζώα στη λίμνη;",
+   "who": "stavros"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα κοπάδι από νεροβούβαλους. «Νερό» και «βούβαλος», επειδή αγαπούν το νερό.",
+   "who": "melina"
+  },
+  {
+   "part": "Köşe: leylek yolculuğu"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde leylekler. Stelios'a göre bazıları on bin kilometreye kadar yol yapıyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ve denizin üstünden mi uçuyorlar?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Sıcak hava akımlarından yararlanıyorlar. Denizin üstünde böyle akımlar neredeyse yok. O yüzden Βόσπορος, yani İstanbul Boğazı üzerinden geçiyorlar.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani bizim Boğaz bir leylek kapısı.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Öyle. Bir de ilginç ayrıntı: yuvada selamlaşırken gagalarını o kadar hızlı açıp kapatıyorlar ki sesi bütün mahalleden duyuluyor. Açıp kapamak: ανοιγοκλείνω.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Kerkini'deki sabahı anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μια άνοιξη, δύο μαθητές από τις Σέρρες, η Μελίνα και ο Σταύρος, πηγαίνουν στη λίμνη Κερκίνη. Εκεί τους περιμένει ο Στέλιος, ο φύλακας. Πάνω από το νερό βλέπουν ένα άσπρο σύννεφο. Δεν είναι σύννεφο. Είναι ένα σμήνος από πελεκάνους.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Στη λίμνη υπάρχουν και νεροβούβαλοι. Πάνω στην κολόνα στέκεται ένας πελαργός, ασπρόμαυρος, με κόκκινο ράμφος. Ο Στέλιος τους λέει ότι οι πελαργοί περνούν τον χειμώνα στην Αφρική και κάθε άνοιξη γυρίζουν εδώ. Ταξιδεύουν χιλιάδες χιλιόμετρα και περνούν από τον Βόσπορο.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Μετά τη βόλτα τα παιδιά κάθονται δίπλα στον πύργο. Ρωτούν για τους χειμώνες και για το κυνήγι. Ο Στέλιος εξηγεί ότι το κυνήγι των πελαργών και των πελεκάνων απαγορεύεται και ότι σήμερα υπάρχουν περισσότερα ζευγάρια. Η Μελίνα και ο Σταύρος θα γράψουν την εργασία τους για τον πελεκάνο.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Zakintos'a gidiyoruz. Temmuzda, kumsalda, deniz kaplumbağası yuvalarının başında gönüllüler var. Fotini Nikos'a dört çubuk ve üç sıra şerit çektiriyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Üç sıra şerit için kaç kelime lazım?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bir tane: τριπλή. Sayılar, κατά ve «-e rağmen» demenin yolları bekliyor. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο πελαργός έχει ασπρόμαυρα φτερά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Το σμήνος πετάει χαμηλά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Είναι ασυνήθιστο να βλέπεις πελαργό τον Ιανουάριο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ξεδέσαμε τη βάρκα και βγήκαμε στη λίμνη.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ο πελαργός και ο ερωδιός μεταναστεύουν.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

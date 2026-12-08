@@ -1,0 +1,608 @@
+{
+ "id": "b2.b2-01.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 1: Buraya nasıl geldik? Aile hikâyeleri",
+  "en": "B2 · 1: How did we get here? Family stories"
+ },
+ "curriculum": "oknos-b2",
+ "stage": "b2-01",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:17:30",
+ "seconds": 750.2,
+ "script": "7634b66625f8",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 28.46,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 54.74,
+   "title": "Sahne"
+  },
+  {
+   "t": 201.07,
+   "title": "Sahne mi, olay mı?"
+  },
+  {
+   "t": 286.19,
+   "title": "-θηκα: edilgen biçimli fiiller"
+  },
+  {
+   "t": 360.23,
+   "title": "ε- içeri girer"
+  },
+  {
+   "t": 425.39,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 521.93,
+   "title": "Dükkân oyunu"
+  },
+  {
+   "t": 580.77,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 606.03,
+   "title": "Köşe: kahveci ve fal"
+  },
+  {
+   "t": 627.18,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 682.1,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 700.24,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Και τη γιαγιά σου πού τη γνώρισε;",
+   "who": "despina"
+  },
+  {
+   "t": 5.15,
+   "lang": "el",
+   "say": "Σε έναν γάμο στις Σέρρες. Εκείνη έμενε εκεί όταν γνωρίστηκαν. Εκείνος πήγε μόνο για μια βραδιά, αλλά μετά ξαναπήγαινε κάθε Κυριακή!",
+   "who": "manolis"
+  },
+  {
+   "t": 18.07,
+   "lang": "tr",
+   "say": "Bu adam bir kere πήγε diyor, bir de ξαναπήγαινε. İkisi de «gitti» değil mi? Neden iki ayrı biçim?",
+   "who": "ada"
+  },
+  {
+   "t": 28.46,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün aile hikâyeleri anlatıyoruz: kim nereden gelmiş, nereye yerleşmiş, ne iş yapmış.",
+   "who": "ada"
+  },
+  {
+   "t": 36.74,
+   "lang": "tr",
+   "say": "Ben Mert. Benim hikâyem kısa: doğdum, büyüdüm, yoruldum.",
+   "who": "mert"
+  },
+  {
+   "t": 40.7,
+   "lang": "tr",
+   "say": "Bölümün sonunda onu biraz uzatacaksın. İki geçmiş zaman var elimizde: biri olayı, öteki sahneyi anlatıyor. Selanik'te bir kültür merkezindeyiz; Despina akşamı açıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 54.74,
+   "lang": "el",
+   "say": "Καλησπέρα σας και καλώς ήρθατε! Απόψε τρεις γείτονές μας θα μας πουν πώς έφτασαν οι οικογένειές τους εδώ. Αρχίζουμε με τον Μανώλη.",
+   "who": "despina"
+  },
+  {
+   "t": 66.01,
+   "lang": "el",
+   "say": "Χαίρομαι που είμαι εδώ. Είμαι μουσικός, Ρομά, και γεννήθηκα σ' αυτή τη συνοικία. Η οικογένειά μου εγκαταστάθηκε εδώ πριν από εβδομήντα χρόνια.",
+   "who": "manolis"
+  },
+  {
+   "t": 77.48,
+   "lang": "el",
+   "say": "Στη φωτογραφία βλέπουμε έναν νέο άντρα με ένα κλαρίνο. Ποιος είναι;",
+   "who": "despina"
+  },
+  {
+   "t": 82.71,
+   "lang": "el",
+   "say": "Ο παππούς μου. Κάθε καλοκαίρι γύριζε τα χωριά και έπαιζε στα πανηγύρια, ενώ τον χειμώνα πουλούσε υφάσματα στη λαϊκή.",
+   "who": "manolis"
+  },
+  {
+   "t": 91.9,
+   "lang": "el",
+   "say": "Νίνο, εσείς πότε ήρθατε στην Ελλάδα;",
+   "who": "despina"
+  },
+  {
+   "t": 94.71,
+   "lang": "el",
+   "say": "Πριν από είκοσι χρόνια, από τη Γεωργία. Δούλευα σε ένα νοσοκομείο στην Τιφλίδα, αλλά ο μισθός δεν έφτανε. Υπέγραψα συμβόλαιο με μια οικογένεια εδώ. Η κόρη μου παρέμεινε στη Γεωργία με τη μητέρα μου.",
+   "who": "nino"
+  },
+  {
+   "t": 114.03,
+   "lang": "el",
+   "say": "Πώς ήταν τα πρώτα χρόνια;",
+   "who": "despina"
+  },
+  {
+   "t": 115.82,
+   "lang": "el",
+   "say": "Δύσκολα. Βρέθηκα σε μια πόλη χωρίς κανέναν γνωστό. Κάθε Κυριακή τηλεφωνούσα στην κόρη μου και μετά έκλαιγα. Ευτυχώς, μια γειτόνισσα με καλωσόρισε σαν δικό της άνθρωπο.",
+   "who": "nino"
+  },
+  {
+   "t": 133.45,
+   "lang": "el",
+   "say": "Ανδρέα, τι δουλειά έκανε ο δικός σου παππούς;",
+   "who": "despina"
+  },
+  {
+   "t": 136.39,
+   "lang": "el",
+   "say": "Ήταν βαρκάρης στη Λεμεσό. Τα μεγάλα πλοία δεν έμπαιναν στο λιμάνι, κι έτσι εκείνος έβγαζε τους ταξιδιώτες στη στεριά με τη βάρκα του. Όταν έγινε το καινούριο λιμάνι, την πούλησε.",
+   "who": "andreas"
+  },
+  {
+   "t": 151.49,
+   "lang": "tr",
+   "say": "Üç hikâye: Romen müzisyen Manolis'in dedesi yazın şenliklerde çalar, kışın kumaş satarmış. Nino yirmi yıl önce Gürcistan'dan gelmiş, kızı orada kalmış. Andreas'ın dedesi de Limasol'da kayıkçıymış, yeni liman yapılınca kayığını satmış.",
+   "who": "ada"
+  },
+  {
+   "t": 167.18,
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 171.21,
+   "lang": "el",
+   "say": "Γεννήθηκα σ' αυτή τη συνοικία.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 181.21,
+   "lang": "el",
+   "say": "Υπέγραψα συμβόλαιο με μια οικογένεια.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 190.61,
+   "lang": "el",
+   "say": "Κάθε καλοκαίρι έπαιζε στα πανηγύρια.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 201.07,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Εκείνη έμενε εκεί όταν γνωρίστηκαν. Mert, burada hangisi daha uzun sürmüş?",
+   "who": "ada"
+  },
+  {
+   "t": 210.0,
+   "lang": "tr",
+   "say": "Oturmak. Demek kural basit: uzun süren şeye παρατατικός, kısa süren şeye αόριστος.",
+   "who": "mert"
+  },
+  {
+   "t": 218.15,
+   "lang": "tr",
+   "say": "İşte tuzak orada. Süreye değil, nasıl baktığına bağlı. Oturmak sahne: perde açıldığında zaten sürüyor. Tanışma o sahnenin içinde bir kere oluyor.",
+   "who": "ada"
+  },
+  {
+   "t": 228.7,
+   "lang": "tr",
+   "say": "Ama on yıl oturduysam? Çok uzun.",
+   "who": "mert"
+  },
+  {
+   "t": 231.63,
+   "lang": "tr",
+   "say": "On yılı başı sonu belli tek bir paket olarak veriyorsan yine αόριστος.",
+   "who": "ada"
+  },
+  {
+   "t": 237.86,
+   "lang": "el",
+   "say": "Έμεινα εκεί δέκα χρόνια. Όταν ήμουν μικρή, έμενα εκεί.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 256.18,
+   "lang": "tr",
+   "say": "Türkçede -erdi ile anlattığın eski alışkanlıklar da παρατατικός ister. «Her yaz köye giderdik» gibi. Manolis'in dedesi de her pazar yine gidiyor: ξαναπήγαινε. Tek seferlik ilk gidiş ise πήγε.",
+   "who": "ada"
+  },
+  {
+   "t": 271.09,
+   "lang": "el",
+   "say": "Πήγε για μια βραδιά. Μετά πήγαινε κάθε Κυριακή.",
+   "who": "katerina"
+  },
+  {
+   "t": 286.19,
+   "lang": "tr",
+   "say": "İkinci nokta. Sözlükte -ομαι ya da -ιέμαι ile biten fiiller geçmişte çoğunlukla -θηκα veya -τηκα alır. Mert, γεννιέμαι'nin geçmişi?",
+   "who": "ada"
+  },
+  {
+   "t": 304.6,
+   "lang": "tr",
+   "say": "Γεννήθηκα. Biz de... γεννήθηκαμε?",
+   "who": "mert"
+  },
+  {
+   "t": 307.77,
+   "lang": "tr",
+   "say": "Harfler doğru, vurgu kaydı. Vurgu sondan üçüncü heceden geriye gidemez, o yüzden ilerler.",
+   "who": "ada"
+  },
+  {
+   "t": 313.95,
+   "lang": "el",
+   "say": "γεννήθηκα, γεννηθήκαμε. βρέθηκα, βρεθήκαμε. εγκαταστάθηκα, εγκατασταθήκαμε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 340.2,
+   "lang": "tr",
+   "say": "Bir de en sık düzensizler: gelmek, ήρθα; gitmek, ayrılmak anlamındaki φεύγω, έφυγα; olmak, γίνομαι, έγινα.",
+   "who": "ada"
+  },
+  {
+   "t": 351.87,
+   "lang": "el",
+   "say": "Ήρθαμε με δύο βαλίτσες. Έφυγα το πρωί. Έγινε το καινούριο λιμάνι.",
+   "who": "katerina"
+  },
+  {
+   "t": 360.23,
+   "lang": "tr",
+   "say": "Üçüncü nokta, Nino'nun sözleşmesi. υπογράφω, imzalıyorum. Dün imzaladıysam?",
+   "who": "ada"
+  },
+  {
+   "t": 367.52,
+   "lang": "tr",
+   "say": "Yazmakta έγραψα olduğuna göre, εϋπόγραψα.",
+   "who": "mert"
+  },
+  {
+   "t": 371.85,
+   "lang": "tr",
+   "say": "Yaratıcı. Bu fiil iki parça: bir ön ek ve yazmak. Geçmiş zamanın ε- harfi ikisinin arasına girer, ön ekin son ünlüsü de düşer.",
+   "who": "ada"
+  },
+  {
+   "t": 385.78,
+   "lang": "el",
+   "say": "υπογράφω, υπέγραψα. καταγράφω, κατέγραψα. παραμένω, παρέμεινα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 412.28,
+   "lang": "tr",
+   "say": "Vurgu o ε- üstünde değilse hiç görünmez: υπογράψαμε. Günlük bazı fiiller de kendi yolunda: καταλαβαίνω, κατάλαβα.",
+   "who": "ada"
+  },
+  {
+   "t": 425.39,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Atina'da doğdum.»",
+   "who": "ada"
+  },
+  {
+   "t": 436.6,
+   "lang": "el",
+   "say": "Γεννήθηκα στην Αθήνα.",
+   "who": "mert"
+  },
+  {
+   "t": 438.38,
+   "lang": "el",
+   "say": "Γεννήθηκα στην Αθήνα.",
+   "who": "katerina"
+  },
+  {
+   "t": 443.12,
+   "lang": "tr",
+   "say": "İkinci: «Her yaz Kıbrıs'a giderdik.»",
+   "who": "ada"
+  },
+  {
+   "t": 451.22,
+   "lang": "el",
+   "say": "Κάθε καλοκαίρι πήγαμε στην Κύπρο.",
+   "who": "mert"
+  },
+  {
+   "t": 453.56,
+   "lang": "tr",
+   "say": "Her yaz diyorsun, yani alışkanlık. O zaman?",
+   "who": "ada"
+  },
+  {
+   "t": 457.56,
+   "lang": "el",
+   "say": "Κάθε καλοκαίρι πηγαίναμε στην Κύπρο.",
+   "who": "katerina"
+  },
+  {
+   "t": 464.73,
+   "lang": "tr",
+   "say": "Üçüncü: «Eski bir mektup okuyordum ki telefon çaldı.»",
+   "who": "ada"
+  },
+  {
+   "t": 473.14,
+   "lang": "el",
+   "say": "Διάβαζα ένα παλιό γράμμα όταν χτύπησε το τηλέφωνο.",
+   "who": "katerina"
+  },
+  {
+   "t": 481.69,
+   "lang": "tr",
+   "say": "Dördüncü: «Sözleşmeyi aynı gün imzaladım.»",
+   "who": "ada"
+  },
+  {
+   "t": 489.87,
+   "lang": "el",
+   "say": "Υπέγραψα το συμβόλαιο την ίδια μέρα.",
+   "who": "katerina"
+  },
+  {
+   "t": 497.76,
+   "lang": "tr",
+   "say": "Son olarak tanıştırma: «Size Nino'yu tanıştırayım. Gürcistan kökenli.»",
+   "who": "ada"
+  },
+  {
+   "t": 507.53,
+   "lang": "el",
+   "say": "Να σας συστήσω τη Νίνο. Κατάγεται από τη Γεωργία.",
+   "who": "katerina"
+  },
+  {
+   "t": 521.93,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina kişiyi söylüyor, Mert dükkânını buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 528.23,
+   "lang": "el",
+   "say": "ο ψαράς",
+   "who": "katerina"
+  },
+  {
+   "t": 533.14,
+   "lang": "tr",
+   "say": "το ψαράδικο. Kolaymış.",
+   "who": "mert"
+  },
+  {
+   "t": 535.57,
+   "lang": "el",
+   "say": "ο σουβλατζής",
+   "who": "katerina"
+  },
+  {
+   "t": 540.81,
+   "lang": "tr",
+   "say": "το σουβλατζίδικο. Burada bir akşam geçirebilirim.",
+   "who": "mert"
+  },
+  {
+   "t": 544.41,
+   "lang": "el",
+   "say": "ο καφετζής",
+   "who": "katerina"
+  },
+  {
+   "t": 549.37,
+   "lang": "el",
+   "say": "Το καφετζίδικο!",
+   "who": "mert"
+  },
+  {
+   "t": 551.16,
+   "lang": "tr",
+   "say": "Bunun adı ayrı: το καφενείο. Dükkân adları nötr; meslek adlarının çoğulunda da bir delta çıkar.",
+   "who": "ada"
+  },
+  {
+   "t": 560.16,
+   "lang": "el",
+   "say": "το καφενείο. οι ψαράδες, οι καφετζήδες, οι βαρκάρηδες.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 580.77,
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer πήγε ile ξαναπήγαινε farkını duy.",
+   "who": "ada"
+  },
+  {
+   "t": 589.01,
+   "lang": "el",
+   "say": "Και τη γιαγιά σου πού τη γνώρισε;",
+   "who": "despina"
+  },
+  {
+   "t": 591.17,
+   "lang": "el",
+   "say": "Σε έναν γάμο στις Σέρρες. Εκείνη έμενε εκεί όταν γνωρίστηκαν. Εκείνος πήγε μόνο για μια βραδιά, να παίξει στον γάμο, αλλά μετά ξαναπήγαινε κάθε Κυριακή!",
+   "who": "manolis"
+  },
+  {
+   "t": 606.03,
+   "lang": "tr",
+   "say": "Köşemizde tanıdık bir ek var. καφετζής, kahveci; ταξιτζής, taksici. Sondaki parça Türkçedeki -ci ekinden geliyor.",
+   "who": "ada"
+  },
+  {
+   "t": 616.43,
+   "lang": "tr",
+   "say": "O zaman kadın kahveciye de καφετζού diyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 619.87,
+   "lang": "tr",
+   "say": "Diyebilirsin, ama günlük dilde çoğunlukla kahve falına bakan kadın anlaşılır.",
+   "who": "ada"
+  },
+  {
+   "t": 627.18,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina akşamı bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 632.84,
+   "lang": "el",
+   "say": "Ένα βράδυ, σε ένα πολιτιστικό κέντρο στη Θεσσαλονίκη, τρεις γείτονες μίλησαν για τις οικογένειές τους. Πρώτος μίλησε ο Μανώλης. Ο παππούς του έπαιζε κλαρίνο και κάθε καλοκαίρι γύριζε τα χωριά. Σε έναν γάμο γνώρισε τη γυναίκα του.",
+   "who": "katerina"
+  },
+  {
+   "t": 651.23,
+   "lang": "el",
+   "say": "Μετά μίλησε η Νίνο. Ήρθε στην Ελλάδα για να δουλέψει. Στην αρχή ήταν μόνη και της έλειπε πολύ η κόρη της. Μια γειτόνισσα τη βοήθησε, και σιγά σιγά η πόλη έγινε σπίτι της.",
+   "who": "katerina"
+  },
+  {
+   "t": 666.32,
+   "lang": "el",
+   "say": "Τελευταίος μίλησε ο Ανδρέας. Ο παππούς του ήταν βαρκάρης στη Λεμεσό. Εκεί, στο λιμάνι, γνώρισε την κόρη του καφετζή. Τρεις διαφορετικές καταγωγές, μία γειτονιά.",
+   "who": "katerina"
+  },
+  {
+   "t": 682.1,
+   "lang": "tr",
+   "say": "Gelecek bölümde yüzler ve gelenekler var: bir portreye bakıp bir insanı anlatacağız, bir de içimizi kemiren endişeleri.",
+   "who": "ada"
+  },
+  {
+   "t": 690.17,
+   "lang": "tr",
+   "say": "Benim tek endişem ödev.",
+   "who": "mert"
+  },
+  {
+   "t": 692.16,
+   "lang": "tr",
+   "say": "Ödevin kolay: ailenden biri için bir alışkanlık ve bir olay söyle. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 700.24,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 705.1,
+   "lang": "el",
+   "say": "Κατάγομαι από την Τουρκία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 712.22,
+   "lang": "el",
+   "say": "Η μητέρα μου γεννήθηκε σε χωριό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 721.84,
+   "lang": "el",
+   "say": "Ζούσαμε σε ένα σπίτι με αυλή.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 730.19,
+   "lang": "el",
+   "say": "Μετά εγκατασταθήκαμε στην πόλη.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 738.76,
+   "lang": "el",
+   "say": "Χάρηκα για τη γνωριμία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 745.46,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "despina": {
+   "name": "Δέσποινα",
+   "voice": "Kore"
+  },
+  "manolis": {
+   "name": "Μανώλης",
+   "voice": "Achird"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "nino": {
+   "name": "Νίνο",
+   "voice": "Pulcherrima"
+  },
+  "andreas": {
+   "name": "Ανδρέας",
+   "voice": "Rasalgethi"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

@@ -1,0 +1,732 @@
+{
+ "id": "b1.b1-04.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 4: Selanik'te yol bulmak, bu ve şu, -μαι fiilleri",
+  "en": "B1 · 4: Finding your way in Thessaloniki, this and that, verbs in -μαι"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-04",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T00:48:12",
+ "seconds": 920.1,
+ "script": "c9659bccc2a9",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 25.55,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 55.93,
+   "title": "Sahne"
+  },
+  {
+   "t": 209.23,
+   "title": "Bu mu, şu mu?"
+  },
+  {
+   "t": 280.76,
+   "title": "Var mı, nerede mi?"
+  },
+  {
+   "t": 386.36,
+   "title": "Bu fiiller -μαι ile biter"
+  },
+  {
+   "t": 538.24,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 626.31,
+   "title": "Nasıl? oyunu"
+  },
+  {
+   "t": 696.79,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 727.21,
+   "title": "Köşe: Beyaz Kule ve köpek"
+  },
+  {
+   "t": 767.24,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 844.85,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 866.2,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Αχ, όχι! Πάντα ταλαιπωρούμαι με τα λεωφορεία.",
+   "who": "selin"
+  },
+  {
+   "t": 7.18,
+   "lang": "el",
+   "say": "Δεν πειράζει. Κατεβαίνετε στην επόμενη στάση και παίρνετε το μετρό.",
+   "who": "epivatissa"
+  },
+  {
+   "t": 13.07,
+   "lang": "tr",
+   "say": "Selin «ταλαιπωρούμαι» diyor: «eziyet çekiyorum». Sonu -μαι ile biten bir fiil. Peki Yunancada neden bu kadar çok günlük fiil böyle bitiyor?",
+   "who": "ada"
+  },
+  {
+   "t": 25.55,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün Selanik sokaklarındayız: yol soracağız, yol tarif edeceğiz, bilet alacağız, bir de belediyede belge peşinde koşacağız.",
+   "who": "ada"
+  },
+  {
+   "t": 35.32,
+   "lang": "tr",
+   "say": "Ben Mert. Belediyede sıra beklemek benim uzmanlık alanım.",
+   "who": "mert"
+  },
+  {
+   "t": 39.03,
+   "lang": "tr",
+   "say": "O zaman doğru bölümdesin. Bölümün sonunda şunu diyebileceksin: büfe nerede, durak nerede, ve ben bu şehirde nasıl yoruluyorum. Sahnemizde Selin var. İzmirli bir yüksek lisans öğrencisi, Selanik'e yeni gelmiş.",
+   "who": "ada"
+  },
+  {
+   "t": 55.93,
+   "lang": "el",
+   "say": "Καλημέρα σας. Μήπως ξέρετε πού είναι το δημαρχείο;",
+   "who": "selin"
+  },
+  {
+   "t": 60.26,
+   "lang": "el",
+   "say": "Βέβαια. Είναι κοντά στον Λευκό Πύργο, αρκετά μακριά από εδώ. Με τα πόδια κουράζεστε.",
+   "who": "peripteras"
+  },
+  {
+   "t": 69.08,
+   "lang": "el",
+   "say": "Και πώς μπορώ να πάω;",
+   "who": "selin"
+  },
+  {
+   "t": 70.67,
+   "lang": "el",
+   "say": "Με το λεωφορείο. Βλέπετε εκείνο το φανάρι; Πηγαίνετε ευθεία μέχρι το φανάρι και εκεί στρίβετε δεξιά. Η στάση είναι απέναντι από την τράπεζα. Παίρνετε το πέντε.",
+   "who": "peripteras"
+  },
+  {
+   "t": 86.05,
+   "lang": "el",
+   "say": "Ωραία. Υπάρχουν εισιτήρια εδώ;",
+   "who": "selin"
+  },
+  {
+   "t": 89.43,
+   "lang": "el",
+   "say": "Υπάρχουν. Αυτό εδώ το εισιτήριο είναι για μία διαδρομή.",
+   "who": "peripteras"
+  },
+  {
+   "t": 94.76,
+   "lang": "el",
+   "say": "Συγγνώμη, αυτό το λεωφορείο πηγαίνει στο δημαρχείο;",
+   "who": "selin"
+  },
+  {
+   "t": 97.79,
+   "lang": "el",
+   "say": "Στο δημαρχείο; Όχι, κοπέλα μου. Αυτό είναι το δεκαπέντε και πηγαίνει προς την άλλη κατεύθυνση.",
+   "who": "epivatissa"
+  },
+  {
+   "t": 105.88,
+   "lang": "el",
+   "say": "Αχ, όχι! Πάντα ταλαιπωρούμαι με τα λεωφορεία.",
+   "who": "selin"
+  },
+  {
+   "t": 110.06,
+   "lang": "el",
+   "say": "Δεν πειράζει. Κατεβαίνετε στην επόμενη στάση και παίρνετε το μετρό.",
+   "who": "epivatissa"
+  },
+  {
+   "t": 115.65,
+   "lang": "el",
+   "say": "Και με το μετρό πηγαίνω εύκολα στο δημαρχείο;",
+   "who": "selin"
+  },
+  {
+   "t": 118.96,
+   "lang": "el",
+   "say": "Πολύ εύκολα. Κατεβαίνετε στο Σιντριβάνι και περπατάτε προς τη θάλασσα. Εγώ βαριέμαι στη στάση, γι' αυτό διαβάζω. Με το μετρό πάτε πιο γρήγορα.",
+   "who": "epivatissa"
+  },
+  {
+   "t": 131.63,
+   "lang": "el",
+   "say": "Σιντριβάνι, Εθνικής Αμύνης… Τα γράφω, γιατί δεν θυμάμαι εύκολα τα ονόματα.",
+   "who": "selin"
+  },
+  {
+   "t": 138.64,
+   "lang": "el",
+   "say": "Καλημέρα σας. Θα ήθελα μια βεβαίωση κατοικίας.",
+   "who": "selin"
+  },
+  {
+   "t": 143.69,
+   "lang": "el",
+   "say": "Αυτή η υπηρεσία δεν είναι εδώ. Πηγαίνετε στο γραφείο τρία, στον πρώτο όροφο.",
+   "who": "entrance-clerk"
+  },
+  {
+   "t": 150.28,
+   "lang": "el",
+   "say": "Καλημέρα. Γιατί δεν κάθεστε; Φαίνεστε κουρασμένη.",
+   "who": "kyria-foteini"
+  },
+  {
+   "t": 156.24,
+   "lang": "el",
+   "say": "Έτσι ταλαιπωρούνται πολλοί. Τώρα όμως είστε στο σωστό γραφείο. Χρειάζεστε μια αίτηση και τρία δικαιολογητικά.",
+   "who": "kyria-foteini"
+  },
+  {
+   "t": 166.59,
+   "lang": "tr",
+   "say": "Selin önce büfeciden yol soruyor, yanlış otobüse biniyor, sonra metroyla belediyeye ulaşıyor. Orada da masadan masaya gönderiliyor ve sonunda doğru büroyu buluyor. Üç kilit cümleyi yavaşça dinle, sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 180.16,
+   "lang": "el",
+   "say": "Μήπως ξέρετε πού είναι το δημαρχείο;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 187.55,
+   "lang": "el",
+   "say": "Η στάση είναι απέναντι από την τράπεζα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 196.16,
+   "lang": "el",
+   "say": "Εγώ βαριέμαι στη στάση, γι' αυτό διαβάζω.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 209.23,
+   "lang": "tr",
+   "say": "Büfeci iki kere işaret ediyor: «Βλέπετε εκείνο το φανάρι;» Mert, Türkçede kaç tane işaret kelimesi var?",
+   "who": "ada"
+  },
+  {
+   "t": 216.79,
+   "lang": "tr",
+   "say": "Üç: bu, şu, o. Yunancada da üç olmalı.",
+   "who": "mert"
+  },
+  {
+   "t": 220.9,
+   "lang": "tr",
+   "say": "İki yeter. Αυτός yakındaki şey için, yani «bu». Εκείνος uzaktaki için, yani «şu» ya da «o». Işık uzakta olduğu için büfeci εκείνο diyor.",
+   "who": "ada"
+  },
+  {
+   "t": 235.1,
+   "lang": "tr",
+   "say": "Tamam. «Bu durak» da αυτή στάση.",
+   "who": "mert"
+  },
+  {
+   "t": 238.38,
+   "lang": "tr",
+   "say": "Artikeli unuttun. Yunancada işaret kelimesinden sonra artikel de gelir: αυτή η στάση. İşaret kelimesi ve artikel, isimle aynı cinsiyette, aynı sayıda olur.",
+   "who": "ada"
+  },
+  {
+   "t": 250.77,
+   "lang": "el",
+   "say": "Αυτή η στάση είναι για το πέντε. Εκείνη η στάση απέναντι είναι για το δεκαπέντε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 272.35,
+   "lang": "el",
+   "say": "Αυτός ο δρόμος, εκείνος ο δρόμος. Αυτό το κτίριο, εκείνο το κτίριο.",
+   "who": "katerina"
+  },
+  {
+   "t": 280.76,
+   "lang": "tr",
+   "say": "Selin «Υπάρχουν εισιτήρια εδώ;» diye soruyor. Büfeci de «Υπάρχουν» diyor. Mert, neden είναι değil de υπάρχουν?",
+   "who": "ada"
+  },
+  {
+   "t": 292.37,
+   "lang": "tr",
+   "say": "Çünkü bilet çoğul? Yoksa «var» demek istiyor da ondan mı?",
+   "who": "mert"
+  },
+  {
+   "t": 296.33,
+   "lang": "tr",
+   "say": "İkincisi. Türkçedeki «var» çoğu zaman υπάρχει, çoğulda υπάρχουν. «Yok» da δεν υπάρχει. Yeni bir şeyi ortaya koyuyorsun: orada bilet var mı?",
+   "who": "ada"
+  },
+  {
+   "t": 309.64,
+   "lang": "tr",
+   "say": "Peki ya yerini söylüyorsam? Bilet büfenin yanında diyorsam?",
+   "who": "mert"
+  },
+  {
+   "t": 313.37,
+   "lang": "tr",
+   "say": "Onu zaten tanıyorsun, artikelle geliyor. Bilinen, belli bir şeyin nerede olduğunu είναι ile söylersin. İpucu: isim ο, η, το ile geliyorsa ve yerini söylüyorsan είναι.",
+   "who": "ada"
+  },
+  {
+   "t": 326.73,
+   "lang": "el",
+   "say": "Υπάρχει περίπτερο εδώ κοντά; Ναι. Το περίπτερο είναι δίπλα στη στάση.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 350.37,
+   "lang": "tr",
+   "say": "Yer kelimelerine bir bakalım. Türkçede «bankanın karşısında» dersin, yer kelimesi sonda gelir. Yunancada yer kelimesi önce, sonra edat, sonra isim: απέναντι από την τράπεζα. Δίπλα ve κοντά ile σε gelir, απέναντι ve μακριά ile από.",
+   "who": "ada"
+  },
+  {
+   "t": 375.79,
+   "lang": "el",
+   "say": "Το δημαρχείο είναι ανάμεσα στο μουσείο και στο πάρκο. Ο φούρνος είναι κοντά στο σπίτι μου, αλλά μακριά από τη στάση.",
+   "who": "katerina"
+  },
+  {
+   "t": 386.36,
+   "lang": "tr",
+   "say": "Şimdi açılıştaki soruya dönelim. Sonu -μαι ile biten fiiller dört tip. Χρειάζομαι, θυμάμαι, βαριέμαι ve ταλαιπωρούμαι. Hepsinin kendi çekim ekleri var. Mert, bunların ortak bir yanı olmalı. Ne olabilir?",
+   "who": "ada"
+  },
+  {
+   "t": 404.7,
+   "lang": "tr",
+   "say": "Ben diyorum ki hepsi aynı çekilir, tek bir tablo ezberlerim.",
+   "who": "mert"
+  },
+  {
+   "t": 409.12,
+   "lang": "tr",
+   "say": "Neredeyse. «Biz» her zaman -μαστε ile biter, «onlar» -νται ile. Ama bir tuzak var: -ομαι ve -άμαι tiplerinde «biz» biçiminde vurgu kayar.",
+   "who": "ada"
+  },
+  {
+   "t": 423.57,
+   "lang": "el",
+   "say": "χρειάζομαι, χρειάζεσαι, χρειάζεται. χρειαζόμαστε, χρειάζεστε, χρειάζονται.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 445.74,
+   "lang": "el",
+   "say": "θυμάμαι, θυμόμαστε. βαριέμαι, βαριόμαστε. ταλαιπωρούμαι, ταλαιπωρούμαστε.",
+   "who": "katerina"
+  },
+  {
+   "t": 453.47,
+   "lang": "tr",
+   "say": "Βαριέμαι tipinde «biz» βαριόμαστε, «onlar» βαριούνται. Ταλαιπωρούμαι tipinde ben, biz ve onlar ου ile yazılır; sen, o ve siz ει ile.",
+   "who": "ada"
+  },
+  {
+   "t": 469.35,
+   "lang": "el",
+   "say": "Στην ουρά όλοι βαριούνται και κουράζονται.",
+   "who": "katerina"
+  },
+  {
+   "t": 472.62,
+   "lang": "tr",
+   "say": "Mert, gelmek fiilini biliyorsun. «Biz geliyoruz» nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "t": 478.0,
+   "lang": "tr",
+   "say": "Tabii ki έρχομαστε.",
+   "who": "mert"
+  },
+  {
+   "t": 479.81,
+   "lang": "tr",
+   "say": "Vurgu kaymadı. Doğrusu ερχόμαστε. Aynı tuzak θυμόμαστε için de geçerli, «θυμάμαστε» olmaz.",
+   "who": "ada"
+  },
+  {
+   "t": 489.91,
+   "lang": "el",
+   "say": "Ερχόμαστε από τη στάση. Δεν θυμόμαστε το όνομα.",
+   "who": "katerina"
+  },
+  {
+   "t": 494.7,
+   "lang": "tr",
+   "say": "Bir ipucu: Türkçedeki -il, -in, -iş ekleri çoğu zaman yardım eder. Κουράζομαι yorulmak, βλεπόμαστε görüşmek. Ama her zaman birebir değil: έρχομαι yalnızca gelmek demek.",
+   "who": "ada"
+  },
+  {
+   "t": 510.43,
+   "lang": "tr",
+   "say": "Bir de küçük bir tuzak, Mert. Selin merkezde bir yerde duruyor. «Merkezde» nasıl dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 516.77,
+   "lang": "tr",
+   "say": "Σε το κέντρο, tabii.",
+   "who": "mert"
+  },
+  {
+   "t": 518.69,
+   "lang": "tr",
+   "say": "Türkçede -de eki isimle birleşiyor, Yunancada σε artikelle birleşir. Σε το olmaz, στο olur.",
+   "who": "ada"
+  },
+  {
+   "t": 529.22,
+   "lang": "el",
+   "say": "Μένω στο κέντρο. Η στάση είναι στη γωνία. Το δημαρχείο είναι στην πλατεία.",
+   "who": "katerina"
+  },
+  {
+   "t": 538.24,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Belediye binasının nerede olduğunu biliyor musunuz acaba?»",
+   "who": "ada"
+  },
+  {
+   "t": 550.96,
+   "lang": "el",
+   "say": "Μήπως ξέρετε πού είναι το δημαρχείο;",
+   "who": "mert"
+  },
+  {
+   "t": 553.18,
+   "lang": "el",
+   "say": "Μήπως ξέρετε πού είναι το δημαρχείο;",
+   "who": "katerina"
+  },
+  {
+   "t": 559.06,
+   "lang": "tr",
+   "say": "İkinci: «Işığa kadar dümdüz gidin ve orada sağa dönün.»",
+   "who": "ada"
+  },
+  {
+   "t": 567.94,
+   "lang": "el",
+   "say": "Πηγαίνετε ευθεία μέχρι το φανάρι και εκεί στρίβετε δεξιά.",
+   "who": "katerina"
+  },
+  {
+   "t": 577.69,
+   "lang": "tr",
+   "say": "Üçüncü: «Belediye binası müze ile parkın arasında.»",
+   "who": "ada"
+  },
+  {
+   "t": 586.72,
+   "lang": "tr",
+   "say": "Το δημαρχείο είναι ανάμεσα το μουσείο και το πάρκο.",
+   "who": "mert"
+  },
+  {
+   "t": 590.34,
+   "lang": "tr",
+   "say": "Yer kelimesinden sonra σε lazım, artikelle birleşecek: στο μουσείο, στο πάρκο.",
+   "who": "ada"
+  },
+  {
+   "t": 597.34,
+   "lang": "el",
+   "say": "Το δημαρχείο είναι ανάμεσα στο μουσείο και στο πάρκο.",
+   "who": "katerina"
+  },
+  {
+   "t": 606.31,
+   "lang": "tr",
+   "say": "Beşinci: «Biz isimleri hatırlamıyoruz.»",
+   "who": "ada"
+  },
+  {
+   "t": 614.12,
+   "lang": "tr",
+   "say": "Δεν θυμάμαστε τα ονόματα.",
+   "who": "mert"
+  },
+  {
+   "t": 615.8,
+   "lang": "tr",
+   "say": "Vurgu kaymadı. Hatırlıyorsun, değil mi?",
+   "who": "ada"
+  },
+  {
+   "t": 618.95,
+   "lang": "el",
+   "say": "Δεν θυμόμαστε τα ονόματα.",
+   "who": "katerina"
+  },
+  {
+   "t": 626.31,
+   "lang": "tr",
+   "say": "Kısa bir oyun. Katerina sıfatlı bir cümle söylüyor. Mert, cümleyi sıfatın zarfıyla tamamlıyor. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 635.23,
+   "lang": "el",
+   "say": "Ο υπάλληλος είναι ευγενικός. Ο υπάλληλος μιλάει...",
+   "who": "katerina"
+  },
+  {
+   "t": 644.09,
+   "lang": "el",
+   "say": "Ευγενικά!",
+   "who": "mert"
+  },
+  {
+   "t": 645.27,
+   "lang": "el",
+   "say": "Το μετρό είναι γρήγορο. Το μετρό πηγαίνει...",
+   "who": "katerina"
+  },
+  {
+   "t": 653.0,
+   "lang": "tr",
+   "say": "Γρήγορο? Yoksa γρήγορα?",
+   "who": "mert"
+  },
+  {
+   "t": 655.77,
+   "lang": "tr",
+   "say": "Zarf olunca sondaki -ος yerine -α gelir: γρήγορος, γρήγορα. Hep değişmeden kalır.",
+   "who": "ada"
+  },
+  {
+   "t": 666.8,
+   "lang": "el",
+   "say": "Η γειτονιά είναι ήσυχη. Ζούμε...",
+   "who": "katerina"
+  },
+  {
+   "t": 673.67,
+   "lang": "el",
+   "say": "Ήσυχα!",
+   "who": "mert"
+  },
+  {
+   "t": 674.53,
+   "lang": "el",
+   "say": "Ήσυχος, ήσυχα. Γρήγορος, γρήγορα. Συχνός, συχνά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 696.79,
+   "lang": "tr",
+   "say": "Şimdi büfedeki sahneyi bir daha dinle. Bu sefer αυτός ile εκείνος farkını, bir de yer kelimelerini yakala.",
+   "who": "ada"
+  },
+  {
+   "t": 707.14,
+   "lang": "el",
+   "say": "Καλημέρα σας. Μήπως ξέρετε πού είναι το δημαρχείο;",
+   "who": "selin"
+  },
+  {
+   "t": 711.47,
+   "lang": "el",
+   "say": "Βέβαια. Είναι κοντά στον Λευκό Πύργο, αρκετά μακριά από εδώ. Βλέπετε εκείνο το φανάρι; Πηγαίνετε ευθεία μέχρι το φανάρι και εκεί στρίβετε δεξιά.",
+   "who": "peripteras"
+  },
+  {
+   "t": 727.21,
+   "lang": "tr",
+   "say": "Büfeci belediyenin Λευκός Πύργος yakınında olduğunu söylüyor. Bu Selanik'in ünlü Beyaz Kule'si. Λευκός beyaz, πύργος kule. Kelimesi kelimesine Beyaz Kule.",
+   "who": "ada"
+  },
+  {
+   "t": 742.03,
+   "lang": "tr",
+   "say": "Kolay. Bir de ikinci köşe var galiba: edatlar.",
+   "who": "mert"
+  },
+  {
+   "t": 745.91,
+   "lang": "tr",
+   "say": "Evet. Türkçede «köpekten korkmak» dersin, ayrılma eki var. Yunancada edat yok, fiil doğrudan nesne alıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 754.33,
+   "lang": "el",
+   "say": "Φοβάμαι τα σκυλιά.",
+   "who": "ada"
+  },
+  {
+   "t": 756.37,
+   "lang": "tr",
+   "say": "Aynısı χρειάζομαι için de geçerli: χρειάζομαι δύο εισιτήρια, yani iki bilete ihtiyacım var. Doğrudan nesne.",
+   "who": "ada"
+  },
+  {
+   "t": 767.24,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Selin'in gününü kolay bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 773.39,
+   "lang": "el",
+   "say": "Η Σελίν είναι νέα στη Θεσσαλονίκη. Χρειάζεται μια βεβαίωση κατοικίας από το δημαρχείο. Το πρωί ρωτάει τον περιπτερά: «Μήπως ξέρετε πού είναι το δημαρχείο;» Ο περιπτεράς λέει ότι είναι κοντά στον Λευκό Πύργο, αρκετά μακριά από εκεί. Η Σελίν παίρνει δύο εισιτήρια για το λεωφορείο.",
+   "who": "katerina"
+  },
+  {
+   "t": 796.95,
+   "lang": "el",
+   "say": "Όμως το λεωφορείο πηγαίνει προς την άλλη κατεύθυνση. Μια κυρία λέει στη Σελίν: «Κατεβαίνετε στην επόμενη στάση και παίρνετε το μετρό.» Η Σελίν ταλαιπωρείται, αλλά γράφει τα ονόματα: Σιντριβάνι και Εθνικής Αμύνης. Στη στάση η κυρία διαβάζει, γιατί βαριέται.",
+   "who": "katerina"
+  },
+  {
+   "t": 817.29,
+   "lang": "el",
+   "say": "Στο δημαρχείο η Σελίν πηγαίνει από γραφείο σε γραφείο. Στο τέλος είναι στο σωστό γραφείο. Η κυρία Φωτεινή λέει: «Φαίνεστε κουρασμένη.» Χρειάζονται μια αίτηση και τρία δικαιολογητικά. Η Σελίν έχει το διαβατήριο και το μισθωτήριο, αλλά δεν έχει λογαριασμό ρεύματος. Η κυρία Φωτεινή τα εξηγεί όλα πολύ ωραία.",
+   "who": "katerina"
+  },
+  {
+   "t": 844.85,
+   "lang": "tr",
+   "say": "Gelecek bölümde Patra'dayız. Eleni genç bir öğretmen. Merkezdeki ev çok pahalı, o yüzden daha ucuz bir daire arıyor. Ev sahibini arayıp randevu alacak, evi gezecek ve kirayı soracak.",
+   "who": "ada"
+  },
+  {
+   "t": 857.57,
+   "lang": "tr",
+   "say": "Termosifon bozulursa kim ödeyecek diye de tartışacak mıyız?",
+   "who": "mert"
+  },
+  {
+   "t": 861.21,
+   "lang": "tr",
+   "say": "Tam ona geliyoruz. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 866.2,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 871.05,
+   "lang": "el",
+   "say": "Μήπως ξέρετε πού είναι το δημαρχείο;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 878.85,
+   "lang": "el",
+   "say": "Πηγαίνετε ευθεία μέχρι το φανάρι και στρίβετε δεξιά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 891.74,
+   "lang": "el",
+   "say": "Υπάρχει περίπτερο εδώ κοντά;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 898.88,
+   "lang": "el",
+   "say": "Δεν θυμόμαστε τα ονόματα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 906.11,
+   "lang": "el",
+   "say": "Πάντα ταλαιπωρούμαι με τα λεωφορεία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 915.37,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "selin": {
+   "name": "Σελίν",
+   "voice": "Kore"
+  },
+  "epivatissa": {
+   "name": "Επιβάτισσα",
+   "voice": "Despina"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "peripteras": {
+   "name": "Περιπτεράς",
+   "voice": "Algenib"
+  },
+  "entrance-clerk": {
+   "name": "Υπάλληλος στην είσοδο",
+   "voice": "Orus"
+  },
+  "kyria-foteini": {
+   "name": "Κυρία Φωτεινή",
+   "voice": "Erinome"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

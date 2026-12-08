@@ -1,0 +1,549 @@
+{
+ "id": "book.history-03.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "Tarih · 3: Modern Yunan devleti ve beş dönem",
+  "en": "History · 3: The modern Greek state and the five eras"
+ },
+ "curriculum": "oknos-book",
+ "stage": "history-03",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:51:31",
+ "seconds": 904.2,
+ "script": "dea6ef60febd",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 25.97,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 51.14,
+   "title": "Sahne: yeni devlet"
+  },
+  {
+   "t": 120.9,
+   "title": "Sahne: yirminci yüzyıl"
+  },
+  {
+   "t": 251.83,
+   "title": "Yıl, gün, süre: το, στις, από ... μέχρι"
+  },
+  {
+   "t": 334.25,
+   "title": "Yüzyıl: τον ... αιώνα"
+  },
+  {
+   "t": 412.49,
+   "title": "Beş dönem, dört sınır yılı"
+  },
+  {
+   "t": 518.12,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 592.46,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 633.73,
+   "title": "Hangi dönem? oyunu"
+  },
+  {
+   "t": 665.42,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 689.25,
+   "title": "Köşe: Lozan, Urla ve iki şair"
+  },
+  {
+   "t": 719.16,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 798.51,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 817.95,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Στις είκοσι οκτώ Οκτωβρίου χίλια εννιακόσια σαράντα η Ιταλία ζήτησε να μπει ο στρατός της στην Ελλάδα. Η Ελλάδα είπε «όχι» και άρχισε ο πόλεμος.",
+   "who": "xenagos"
+  },
+  {
+   "t": 14.65,
+   "lang": "tr",
+   "say": "Bu cümlede hem gün var, hem ay, hem yıl. Üçü de ayrı bir kalıpla söyleniyor. Peki hangisinin önüne ne gelir?",
+   "who": "ada"
+  },
+  {
+   "t": 25.97,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bu, tarih bölümlerinin sonuncusu. Bugün modern Yunanistan'ın önemli yıllarını konuşuyoruz.",
+   "who": "ada"
+  },
+  {
+   "t": 33.86,
+   "lang": "tr",
+   "say": "Ben Mert. Yani tarih sınavına bir adım kaldı. Korkmuyorum, ama yıllar korkutuyor.",
+   "who": "mert"
+  },
+  {
+   "t": 40.24,
+   "lang": "tr",
+   "say": "Bölümün sonunda bir kişiyi ya da olayı doğru döneme koyabileceksin. Sahne yine Atina'da bir tarih müzesi. Ayşe geziyor, rehber anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 51.14,
+   "lang": "el",
+   "say": "Καλημέρα σας! Σήμερα θα μιλήσουμε για το νέο ελληνικό κράτος. Η πρώτη πρωτεύουσα ήταν το Ναύπλιο. Το χίλια οκτακόσια τριάντα τέσσερα η Αθήνα έγινε η νέα πρωτεύουσα.",
+   "who": "xenagos"
+  },
+  {
+   "t": 68.02,
+   "lang": "el",
+   "say": "Η Αθήνα ήταν μεγάλη πόλη τότε;",
+   "who": "ayse"
+  },
+  {
+   "t": 70.35,
+   "lang": "el",
+   "say": "Όχι, ήταν μια μικρή πόλη με μεγάλο παρελθόν. Το χίλια οκτακόσια ενενήντα έξι έγιναν εκεί οι πρώτοι σύγχρονοι Ολυμπιακοί Αγώνες. Ο Σπύρος Λούης, ένας νέος από το Μαρούσι, κέρδισε τον μαραθώνιο. Για τους Έλληνες ήταν μεγάλη χαρά.",
+   "who": "xenagos"
+  },
+  {
+   "t": 90.06,
+   "lang": "el",
+   "say": "Η οικογένεια της γιαγιάς μου έφυγε από την Κρήτη και πήγε στην Τουρκία. Πότε έγινε αυτό;",
+   "who": "ayse"
+  },
+  {
+   "t": 97.18,
+   "lang": "el",
+   "say": "Μετά τον πόλεμο στη Μικρά Ασία. Το χίλια εννιακόσια είκοσι τρία, στη Λωζάννη, η Ελλάδα και η Τουρκία αποφάσισαν μια υποχρεωτική ανταλλαγή πληθυσμών. Όλοι άφησαν τα σπίτια τους, πέρασαν τα σύνορα και έγιναν πρόσφυγες.",
+   "who": "xenagos"
+  },
+  {
+   "t": 116.23,
+   "lang": "el",
+   "say": "Ήταν δύσκολα χρόνια και για τις δύο πλευρές.",
+   "who": "ayse"
+  },
+  {
+   "t": 120.9,
+   "lang": "tr",
+   "say": "Yan salona geçiyoruz: yirminci yüzyıl ve bugün.",
+   "who": "ada"
+  },
+  {
+   "t": 125.25,
+   "lang": "el",
+   "say": "Στις είκοσι οκτώ Οκτωβρίου χίλια εννιακόσια σαράντα η Ιταλία ζήτησε να μπει ο στρατός της στην Ελλάδα. Η Ελλάδα είπε «όχι» και άρχισε ο πόλεμος. Κάθε χρόνο στις είκοσι οκτώ Οκτωβρίου έχουμε παρέλαση. Αυτή τη γιορτή την ονομάζουμε «Επέτειο του Όχι».",
+   "who": "xenagos"
+  },
+  {
+   "t": 147.69,
+   "lang": "el",
+   "say": "Από το χίλια εννιακόσια σαράντα ένα μέχρι το χίλια εννιακόσια σαράντα τέσσερα η Ελλάδα έζησε την κατοχή των Γερμανών, των Ιταλών και των Βουλγάρων. Πολλοί άνθρωποι πείνασαν. Το χίλια εννιακόσια εξήντα επτά άρχισε μια δικτατορία. Το χίλια εννιακόσια εβδομήντα τρία πολλοί φοιτητές έμειναν μέσα στο Πολυτεχνείο και ζήτησαν ελευθερία. Το χίλια εννιακόσια εβδομήντα τέσσερα γύρισε η δημοκρατία.",
+   "who": "xenagos"
+  },
+  {
+   "t": 178.9,
+   "lang": "el",
+   "say": "Και μετά;",
+   "who": "ayse"
+  },
+  {
+   "t": 179.9,
+   "lang": "el",
+   "say": "Το χίλια εννιακόσια ογδόντα ένα η Ελλάδα μπήκε στην ΕΟΚ, που σήμερα είναι η Ευρωπαϊκή Ένωση.",
+   "who": "xenagos"
+  },
+  {
+   "t": 186.82,
+   "lang": "tr",
+   "say": "Özet: Atina bin sekiz yüz otuz dörtte başkent oldu. Bin dokuz yüz yirmi üçte Lozan'da zorunlu bir nüfus mübadelesine karar verildi. Yirmi sekiz Ekim'de Yunanistan «hayır» dedi. Bin dokuz yüz yetmiş dörtte demokrasi geri geldi. Şimdi üç kilit cümleyi yavaşça dinle, sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 206.12,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια τριάντα τέσσερα η Αθήνα έγινε η νέα πρωτεύουσα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 221.33,
+   "lang": "el",
+   "say": "Στις είκοσι οκτώ Οκτωβρίου έχουμε παρέλαση.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 233.64,
+   "lang": "el",
+   "say": "Από το χίλια εννιακόσια εξήντα επτά μέχρι το χίλια εννιακόσια εβδομήντα τέσσερα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 251.83,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Mert, yirmi sekiz Ekim bin dokuz yüz kırk. Yunancada her parça için ne gelir?",
+   "who": "ada"
+  },
+  {
+   "t": 260.16,
+   "lang": "tr",
+   "say": "Gün için στις, yıl için... στο 1940?",
+   "who": "mert"
+  },
+  {
+   "t": 263.45,
+   "lang": "tr",
+   "say": "Yılla στο yok. Yalnızca το. Ama tam tarih söylerken yıl günün arkasına geliyor ve ayrıca το almıyor. Önce στις, sonra gün, sonra ay adı tamlayan hâlinde, en sonda yıl.",
+   "who": "ada"
+  },
+  {
+   "t": 283.01,
+   "lang": "el",
+   "say": "Το χίλια εννιακόσια σαράντα. Στις είκοσι οκτώ Οκτωβρίου. Στις δεκαεπτά Νοεμβρίου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 309.62,
+   "lang": "tr",
+   "say": "Bir süreyi söyleyeceksen «den ... e kadar» gibi iki parça var: από το, sonra μέχρι το. Ve bütün bu anlatıda fiil geçmiş zamanda. Άρχισε, κέρδισε, ήρθαν. Ήταν ve έγινε, yani «idi» ve «oldu» da hazır kalıplar. Öğrenir geçersin.",
+   "who": "ada"
+  },
+  {
+   "t": 334.25,
+   "lang": "tr",
+   "say": "Yüzyıl söylemek için τον, sonra sıra sayısı, sonra αιώνα. On dokuzuncu yüzyıl, τον δέκατο ένατο αιώνα. Yirminci, τον εικοστό.",
+   "who": "ada"
+  },
+  {
+   "t": 346.26,
+   "lang": "tr",
+   "say": "Bin dokuz yüz kırk hangi yüzyıl? Bin dokuzuncu mu?",
+   "who": "mert"
+  },
+  {
+   "t": 349.86,
+   "lang": "tr",
+   "say": "Hayır, tuzak orada. Bin sekiz yüz bir ile bin dokuz yüz arası on dokuzuncu yüzyıl. Bin dokuz yüz bir ile iki bin arası yirminci. Yani yirminci yüzyıl.",
+   "who": "ada"
+  },
+  {
+   "t": 361.02,
+   "lang": "el",
+   "say": "Τον δέκατο ένατο αιώνα. Τον εικοστό αιώνα. Τον εικοστό πρώτο αιώνα έγιναν Ολυμπιακοί Αγώνες στην Αθήνα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 390.24,
+   "lang": "tr",
+   "say": "Milattan önce için προ Χριστού, milattan sonra için μετά Χριστόν dersin. Parthenon, milattan önce beşinci yüzyıl.",
+   "who": "ada"
+  },
+  {
+   "t": 401.03,
+   "lang": "el",
+   "say": "Ο Παρθενώνας είναι από τον πέμπτο αιώνα προ Χριστού.",
+   "who": "katerina"
+  },
+  {
+   "t": 412.49,
+   "lang": "tr",
+   "say": "Bölümün asıl işi şu: Yunan tarihini beş döneme bölüyorsun. Sınavda bir kişiyi ya da olayı döneme koymanı isteyecekler. Mert, ben dönemleri söylüyorum, sen tekrar et.",
+   "who": "ada"
+  },
+  {
+   "t": 424.9,
+   "lang": "el",
+   "say": "Η αρχαία εποχή. Η ελληνιστική και ρωμαϊκή εποχή. Η βυζαντινή εποχή. Η οθωμανική εποχή. Η νεότερη Ελλάδα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 461.86,
+   "lang": "tr",
+   "say": "Arada dört sınır yılı var: milattan önce üç yüz yirmi üç, üç yüz otuz, bin dört yüz elli üç ve bin sekiz yüz yirmi bir. Bir yılı hatırlarsan dönemi de bulursun.",
+   "who": "ada"
+  },
+  {
+   "t": 473.98,
+   "lang": "el",
+   "say": "Το τριακόσια είκοσι τρία προ Χριστού. Το τριακόσια τριάντα. Το χίλια τετρακόσια πενήντα τρία. Το χίλια οκτακόσια είκοσι ένα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 518.12,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Atina bin sekiz yüz otuz dörtte başkent oldu.»",
+   "who": "ada"
+  },
+  {
+   "t": 530.26,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια τριάντα τέσσερα η Αθήνα έγινε πρωτεύουσα.",
+   "who": "mert"
+  },
+  {
+   "t": 534.13,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια τριάντα τέσσερα η Αθήνα έγινε πρωτεύουσα.",
+   "who": "katerina"
+  },
+  {
+   "t": 544.59,
+   "lang": "tr",
+   "say": "İkinci: «On yedi Kasım'da Politeknik öğrencilerini anarız.»",
+   "who": "ada"
+  },
+  {
+   "t": 553.73,
+   "lang": "tr",
+   "say": "Στο δεκαεπτά Νοεμβρίου... hayır, στις yazacaktım.",
+   "who": "mert"
+  },
+  {
+   "t": 558.16,
+   "lang": "el",
+   "say": "Στις δεκαεπτά Νοεμβρίου θυμόμαστε τους φοιτητές του Πολυτεχνείου.",
+   "who": "katerina"
+  },
+  {
+   "t": 568.57,
+   "lang": "tr",
+   "say": "Dördüncü: «Yirmi birinci yüzyılda Atina'da Olimpiyat Oyunları yapıldı.»",
+   "who": "ada"
+  },
+  {
+   "t": 578.12,
+   "lang": "el",
+   "say": "Τον εικοστό πρώτο αιώνα έγιναν Ολυμπιακοί Αγώνες στην Αθήνα.",
+   "who": "katerina"
+  },
+  {
+   "t": 592.46,
+   "lang": "tr",
+   "say": "Mert, bölümün en sevdiğin hatası hangisi?",
+   "who": "ada"
+  },
+  {
+   "t": 596.19,
+   "lang": "tr",
+   "say": "Yılın önüne στο koymak. Στο 1940. Türkçede «de» eki var, ben de bir tane στο takıyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 605.67,
+   "lang": "tr",
+   "say": "Evet. Yunancada yıl için «de» demiyoruz, sadece το. Gün olunca στις. Bunu bir kenara yaz.",
+   "who": "ada"
+  },
+  {
+   "t": 615.1,
+   "lang": "el",
+   "say": "Το χίλια εννιακόσια σαράντα. Στις είκοσι πέντε Μαρτίου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 633.73,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir kişi söylüyor, Mert dönemini buluyor. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 640.14,
+   "lang": "el",
+   "say": "Ο Ρήγας Φεραίος.",
+   "who": "katerina"
+  },
+  {
+   "t": 645.45,
+   "lang": "tr",
+   "say": "Rigas Feraios... Osmanlı dönemi mi? Evet, η οθωμανική εποχή. Çünkü bin sekiz yüz yirmi birden önce yazmış.",
+   "who": "mert"
+  },
+  {
+   "t": 652.45,
+   "lang": "el",
+   "say": "Ο Καποδίστριας.",
+   "who": "katerina"
+  },
+  {
+   "t": 657.75,
+   "lang": "el",
+   "say": "Η νεότερη Ελλάδα.",
+   "who": "mert"
+  },
+  {
+   "t": 659.61,
+   "lang": "tr",
+   "say": "Tamam, hepsi doğru. Sınavda da böyle olsun.",
+   "who": "ada"
+  },
+  {
+   "t": 665.42,
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer gün, ay ve yıl sırasını yakala.",
+   "who": "ada"
+  },
+  {
+   "t": 671.45,
+   "lang": "el",
+   "say": "Στις είκοσι οκτώ Οκτωβρίου χίλια εννιακόσια σαράντα η Ιταλία ζήτησε να μπει ο στρατός της στην Ελλάδα. Η Ελλάδα είπε «όχι» και άρχισε ο πόλεμος. Κάθε χρόνο στις είκοσι οκτώ Οκτωβρίου έχουμε παρέλαση.",
+   "who": "xenagos"
+  },
+  {
+   "t": 689.25,
+   "lang": "tr",
+   "say": "Bu bölümde Türkçeye yakın adlar da var. Λωζάννη, Lozan. Σμύρνη, İzmir. Βουρλά, Urla. Τανκ da tank demek.",
+   "who": "ada"
+  },
+  {
+   "t": 701.52,
+   "lang": "tr",
+   "say": "Urla neden geçiyor?",
+   "who": "mert"
+  },
+  {
+   "t": 703.14,
+   "lang": "tr",
+   "say": "Çünkü şair Seferis oradandı. Seferis ve Elytis Nobel Ödülü'nü aldı: Seferis bin dokuz yüz altmış üçte, Elytis bin dokuz yüz yetmiş dokuzda. Metin bunları şöyle söylüyor: ποιητής, yani şair.",
+   "who": "ada"
+  },
+  {
+   "t": 719.16,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina müzedeki anlatılanları bir hikâye gibi söyleyecek.",
+   "who": "ada"
+  },
+  {
+   "t": 726.3,
+   "lang": "el",
+   "say": "Η Αϊσέ είναι σε ένα μουσείο στην Αθήνα. Ο ξεναγός μιλάει για το νέο ελληνικό κράτος. Η πρώτη πρωτεύουσα ήταν το Ναύπλιο. Το χίλια οκτακόσια τριάντα τέσσερα η Αθήνα έγινε η νέα πρωτεύουσα. Το χίλια οκτακόσια ενενήντα έξι έγιναν εκεί οι πρώτοι σύγχρονοι Ολυμπιακοί Αγώνες.",
+   "who": "katerina"
+  },
+  {
+   "t": 748.81,
+   "lang": "el",
+   "say": "Το χίλια εννιακόσια είκοσι τρία η Ελλάδα και η Τουρκία αποφάσισαν μια υποχρεωτική ανταλλαγή πληθυσμών. Πολλοί άνθρωποι άφησαν τα σπίτια τους, πέρασαν τα σύνορα και έγιναν πρόσφυγες. Ήταν δύσκολα χρόνια και για τις δύο πλευρές. Στις είκοσι οκτώ Οκτωβρίου χίλια εννιακόσια σαράντα η Ελλάδα είπε «όχι» και άρχισε ο πόλεμος.",
+   "who": "katerina"
+  },
+  {
+   "t": 773.58,
+   "lang": "el",
+   "say": "Από το χίλια εννιακόσια σαράντα ένα μέχρι το χίλια εννιακόσια σαράντα τέσσερα η Ελλάδα έζησε την κατοχή. Το χίλια εννιακόσια εξήντα επτά άρχισε μια δικτατορία, και το χίλια εννιακόσια εβδομήντα τέσσερα γύρισε η δημοκρατία. Το δύο χιλιάδες τέσσερα έγιναν πάλι Ολυμπιακοί Αγώνες στην Αθήνα.",
+   "who": "katerina"
+  },
+  {
+   "t": 798.51,
+   "lang": "tr",
+   "say": "Bu, tarih bölümlerinin sonuncusuydu. Üç bölümde antik çağdan bugüne geldik. Şimdi kitabın derslerine dönüyorsun.",
+   "who": "ada"
+  },
+  {
+   "t": 806.46,
+   "lang": "tr",
+   "say": "Yani tarihe veda. Ama yıllar kafamda kaldı.",
+   "who": "mert"
+  },
+  {
+   "t": 810.5,
+   "lang": "tr",
+   "say": "Kalsın. Önce beş dönemi ve dört sınır yılını bir kez daha söyle. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 817.95,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 822.81,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια τριάντα τέσσερα η Αθήνα έγινε η νέα πρωτεύουσα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 838.9,
+   "lang": "el",
+   "say": "Στις είκοσι οκτώ Οκτωβρίου έχουμε παρέλαση.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 851.9,
+   "lang": "el",
+   "say": "Το χίλια εννιακόσια εβδομήντα τέσσερα γύρισε η δημοκρατία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 866.37,
+   "lang": "el",
+   "say": "Τον εικοστό πρώτο αιώνα έγιναν Ολυμπιακοί Αγώνες στην Αθήνα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 883.31,
+   "lang": "el",
+   "say": "Η βυζαντινή εποχή, η οθωμανική εποχή, η νεότερη Ελλάδα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 899.5,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "xenagos": {
+   "name": "Ξεναγός",
+   "voice": "Achird"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "ayse": {
+   "name": "Αϊσέ",
+   "voice": "Achernar"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

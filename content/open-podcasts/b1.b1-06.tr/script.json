@@ -1,0 +1,718 @@
+{
+ "id": "b1.b1-06.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b1",
+ "stage": "b1-06",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 6: Veda yemeği: masa, sipariş, şikâyet ve geçmiş zaman",
+  "en": "B1 · 6: A farewell dinner: booking, ordering, complaining and the past"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b1/lessons/b1-06"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "selin",
+   "name": "Σελίν",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "26",
+   "manner": "Turkish woman working in Piraeus, polite, firm, organises the dinner"
+  },
+  {
+   "id": "kyrios-rigas",
+   "name": "Κύριος Ρήγας",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "55",
+   "manner": "taverna owner, welcoming, a little hurried on the phone"
+  },
+  {
+   "id": "servitoros",
+   "name": "Σερβιτόρος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "30",
+   "manner": "waiter, polite, apologetic, quick"
+  },
+  {
+   "id": "fotis",
+   "name": "Φώτης",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "colleague, hungry, cheerful, a little impatient"
+  },
+  {
+   "id": "despina",
+   "name": "Δέσποινα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "50",
+   "manner": "colleague leaving for Rotterdam, direct, knows what she wants"
+  },
+  {
+   "id": "vangelis",
+   "name": "Βαγγέλης",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "30",
+   "manner": "Selin's friend, curious, teasing"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Επιτέλους! Πεινάω πολύ. Τι μας προτείνετε;",
+   "who": "fotis"
+  },
+  {
+   "lang": "el",
+   "say": "Μια ποικιλία με θαλασσινούς μεζέδες και φρέσκο ψάρι. Ψήνουμε και κρέας στα κάρβουνα.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "tr",
+   "say": "Fotis «πεινάω πολύ» diyor. Biraz önce garson ise «πολλοί πελάτες» demişti. İkisi de «çok», ama biri değişti, biri değişmedi. Türkçede «çok» hep aynı. Yunancada işler nasıl yürüyor?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün bir veda yemeğine gidiyoruz: tavernada masa ayırtacağız, sipariş vereceğiz, ve bir şey ters giderse nazikçe şikâyet edeceğiz.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Şikâyet etmek benim için sorun değil. Ben en çok yemeği seviyorum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "O zaman dinle. Bölümün sonunda şunu diyebileceksin: dün akşam nereye gittik, kaçta vardık, ne yedik. Sahnemizde Selin var. Pire'de çalışıyor ve iş arkadaşı Despina Rotterdam'a taşınıyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Ταβέρνα «Το Δίχτυ», παρακαλώ.",
+   "who": "kyrios-rigas"
+  },
+  {
+   "lang": "el",
+   "say": "Καλησπέρα σας. Θα ήθελα να κλείσω ένα τραπέζι για την Παρασκευή το βράδυ.",
+   "who": "selin"
+  },
+  {
+   "lang": "el",
+   "say": "Πολύ ωραία. Για πόσα άτομα και τι ώρα;",
+   "who": "kyrios-rigas"
+  },
+  {
+   "lang": "el",
+   "say": "Για δώδεκα άτομα, στις εννιά. Η συνάδελφός μας η Δέσποινα φεύγει για το Ρότερνταμ.",
+   "who": "selin"
+  },
+  {
+   "lang": "el",
+   "say": "Κανένα πρόβλημα. Σας κρατάω το μεγάλο τραπέζι δίπλα στο νερό.",
+   "who": "kyrios-rigas"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη, το τραπέζι σας δεν είναι έτοιμο ακόμα. Ήρθαν πολλοί πελάτες απόψε.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Μα κλείσαμε από τη Δευτέρα! Πόση ώρα χρειάζεται να περιμένουμε;",
+   "who": "selin"
+  },
+  {
+   "lang": "el",
+   "say": "Περίπου μισή ώρα. Με συγχωρείτε. Μέχρι τότε, σας κερνάμε ένα ούζο.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Επιτέλους! Πεινάω πολύ. Τι μας προτείνετε;",
+   "who": "fotis"
+  },
+  {
+   "lang": "el",
+   "say": "Μια ποικιλία με θαλασσινούς μεζέδες και φρέσκο ψάρι. Ψήνουμε και κρέας στα κάρβουνα.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Εγώ δεν τρώω ψάρι. Για μένα μια μερίδα αρνί, παρακαλώ.",
+   "who": "despina"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη, αυτό το αρνί είναι κρύο. Μπορείτε να το αλλάξετε;",
+   "who": "despina"
+  },
+  {
+   "lang": "el",
+   "say": "Με συγχωρείτε. Θέλετε ένα άλλο πιάτο; Έχουμε και κοτόπουλο.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι, ευχαριστώ. Θέλω το ίδιο, αλλά ζεστό!",
+   "who": "despina"
+  },
+  {
+   "lang": "el",
+   "say": "Φέρτε μας τον λογαριασμό, παρακαλώ.",
+   "who": "selin"
+  },
+  {
+   "lang": "el",
+   "say": "Μια στιγμή. Εδώ γράφει τρία μπουκάλια κρασί, αλλά ήπιαμε μόνο δύο. Και δεν παραγγείλαμε αστακό!",
+   "who": "selin"
+  },
+  {
+   "lang": "el",
+   "say": "Έχετε δίκιο, με συγχωρείτε. Διορθώνω αμέσως τον λογαριασμό.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Λοιπόν, πώς πήγε χθες το βράδυ; Πού πήγατε;",
+   "who": "vangelis"
+  },
+  {
+   "lang": "el",
+   "say": "Έτσι κι έτσι. Πήγαμε σε μια ψαροταβέρνα στο Μικρολίμανο. Φτάσαμε στις εννιά, αλλά περιμέναμε μισή ώρα για το τραπέζι.",
+   "who": "selin"
+  },
+  {
+   "lang": "tr",
+   "say": "Selin pazartesi Cuma akşamı için masa ayırtıyor. Taverna yoğun, masa yarım saat geç hazır oluyor, kuzu soğuk geliyor ve hesapta üç yanlış çıkıyor. Ertesi gün de arkadaşı Vangelis'e geceyi anlatıyor. Üç kilit cümleyi yavaşça dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θα ήθελα να κλείσω ένα τραπέζι για την Παρασκευή το βράδυ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Τι μας προτείνετε;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Φέρτε μας τον λογαριασμό, παρακαλώ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Bitti, oldu: φτάσαμε, διάβασα"
+  },
+  {
+   "lang": "tr",
+   "say": "Selin Vangelis'e anlatırken hep aynı zamanı kullanıyor: φτάσαμε, διάβασα, βρήκα, ήπιαμε. Bu aorist, yani bir kez olup bitmiş olayın zamanı. Türkçedeki -di'li geçmiş gibi düşünebilirsin.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani «geldik» için bir kalıp, «yedik» için bir kalıp. Her fiil için ayrı bir şey ezberlemem gerekiyor.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Kök zaten bir önceki bölümlerde ikinci kök olarak geldi: να πληρώσω, o yüzden πλήρωσα. Eklere gelince: -α, -ες, -ε, -αμε, -ατε, -αν. Vurgu üç ya da daha çok heceli biçimlerde sondan üçüncü hecede.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "πλήρωσα, πλήρωσες, πλήρωσε. πληρώσαμε, πληρώσατε, πλήρωσαν.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Bir tuzak var, Mert. «Yemek yemek» fiilinin geçmişi έφαγα. Peki «biz yedik»?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Έφαγα'dan gidersem... έφαγαμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Kısa fiillerde başa vurgulu bir έ- gelir. Hece yeterince uzayınca bu έ- düşer: φάγαμε, φάγατε. Yani «έφαγαμε» değil.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "έφαγα, έφαγες, έφαγε. φάγαμε, φάγατε, έφαγαν.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "el",
+   "say": "Φτάσαμε στις εννιά. Διάβασα καλά τον λογαριασμό. Βρήκα τρία λάθη. Ήπιαμε μόνο δύο μπουκάλια. Τι παραγγείλατε; Ποιος πλήρωσε;",
+   "who": "katerina"
+  },
+  {
+   "part": "Çok ama hangisi?"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Önce şunu sor: bu kelime neyin yanında? Bir isim yanındaysa sıfattır ve isme uyar. Fiilin ya da sıfatın yanındaysa zarftır ve hep πολύ kalır.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani Fotis'in «πεινάω πολύ»'sunda fiil var, o yüzden değişmiyor. Garsonun «πολλοί πελάτες»'inde isim var, o yüzden değişiyor.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Tam öyle. Birkaç örnek dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "πολύς κόσμος, πολλή ζάχαρη, πολύ αλάτι, πολλοί πελάτες.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "el",
+   "say": "Πεινάω πολύ. Η σαλάτα είναι πολύ αλμυρή. Είναι πολύ αργά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Peki sütlaçta şeker çok olursa? Πολύ ζάχαρη.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Şeker dişil bir isim, o yüzden sıfat dişil olur: πολλή ζάχαρη. Vangelis'in cümlesinde de aynı: οι γιαγιάδες μας βάζουν πολλή ζάχαρη. Dikkat, «γιαγιάδες» çoğulda bir hece kazanıyor. Sonu vurgulu -ά olan dişil isimler çoğulda -άδες alır, ο ψαράς, οι ψαράδες gibi.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Οι γιαγιάδες μας βάζουν πολλή ζάχαρη. Η γιαγιά, οι γιαγιάδες, της γιαγιάς.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Aynı, kendisi, başka: ίδιος και άλλος"
+  },
+  {
+   "lang": "tr",
+   "say": "Despina garsona «το ίδιο» diyor, garson ise «ένα άλλο πιάτο» öneriyor. İkisi de benzer görünüyor, değil mi?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Biri «aynı», öteki «başka», yani zıt.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Evet. Ίδιος artikelle «aynı» demek: το ίδιο πιάτο. İki artikelle «kendisi» olur: ο ίδιος ο μάγειρας, yani aşçının bizzat kendisi. Άλλος «başka» demek, ama sıra anlamı değiştiriyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θέλω το ίδιο πιάτο, αλλά ζεστό. Βγήκε ο ίδιος ο μάγειρας.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "el",
+   "say": "Ένα άλλο ποτήρι. Άλλο ένα ποτήρι.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Ένα άλλο ποτήρι, yani bir bardak daha.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Ένα άλλο ποτήρι başka bir bardak. Bir bardak daha demek istiyorsan άλλο ένα ποτήρι. Bir de artikeli unutma: «aynı taverna» için στην ίδια ταβέρνα dersin.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Tamam, σε ίδια ταβέρνα demem.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Πήγαμε στην ίδια ταβέρνα.",
+   "who": "katerina"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Cuma akşamı için bir masa ayırtmak istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Θα ήθελα να κλείσω ένα τραπέζι για την Παρασκευή το βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Bize ne önerirsiniz?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Τι μας προτείνετε;",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Çok acıktım.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Πεινάω πολλή, tamam mı?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Fiilin yanında πολύ hep aynı kalır.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πεινάω πολύ.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Hesabı dikkatle okudum ve üç yanlış buldum.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Διάβασα καλά τον λογαριασμό και βρήκα τρία λάθη.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Hesabı getirir misiniz, lütfen?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Φέρτε μας τον λογαριασμό, παρακαλώ.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Dün akşam oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir cümleyi bugüne söylüyor, Mert dünkü hâlini kuruyor. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Σήμερα φτάνουμε στις εννιά. Χθες;",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Φτάσαμε στις εννιά.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Σήμερα τρώμε ψάρι. Χθες;",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Έφαγαμε ψάρι.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Έ- düşer, hatırla.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Φάγαμε ψάρι.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahneyi bir daha dinle. Bu sefer πολύ ile πολλοί arasındaki farkı duy.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη, το τραπέζι σας δεν είναι έτοιμο ακόμα. Ήρθαν πολλοί πελάτες απόψε.",
+   "who": "servitoros"
+  },
+  {
+   "lang": "el",
+   "say": "Μα κλείσαμε από τη Δευτέρα! Πόση ώρα χρειάζεται να περιμένουμε;",
+   "who": "selin"
+  },
+  {
+   "lang": "el",
+   "say": "Επιτέλους! Πεινάω πολύ. Τι μας προτείνετε;",
+   "who": "fotis"
+  },
+  {
+   "part": "Köşe: sütlaç ve ikram"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümde iki tanıdık şey var. Μεζές, bildiğin meze. Ρυζόγαλο ise sütlaç. Kelimesi kelimesine «pirinç-süt».",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ρύζι pirinç, γάλα süt. Ne kadar mantıklı.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de κερνάω. Türkçedeki «ısmarlamak» ya da «ikram etmek» gibi. Garson ούζο ikram ediyor, aşçı sütlaç. Biri de «bugün hesap benden» demek istiyorsa: Σήμερα κερνάω εγώ.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina veda yemeğini kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η Σελίν δουλεύει στον Πειραιά. Η συνάδελφός της, η Δέσποινα, φεύγει για το Ρότερνταμ. Η Σελίν τηλεφωνεί σε μια ταβέρνα και κλείνει ένα τραπέζι για δώδεκα άτομα, για την Παρασκευή το βράδυ. Ο κύριος Ρήγας της κρατάει το μεγάλο τραπέζι δίπλα στο νερό.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Την Παρασκευή το βράδυ φτάνουν στην ταβέρνα στις εννιά, αλλά το τραπέζι δεν είναι έτοιμο. Ο σερβιτόρος ζητάει συγγνώμη και τους κερνάει ένα ούζο. Μετά από μισή ώρα παραγγέλνουν θαλασσινούς μεζέδες, καλαμαράκια, σαλάτες και δύο μπουκάλια κρασί. Η Δέσποινα δεν τρώει ψάρι και παίρνει αρνί, αλλά το αρνί είναι κρύο.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Στο τέλος η Σελίν διαβάζει καλά τον λογαριασμό και βρίσκει τρία λάθη. Ο σερβιτόρος λέει: «Έχετε δίκιο.» Μετά βγαίνει ο ίδιος ο μάγειρας από την κουζίνα και τους κερνάει ρυζόγαλο. Την άλλη μέρα η Σελίν γράφει ένα email στον κύριο Ρήγα, γιατί θέλει να προσέχουν περισσότερο τις κρατήσεις.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde bir köy avlusundayız. Ioanna büyükannesini kaydediyor. Masada eski bir fotoğraf kutusu var. Büyükanne eskiden hayatın nasıl olduğunu anlatıyor: nerede doğdu, okula her sabah ne kadar yürüdü, köye asfalt nasıl geldi.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben de ninemin hikâyelerini kaydetmeliyim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Güzel fikir. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θα ήθελα να κλείσω ένα τραπέζι.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Τι μας προτείνετε;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Πεινάω πολύ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Φτάσαμε στις εννιά και περιμέναμε μισή ώρα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Φέρτε μας τον λογαριασμό, παρακαλώ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

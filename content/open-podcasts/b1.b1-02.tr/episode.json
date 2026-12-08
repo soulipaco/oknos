@@ -1,0 +1,663 @@
+{
+ "id": "b1.b1-02.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 2: Hanya'da bir sergi: yüzler ve karakterler",
+  "en": "B1 · 2: An exhibition in Chania: faces and characters"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-02",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T00:41:54",
+ "seconds": 758.6,
+ "script": "aeadf5241ce7",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 27.99,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 56.18,
+   "title": "Sahne"
+  },
+  {
+   "t": 192.87,
+   "title": "Ad evet, meslek hayır"
+  },
+  {
+   "t": 260.99,
+   "title": "Sahip sonda gelir"
+  },
+  {
+   "t": 332.19,
+   "title": "Çoğulda bir delta"
+  },
+  {
+   "t": 413.36,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 507.28,
+   "title": "Çoğul oyunu"
+  },
+  {
+   "t": 546.27,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 574.14,
+   "title": "Köşe: kahveci"
+  },
+  {
+   "t": 612.23,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 684.86,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 706.13,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Η ψηλή κοπέλα με τα ξανθά μαλλιά ποια είναι;",
+   "who": "tzan"
+  },
+  {
+   "t": 5.97,
+   "lang": "el",
+   "say": "Η Στέλλα, η κόρη της θείας Ειρήνης. Είναι φοιτήτρια στο Ηράκλειο.",
+   "who": "nikos"
+  },
+  {
+   "t": 11.64,
+   "lang": "tr",
+   "say": "Mert, dikkat ettin mi? Στέλλα'nın önünde bir küçük kelime var: η. Ama φοιτήτρια'nın önünde yok. Türkçede hiç artikel yok, Yunancada ise bazen var, bazen yok. Ne zaman?",
+   "who": "ada"
+  },
+  {
+   "t": 27.99,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün Girit'te, Hanya'da bir portre sergisini geziyoruz. Nikos, İzmirli arkadaşı Can'ı küçük bir galeriye götürüyor.",
+   "who": "ada"
+  },
+  {
+   "t": 37.52,
+   "lang": "tr",
+   "say": "Ben Mert. Portre deyince ben hep suratı asık dedelere bakarım.",
+   "who": "mert"
+  },
+  {
+   "t": 41.79,
+   "lang": "tr",
+   "say": "Yanılmıyorsun, sergide bir dede var. Bugün şunu öğreneceksin: birinin dış görünüşünü ve karakterini anlatmak, kimin kimin akrabası olduğunu söylemek, kime benzediğini söylemek.",
+   "who": "ada"
+  },
+  {
+   "t": 56.18,
+   "lang": "el",
+   "say": "Τι ωραία γκαλερί! Ποιος είναι ο ζωγράφος, Νίκο;",
+   "who": "tzan"
+  },
+  {
+   "t": 61.32,
+   "lang": "el",
+   "say": "Η ζωγράφος. Τη λένε Αργυρώ και είναι μια γειτόνισσα της μητέρας μου.",
+   "who": "nikos"
+  },
+  {
+   "t": 67.69,
+   "lang": "el",
+   "say": "Και ο κύριος με το άσπρο μουστάκι; Μοιάζει πολύ αυστηρός.",
+   "who": "tzan"
+  },
+  {
+   "t": 72.78,
+   "lang": "el",
+   "say": "Είναι ο παππούς μου, ο Μανόλης. Αυστηρός είναι μόνο στον πίνακα! Στη ζωή είναι ένας πολύ αισιόδοξος άνθρωπος.",
+   "who": "nikos"
+  },
+  {
+   "t": 82.37,
+   "lang": "el",
+   "say": "Πόσων χρονών είναι;",
+   "who": "tzan"
+  },
+  {
+   "t": 84.63,
+   "lang": "el",
+   "say": "Ογδόντα τριών. Ήταν δάσκαλος, αλλά οι φίλοι του είναι όλοι ψαράδες.",
+   "who": "nikos"
+  },
+  {
+   "t": 91.31,
+   "lang": "el",
+   "say": "Και η κυρία δίπλα, με τα γκρίζα μαλλιά;",
+   "who": "tzan"
+  },
+  {
+   "t": 94.63,
+   "lang": "el",
+   "say": "Η γιαγιά μου, η Ελπίδα. Είναι κοντή και αδύνατη, αλλά έχει δυνατό χαρακτήρα. Στο σπίτι αυτή αποφασίζει για όλα, όχι ο παππούς.",
+   "who": "nikos"
+  },
+  {
+   "t": 106.57,
+   "lang": "el",
+   "say": "Έχει τα μάτια σου!",
+   "who": "tzan"
+  },
+  {
+   "t": 108.65,
+   "lang": "el",
+   "say": "Όχι, εγώ έχω τα μάτια της!",
+   "who": "nikos"
+  },
+  {
+   "t": 110.78,
+   "lang": "el",
+   "say": "Μοιάζει στη μητέρα της;",
+   "who": "tzan"
+  },
+  {
+   "t": 112.48,
+   "lang": "el",
+   "say": "Στην εμφάνιση όχι, γιατί η θεία μου είναι κοντή και μελαχρινή. Στην προσωπικότητα όμως ναι: είναι και οι δύο πολύ ευγενικές.",
+   "who": "nikos"
+  },
+  {
+   "t": 121.91,
+   "lang": "el",
+   "say": "Αυτή είναι η μικρή Μυρτώ, η εγγονή του Σήφη. Είναι τεσσάρων χρονών και μοιάζει με τον παππού της.",
+   "who": "nikos"
+  },
+  {
+   "t": 129.12,
+   "lang": "el",
+   "say": "Αλλά χωρίς το μουστάκι!",
+   "who": "tzan"
+  },
+  {
+   "t": 130.84,
+   "lang": "el",
+   "say": "Να και η ζωγράφος! Κυρία Αργυρώ, από εδώ ο Τζαν, ένας φίλος μου από τη Σμύρνη.",
+   "who": "nikos"
+  },
+  {
+   "t": 137.0,
+   "lang": "el",
+   "say": "Χαίρω πολύ! Σας αρέσουν τα πορτρέτα;",
+   "who": "argyro"
+  },
+  {
+   "t": 141.53,
+   "lang": "el",
+   "say": "Πάρα πολύ. Τα μάτια των ανθρώπων στους πίνακες είναι πολύ ζωντανά!",
+   "who": "tzan"
+  },
+  {
+   "t": 147.02,
+   "lang": "el",
+   "say": "Ευχαριστώ. Για μένα ο χαρακτήρας είναι στα μάτια και στο χαμόγελο.",
+   "who": "argyro"
+  },
+  {
+   "t": 152.77,
+   "lang": "tr",
+   "say": "Nikos'un dedesi Manolis tabloda sert görünüyor ama gerçekte çok iyimser. Ninesi Elpida kısa boylu, zayıf ama karakteri güçlü. Küçük Mirto dedesine benziyor, bıyığı hariç. Ressam Argiro da karakterin gözlerde ve gülümsemede olduğunu söylüyor. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 174.18,
+   "lang": "el",
+   "say": "Τη λένε Αργυρώ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 178.81,
+   "lang": "el",
+   "say": "Έχει δυνατό χαρακτήρα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 184.96,
+   "lang": "el",
+   "say": "Μοιάζει με τον παππού της.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 192.87,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Yunancada isim neredeyse hep artikelle gelir. Kişi adı da: ο Μανόλης, η Στέλλα. Ama meslek ya da milliyet söylerken artikel koymazsın: Είναι φοιτήτρια. Mert, sen ne yapardın?",
+   "who": "ada"
+  },
+  {
+   "t": 208.23,
+   "lang": "tr",
+   "say": "Ben hepsine koyardım. Στέλλα είναι φοιτήτρια. Ya da η φοιτήτρια.",
+   "who": "mert"
+  },
+  {
+   "t": 213.16,
+   "lang": "tr",
+   "say": "Birincisi ters: ad artikel ister. Doğrusu η Στέλλα είναι φοιτήτρια. İkincisi de yanlış: meslekten önce artikel yok.",
+   "who": "ada"
+  },
+  {
+   "t": 223.37,
+   "lang": "el",
+   "say": "Η Στέλλα είναι φοιτήτρια. Η Αργυρώ είναι ζωγράφος.",
+   "who": "katerina"
+  },
+  {
+   "t": 236.46,
+   "lang": "tr",
+   "say": "Belli bir kişiyi gösteriyorsan artikel gelir: Είναι ο παππούς μου. Sıfatla nitelersen ένας ya da μια gelir. Ama birine seslenirken ve «adı» derken artikel yok.",
+   "who": "ada"
+  },
+  {
+   "t": 251.07,
+   "lang": "el",
+   "say": "Είναι ένας πολύ αισιόδοξος άνθρωπος. Τη λένε Αργυρώ. Νίκο, ποιος είναι ο ζωγράφος;",
+   "who": "katerina"
+  },
+  {
+   "t": 260.99,
+   "lang": "tr",
+   "say": "İkinci nokta. Türkçede «İrini'nin kızı» dersin. Yunancada sıra ters: önce kız, sonra İrini. Ve İrini -in hâline girer: η κόρη της Ειρήνης. Mert, denesene. Σήφης'in şapkası?",
+   "who": "ada"
+  },
+  {
+   "t": 276.67,
+   "lang": "tr",
+   "say": "Το καπέλο του Σήφης.",
+   "who": "mert"
+  },
+  {
+   "t": 278.23,
+   "lang": "tr",
+   "say": "Neredeyse. Eril -ης, -ας, -ος ile biten isimler tekilde -in hâlinde sondaki ς'yi atar. Doğrusu το καπέλο του Σήφη.",
+   "who": "ada"
+  },
+  {
+   "t": 293.17,
+   "lang": "el",
+   "say": "Η κόρη της θείας Ειρήνης. Το καπέλο του Σήφη. Η εγγονή του Σήφη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 314.46,
+   "lang": "tr",
+   "say": "Yaş da -in hâliyle söylenir: χρονών. Mirto dört yaşında, dedesi seksen üç.",
+   "who": "ada"
+  },
+  {
+   "t": 321.01,
+   "lang": "el",
+   "say": "Η Μυρτώ είναι τεσσάρων χρονών. Ο παππούς είναι ογδόντα τριών χρονών. Δέκα χρονών είναι το παιδί στη φωτογραφία.",
+   "who": "katerina"
+  },
+  {
+   "t": 332.19,
+   "lang": "tr",
+   "say": "Üçüncü nokta, Nikos'un dedesinin arkadaşları. Hepsi ψαράδες. Tekilde ο ψαράς, çoğulda araya bir delta giriyor. Aynı şey ο παππούς için: οι παππούδες. Mert, iki dede nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "t": 348.93,
+   "lang": "tr",
+   "say": "Δύο παππούς. Sayı yeter, çoğul eki gerekmez.",
+   "who": "mert"
+  },
+  {
+   "t": 352.75,
+   "lang": "tr",
+   "say": "Türkçedeki gibi düşündün, ama burada sayıdan sonra isim çoğul gelir. Doğrusu δύο παππούδες. Her -ας ya da -ης ismi delta almaz: οι φοιτητές, οι γείτονες. Yeni bir isim öğrenirken çoğulunu da öğren.",
+   "who": "ada"
+  },
+  {
+   "t": 369.57,
+   "lang": "el",
+   "say": "Οι ψαράδες. Οι παππούδες. Οι καφετζήδες. Οι φοιτητές.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 392.7,
+   "lang": "tr",
+   "say": "Sıfat da isme uyar: cinsiyete, sayıya, hâle. Ama isimdeki delta'yı kopyalamaz. Karışık bir grupta, kadın ve erkek bir arada, sıfat eril çoğul olur.",
+   "who": "ada"
+  },
+  {
+   "t": 404.3,
+   "lang": "el",
+   "say": "Οι ήσυχοι παππούδες. Η Στέλλα είναι ψηλή. Ο Νίκος και η Στέλλα είναι αισιόδοξοι.",
+   "who": "katerina"
+  },
+  {
+   "t": 413.36,
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Adı Argiro.»",
+   "who": "ada"
+  },
+  {
+   "t": 423.98,
+   "lang": "el",
+   "say": "Τη λένε Αργυρώ.",
+   "who": "mert"
+  },
+  {
+   "t": 425.25,
+   "lang": "el",
+   "say": "Τη λένε Αργυρώ.",
+   "who": "katerina"
+  },
+  {
+   "t": 429.03,
+   "lang": "tr",
+   "say": "İkinci: «Stella, İrini Teyze'nin kızı.»",
+   "who": "ada"
+  },
+  {
+   "t": 436.45,
+   "lang": "tr",
+   "say": "Η Στέλλα είναι η κόρη του Ειρήνης.",
+   "who": "mert"
+  },
+  {
+   "t": 438.67,
+   "lang": "tr",
+   "say": "Kız Ειρήνη, yani dişil. O zaman artikel de dişil: της Ειρήνης. Bir daha dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 446.84,
+   "lang": "el",
+   "say": "Η Στέλλα είναι η κόρη της θείας Ειρήνης.",
+   "who": "katerina"
+  },
+  {
+   "t": 454.35,
+   "lang": "tr",
+   "say": "Üçüncü: «Dedem seksen üç yaşında.»",
+   "who": "ada"
+  },
+  {
+   "t": 462.15,
+   "lang": "el",
+   "say": "Ο παππούς μου είναι ογδόντα τριών χρονών.",
+   "who": "katerina"
+  },
+  {
+   "t": 470.4,
+   "lang": "tr",
+   "say": "Dördüncü: «Kahveci bütün müşterilerin kahvesini ezbere bilir.»",
+   "who": "ada"
+  },
+  {
+   "t": 479.94,
+   "lang": "el",
+   "say": "Ο καφετζής ξέρει απ' έξω τους καφέδες όλων των πελατών.",
+   "who": "katerina"
+  },
+  {
+   "t": 490.53,
+   "lang": "tr",
+   "say": "Beşinci: «Ninem kısa boylu ve zayıf.»",
+   "who": "ada"
+  },
+  {
+   "t": 498.76,
+   "lang": "el",
+   "say": "Η γιαγιά μου είναι κοντή και αδύνατη.",
+   "who": "katerina"
+  },
+  {
+   "t": 507.28,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina tekili söylüyor, Mert çoğulunu buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 513.87,
+   "lang": "el",
+   "say": "ο ψαράς",
+   "who": "katerina"
+  },
+  {
+   "t": 518.79,
+   "lang": "el",
+   "say": "οι ψαράδες",
+   "who": "mert"
+  },
+  {
+   "t": 520.08,
+   "lang": "el",
+   "say": "ο παππούς",
+   "who": "katerina"
+  },
+  {
+   "t": 525.15,
+   "lang": "el",
+   "say": "οι παππούδες",
+   "who": "mert"
+  },
+  {
+   "t": 526.36,
+   "lang": "el",
+   "say": "ο φοιτητής",
+   "who": "katerina"
+  },
+  {
+   "t": 531.41,
+   "lang": "tr",
+   "say": "Οι φοιτητήδες. Hımm, yoksa tuzak mı?",
+   "who": "mert"
+  },
+  {
+   "t": 535.68,
+   "lang": "tr",
+   "say": "Tuzak. Delta her isimde yok. Doğrusu:",
+   "who": "ada"
+  },
+  {
+   "t": 540.36,
+   "lang": "el",
+   "say": "οι φοιτητές",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 546.27,
+   "lang": "tr",
+   "say": "Açılış sahnesini bir daha dinle. Bu sefer artikelin nerede olup nerede olmadığını duy.",
+   "who": "ada"
+  },
+  {
+   "t": 553.01,
+   "lang": "el",
+   "say": "Η ψηλή κοπέλα με τα ξανθά μαλλιά ποια είναι;",
+   "who": "tzan"
+  },
+  {
+   "t": 555.98,
+   "lang": "el",
+   "say": "Η Στέλλα, η κόρη της θείας Ειρήνης. Είναι φοιτήτρια στο Ηράκλειο.",
+   "who": "nikos"
+  },
+  {
+   "t": 561.35,
+   "lang": "el",
+   "say": "Μοιάζει στη μητέρα της;",
+   "who": "tzan"
+  },
+  {
+   "t": 563.06,
+   "lang": "el",
+   "say": "Στην εμφάνιση όχι, γιατί η θεία μου είναι κοντή και μελαχρινή. Στην προσωπικότητα όμως ναι: είναι και οι δύο πολύ ευγενικές.",
+   "who": "nikos"
+  },
+  {
+   "t": 574.14,
+   "lang": "tr",
+   "say": "Köşemizde tanıdık bir ek var. Argiro'nun tablolarında bir kahveci var: καφετζής. Sondaki parça Türkçedeki -ci ekinden geliyor.",
+   "who": "ada"
+  },
+  {
+   "t": 583.84,
+   "lang": "tr",
+   "say": "Başka örnek var mı?",
+   "who": "mert"
+  },
+  {
+   "t": 585.34,
+   "lang": "tr",
+   "say": "Var: ταξιτζής, taksici. Μπογιατζής, boyacı. Çoğulları -τζήδες oluyor. Bir de μανάβης var, manav, ona da tanıdık gelecek.",
+   "who": "ada"
+  },
+  {
+   "t": 598.22,
+   "lang": "tr",
+   "say": "Sahnede Can da şaka yapıyor: İzmir'de kahveciler bütün mahallenin haberlerini bilir diyor.",
+   "who": "mert"
+  },
+  {
+   "t": 603.84,
+   "lang": "tr",
+   "say": "Evet, Nikos da «burada da!» diye cevap veriyor. Sonuçta kahvehane bir haber merkezi.",
+   "who": "ada"
+  },
+  {
+   "t": 612.23,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina sergiyi bir hikâye gibi anlatacak. Anlamadığın yerde takılma, sadece dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 620.94,
+   "lang": "el",
+   "say": "Ο Νίκος και ο φίλος του ο Τζαν είναι σε μια μικρή γκαλερί στα Χανιά. Ο Τζαν είναι από τη Σμύρνη. Οι πίνακες είναι πορτρέτα. Τη ζωγράφο τη λένε Αργυρώ. Πολλά πρόσωπα είναι συγγενείς και γείτονες του Νίκου.",
+   "who": "katerina"
+  },
+  {
+   "t": 637.11,
+   "lang": "el",
+   "say": "Πρώτα βλέπουν τους συγγενείς. Ο παππούς του Νίκου, ο Μανόλης, έχει άσπρο μουστάκι και μοιάζει αυστηρός, αλλά είναι ένας πολύ αισιόδοξος άνθρωπος. Η γιαγιά Ελπίδα είναι κοντή και αδύνατη, αλλά έχει δυνατό χαρακτήρα. Η Στέλλα είναι ψηλή και μοιάζει στη μητέρα της στην προσωπικότητα.",
+   "who": "katerina"
+  },
+  {
+   "t": 658.09,
+   "lang": "el",
+   "say": "Μετά βλέπουν τους γείτονες. Ο Σήφης είναι ψαράς και κάθε πρωί βγαίνει στη θάλασσα με τη βάρκα του. Την Κυριακή πίνει καφέ στο καφενείο. Η μικρή Μυρτώ, η εγγονή του, είναι τεσσάρων χρονών. Στο τέλος ο Τζαν γνωρίζει τη ζωγράφο και της λέει ότι τα μάτια των ανθρώπων στους πίνακες είναι πολύ ζωντανά.",
+   "who": "katerina"
+  },
+  {
+   "t": 684.86,
+   "lang": "tr",
+   "say": "Gelecek bölümde Atina'da ocak indirimlerindeyiz. Selin ile Fotis bir palto arıyor: Selin indirimlere bayılıyor, Fotis ise sadece düşük fiyatları seviyor.",
+   "who": "ada"
+  },
+  {
+   "t": 695.39,
+   "lang": "tr",
+   "say": "Fotis benim gibi düşünüyor demek ki.",
+   "who": "mert"
+  },
+  {
+   "t": 697.6,
+   "lang": "tr",
+   "say": "Ödevin kolay: aile fotoğraflarından birine bak ve o kişiyi üç cümleyle anlat. Görüşmek üzere!",
+   "who": "ada"
+  },
+  {
+   "t": 706.13,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 710.99,
+   "lang": "el",
+   "say": "Η Αργυρώ είναι ζωγράφος.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 717.87,
+   "lang": "el",
+   "say": "Η κόρη της θείας Ειρήνης είναι φοιτήτρια.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 728.87,
+   "lang": "el",
+   "say": "Ο παππούς μου είναι ογδόντα τριών χρονών.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 739.96,
+   "lang": "el",
+   "say": "Οι φίλοι του είναι όλοι ψαράδες.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 747.57,
+   "lang": "el",
+   "say": "Μοιάζει με τον παππού της.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 753.88,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "tzan": {
+   "name": "Τζαν",
+   "voice": "Zubenelgenubi"
+  },
+  "nikos": {
+   "name": "Νίκος",
+   "voice": "Rasalgethi"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "argyro": {
+   "name": "Αργυρώ",
+   "voice": "Kore"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

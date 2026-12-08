@@ -1,0 +1,702 @@
+{
+ "id": "b1.b1-08.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b1",
+ "stage": "b1-08",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 8: Olimpos mu, Halkidiki mi? Hava durumu ve hafta sonu planları",
+  "en": "B1 · 8: Olympus or Halkidiki? The weather and weekend plans"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b1/lessons/b1-08"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "myrto",
+   "name": "Μυρτώ",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "26",
+   "manner": "friendly, organised, the one who makes the phone calls"
+  },
+  {
+   "id": "stelios",
+   "name": "Στέλιος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "28",
+   "manner": "enthusiastic, easy-going, loves the mountains"
+  },
+  {
+   "id": "foteini",
+   "name": "Φωτεινή",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "27",
+   "manner": "calm, careful, reads the forecast"
+  },
+  {
+   "id": "emre",
+   "name": "Εμρέ",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "25",
+   "manner": "from Edirne, a little nervous about the climb, speaks Greek with a slight accent"
+  },
+  {
+   "id": "ekfonitis",
+   "name": "Εκφωνητής",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "45",
+   "manner": "radio announcer, even, clear, professional"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Και αν μας πιάσει καταιγίδα; Τι θα κάνουμε;",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Αν δούμε μαύρα σύννεφα, θα γυρίσουμε στο καταφύγιο. Άμα βρέξει λίγο, δεν θα πάθουμε τίποτα.",
+   "who": "stelios"
+  },
+  {
+   "lang": "tr",
+   "say": "Dikkat ettin mi? Stelios «eğer bulut görürsek» derken αν δούμε diyor, ama sonuç cümlesinde θα var. Peki neden αν'dan sonra θα yok? Bugün bunu çözüyoruz.",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün hava durumundan konuşuyoruz: yarın ne olacak, yağmur yağarsa ne yapacağız, hafta sonu nereye gidiyoruz.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Hafta sonu planım hep aynı: evde kalmak. Ama bu bölümde hava hiç bahane olmayacak galiba.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Selanik'te sıcak bir temmuz var. Mirto, Stelios, Fotini ve Edirneli Emre Olimpos Dağı'na çıkmak istiyor. Bakalım plan tutacak mı.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Λοιπόν, παιδιά, τι θα κάνουμε το Σαββατοκύριακο; Θα μείνουμε πάλι στην πόλη με αυτόν τον καύσωνα;",
+   "who": "myrto"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι βέβαια! Ας πάμε στον Όλυμπο. Θα κάνουμε πεζοπορία, θα κοιμηθούμε στο καταφύγιο και την Κυριακή θα ανέβουμε στην κορυφή.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Στην κορυφή; Εγώ χθες ανέβηκα τις σκάλες στην Άνω Πόλη και κουράστηκα!",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν θα κουραστείς. Θα πάμε σιγά σιγά και εκεί πάνω θα βρούμε δροσιά.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Φωτεινή, τι λέει η πρόγνωση;",
+   "who": "myrto"
+  },
+  {
+   "lang": "el",
+   "say": "Το Σάββατο θα είναι μια ηλιόλουστη μέρα. Την Κυριακή όμως μπορεί να βρέξει το απόγευμα.",
+   "who": "foteini"
+  },
+  {
+   "lang": "el",
+   "say": "Και αν μας πιάσει καταιγίδα; Τι θα κάνουμε;",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Αν δούμε μαύρα σύννεφα, θα γυρίσουμε στο καταφύγιο. Άμα βρέξει λίγο, δεν θα πάθουμε τίποτα.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Και πώς θα πάμε μέχρι εκεί; Έχει κανείς αυτοκίνητο;",
+   "who": "myrto"
+  },
+  {
+   "lang": "el",
+   "say": "Κάποιος θα βρεθεί! Θα ρωτήσω τον γείτονά μου, τον Χάρη.",
+   "who": "stelios"
+  },
+  {
+   "lang": "tr",
+   "say": "Cuma öğleden sonra radyoda hava tahmini yine değişmiş.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Και τώρα ο καιρός για το Σαββατοκύριακο. Αύριο ο καύσωνας θα συνεχιστεί. Στη Θεσσαλονίκη η θερμοκρασία θα φτάσει τους τριάντα εννέα βαθμούς, με πολλή υγρασία. Από το μεσημέρι θα εμφανιστούν νεφώσεις στα ορεινά. Στον Όλυμπο θα έχουμε ισχυρές καταιγίδες και δυνατούς ανέμους. Στη Χαλκιδική δεν θα βρέξει καθόλου.",
+   "who": "ekfonitis"
+  },
+  {
+   "lang": "el",
+   "say": "Ακούσατε την πρόγνωση; Ο καιρός θα χαλάσει από αύριο το μεσημέρι!",
+   "who": "foteini"
+  },
+  {
+   "lang": "el",
+   "say": "Τηλεφώνησα στο καταφύγιο. Μου είπαν ότι με αυτόν τον καιρό δεν ανεβαίνει κανείς.",
+   "who": "myrto"
+  },
+  {
+   "lang": "el",
+   "say": "Κρίμα… Θα αναβάλουμε την πεζοπορία, λοιπόν. Αλλά κάπου πρέπει να πάμε!",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Τι λέτε να πάμε στη Χαλκιδική; Μια μέρα στην παραλία.",
+   "who": "foteini"
+  },
+  {
+   "lang": "el",
+   "say": "Ναι! Θα κολυμπήσουμε, θα φάμε ψαράκι και θα ξεκουραστούμε.",
+   "who": "myrto"
+  },
+  {
+   "lang": "el",
+   "say": "Στις εφτά, έξω από το σπίτι μου. Αν δεν σηκωθείς, Εμρέ, θα σε ξυπνήσουμε εμείς. Βάλε ξυπνητήρι!",
+   "who": "stelios"
+  },
+  {
+   "lang": "tr",
+   "say": "Dağ planı yağmura yenildi. Radyo Olimpos'ta şiddetli fırtına, Halkidiki'de hiç yağmur olmayacak diyor. Arkadaşlar da deniz kenarında bir gün geçirmeye karar veriyor. Emre de sabah yedide kalkacak, ya da onu uyandıracaklar.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümleyi yavaşça dinle. Sen de arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αύριο θα βρέξει στα βουνά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Αν δούμε μαύρα σύννεφα, θα γυρίσουμε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Θα κολυμπήσουμε και θα φάμε ψαράκι.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Bir kez olacak olan: θα βρέξει"
+  },
+  {
+   "lang": "tr",
+   "say": "İlk nokta. Mert, βρέχει, yağmur yağıyor. Yarın yağacak demek için ne yaparsın?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Sadece θα koyarım, θα βρέχει.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Θα doğru, ama fiil değişmeli. Gelecekte bir kez olacak, bütün olarak düşündüğün bir iş için θα'dan sonra gövde değişir. Βρέχει, θα βρέξει. Γράφω, θα γράψω. Κλείνω, θα κλείσω. Τηλεφωνώ, θα τηλεφωνήσω. Bu gövdeyi να'dan sonra da görmüştün: να γράψω, θα γράψω.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "θα γράψω, θα κλείσω, θα τηλεφωνήσω, θα βρέξει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de sık kullanılan düzensizler var. Λέω, θα πω. Βλέπω, θα δω. Τρώω, θα φάω. Έρχομαι, θα έρθω. Βρίσκω, θα βρω. Στέλνω, θα στείλω.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θα πω, θα δω, θα φάω, θα έρθω, θα βρω, θα στείλω.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Olmak ve sahip olmak, yani είμαι ve έχω, gövde değiştirmez: θα είμαι, θα έχει, θα κάνει ζέστη. -ομαι fiilleri de -θ- ya da -τ- alır: κοιμάμαι, θα κοιμηθώ; σηκώνομαι, θα σηκωθώ; κουράζομαι, θα κουραστώ; συναντιέμαι, θα συναντηθώ.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θα κοιμηθώ νωρίς. Θα σηκωθώ στις έξι. Πού θα συναντηθούμε το Σάββατο;",
+   "who": "katerina"
+  },
+  {
+   "part": "Αν βρέξει: θα yok"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta açılıştaki soru. Türkçede «yağmur yağarsa» diyoruz, tek bir ek var. Mert, αν ile nasıl söylerdin?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "İkisi de gelecek ya, θα'yı da koyarım. Αν θα βρέξει, θα μείνουμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Tam tuzak burada. Αν'dan sonra θα hiç gelmez. Αν βρέξει, θα μείνουμε. Gelecek zaman gövdesi var ama θα yok. Türkçedeki -se, -sa ekinin işini αν yapıyor. Günlük konuşmada άμα da diyebilirsin.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αν βρέξει, θα μείνουμε εδώ. Άμα φυσήξει πολύ, δεν θα κολυμπήσουμε. Θα μείνουμε εδώ, αν βρέξει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Bir şey daha. Bir kez olacak olay için αν'dan sonra bu gövde gelir. Ama genel bir durum ya da şu anki hâl için şimdiki zaman gelir: αν θέλεις, αν έχεις χρόνο. Sonuçta θα, emir ya da şimdiki zaman olabilir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αν έχεις χρόνο, έλα μαζί μας. Αν δεν σταματήσει η βροχή, θα αναβάλουμε την εκδρομή.",
+   "who": "katerina"
+  },
+  {
+   "part": "Κάποιος mu, κανείς mi?"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta. Stelios diyor ki: Κάποιος θα βρεθεί, yani biri çıkar. Mert, olumsuzda ne olur? «Kimse gelmedi.»",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Fiil olumlu, kimse zaten olumsuz: Κανείς ήρθε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede de «kimse gelmedi» dersin, fiil olumsuz. Yunancada δεν hâlâ yerinde durur: Δεν ήρθε κανείς. Yani κανείς, τίποτα, πουθενά, ποτέ yanına her zaman δεν alır. Olumlu karşılıkları: κάποιος biri, κάτι bir şey, κάπου bir yerde, κάποτε bir zaman.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν ήρθε κανείς. Δεν είδα τίποτα. Δεν πήγα πουθενά. Δεν έβρεξε καθόλου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Soruda ise bu kelimeler «herhangi» anlamında olumlu çalışır. Έχει κανείς αυτοκίνητο; yani arabası olan var mı? Tek başına cevapta ise olumsuzdur: Τι είδες; Τίποτα.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχει κανείς αυτοκίνητο; Τι είδες; Τίποτα.",
+   "who": "katerina"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Yarın dağlarda yağmur yağacak.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Αύριο θα βρέξει στα βουνά.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Αύριο θα βρέξει στα βουνά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Çok rüzgâr çıkarsa yüzmeyeceğiz.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Αν θα φυσήξει πολύ, δεν θα κολυμπήσουμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Αν'dan sonra θα yok. Αν ya da άμα, hemen gövde.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Άμα φυσήξει πολύ, δεν θα κολυμπήσουμε.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Bu akşam erken yatacağım, çünkü yarın altıda kalkacağım.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Απόψε θα κοιμήθω νωρίς, γιατί αύριο θα σηκώσω στις έξι.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İkisi de -ομαι fiili: θα κοιμηθώ, θα σηκωθώ.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Απόψε θα κοιμηθώ νωρίς, γιατί αύριο θα σηκωθώ στις έξι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Bu sıcakta öğlen kimse dışarı çıkmıyor.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Με αυτή τη ζέστη κανείς δεν βγαίνει έξω το μεσημέρι.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Με αυτή τη ζέστη κανείς δεν βγαίνει έξω το μεσημέρι.",
+   "who": "katerina"
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, şimdi Türkçe konuşanların en sevdiği hatayı yap, ben düzelteyim.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Arabayı alacağım. Θα πάρω το. Türkçede ek hep sonda olduğu için ben de zamiri sona koydum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede ek sonda ama Yunancada kısa zamir θα ile fiilin arasına girer: θα το πάρω. Olumsuzda δεν her zaman en önde: δεν θα το πάρω.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θα το πάρω. Δεν θα το πάρω. Θα σου το στείλω.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gövde oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina şimdiki zamanı söylüyor, Mert gelecek gövdesini buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "βλέπω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Θα βλέψω.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır, düzensiz. Θα δω.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "τρώω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Θα φάω.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "στέλνω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Θα στείλω.",
+   "who": "mert"
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Planın değiştiği sahne bir daha. Bu sefer θα biçimlerini say.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κρίμα… Θα αναβάλουμε την πεζοπορία, λοιπόν. Αλλά κάπου πρέπει να πάμε!",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Τι λέτε να πάμε στη Χαλκιδική; Μια μέρα στην παραλία.",
+   "who": "foteini"
+  },
+  {
+   "lang": "el",
+   "say": "Στις εφτά, έξω από το σπίτι μου. Αν δεν σηκωθείς, θα σε ξυπνήσουμε εμείς. Βάλε ξυπνητήρι!",
+   "who": "stelios"
+  },
+  {
+   "part": "Köşe: sınavda μπορεί να"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde sınav ipucu var. Sınavda hava tahmini ya da hafta sonu etkinlik ilanı okuyup cümleleri ΣΩΣΤΟ ya da ΛΑΘΟΣ diye işaretliyorsun.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Tahminde «yağmur yağabilir» yazıyor, ben de «yağacak» diye işaretlersem?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Tuzak orada. Μπορεί να βρέξει, belki yağar demek. Θα βρέξει ise kesin. İkisi aynı şey değil. Καθόλου, μόνο, παντού, αν gibi küçük kelimelere de dikkat et. Önce cümleleri oku, sonra metinde günü ve saati bul.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μπορεί να βρέξει το απόγευμα. Αύριο θα βρέξει στα βουνά.",
+   "who": "katerina"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina dört arkadaşın hafta sonunu sana kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ένα καλοκαίρι, στη Θεσσαλονίκη, έκανε μεγάλη ζέστη. Η Μυρτώ, ο Στέλιος, η Φωτεινή και ο Εμρέ ήθελαν να φύγουν από την πόλη. Ο Στέλιος είπε: ας πάμε στον Όλυμπο. Θα κάνουμε πεζοπορία και θα κοιμηθούμε στο καταφύγιο. Ο Εμρέ φοβήθηκε λίγο, αλλά ο Στέλιος του είπε: δεν θα κουραστείς, θα πάμε σιγά σιγά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Την Παρασκευή η Φωτεινή άκουσε την πρόγνωση του καιρού. Στον Όλυμπο θα έχει ισχυρές καταιγίδες, είπε ο εκφωνητής. Η Μυρτώ τηλεφώνησε στο καταφύγιο, και της είπαν ότι με αυτόν τον καιρό δεν ανεβαίνει κανείς. Ο Στέλιος είπε: κρίμα. Αλλά οι φίλοι δεν έμειναν στο σπίτι.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Η Φωτεινή είπε: τι λέτε να πάμε στη Χαλκιδική; Εκεί δεν θα βρέξει καθόλου. Ο Στέλιος μίλησε με τον γείτονά του, τον Χάρη, και εκείνος θα τους πάει με το αυτοκίνητό του. Έτσι το Σάββατο η παρέα πήγε στην παραλία. Κολύμπησαν, έφαγαν ψαράκι και ξεκουράστηκαν.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Rodos'tayız. Büyük bir orman yangınından bir hafta sonra yerel radyo üç konuk çağırıyor: geri dönüşüm gönüllüsü Elpida, otel sahibi Stelios ve emekli itfaiyeci Manolis. Dinleyiciler telefonla soru soruyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Radyoya telefon edip ne soracağımı bile bilmiyorum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Orada herkes bir söz veriyor: bundan sonra daha yeşil yaşayacağız. Gelecek zamanın başka bir yüzünü göreceğiz. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αύριο θα βρέξει στα βουνά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Αν βρέξει, θα μείνουμε εδώ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Δεν ήρθε κανείς.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Απόψε θα κοιμηθώ νωρίς.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Πού θα συναντηθούμε το Σάββατο;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

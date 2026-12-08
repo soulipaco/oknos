@@ -1,0 +1,730 @@
+{
+ "id": "b2.b2-04.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 4: Herkese bir çatı: kira, yurt ve iki ayrı gelecek zaman",
+  "en": "B2 · 4: A roof for everyone: rent, student halls and two kinds of future"
+ },
+ "curriculum": "oknos-b2",
+ "stage": "b2-04",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:24:17",
+ "seconds": 887.5,
+ "script": "1a9e0fbb5572",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 31.75,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 63.87,
+   "title": "Sahne"
+  },
+  {
+   "t": 193.44,
+   "title": "Bir kere mi, sürekli mi?"
+  },
+  {
+   "t": 331.74,
+   "title": "Şimdiki zaman her zaman şimdi değil"
+  },
+  {
+   "t": 399.05,
+   "title": "Zamir fiilin önünde"
+  },
+  {
+   "t": 482.0,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 582.3,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 625.65,
+   "title": "Bir kere mi, sürekli mi oyunu"
+  },
+  {
+   "t": 658.08,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 691.73,
+   "title": "Köşe: ocak ve misafir"
+  },
+  {
+   "t": 726.05,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 794.76,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 813.27,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Γραφείο Στέγασης, καλημέρα σας.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 5.36,
+   "lang": "el",
+   "say": "Καλημέρα σας. Περιμένω απάντηση για την εστία εδώ και τρεις εβδομάδες.",
+   "who": "maria"
+  },
+  {
+   "t": 11.05,
+   "lang": "el",
+   "say": "Τα αποτελέσματα θα ανακοινωθούν την Παρασκευή.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 14.78,
+   "lang": "tr",
+   "say": "Bir şey dikkatini çekti mi? Maria «üç haftadır bekliyorum» diyor ve fiil şimdiki zamanda: περιμένω. Memur ise «açıklanacak» diyor: θα ανακοινωθούν. Yunancada gelecek bir tane değil, iki tane. Hangisi ne zaman?",
+   "who": "ada"
+  },
+  {
+   "t": 31.75,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün bir çatı arıyoruz: kira, yurt, belediye programı, bir de resmî şikâyet yazısı.",
+   "who": "ada"
+  },
+  {
+   "t": 39.88,
+   "lang": "tr",
+   "say": "Ben Mert. Çatım var ama kirası beni üzüyor.",
+   "who": "mert"
+  },
+  {
+   "t": 43.02,
+   "lang": "tr",
+   "say": "O zaman doğru bölümdesin. Bugün plan yapacak, tahmin yürütecek, öğüt verecek, bir ofisi telefonla arayacaksın. Hepsinin ortak noktası gelecek zaman. Patras'tayız, üniversitenin barınma ofisindeyiz. Maria yurt için cevap bekliyor ve memur ona umut vermiyor.",
+   "who": "ada"
+  },
+  {
+   "t": 63.87,
+   "lang": "el",
+   "say": "Γραφείο Στέγασης, καλημέρα σας.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 66.22,
+   "lang": "el",
+   "say": "Καλημέρα σας. Λέγομαι Μαρία Αντωνίου και είμαι πρωτοετής στο Φυσικό. Θα ήθελα να μιλήσω με την κυρία Ζέρβα.",
+   "who": "maria"
+  },
+  {
+   "t": 75.56,
+   "lang": "el",
+   "say": "Περιμένετε στη γραμμή, παρακαλώ… Λυπάμαι, η κυρία Ζέρβα έχει συνάντηση. Θέλετε να αφήσετε μήνυμα ή μπορώ να σας βοηθήσω εγώ;",
+   "who": "ypallilos"
+  },
+  {
+   "t": 85.81,
+   "lang": "el",
+   "say": "Περιμένω απάντηση για την εστία εδώ και τρεις εβδομάδες.",
+   "who": "maria"
+  },
+  {
+   "t": 89.78,
+   "lang": "el",
+   "say": "Τα αποτελέσματα θα ανακοινωθούν την Παρασκευή. Θα τα βρείτε στην ιστοσελίδα μας.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 96.0,
+   "lang": "el",
+   "say": "Θα πάρω θέση, τι λέτε;",
+   "who": "maria"
+  },
+  {
+   "t": 97.87,
+   "lang": "el",
+   "say": "Δεν μπορώ να σας το υποσχεθώ. Οι αιτήσεις είναι πολλές, οπότε μάλλον θα μπείτε στη λίστα αναμονής.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 105.74,
+   "lang": "el",
+   "say": "Και ως τότε; Με τέτοια ενοίκια δεν θα μπορώ να πληρώνω σπίτι κάθε μήνα.",
+   "who": "maria"
+  },
+  {
+   "t": 111.82,
+   "lang": "el",
+   "say": "Σας καταλαβαίνω. Καλό θα ήταν να ρωτήσετε και στον δήμο. Ο δήμος ξεκινάει ένα νέο πρόγραμμα: άδεια δημοτικά κτίρια θα γίνουν διαμερίσματα με προσιτό ενοίκιο.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 124.75,
+   "lang": "el",
+   "say": "Πότε θα είναι έτοιμα;",
+   "who": "maria"
+  },
+  {
+   "t": 126.58,
+   "lang": "el",
+   "say": "Τα πρώτα κλειδιά θα δοθούν του χρόνου. Εκεί θα στεγάζονται φοιτητές και οικογένειες με χαμηλό εισόδημα.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 134.65,
+   "lang": "el",
+   "say": "Υπάρχουν προϋποθέσεις;",
+   "who": "maria"
+  },
+  {
+   "t": 136.36,
+   "lang": "el",
+   "say": "Βέβαια. Θα χρειαστείτε βεβαίωση σπουδών και το εκκαθαριστικό των γονιών σας. Τη λίστα με τα δικαιολογητικά θα σας τη στείλω σήμερα.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 147.53,
+   "lang": "tr",
+   "say": "Özet: Maria yurt sonucunu bekliyor, büyük ihtimalle bekleme listesine girecek. Memur belediyenin yeni programını öneriyor: boş binalar uygun kiralı dairelere dönüşecek. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 163.33,
+   "lang": "el",
+   "say": "Καλό θα ήταν να ρωτήσετε και στον δήμο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 171.29,
+   "lang": "el",
+   "say": "Τα πρώτα κλειδιά θα δοθούν του χρόνου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 180.51,
+   "lang": "el",
+   "say": "Τη λίστα με τα δικαιολογητικά θα σας τη στείλω σήμερα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 193.44,
+   "lang": "tr",
+   "say": "Türkçede «ev arayacağım» tek biçim. Mert, «Yarın ilanlara bakacağım» ile «Bütün ay ev arayacağım» sence aynı mı?",
+   "who": "ada"
+  },
+  {
+   "t": 201.85,
+   "lang": "tr",
+   "say": "Aynı bence. İkisinde de -ecek var. İkisine de θα ψάξω derim.",
+   "who": "mert"
+  },
+  {
+   "t": 207.56,
+   "lang": "tr",
+   "say": "Yarın için tamam. Bütün ay için olmaz. Şöyle düşün: θα ψάξω, başı sonu belli tek bir iş. θα ψάχνω, süren ya da tekrar eden iş. Yanında «her gün», «bütün ay», «ekimden beri» görürsen şimdiki zaman gövdesi. «Yarın», «cuma günü», «beşe kadar» görürsen αόριστος gövdesi.",
+   "who": "ada"
+  },
+  {
+   "t": 230.68,
+   "lang": "el",
+   "say": "Αύριο θα ψάξω στις αγγελίες. Όλο τον μήνα θα ψάχνω σπίτι.",
+   "who": "katerina"
+  },
+  {
+   "t": 247.14,
+   "lang": "tr",
+   "say": "Edilgende de aynı ayrım var. Bir kerelik biçim edilgen αόριστος gövdesinden gelir ve vurgu sona, ekin üstüne geçer. Sürekli biçim ise şimdiki zamanın aynısı.",
+   "who": "ada"
+  },
+  {
+   "t": 260.89,
+   "lang": "el",
+   "say": "Τον Σεπτέμβριο σαράντα φοιτητές θα στεγαστούν στο παλιό ξενοδοχείο. Στο κτίριο αυτό θα στεγάζονται κάθε χρόνο σαράντα φοιτητές.",
+   "who": "katerina"
+  },
+  {
+   "t": 272.08,
+   "lang": "tr",
+   "say": "Yani birincisi eylülde, bir kerede hepsi. İkincisi her yıl.",
+   "who": "mert"
+  },
+  {
+   "t": 276.36,
+   "lang": "tr",
+   "say": "Aynen. Bazı fiillerin bir kerelik geleceği de ezber. Geleceğim, θα έρθω. Bulunacak, θα βρεθεί. İhtiyacımız olacak, θα χρειαστούμε.",
+   "who": "ada"
+  },
+  {
+   "t": 288.52,
+   "lang": "tr",
+   "say": "βρίσκω ile βρίσκομαι'yi karıştırırım.",
+   "who": "mert"
+  },
+  {
+   "t": 291.99,
+   "lang": "tr",
+   "say": "Birincisi bulmak: θα βρω λύση, ben çözüm bulacağım. İkincisi bulunmak: θα βρεθεί λύση, çözüm bulunur, kimse özellikle uğraşmıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 303.62,
+   "lang": "el",
+   "say": "Θα έρθω στο κέντρο το Σάββατο. Μην ανησυχείς, θα βρεθεί λύση. Θα χρειαστούμε δύο φωτογραφίες και μια βεβαίωση.",
+   "who": "katerina"
+  },
+  {
+   "t": 331.74,
+   "lang": "tr",
+   "say": "Mert, Maria «Περιμένω εδώ και τρεις εβδομάδες» diyor. Türkçe nasıl söylerdin?",
+   "who": "ada"
+  },
+  {
+   "t": 339.04,
+   "lang": "tr",
+   "say": "Üç haftadır bekliyorum. Şimdiki zaman. Hâlâ bekliyor çünkü.",
+   "who": "mert"
+  },
+  {
+   "t": 343.1,
+   "lang": "tr",
+   "say": "İşte bu. Geçmişte başlayıp hâlâ süren şey, εδώ και ile birlikte şimdiki zamanda söylenir. İkinci kullanım plan ve program. Kesinse gelecekte de şimdiki zaman yeter, ama yanında bir zaman sözü olsun.",
+   "who": "ada"
+  },
+  {
+   "t": 358.81,
+   "lang": "el",
+   "say": "Αύριο υπογράφουμε. Την άλλη εβδομάδα μετακομίζω. Το γραφείο ανοίγει αύριο στις εννιά.",
+   "who": "katerina"
+  },
+  {
+   "t": 366.73,
+   "lang": "tr",
+   "say": "Türkçede «yarın taşınıyorum» dediğin gibi. Tahmin söylüyorsan ise θα ekle: τα ενοίκια θα ανέβουν. Üçüncü kullanım hikâye anlatmak. Thodoris, evini kaybeden bir adamı böyle anlatıyor. Geçmişi sanki gözünün önünde görüyor. Bu anlatıma girdiysen aynı zincirde geçmişe dönme.",
+   "who": "ada"
+  },
+  {
+   "t": 386.37,
+   "lang": "el",
+   "say": "Ξαφνικά η εταιρεία του κλείνει. Ψάχνει παντού, αλλά δεν βρίσκει τίποτα. Και ένα βράδυ γυρίζει και βλέπει καινούρια κλειδαριά στην πόρτα.",
+   "who": "thodoris"
+  },
+  {
+   "t": 399.05,
+   "lang": "tr",
+   "say": "Memur «Τη λίστα θα σας τη στείλω σήμερα» dedi. Mert, «Onu size yarın göndereceğiz» demek istesen?",
+   "who": "ada"
+  },
+  {
+   "t": 406.86,
+   "lang": "tr",
+   "say": "Türkçe sırayla giderim: θα στείλουμε σας το αύριο.",
+   "who": "mert"
+  },
+  {
+   "t": 409.8,
+   "lang": "tr",
+   "say": "Yunancada olmaz. Zayıf zamirler, yani σας, το, την, μου, σου, fiilin hemen önüne yapışır. θα, να, δεν, μην ise onlardan da önce durur. İki zamir varsa önce kime, sonra neyi.",
+   "who": "ada"
+  },
+  {
+   "t": 426.1,
+   "lang": "el",
+   "say": "Θα σας το στείλουμε αύριο. Δεν θα σας το στείλω. Θέλω να σας το στείλω.",
+   "who": "katerina"
+  },
+  {
+   "t": 444.07,
+   "lang": "tr",
+   "say": "Olumlu emirde tersi: zamir fiilden sonra gelir. Olumsuz emirde yine önce.",
+   "who": "ada"
+  },
+  {
+   "t": 450.24,
+   "lang": "el",
+   "say": "Στείλτε το. Μην το στείλετε.",
+   "who": "katerina"
+  },
+  {
+   "t": 453.87,
+   "lang": "tr",
+   "say": "Bir de nesneyi başa alırsan zamir onu tekrar eder. Türkçede bunu -yi eki yapıyor, Yunancada zamir.",
+   "who": "ada"
+  },
+  {
+   "t": 461.66,
+   "lang": "el",
+   "say": "Το συμβόλαιο το υπογράψαμε χθες. Τα δικαιολογητικά θα τα φέρω τη Δευτέρα.",
+   "who": "katerina"
+  },
+  {
+   "t": 468.12,
+   "lang": "tr",
+   "say": "Başa alınan nesne artikelsizse zamir gelmez. Maria'nın yazısında tam böyle geçiyor.",
+   "who": "ada"
+  },
+  {
+   "t": 475.12,
+   "lang": "el",
+   "say": "Απάντηση δεν πήρα.",
+   "who": "katerina"
+  },
+  {
+   "t": 482.0,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Yarın ilanlara bakacağım.»",
+   "who": "ada"
+  },
+  {
+   "t": 492.92,
+   "lang": "tr",
+   "say": "θα ψάχνω mu desem? Yok, yarın tek bir iş.",
+   "who": "mert"
+  },
+  {
+   "t": 496.47,
+   "lang": "tr",
+   "say": "Doğru, tek bir iş, o yüzden αόριστος gövdesi.",
+   "who": "ada"
+  },
+  {
+   "t": 501.33,
+   "lang": "el",
+   "say": "Αύριο θα ψάξω στις αγγελίες.",
+   "who": "katerina"
+  },
+  {
+   "t": 508.43,
+   "lang": "tr",
+   "say": "İkinci: «Her akşam seni arayacağım.»",
+   "who": "ada"
+  },
+  {
+   "t": 516.03,
+   "lang": "el",
+   "say": "Θα σου τηλεφωνώ κάθε βράδυ.",
+   "who": "mert"
+  },
+  {
+   "t": 518.29,
+   "lang": "tr",
+   "say": "Her akşam, yani sürekli. Mert bu sefer tuttu.",
+   "who": "ada"
+  },
+  {
+   "t": 522.65,
+   "lang": "el",
+   "say": "Θα σου τηλεφωνώ κάθε βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "t": 528.73,
+   "lang": "tr",
+   "say": "Üçüncü: «Onu size yarın göndereceğiz.»",
+   "who": "ada"
+  },
+  {
+   "t": 536.54,
+   "lang": "tr",
+   "say": "Θα σας το στείλουμε αύριο.",
+   "who": "mert"
+  },
+  {
+   "t": 538.55,
+   "lang": "tr",
+   "say": "Zamirler yerinde. Şimdi sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 541.84,
+   "lang": "el",
+   "say": "Θα σας το στείλουμε αύριο.",
+   "who": "katerina"
+  },
+  {
+   "t": 546.67,
+   "lang": "tr",
+   "say": "Dördüncü: «Cumartesi merkeze geleceğim.»",
+   "who": "ada"
+  },
+  {
+   "t": 554.44,
+   "lang": "tr",
+   "say": "Θα έρχομαι στο κέντρο το Σάββατο? Hmm, hayır, bir kerelik, θα έρθω.",
+   "who": "mert"
+  },
+  {
+   "t": 559.56,
+   "lang": "el",
+   "say": "Θα έρθω στο κέντρο το Σάββατο.",
+   "who": "katerina"
+  },
+  {
+   "t": 566.01,
+   "lang": "tr",
+   "say": "Beşinci: «Merak etme, bir çözüm bulunur.»",
+   "who": "ada"
+  },
+  {
+   "t": 573.91,
+   "lang": "el",
+   "say": "Μην ανησυχείς, θα βρεθεί λύση.",
+   "who": "katerina"
+  },
+  {
+   "t": 582.3,
+   "lang": "tr",
+   "say": "Şimdi Mert'in tipik iki hatası. Mert, yurda yerleşeceğim demek istiyorsun.",
+   "who": "ada"
+  },
+  {
+   "t": 588.27,
+   "lang": "tr",
+   "say": "Θα στεγάστω. Vurgu baştan geliyor, her zaman olduğu gibi.",
+   "who": "mert"
+  },
+  {
+   "t": 592.05,
+   "lang": "tr",
+   "say": "Edilgende vurgu ektedir: θα στεγαστώ, θα στεγαστείς, θα στεγαστούν. İkinci hata.",
+   "who": "ada"
+  },
+  {
+   "t": 598.92,
+   "lang": "tr",
+   "say": "Dün yarın demişim gibi: θα έψαξα.",
+   "who": "mert"
+  },
+  {
+   "t": 601.74,
+   "lang": "tr",
+   "say": "θα'dan sonra geçmiş biçim gelmez. Hep αόριστος gövdesi ya da şimdiki zaman gövdesi.",
+   "who": "ada"
+  },
+  {
+   "t": 611.01,
+   "lang": "el",
+   "say": "Θα στεγαστώ στην εστία. Αύριο θα ψάξω.",
+   "who": "katerina"
+  },
+  {
+   "t": 625.65,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina zaman sözünü söylüyor, Mert hangi biçim olacağını söylüyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 633.61,
+   "lang": "el",
+   "say": "μέχρι τις πέντε",
+   "who": "katerina"
+  },
+  {
+   "t": 638.96,
+   "lang": "tr",
+   "say": "Bir kerelik. Θα πληρώσω.",
+   "who": "mert"
+  },
+  {
+   "t": 641.29,
+   "lang": "el",
+   "say": "όλο τον μήνα",
+   "who": "katerina"
+  },
+  {
+   "t": 646.43,
+   "lang": "tr",
+   "say": "Sürekli. Θα ψάχνω.",
+   "who": "mert"
+  },
+  {
+   "t": 648.9,
+   "lang": "el",
+   "say": "από τον Οκτώβριο",
+   "who": "katerina"
+  },
+  {
+   "t": 654.21,
+   "lang": "tr",
+   "say": "Sürekli. Θα στεγάζομαι.",
+   "who": "mert"
+  },
+  {
+   "t": 658.08,
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer gelecek zamanları ve εδώ και'yi duy.",
+   "who": "ada"
+  },
+  {
+   "t": 666.12,
+   "lang": "el",
+   "say": "Γραφείο Στέγασης, καλημέρα σας.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 668.48,
+   "lang": "el",
+   "say": "Καλημέρα σας. Περιμένω απάντηση για την εστία εδώ και τρεις εβδομάδες.",
+   "who": "maria"
+  },
+  {
+   "t": 674.17,
+   "lang": "el",
+   "say": "Τα αποτελέσματα θα ανακοινωθούν την Παρασκευή. Θα τα βρείτε στην ιστοσελίδα μας.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 680.39,
+   "lang": "el",
+   "say": "Θα πάρω θέση, τι λέτε;",
+   "who": "maria"
+  },
+  {
+   "t": 682.26,
+   "lang": "el",
+   "say": "Δεν μπορώ να σας το υποσχεθώ. Οι αιτήσεις είναι πολλές, οπότε μάλλον θα μπείτε στη λίστα αναμονής.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 691.73,
+   "lang": "tr",
+   "say": "Köşemizde iki kelime. Yurt için kullanılan εστία aslında ocak demek. Φοιτητική εστία, öğrenci ocağı, yani öğrenci yurdu.",
+   "who": "ada"
+  },
+  {
+   "t": 702.67,
+   "lang": "tr",
+   "say": "Aile ocağı gibi. Türkçede de «ocak» hem ateş hem yuva.",
+   "who": "mert"
+  },
+  {
+   "t": 707.24,
+   "lang": "tr",
+   "say": "Güzel bağlantı. Barınma evi için kullanılan ξενώνας da ξένος'tan gelir. ξένος hem yabancı hem misafir demek. Yani ξενώνας, yabancının ya da misafirin kaldığı yer.",
+   "who": "ada"
+  },
+  {
+   "t": 726.05,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Maria'nın hikâyesini anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 731.59,
+   "lang": "el",
+   "say": "Η Μαρία είναι πρωτοετής στο Φυσικό, στην Πάτρα. Δεν έχει ακόμα θέση στην εστία. Τηλεφωνεί στο Γραφείο Στέγασης, αλλά η κυρία Ζέρβα έχει συνάντηση. Η υπάλληλος της λέει ότι τα αποτελέσματα θα ανακοινωθούν την Παρασκευή. Η Μαρία περιμένει εδώ και τρεις εβδομάδες.",
+   "who": "katerina"
+  },
+  {
+   "t": 753.22,
+   "lang": "el",
+   "say": "Την άλλη μέρα η Μαρία πηγαίνει σε ένα κέντρο για τους άστεγους. Ο Θοδωρής είναι εθελοντής εκεί. Της μιλάει για έναν άντρα που έχασε τη δουλειά του και μετά το σπίτι του. Η Μαρία θέλει να βοηθήσει. Το Σάββατο θα έρθει και θα μοιράσει κουβέρτες.",
+   "who": "katerina"
+  },
+  {
+   "t": 772.36,
+   "lang": "el",
+   "say": "Περνούν δύο εβδομάδες και απάντηση δεν υπάρχει. Η Μαρία γράφει μια επίσημη επιστολή. Ζητάει να ανακοινωθούν τα αποτελέσματα μέχρι το τέλος του μήνα. Διαφορετικά, θα απευθυνθεί στην πρυτανεία. Μέχρι τότε κοιμάται στον καναπέ μιας φίλης.",
+   "who": "katerina"
+  },
+  {
+   "t": 794.76,
+   "lang": "tr",
+   "say": "Gelecek bölümde Kerkini Gölü'ndeyiz. İki lise öğrencisi, Melina ile Stavros, korucu Stelios'la suyun üstünde beyaz bir bulut görüyor. Ama o bir bulut değil.",
+   "who": "ada"
+  },
+  {
+   "t": 806.58,
+   "lang": "tr",
+   "say": "Kuşlar, sürüler ve bileşik kelimeler var. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 813.27,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 818.13,
+   "lang": "el",
+   "say": "Τα αποτελέσματα θα ανακοινωθούν την Παρασκευή.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 829.28,
+   "lang": "el",
+   "say": "Καλό θα ήταν να ρωτήσετε και στον δήμο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 837.66,
+   "lang": "el",
+   "say": "Τη λίστα με τα δικαιολογητικά θα σας τη στείλω σήμερα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 849.31,
+   "lang": "el",
+   "say": "Θα έρθω. Και από τον άλλο μήνα θα έρχομαι κάθε Σάββατο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 867.44,
+   "lang": "el",
+   "say": "Σας παρακαλώ να ανακοινώσετε τα αποτελέσματα μέχρι το τέλος του μήνα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 882.83,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "ypallilos": {
+   "name": "Υπάλληλος",
+   "voice": "Achernar"
+  },
+  "maria": {
+   "name": "Μαρία",
+   "voice": "Erinome"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  },
+  "thodoris": {
+   "name": "Θοδωρής",
+   "voice": "Enceladus"
+  }
+ },
+ "sounds": true
+}

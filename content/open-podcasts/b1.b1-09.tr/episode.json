@@ -1,0 +1,637 @@
+{
+ "id": "b1.b1-09.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 9: Daha yeşil yaşamak: Rodos radyosunda yangından sonra",
+  "en": "B1 · 9: Greener living: on Rhodes radio after the fire"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-09",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:03:05",
+ "seconds": 891.3,
+ "script": "fb6d95e955df",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 27.81,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 53.1,
+   "title": "Sahne"
+  },
+  {
+   "t": 223.15,
+   "title": "Bir kez mi, hep mi?"
+  },
+  {
+   "t": 312.81,
+   "title": "Αν ήμουν δήμαρχος: hayal"
+  },
+  {
+   "t": 404.98,
+   "title": "Φοβάμαι: ότι, μήπως, να"
+  },
+  {
+   "t": 499.95,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 589.56,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 630.88,
+   "title": "Sözcük ailesi oyunu"
+  },
+  {
+   "t": 669.31,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 695.55,
+   "title": "Köşe: sınavda tablo doldurmak"
+  },
+  {
+   "t": 732.41,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 794.59,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 818.84,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Το κλίμα αλλάζει και φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές.",
+   "who": "manolis"
+  },
+  {
+   "t": 6.18,
+   "lang": "el",
+   "say": "Εγώ φοβάμαι μήπως καεί και το χωριό μας. Όταν φυσάει, φοβάμαι να κοιμηθώ.",
+   "who": "foteini"
+  },
+  {
+   "t": 13.42,
+   "lang": "tr",
+   "say": "Duydun mu? Aynı fiil, φοβάμαι, üç kez geçti ama her seferinde başka bir korkuydu: ότι, μήπως ve να. Fark ne? Bugün bunu çözüyoruz.",
+   "who": "ada"
+  },
+  {
+   "t": 27.81,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün çevre ve gelecek üzerine konuşuyoruz: ne yapacaksın, ne yapardın, ne dilerdin, neden korkuyorsun.",
+   "who": "ada"
+  },
+  {
+   "t": 36.49,
+   "lang": "tr",
+   "say": "Ben Mert. Ben şimdiden geri dönüşümcüyüm: kâğıtları ayrı kutuya atıyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 41.52,
+   "lang": "tr",
+   "say": "Rodos'tayız. Büyük bir orman yangınından bir hafta sonra yerel radyo üç konuk çağırmış, dinleyiciler de telefonla soru soruyor. Sunucu Despina.",
+   "who": "ada"
+  },
+  {
+   "t": 53.1,
+   "lang": "el",
+   "say": "Καλημέρα σε όλους! Την περασμένη εβδομάδα η πυρκαγιά έφτασε πολύ κοντά στην πόλη μας. Σήμερα έχουμε μαζί μας την Ελπίδα, τον κύριο Στέλιο και τον κύριο Μανόλη, συνταξιούχο πυροσβέστη. Πρώτη στη γραμμή, η Φωτεινή.",
+   "who": "despina"
+  },
+  {
+   "t": 69.78,
+   "lang": "el",
+   "say": "Καλημέρα σας. Η μικρή μου κόρη με ρώτησε γιατί κάηκε το δάσος και δεν ήξερα τι να της πω.",
+   "who": "foteini"
+  },
+  {
+   "t": 77.22,
+   "lang": "el",
+   "say": "Δεν ξέρουμε ακόμα πώς άρχισε η φωτιά. Ξέρουμε όμως ότι είχε καύσωνα και δυνατό άνεμο. Το κλίμα αλλάζει και φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές.",
+   "who": "manolis"
+  },
+  {
+   "t": 89.79,
+   "lang": "el",
+   "say": "Εγώ φοβάμαι μήπως καεί και το χωριό μας. Όταν φυσάει, φοβάμαι να κοιμηθώ.",
+   "who": "foteini"
+  },
+  {
+   "t": 96.73,
+   "lang": "el",
+   "say": "Σας καταλαβαίνω. Από εδώ και πέρα θα καθαρίζω κάθε άνοιξη τα ξερά χόρτα γύρω από το σπίτι μου και θα βοηθάω και τους γείτονες. Όλοι θα πρέπει να προσέχουμε.",
+   "who": "manolis"
+  },
+  {
+   "t": 108.97,
+   "lang": "el",
+   "say": "Γεια σας. Είμαι από τη Μαρμαρίδα και μένω στη Ρόδο εδώ και δύο χρόνια. Θα ήθελα να ρωτήσω την Ελπίδα αν αξίζει η ανακύκλωση.",
+   "who": "erkan"
+  },
+  {
+   "t": 119.02,
+   "lang": "el",
+   "say": "Αξίζει, αν την κάνουμε σωστά. Στον μπλε κάδο ρίχνουμε χαρτί, γυαλί, πλαστικό και μέταλλο, όχι φαγητό. Από τον άλλο μήνα θα είμαι κάθε Σάββατο στην πλατεία και θα εξηγώ στον κόσμο πού πάει το κάθε πράγμα.",
+   "who": "elpida"
+  },
+  {
+   "t": 136.35,
+   "lang": "el",
+   "say": "Ας κάνει ο καθένας κάτι! Τελευταία ερώτηση: αν κυβερνούσατε εσείς το νησί, τι θα αλλάζατε;",
+   "who": "despina"
+  },
+  {
+   "t": 144.29,
+   "lang": "el",
+   "say": "Αν ήμουν δήμαρχος, θα έβαζα κάδους ανακύκλωσης σε κάθε γειτονιά και θα έκλεινα το κέντρο στα αυτοκίνητα. Έτσι θα είχαμε λιγότερη ρύπανση. Και μακάρι να μην πετούσε κανείς σκουπίδια στις παραλίες!",
+   "who": "elpida"
+  },
+  {
+   "t": 158.58,
+   "lang": "el",
+   "say": "Μακάρι να βρέξει πολύ αυτόν τον χειμώνα. Το νησί χρειάζεται νερό.",
+   "who": "stelios"
+  },
+  {
+   "t": 164.92,
+   "lang": "tr",
+   "say": "Foteini'nin küçük kızı ormanın neden yandığını sormuş. Manolis her bahar kuru otları temizleyeceğine söz veriyor. Elpida geri dönüşümü anlatacak. Sonunda herkes bir dilek tutuyor.",
+   "who": "ada"
+  },
+  {
+   "t": 177.17,
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümleyi yavaşça dinle. Sen de arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 181.89,
+   "lang": "el",
+   "say": "Από εδώ και πέρα θα καθαρίζω κάθε άνοιξη τα ξερά χόρτα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 196.86,
+   "lang": "el",
+   "say": "Αν ήμουν δήμαρχος, θα έβαζα κάδους ανακύκλωσης.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 209.17,
+   "lang": "el",
+   "say": "Μακάρι να μην πετούσε κανείς σκουπίδια στις παραλίες.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 223.15,
+   "lang": "tr",
+   "say": "İlk nokta. Manolis diyor: θα καθαρίζω κάθε άνοιξη. Stelios ise: αύριο θα βάλω κάδους. İkisi de gelecek. Mert, Türkçede ikisi de «yapacağım». Fark nerede?",
+   "who": "ada"
+  },
+  {
+   "t": 235.93,
+   "lang": "tr",
+   "say": "Sanırım biri sık sık, öbürü bir kerelik. Her bahar demek tekrar demek.",
+   "who": "mert"
+  },
+  {
+   "t": 240.21,
+   "lang": "tr",
+   "say": "Aynen öyle. Θα ile şimdiki zaman, yani θα καθαρίζω, tekrar edecek, alışkanlık olacak ya da uzun sürecek iş için. Θα ile basit biçim, yani θα καθαρίσω, bir kez yapılıp bitecek iş için. Kendine sor: bir kez mi, hep mi? Κάθε μέρα, από εδώ και πέρα, από του χρόνου ve όλο το πρωί çoğu zaman sürekli biçimi ister.",
+   "who": "ada"
+  },
+  {
+   "t": 267.92,
+   "lang": "el",
+   "say": "Αύριο θα καθαρίσω την αυλή. Από τον άλλο μήνα θα την καθαρίζω κάθε Κυριακή.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 290.44,
+   "lang": "tr",
+   "say": "Bir de olumsuz. Δεν hep θα'dan önce gelir, kısa zamir ise θα ile fiilin arasına girer: δεν θα το πετάω. Δεν θα παίρνω πια πλαστικές σακούλες demek, artık plastik poşet almayacağım demek.",
+   "who": "ada"
+  },
+  {
+   "t": 306.28,
+   "lang": "el",
+   "say": "Δεν θα το πετάω. Δεν θα παίρνω πια πλαστικές σακούλες.",
+   "who": "katerina"
+  },
+  {
+   "t": 312.81,
+   "lang": "tr",
+   "say": "İkinci nokta, hayal. Elpida belediye başkanı değil ama düşünüyor: αν ήμουν δήμαρχος, θα έβαζα κάδους. Mert, Türkçede «olsaydım, koyardım». Yunancada nasıl kurarsın?",
+   "who": "ada"
+  },
+  {
+   "t": 327.4,
+   "lang": "tr",
+   "say": "Gerçek koşul gibi olsa gerek. Αν θα ήμουν δήμαρχος, θα έβαζα.",
+   "who": "mert"
+  },
+  {
+   "t": 331.33,
+   "lang": "tr",
+   "say": "Αν'dan sonra yine θα yok, bunu geçen bölümde öğrendik. Kural şu: αν ve süren geçmiş zaman, sonra θα ve yine süren geçmiş zaman. Burada geçmiş biçim geçmişi değil, durumun gerçek olmadığını gösteriyor. Αν βρέξει gerçek bir olasılıktır, αν έβρεχε hayaldir: şu an yağmıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 355.69,
+   "lang": "el",
+   "say": "Αν είχα ποδήλατο, θα πήγαινα στη δουλειά με το ποδήλατο. Αν ήμουν στη θέση σου, θα έπαιρνα το λεωφορείο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 365.48,
+   "lang": "tr",
+   "say": "Aynı biçim bir isteği kibarlaştırır: θα ήθελα, isterdim; θα μπορούσατε να, -abilir misiniz. Dilek için de μακάρι var. İnşallah da keşke de tek kelime: μακάρι. Farkı fiil gösteriyor. Μακάρι να βρέξει, inşallah yağar. Μακάρι να μην πετούσε κανείς σκουπίδια, keşke kimse çöp atmasa. Olumsuzu hep να μην ile kurulur.",
+   "who": "ada"
+  },
+  {
+   "t": 393.51,
+   "lang": "el",
+   "say": "Μακάρι να βρέξει πολύ αυτόν τον χειμώνα. Μακάρι να ήταν πιο καθαρή η θάλασσα. Θα μπορούσατε να κλείσετε τη βρύση, παρακαλώ;",
+   "who": "katerina"
+  },
+  {
+   "t": 404.98,
+   "lang": "tr",
+   "say": "Üçüncü nokta açılıştaki soru. Φοβάμαι ότι, neredeyse eminsin: korkarım ki öyle olacak. Φοβάμαι μήπως, olur diye korkuyorsun, ama olmasını istemiyorsun. Φοβάμαι να, yapmaya korkuyorsun.",
+   "who": "ada"
+  },
+  {
+   "t": 420.25,
+   "lang": "tr",
+   "say": "Yani φοβάμαι μήπως βρέξει, yağmur yağmasın diye korkuyorum. Peki yağmasından değil yağmamasından korkuyorsam?",
+   "who": "mert"
+  },
+  {
+   "t": 428.83,
+   "lang": "tr",
+   "say": "O zaman δεν eklersin: φοβάμαι μήπως δεν βρέξει. Ve μήπως'tan sonra ne να gelir ne θα.",
+   "who": "ada"
+  },
+  {
+   "t": 439.56,
+   "lang": "el",
+   "say": "Φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές. Φοβάμαι μήπως καεί το χωριό μας. Φοβάμαι να κοιμηθώ. Ανησυχούμε μήπως δεν βρέξει ούτε φέτος.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 476.96,
+   "lang": "tr",
+   "say": "Bir şeyden korkarken ise edat yok, doğrudan isim: φοβάμαι τη φωτιά, ateşten korkuyorum. Ayrıca φοβάμαι να οδηγήσω, bu seferlik. Φοβάμαι να οδηγώ, genel olarak, her zaman.",
+   "who": "ada"
+  },
+  {
+   "t": 493.06,
+   "lang": "el",
+   "say": "Φοβάμαι τη φωτιά. Η γιαγιά μου φοβάται να οδηγεί τη νύχτα.",
+   "who": "katerina"
+  },
+  {
+   "t": 499.95,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Artık plastik poşet almayacağım.»",
+   "who": "ada"
+  },
+  {
+   "t": 512.0,
+   "lang": "tr",
+   "say": "Δεν θα πάρω πια πλαστικές σακούλες.",
+   "who": "mert"
+  },
+  {
+   "t": 514.58,
+   "lang": "tr",
+   "say": "Artık diyorsun, yani her zaman. Bu yüzden basit biçim değil, şimdiki zaman.",
+   "who": "ada"
+  },
+  {
+   "t": 520.99,
+   "lang": "el",
+   "say": "Δεν θα παίρνω πια πλαστικές σακούλες.",
+   "who": "katerina"
+  },
+  {
+   "t": 528.13,
+   "lang": "tr",
+   "say": "İkinci: «Bisikletim olsaydı işe bisikletle giderdim.»",
+   "who": "ada"
+  },
+  {
+   "t": 536.37,
+   "lang": "tr",
+   "say": "Αν θα είχα ποδήλατο, θα πήγαινα στη δουλειά με το ποδήλατο.",
+   "who": "mert"
+  },
+  {
+   "t": 540.0,
+   "lang": "tr",
+   "say": "Αν'dan sonra θα gelmez. Αν είχα ποδήλατο.",
+   "who": "ada"
+  },
+  {
+   "t": 546.06,
+   "lang": "el",
+   "say": "Αν είχα ποδήλατο, θα πήγαινα στη δουλειά με το ποδήλατο.",
+   "who": "katerina"
+  },
+  {
+   "t": 554.22,
+   "lang": "tr",
+   "say": "Üçüncü: «Keşke deniz daha temiz olsa.»",
+   "who": "ada"
+  },
+  {
+   "t": 562.1,
+   "lang": "el",
+   "say": "Μακάρι να ήταν πιο καθαρή η θάλασσα!",
+   "who": "katerina"
+  },
+  {
+   "t": 569.25,
+   "lang": "tr",
+   "say": "Son olarak: «Orman tutuşacak diye korkuyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 577.65,
+   "lang": "el",
+   "say": "Φοβάμαι μήπως πιάσει φωτιά το δάσος.",
+   "who": "mert"
+  },
+  {
+   "t": 580.18,
+   "lang": "el",
+   "say": "Φοβάμαι μήπως πιάσει φωτιά το δάσος.",
+   "who": "katerina"
+  },
+  {
+   "t": 589.56,
+   "lang": "tr",
+   "say": "Mert, Türkçedeki «-ip -mediğini» kalıbıyla bir hata yap, ben düzelteyim.",
+   "who": "ada"
+  },
+  {
+   "t": 594.63,
+   "lang": "tr",
+   "say": "Gelip gelmeyeceğini bilmiyorum. Δεν ξέρω ότι θα έρθει.",
+   "who": "mert"
+  },
+  {
+   "t": 598.07,
+   "lang": "tr",
+   "say": "«-ip -mediğini» tek bir kelimeyle gelir: αν. Δεν ξέρω αν θα έρθει. Ve soru kelimeleri aynen kalır: πού, πότε, πώς, γιατί. Πού ve πώς vurgulu, vurgusuz που başka bir kelime.",
+   "who": "ada"
+  },
+  {
+   "t": 616.94,
+   "lang": "el",
+   "say": "Δεν ξέρω αν θα βρέξει αύριο. Με ρώτησε αν κάνω ανακύκλωση. Με ρώτησε πού είναι ο κάδος. Ο Ερκάν ρώτησε την Ελπίδα αν αξίζει η ανακύκλωση.",
+   "who": "katerina"
+  },
+  {
+   "t": 630.88,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir fiil söylüyor, Mert ondan türeyen ismi buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 638.33,
+   "lang": "el",
+   "say": "ανακυκλώνω",
+   "who": "katerina"
+  },
+  {
+   "t": 643.98,
+   "lang": "el",
+   "say": "Η ανακύκλωση.",
+   "who": "mert"
+  },
+  {
+   "t": 645.26,
+   "lang": "el",
+   "say": "ρυπαίνω",
+   "who": "katerina"
+  },
+  {
+   "t": 650.15,
+   "lang": "el",
+   "say": "Η ρύπανση.",
+   "who": "mert"
+  },
+  {
+   "t": 651.32,
+   "lang": "el",
+   "say": "ανησυχώ",
+   "who": "katerina"
+  },
+  {
+   "t": 656.29,
+   "lang": "tr",
+   "say": "Η ανησύχηση.",
+   "who": "mert"
+  },
+  {
+   "t": 657.63,
+   "lang": "tr",
+   "say": "Her fiil aynı eki almaz: η ανησυχία. Yeni kelimeyi artikeliyle ve vurgusuyla öğren. Çoğu -ση ile biter ve dişildir.",
+   "who": "ada"
+  },
+  {
+   "t": 669.31,
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer üç korkuyu birbirinden ayır.",
+   "who": "ada"
+  },
+  {
+   "t": 674.43,
+   "lang": "el",
+   "say": "Δεν ξέρουμε ακόμα πώς άρχισε η φωτιά. Ξέρουμε όμως ότι είχε καύσωνα και δυνατό άνεμο. Το κλίμα αλλάζει και φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές.",
+   "who": "manolis"
+  },
+  {
+   "t": 687.01,
+   "lang": "el",
+   "say": "Εγώ φοβάμαι μήπως καεί και το χωριό μας. Όταν φυσάει, φοβάμαι να κοιμηθώ.",
+   "who": "foteini"
+  },
+  {
+   "t": 695.55,
+   "lang": "tr",
+   "say": "Köşemizde sınav ipucu var. Birkaç kişinin tartıştığı bir konuşmayı iki kez dinler, her kişinin görüşünü tabloya yazarsın.",
+   "who": "ada"
+  },
+  {
+   "t": 703.74,
+   "lang": "tr",
+   "say": "Bu bölümdeki radyo tam öyle: üç konuk, üç görüş.",
+   "who": "mert"
+  },
+  {
+   "t": 707.45,
+   "lang": "tr",
+   "say": "Dinlemeden önce tablodaki adları ve satır başlıklarını oku. İlk dinleyişte kimin konuştuğunu izle, kısa notlar al. Συμφωνώ ve δεν συμφωνώ sözlerini kaçırma, çünkü cevap bazen başka bir konuşanın sözündedir.",
+   "who": "ada"
+  },
+  {
+   "t": 723.26,
+   "lang": "el",
+   "say": "Για το κέντρο δεν συμφωνώ. Αν δεν περνούσαν αυτοκίνητα, τα μαγαζιά θα είχαν πρόβλημα.",
+   "who": "katerina"
+  },
+  {
+   "t": 732.41,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina radyo programını sana kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 738.65,
+   "lang": "el",
+   "say": "Μια εβδομάδα μετά τη μεγάλη πυρκαγιά στη Ρόδο, ένας ραδιοφωνικός σταθμός κάλεσε τρεις καλεσμένους: την Ελπίδα, τον κύριο Στέλιο και τον κύριο Μανόλη. Οι ακροατές τηλεφωνούσαν με τις ερωτήσεις τους.",
+   "who": "katerina"
+  },
+  {
+   "t": 752.97,
+   "lang": "el",
+   "say": "Μια μητέρα, η Φωτεινή, φοβήθηκε μήπως καεί και το χωριό της. Ο κύριος Μανόλης είπε: από εδώ και πέρα θα καθαρίζω κάθε άνοιξη τα ξερά χόρτα. Ένας άντρας από την Τουρκία, ο Ερκάν, ρώτησε αν αξίζει η ανακύκλωση. Η Ελπίδα του είπε: αξίζει, αν την κάνουμε σωστά.",
+   "who": "katerina"
+  },
+  {
+   "t": 775.77,
+   "lang": "el",
+   "say": "Στο τέλος η παρουσιάστρια ρώτησε τι θα άλλαζαν. Η Ελπίδα είπε: αν ήμουν δήμαρχος, θα έβαζα κάδους ανακύκλωσης σε κάθε γειτονιά. Και όλοι είχαν μια ευχή: μακάρι να μην ξεχάσουμε γρήγορα τι έγινε.",
+   "who": "katerina"
+  },
+  {
+   "t": 794.59,
+   "lang": "tr",
+   "say": "Gelecek bölümde Larnaka'dayız. Andreas kırk beş yaşında, bir bankada çalışıyor. Tahlillerden sonra doktor ona kilo vermesini söylemiş. Spor salonuna gidiyor ve antrenör Stella ile tanışıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 807.36,
+   "lang": "tr",
+   "say": "Kilo verme dersi mi? Ben şimdiden korkuyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 810.76,
+   "lang": "tr",
+   "say": "Tavsiye vermeyi, öğüt almayı ve alışkanlıkları değiştirmeyi öğreneceğiz. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 818.84,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 823.7,
+   "lang": "el",
+   "say": "Φοβάμαι μήπως καεί το χωριό μας.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 832.49,
+   "lang": "el",
+   "say": "Από εδώ και πέρα θα καθαρίζω τα ξερά χόρτα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 843.91,
+   "lang": "el",
+   "say": "Αν ήμουν δήμαρχος, θα έβαζα κάδους ανακύκλωσης.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 856.91,
+   "lang": "el",
+   "say": "Μακάρι να βρέξει πολύ αυτόν τον χειμώνα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 866.89,
+   "lang": "el",
+   "say": "Στον μπλε κάδο ρίχνουμε χαρτί, γυαλί, πλαστικό και μέταλλο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 886.64,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "manolis": {
+   "name": "Μανόλης",
+   "voice": "Rasalgethi"
+  },
+  "foteini": {
+   "name": "Φωτεινή",
+   "voice": "Erinome"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "despina": {
+   "name": "Δέσποινα",
+   "voice": "Kore"
+  },
+  "erkan": {
+   "name": "Ερκάν",
+   "voice": "Sadaltager"
+  },
+  "elpida": {
+   "name": "Ελπίδα",
+   "voice": "Despina"
+  },
+  "stelios": {
+   "name": "Στέλιος",
+   "voice": "Puck"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

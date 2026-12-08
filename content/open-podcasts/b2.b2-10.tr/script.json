@@ -1,0 +1,651 @@
+{
+ "id": "b2.b2-10.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-10",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 10: Sanata adanmış hayatlar: insanları betimlemek ve metni düzenlemek",
+  "en": "B2 · 10: Lives in art: describing people and organising a text"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-10"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "chara",
+   "name": "Χαρά",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "30",
+   "manner": "friendly, lively, persuasive, does not give up easily"
+  },
+  {
+   "id": "emre",
+   "name": "Εμρέ",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "30",
+   "manner": "polite, a little shy, hesitant, soft-spoken, slight accent"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Άκου… έχω δύο προσκλήσεις για τα εγκαίνια το Σάββατο. Δεν ξέρω αν σε ενδιαφέρει, αλλά… μήπως θα ήθελες να έρθεις;",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Μακάρι να μπορούσα, αλλά το Σάββατο δουλεύω ως τις τρεις.",
+   "who": "emre"
+  },
+  {
+   "lang": "tr",
+   "say": "Bir ressamı anlatan yazıda şu cümle geçiyor: Υπναράς δεν ήταν ποτέ. Yani uykucu değilmiş. Ama bir kadına uykucu demek için aynı sözü kullanamıyorsun. Neden?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün bir sanatçının hayatına bakıyoruz. Bir insanı canlı sözlerle anlatmayı ve birini bir sergiye davet etmeyi öğreneceğiz.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Ben de sanatçıyım, uyku sanatçısı.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Uykucu demişken, tam konumuzdayız. Bir de yazıyı düzenli yazmayı konuşacağız: önce, sonra, üstelik, sonuç olarak. Midilli'den bir ressam var, bir de Atina'da bir kafe.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "tr",
+   "say": "Önce bir kültür sitesindeki makaleden iki parça. Ressamın adı Stratis, bir zamanlar balıkçıymış.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καταρχάς, λίγα λόγια για τον άνθρωπο. Ο Στρατής Καρανικόλας γεννήθηκε σε ένα ψαροχώρι της Λέσβου και μέχρι τα πενήντα του ήταν ψαράς. Σήμερα είναι ένας βραβευμένος καλλιτέχνης, ίσως ο πιο γνωστός ζωγράφος του νησιού.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Η μέρα του αρχίζει στις πέντε. Υπναράς δεν ήταν ποτέ. Πίνει έναν βαρύ καφέ, κατεβαίνει στο λιμάνι και σχεδιάζει τους παλιούς του συναδέλφους την ώρα που καθαρίζουν τα δίχτυα.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi Atina'da bir kafe. Hara, telefonundaki makaleyi Emre'ye gösteriyor ve onu cumartesi günkü açılışa çağırıyor. Emre pek istekli değil.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Διάβασες για τον ψαρά που έγινε ζωγράφος;",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Το διάβασα. Με εντυπωσίασε το ότι άρχισε στα πενήντα. Τι θάρρος!",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Άκου… έχω δύο προσκλήσεις για τα εγκαίνια το Σάββατο. Δεν ξέρω αν σε ενδιαφέρει, αλλά… μήπως θα ήθελες να έρθεις;",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Μακάρι να μπορούσα, αλλά το Σάββατο δουλεύω ως τις τρεις.",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Υπάρχει πτήση στις πέντε και τα εγκαίνια αρχίζουν στις οκτώ. Προλαβαίνουμε άνετα!",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν ξέρω… Στα εγκαίνια όλοι μιλάνε ασταμάτητα, κι εγώ κουράζομαι με τους πολυλογάδες.",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Έλα τώρα! Θα μας φιλοξενήσει η θεία μου η Μυρσίνη, η πιο μεγάλη φωνακλού του νησιού. Δεν θα προλάβεις να βαρεθείς.",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη που σε διακόπτω, αλλά αυτό υποτίθεται ότι θα με πείσει;",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Μια στιγμή, δεν έχω τελειώσει. Ο ανιψιός του ζωγράφου συνέθεσε μουσική ειδικά για τη βραδιά. Πρέπει οπωσδήποτε να την ακούσεις!",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Καλά, με έπεισες. Θα έρθω με μεγάλη χαρά. Ευχαριστώ για την πρόσκληση!",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Τι ανακούφιση! Μόνη μου δεν θα πήγαινα.",
+   "who": "chara"
+  },
+  {
+   "lang": "tr",
+   "say": "Hara çekinerek davet ediyor, Emre nazikçe reddediyor. Sonra Hara üç sebep sıralıyor: uçak saati, gürültücü teyze, özel müzik. Emre ikna oluyor. Şimdi üç anahtar cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μήπως θα ήθελες να έρθεις;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μακάρι να μπορούσα, αλλά έχω ήδη κανονίσει κάτι.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Θα έρθω με μεγάλη χαρά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Υ mı, I mı?"
+  },
+  {
+   "lang": "tr",
+   "say": "İlk nokta, makaledeki derin renkler: βαθιά χρώματα. Ama sözlükte sıfat βαθύς diye geçiyor, sonunda υ var. Mert, ağır bir kahve nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Βαρύς καφές. Peki derin renkler? Βαθύ χρώματα?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Neredeyse. Bu sıfatlarda eril ve nötr tekil υ ile biter: βαθύς, βαθύ. Dişilde, çoğulda ve tamlayan hâlinde υ gider, yerine ι gelir. Renkler nötr çoğul, o yüzden βαθιά. Ve bu ι ayrı hece değil: βα, θιά.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έναν βαρύ καφέ. Βαθιά χρώματα. Τα νερά στο λιμάνι είναι βαθιά. Μου αρέσουν οι βαθιές σκιές στα πορτρέτα του.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Aynı gruptan uzun, geniş, hafif de var. Mert, ikinci grup da bir yazı dili grubu: δημοφιλής, yani popüler. Ressam kadınsa, kadın ressam nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Dişil olduğuna göre sonu değişir: η δημοφιλή ζωγράφος.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İşte klasik hata. Bu sıfatlarda eril ve dişil aynıdır: ο δημοφιλής ζωγράφος, η δημοφιλής ζωγράφος. Yalnız nötr değişir: το δημοφιλές έργο. Vurgu da hep sonda.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο δημοφιλής ζωγράφος. Η δημοφιλής ζωγράφος. Το πορτρέτο του καφετζή είναι το πιο δημοφιλές έργο της έκθεσης.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de küçük tuzak: ακριβής kesin, dakik demek. Pahalı ise ακριβός. İkisi aynı yazılmıyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν έχουμε ακριβή στοιχεία για τα πρώτα του έργα. Αυτό το πορτρέτο είναι ακριβό.",
+   "who": "katerina"
+  },
+  {
+   "part": "Uykucu erkek, uykucu kadın"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya geldik. Υπναράς bir erkek için. Mert, kadın için ne diyeceksin?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Η υπναράς? Son ek aynı kalır herhalde.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Huy ve alışkanlık anlatan bu günlük kelimelerin üç biçimi var. Erkek için -άς, kadın için -ού, çocuk, hayvan ya da nesne için -άδικο. Ton samimi, çoğu zaman şakacı ya da biraz eleştirel.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "ο φωνακλάς, η φωνακλού, το φωνακλάδικο παιδί. ο υπναράς, η υπναρού. ο πολυλογάς, η πολυλογού.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Çoğulda da değişiyor: φωνακλάδες, ama kadınlar için φωνακλούδες. Sonu -τζής ve -λής olanlar biraz farklı: καβγατζής kavgacı, çoğulu καβγατζήδες.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η θεία μου είναι μεγάλη φωνακλού, αλλά έχει χρυσή καρδιά. Στο καφενείο κάθονται δύο πολυλογάδες που δεν αφήνουν κανέναν να μιλήσει.",
+   "who": "katerina"
+  },
+  {
+   "part": "Metnin yol işaretleri"
+  },
+  {
+   "lang": "tr",
+   "say": "Son nokta, makalenin iskeleti. Başa dön. İlk paragraf Καταρχάς ile başlıyor. Bir sonraki Στη συνέχεια. Sonra Αντίθετα, Επιπλέον, Συνεπώς ve en sonda Τέλος.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Bunlar Türkçedeki öncelikle, ardından, üstelik, buna karşılık, dolayısıyla, son olarak gibi bir şey mi?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Tam olarak. Bunlar yol işareti. Çoğunlukla cümlenin başında gelir, arkasından virgül konur. Sonuç söyleyeceksen önce kanıtı ver, sonra συνεπώς de. Sohbette aynı iş için daha rahat γι' αυτό yeter.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καταρχάς, τα έργα του μιλούν για ανθρώπους που όλοι ξέρουμε. Επιπλέον, οι τιμές είναι προσιτές. Συνεπώς, δεν είναι περίεργο που η έκθεση έχει τόσο κόσμο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Limandaki sular derin.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Τα νερά είναι βαθύ... yoksa βαθιά mı? Nötr çoğul, βαθιά.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Τα νερά στο λιμάνι είναι βαθιά.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Teyzem çok yaygaracıdır.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Η θεία μου είναι μεγάλη φωνακλάς. Kadın olduğu için olmaz galiba, φωνακλού.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Η θεία μου είναι μεγάλη φωνακλού.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Önce, eserleri hepimizin tanıdığı insanları anlatıyor.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Καταρχάς, τα έργα του μιλούν για ανθρώπους που όλοι ξέρουμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Καταρχάς, τα έργα του μιλούν για ανθρώπους που όλοι ξέρουμε.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü, nazik bir ret: «Keşke gelebilsem, ama başka bir planım var.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Μακάρι να μπορούσα, αλλά έχω ήδη κανονίσει κάτι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Dolayısıyla serginin bu kadar kalabalık olmasına şaşmamalı.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Συνεπώς, δεν είναι περίεργο που η έκθεση έχει τόσο κόσμο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Karakter oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina erkek kelimesini söylüyor, Mert kadın biçimini buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "ο υπναράς",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "η υπναρού",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ο πολυλογάς",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Η πολυλογάς... yok yok, η πολυλογού!",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Aferin. Son olarak kadın bir ressam için ne diyoruz?",
+   "who": "ada"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "η δημοφιλής ζωγράφος",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Mükemmel, bu sefer hatırladın.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahneyi bir daha dinle. Bu sefer nasıl davet edildiğini ve nasıl reddedildiğini anlayacaksın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Άκου… έχω δύο προσκλήσεις για τα εγκαίνια το Σάββατο. Δεν ξέρω αν σε ενδιαφέρει, αλλά… μήπως θα ήθελες να έρθεις;",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Μακάρι να μπορούσα, αλλά το Σάββατο δουλεύω ως τις τρεις.",
+   "who": "emre"
+  },
+  {
+   "lang": "el",
+   "say": "Υπάρχει πτήση στις πέντε και τα εγκαίνια αρχίζουν στις οκτώ. Προλαβαίνουμε άνετα!",
+   "who": "chara"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν ξέρω… Στα εγκαίνια όλοι μιλάνε ασταμάτητα, κι εγώ κουράζομαι με τους πολυλογάδες.",
+   "who": "emre"
+  },
+  {
+   "part": "Köşe: kavgacı ve meraklı"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde tanıdık iki kelime var. Καβγατζής, Türkçedeki kavgacıdan geliyor. Μερακλής de meraklıdan.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Meraklı ha. O zaman μερακλής her şeyi merak eden biri.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır, bu sefer anlam kaymış. Kahve meraklısı derken olduğu gibi: işinden ve keyfinden anlayan, her şeyi özenle yapan kişi. Makalede de var: ressam çerçeveleri bile kendisi yapıyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Στρατής είναι μερακλής: φτιάχνει μόνος του και τις κορνίζες.",
+   "who": "katerina"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina ressamın ve iki arkadaşın hikâyesini anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Στρατής γεννήθηκε σε ένα ψαροχώρι της Λέσβου. Μέχρι τα πενήντα του ήταν ψαράς. Τότε ένα πρόβλημα στη μέση τον ανάγκασε να αφήσει τη βάρκα. Για μήνες καθόταν στο σπίτι.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Μια μέρα βρήκε τις μπογιές της κόρης του και ζωγράφισε έναν γέρο καπετάνιο. Δεν ήθελε να γίνει καλλιτέχνης. Ήθελε να μη χαθούν αυτά τα πρόσωπα. Σήμερα τα έργα του έχουν βαθιά χρώματα και όλοι τα θαυμάζουν.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Η Χαρά διάβασε το άρθρο και κάλεσε τον Εμρέ στην έκθεση. Στην αρχή εκείνος είπε όχι, γιατί δεν του αρέσουν οι πολυλογάδες. Μετά άκουσε για τη μουσική και για τη θεία Μυρσίνη. Τελικά δέχτηκε, και η Χαρά ένιωσε μεγάλη ανακούφιση.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Atina'da bir grup arkadaş cumartesi günü plaj temizliğine hazırlanıyor. Ama mesajlaşma grubunda kısa bir cevap, uzun bir küslüğe yol açıyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben hep yazıyla anlaşırım diyordum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bakalım. Görüşmek üzere!",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καταρχάς, τα έργα του μιλούν για ανθρώπους που όλοι ξέρουμε.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Η θεία μου είναι μεγάλη φωνακλού.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μήπως θα ήθελες να έρθεις;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μακάρι να μπορούσα, αλλά έχω ήδη κανονίσει κάτι.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Με μεγάλη μου χαρά!",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

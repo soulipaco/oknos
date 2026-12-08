@@ -1,0 +1,698 @@
+{
+ "id": "b1.b1-05.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 5: Patra'da daha ucuz bir ev: benim, tek başıma, daha sessiz",
+  "en": "B1 · 5: A cheaper flat in Patras: mine, on my own, quieter"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-05",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T00:51:28",
+ "seconds": 906.0,
+ "script": "3742b4f0ce50",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 31.51,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 62.57,
+   "title": "Sahne"
+  },
+  {
+   "t": 214.71,
+   "title": "Benim ve kendi: δικός μου, μόνη μου"
+  },
+  {
+   "t": 389.24,
+   "title": "Bir kez olacak: να γράψω, να δω"
+  },
+  {
+   "t": 509.33,
+   "title": "Daha rahat, daha iyi: πιο ήσυχα"
+  },
+  {
+   "t": 579.27,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 671.57,
+   "title": "Kimin? oyunu"
+  },
+  {
+   "t": 714.6,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 735.86,
+   "title": "Köşe: ilanın dili"
+  },
+  {
+   "t": 762.78,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 841.06,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 864.02,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Και θα είσαι μόνη σου;",
+   "who": "danai"
+  },
+  {
+   "t": 4.52,
+   "lang": "el",
+   "say": "Ναι, μόνη μου, πρώτη φορά στη ζωή μου! Εσύ είσαι η μόνη που ξέρει. Στους δικούς μου δεν είπα ακόμα τίποτα.",
+   "who": "eleni"
+  },
+  {
+   "t": 14.31,
+   "lang": "tr",
+   "say": "Eleni «μόνη μου» diyor: «tek başıma». Sonra da «στους δικούς μου»: «benimkilere». Türkçede «benim» bir ek, Yunancada ise sanki her yerde başka bir yüzü var. Bu «benim» işi nasıl çalışıyor?",
+   "who": "ada"
+  },
+  {
+   "t": 31.51,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün Patra'dayız. Eleni daha ucuz ve daha sessiz bir daire arıyor: ev sahibini arayacak, evi gezecek, kirayı soracak.",
+   "who": "ada"
+  },
+  {
+   "t": 41.92,
+   "lang": "tr",
+   "say": "Ben Mert. Ev bakmak benim için en kolay iş: balkona bakıyorum, kirayı duyunca arkamı dönüyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 47.96,
+   "lang": "tr",
+   "say": "Bu bölümün sonunda şunları diyebileceksin: bu benim, bu senin; ben tek başıma yaşıyorum; evi görmek için geliyorum; burası daha sessiz. Ve bir de termosifon bozuluyor, ama oraya sonra geleceğiz.",
+   "who": "ada"
+  },
+  {
+   "t": 62.57,
+   "lang": "el",
+   "say": "Καλησπέρα σας. Τηλεφωνώ για την αγγελία. Το διαμέρισμα στην Εγλυκάδα είναι ακόμα ελεύθερο;",
+   "who": "eleni"
+  },
+  {
+   "t": 71.16,
+   "lang": "el",
+   "say": "Ναι, είναι ελεύθερο. Θέλετε να το δείτε;",
+   "who": "manolis"
+  },
+  {
+   "t": 75.24,
+   "lang": "el",
+   "say": "Ναι, φυσικά. Θα ήθελα να κλείσουμε ένα ραντεβού. Μπορώ να έρθω αύριο μετά το σχολείο;",
+   "who": "eleni"
+  },
+  {
+   "t": 82.64,
+   "lang": "el",
+   "say": "Βεβαίως, στις πέντε. Είναι στον δεύτερο όροφο, χωρίς ασανσέρ. Εδώ δεν υπάρχει θόρυβος.",
+   "who": "manolis"
+  },
+  {
+   "t": 92.78,
+   "lang": "el",
+   "say": "Πόσο είναι το ενοίκιο;",
+   "who": "eleni"
+  },
+  {
+   "t": 94.47,
+   "lang": "el",
+   "say": "Τριακόσια πενήντα ευρώ τον μήνα.",
+   "who": "manolis"
+  },
+  {
+   "t": 97.0,
+   "lang": "el",
+   "say": "Τα έπιπλα είναι δικά σας;",
+   "who": "eleni"
+  },
+  {
+   "t": 98.82,
+   "lang": "el",
+   "say": "Το κρεβάτι και η ντουλάπα είναι δικά μου. Ο καναπές όχι: είναι του παλιού ενοικιαστή.",
+   "who": "manolis"
+  },
+  {
+   "t": 105.78,
+   "lang": "el",
+   "say": "Ωραία, γιατί έχω δικό μου καναπέ. Μπορώ να σας απαντήσω την Πέμπτη; Θέλω να δω και ένα άλλο σπίτι, για να μην αποφασίσω βιαστικά.",
+   "who": "eleni"
+  },
+  {
+   "t": 115.69,
+   "lang": "el",
+   "say": "Λοιπόν; Είδες και τα δύο σπίτια;",
+   "who": "danai"
+  },
+  {
+   "t": 119.6,
+   "lang": "el",
+   "say": "Ναι. Το δεύτερο είναι πιο όμορφο, αλλά το διαμέρισμα είναι πιο φτηνό και πιο ήσυχο. Θα πάρω το διαμέρισμα.",
+   "who": "eleni"
+  },
+  {
+   "t": 128.61,
+   "lang": "el",
+   "say": "Και θα είσαι μόνη σου;",
+   "who": "danai"
+  },
+  {
+   "t": 130.14,
+   "lang": "el",
+   "say": "Ναι, μόνη μου, πρώτη φορά στη ζωή μου! Εσύ είσαι η μόνη που ξέρει. Στους δικούς μου δεν είπα ακόμα τίποτα.",
+   "who": "eleni"
+  },
+  {
+   "t": 139.58,
+   "lang": "el",
+   "say": "Κύριε Μανώλη, συγγνώμη για την ώρα. Χάλασε ο θερμοσίφωνας και δεν έχω ζεστό νερό.",
+   "who": "eleni"
+  },
+  {
+   "t": 146.07,
+   "lang": "el",
+   "say": "Τότε μάλλον εσείς τον χαλάσατε.",
+   "who": "manolis"
+  },
+  {
+   "t": 148.15,
+   "lang": "el",
+   "say": "Δεν συμφωνώ. Μένω εδώ μόνο τρεις εβδομάδες και ο θερμοσίφωνας είναι πολύ παλιός. Και είναι δικός σας, όχι δικός μου. Ποιος θα πληρώσει την επισκευή;",
+   "who": "eleni"
+  },
+  {
+   "t": 161.72,
+   "lang": "el",
+   "say": "Καλά… Θέλω πρώτα να δω τι έχει. Ο ξάδερφός μου είναι υδραυλικός.",
+   "who": "manolis"
+  },
+  {
+   "t": 168.21,
+   "lang": "tr",
+   "say": "Eleni telefonda daireyi görmek için randevu alıyor, kirayı soruyor ve bir ev daha görmek istiyor. Akşam arkadaşı Danai'ye daireyi tutacağını söylüyor. Üç hafta sonra termosifon bozulunca da haklı olduğunu nazikçe ama kararlı biçimde savunuyor. Şimdi üç kilit cümleyi yavaşça dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 187.9,
+   "lang": "el",
+   "say": "Πόσο είναι το ενοίκιο;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 193.21,
+   "lang": "el",
+   "say": "Θέλω να δω και ένα άλλο σπίτι, για να μην αποφασίσω βιαστικά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 205.14,
+   "lang": "el",
+   "say": "Και είναι δικός σας, όχι δικός μου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 214.71,
+   "lang": "tr",
+   "say": "Açılışa dönelim. Türkçede «ev-im» dersin, ek isme yapışır. Mert, sence Yunancada ne olur?",
+   "who": "ada"
+  },
+  {
+   "t": 221.84,
+   "lang": "tr",
+   "say": "Bir ek olur herhalde: σπιτιμ gibi bir şey.",
+   "who": "mert"
+  },
+  {
+   "t": 225.11,
+   "lang": "tr",
+   "say": "Yunancada ek yok, ama kısa ve vurgusuz bir kelime var ve isimden sonra gelir. Artikel de kalır: το σπίτι μου. Sahibe göre değişiyor: benim μου, senin σου, onun του ya da της, bizim μας, sizin σας, onların τους.",
+   "who": "ada"
+  },
+  {
+   "t": 249.31,
+   "lang": "el",
+   "say": "Το σπίτι μου. Ο γείτονάς σου. Η κόρη του. Το δωμάτιό της. Η γειτονιά μας. Το διαμέρισμά σας.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 289.4,
+   "lang": "tr",
+   "say": "Bunu bir de «μου σπίτι» diye söylersem?",
+   "who": "mert"
+  },
+  {
+   "t": 292.63,
+   "lang": "tr",
+   "say": "Hayır, bu olmaz. Önce artikel ve isim, sonra μου: το σπίτι μου. Bir de dikkat: vurgusu sondan üçüncü hecede olan isimler ikinci bir vurgu alır. Το διαμέρισμα, ama το διαμέρισμά μου.",
+   "who": "ada"
+  },
+  {
+   "t": 308.62,
+   "lang": "tr",
+   "say": "Şimdi vurgulu bir benim. Sahibin üstüne basmak ya da isimsiz «benimki» demek istersen δικός μου dersin. Burada tuzak şu: δικός sahip olunan şeye uyuyor, μου ise sahibe.",
+   "who": "ada"
+  },
+  {
+   "t": 325.11,
+   "lang": "el",
+   "say": "Έχω δικό μου καναπέ. Το κρεβάτι και η ντουλάπα είναι δικά μου. Ο θερμοσίφωνας είναι δικός σας, όχι δικός μου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 354.23,
+   "lang": "tr",
+   "say": "Bir de Eleni'nin «μόνη μου» demesi: «tek başıma». Kişi kadınsa μόνη, erkekse μόνος. Μόνος μου, μόνη μου, μόνοι μας. Artikelle de «tek» olur: η μόνη που ξέρει, yani bilen tek kişi.",
+   "who": "ada"
+  },
+  {
+   "t": 373.97,
+   "lang": "el",
+   "say": "Θα είμαι μόνη μου. Η μόνη που ξέρει είσαι εσύ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 389.24,
+   "lang": "tr",
+   "say": "Eleni ev sahibine «θα ήθελα να κλείσουμε ένα ραντεβού» diyor. Şimdilik bunu kalıp olarak al. Asıl ilginç olan şu: Yunanca fiilin iki kökü var. Mert, yazmak için «θα γράφω» mu dersin, «θα γράψω» mu?",
+   "who": "ada"
+  },
+  {
+   "t": 406.0,
+   "lang": "tr",
+   "say": "İki saat sonra yazacağım, tek seferlik, o zaman... θα γράφω.",
+   "who": "mert"
+  },
+  {
+   "t": 411.75,
+   "lang": "tr",
+   "say": "Süren ya da tekrarlanan iş için γράφ- kökü. Bir kez olup biten iş için ikinci kök, γράψ-. Bu yüzden: θα γράψω. Aynı kök geçmiş zamanda da çıkar, έγραψα.",
+   "who": "ada"
+  },
+  {
+   "t": 427.56,
+   "lang": "el",
+   "say": "Θα γράψω μια αγγελία. Θέλω να δω ένα άλλο σπίτι. Έγραψα μια αγγελία.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 449.7,
+   "lang": "tr",
+   "say": "Θέλω, μπορώ ve χρειάζεται gibi ifadelerden sonra να ve fiil gelir. Kişi değişince ikinci fiil de değişir: θέλω να έρθετε. Mert, «görmek istiyorum» de.",
+   "who": "ada"
+  },
+  {
+   "t": 465.71,
+   "lang": "tr",
+   "say": "Θέλω δω.",
+   "who": "mert"
+  },
+  {
+   "t": 466.81,
+   "lang": "tr",
+   "say": "Ara kelime eksik: να. Θέλω να δω. «Να είδα» da olmaz, geçmişte bile ήθελα να δω dersin.",
+   "who": "ada"
+  },
+  {
+   "t": 477.58,
+   "lang": "el",
+   "say": "Θέλω να δω. Θέλω να δεις. Θέλω να δούμε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 493.92,
+   "lang": "tr",
+   "say": "Amaç söylemek için για να kullanırsın, «-mek için». Türkçede «görmek» hiç değişmez, Yunancada kişiye göre değişir: για να δω, για να δεις, για να δούμε.",
+   "who": "ada"
+  },
+  {
+   "t": 505.21,
+   "lang": "el",
+   "say": "Πηγαίνω εκεί, για να δω το σπίτι.",
+   "who": "katerina"
+  },
+  {
+   "t": 509.33,
+   "lang": "tr",
+   "say": "Danai'ye Eleni şöyle diyor: orada daha sessiz yaşıyorlar. Mert, «daha sessiz» için ne dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 515.69,
+   "lang": "tr",
+   "say": "Πιο ήσυχος.",
+   "who": "mert"
+  },
+  {
+   "t": 517.0,
+   "lang": "tr",
+   "say": "İsmin sıfatı ile fiilin zarfı ayrı. Ev nasıl? Το σπίτι είναι πιο ήσυχο. Ben nasıl uyuyorum? Κοιμάμαι πιο ήσυχα. Zarf nasıl yapıldığını söyler ve hiç değişmez, sonu -α.",
+   "who": "ada"
+  },
+  {
+   "t": 533.1,
+   "lang": "el",
+   "say": "Το σπίτι είναι πιο ήσυχο. Κοιμάμαι πιο ήσυχα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 549.65,
+   "lang": "tr",
+   "say": "Peki «daha iyi»? Πιο καλύτερα mı?",
+   "who": "mert"
+  },
+  {
+   "t": 552.2,
+   "lang": "tr",
+   "say": "İkisini birlikte kullanma. «Daha iyi» ya καλύτερα, ya da πιο καλά. Birçok zarfın tek kelimelik bir biçimi de var: φτηνότερα, καλύτερα, χειρότερα.",
+   "who": "ada"
+  },
+  {
+   "t": 564.7,
+   "lang": "el",
+   "say": "Εδώ πληρώνω περισσότερα και κοιμάμαι χειρότερα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 579.27,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Bir randevu ayarlamak istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 590.02,
+   "lang": "el",
+   "say": "Θα ήθελα να κλείσουμε ένα ραντεβού.",
+   "who": "katerina"
+  },
+  {
+   "t": 596.07,
+   "lang": "tr",
+   "say": "İkinci: «Kira ne kadar?»",
+   "who": "ada"
+  },
+  {
+   "t": 603.05,
+   "lang": "el",
+   "say": "Πόσο είναι το ενοίκιο;",
+   "who": "katerina"
+  },
+  {
+   "t": 607.35,
+   "lang": "tr",
+   "say": "Üçüncü: «Benim kendi kanepem var.»",
+   "who": "ada"
+  },
+  {
+   "t": 614.94,
+   "lang": "tr",
+   "say": "Έχω δική μου καναπέ, değil mi?",
+   "who": "mert"
+  },
+  {
+   "t": 617.66,
+   "lang": "tr",
+   "say": "Δικός sahip olunan şeye uyar, kanepe eril ve -i hâlinde: δικό μου καναπέ.",
+   "who": "ada"
+  },
+  {
+   "t": 624.65,
+   "lang": "el",
+   "say": "Έχω δικό μου καναπέ.",
+   "who": "katerina"
+  },
+  {
+   "t": 629.34,
+   "lang": "tr",
+   "say": "Dördüncü: «Aceleyle karar vermemek için bir ev daha görmek istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 639.09,
+   "lang": "el",
+   "say": "Θέλω να δω ένα άλλο σπίτι, για να μην αποφασίσω βιαστικά.",
+   "who": "katerina"
+  },
+  {
+   "t": 648.97,
+   "lang": "tr",
+   "say": "Beşinci: «Orada daha sessiz uyuyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 656.75,
+   "lang": "tr",
+   "say": "Κοιμάμαι πιο ήσυχο, öyle mi?",
+   "who": "mert"
+  },
+  {
+   "t": 659.14,
+   "lang": "tr",
+   "say": "Fiil nasıl uyuyor sorusunu cevaplıyor, o yüzden zarf: ήσυχα.",
+   "who": "ada"
+  },
+  {
+   "t": 665.07,
+   "lang": "el",
+   "say": "Κοιμάμαι πιο ήσυχα.",
+   "who": "katerina"
+  },
+  {
+   "t": 671.57,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir isim ve bir kişi söylüyor. Mert sahibi ekliyor. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 680.08,
+   "lang": "el",
+   "say": "το σπίτι, εγώ",
+   "who": "katerina"
+  },
+  {
+   "t": 685.75,
+   "lang": "el",
+   "say": "Το σπίτι μου.",
+   "who": "mert"
+  },
+  {
+   "t": 686.79,
+   "lang": "el",
+   "say": "ο καναπές, εμείς",
+   "who": "katerina"
+  },
+  {
+   "t": 692.42,
+   "lang": "el",
+   "say": "Ο καναπές μας.",
+   "who": "mert"
+  },
+  {
+   "t": 693.68,
+   "lang": "el",
+   "say": "το διαμέρισμα, εγώ",
+   "who": "katerina"
+  },
+  {
+   "t": 699.88,
+   "lang": "tr",
+   "say": "Το διαμέρισμα μου, tamam mı?",
+   "who": "mert"
+  },
+  {
+   "t": 702.11,
+   "lang": "tr",
+   "say": "Vurguyu unuttun. Üçüncü heceden vurgulu isim ikinci bir vurgu alır.",
+   "who": "ada"
+  },
+  {
+   "t": 707.79,
+   "lang": "el",
+   "say": "το διαμέρισμά μου",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 714.6,
+   "lang": "tr",
+   "say": "Açılış sahnesini bir daha dinle. Bu sefer μόνη μου ile δικούς μου arasındaki farkı duy.",
+   "who": "ada"
+  },
+  {
+   "t": 723.25,
+   "lang": "el",
+   "say": "Και θα είσαι μόνη σου;",
+   "who": "danai"
+  },
+  {
+   "t": 724.77,
+   "lang": "el",
+   "say": "Ναι, μόνη μου, πρώτη φορά στη ζωή μου! Εσύ είσαι η μόνη που ξέρει. Στους δικούς μου δεν είπα ακόμα τίποτα.",
+   "who": "eleni"
+  },
+  {
+   "t": 735.86,
+   "lang": "tr",
+   "say": "Eleni'nin odası için asacağı ilanda iki kalıp çok geçer. Νοικιάζεται, yani kiralık. Ζητείται, yani aranıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 745.18,
+   "lang": "tr",
+   "say": "Yani evi veren Νοικιάζεται yazar, ev arkadaşı arayan Ζητείται.",
+   "who": "mert"
+  },
+  {
+   "t": 750.98,
+   "lang": "tr",
+   "say": "Aynen. Bir de sınav ipucu, bölümün kendi ipucu: ilanda şunlar olsun. Ne, nerede, ne kadar, kimi arıyorsun, ve sana nasıl ulaşılır.",
+   "who": "ada"
+  },
+  {
+   "t": 762.78,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Eleni'nin hikâyesini kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 769.82,
+   "lang": "el",
+   "say": "Η Ελένη δουλεύει σε ένα σχολείο στην Πάτρα. Μένει στο κέντρο με τη φίλη της, τη Δανάη. Το κέντρο είναι ωραίο, αλλά η Ελένη θέλει ένα πιο φτηνό και πιο ήσυχο διαμέρισμα. Τηλεφωνεί στον κύριο Μανώλη για μια αγγελία.",
+   "who": "katerina"
+  },
+  {
+   "t": 786.34,
+   "lang": "el",
+   "say": "Την άλλη μέρα βλέπει το διαμέρισμα. Είναι στον δεύτερο όροφο, χωρίς ασανσέρ, αλλά έχει ωραίο μπαλκόνι. Το ενοίκιο είναι τριακόσια πενήντα ευρώ τον μήνα. Η Ελένη βλέπει και ένα δεύτερο σπίτι, κοντά στο λιμάνι. Εκείνο είναι πιο όμορφο, αλλά το διαμέρισμα είναι πιο φτηνό. Η Ελένη παίρνει το διαμέρισμα.",
+   "who": "katerina"
+  },
+  {
+   "t": 812.06,
+   "lang": "el",
+   "say": "Τρεις εβδομάδες αργότερα χαλάει ο θερμοσίφωνας. Η Ελένη δεν έχει ζεστό νερό και τηλεφωνεί στον κύριο Μανώλη. Εκείνος λέει ότι η Ελένη χάλασε τον θερμοσίφωνα, αλλά εκείνη δεν συμφωνεί. Ο θερμοσίφωνας είναι πολύ παλιός και είναι δικός του. Ο ξάδερφός του είναι υδραυλικός και περνάει στις τρεις. Την επισκευή την πληρώνει ο κύριος Μανώλης.",
+   "who": "katerina"
+  },
+  {
+   "t": 841.06,
+   "lang": "tr",
+   "say": "Gelecek bölümde bir veda yemeğine gidiyoruz. Selin Pire'de çalışıyor ve iş arkadaşı Despina Hollanda'ya taşınıyor. Selin tavernayı arayıp masa ayırtıyor, ama akşam her şey planlandığı gibi gitmiyor.",
+   "who": "ada"
+  },
+  {
+   "t": 854.39,
+   "lang": "tr",
+   "say": "Soğuk gelen yemek, yanlış hesap...",
+   "who": "mert"
+  },
+  {
+   "t": 856.92,
+   "lang": "tr",
+   "say": "Ve sonunda mutfaktan çıkan aşçı bir sütlaç ikram ediyor. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 864.02,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 868.88,
+   "lang": "el",
+   "say": "Θα ήθελα να κλείσουμε ένα ραντεβού.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 876.92,
+   "lang": "el",
+   "say": "Πόσο είναι το ενοίκιο;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 882.5,
+   "lang": "el",
+   "say": "Έχω δικό μου καναπέ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 888.62,
+   "lang": "el",
+   "say": "Θα γράψω μια αγγελία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 895.28,
+   "lang": "el",
+   "say": "Κοιμάμαι πιο ήσυχα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 901.27,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "danai": {
+   "name": "Δανάη",
+   "voice": "Aoede"
+  },
+  "eleni": {
+   "name": "Ελένη",
+   "voice": "Callirrhoe"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "manolis": {
+   "name": "Μανώλης",
+   "voice": "Achird"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

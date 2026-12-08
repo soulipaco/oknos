@@ -1,0 +1,732 @@
+{
+ "id": "b2.b2-06.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-06",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 6: Adalar ve kaplumbağalar: sayılar, κατά ve «-e rağmen»",
+  "en": "B2 · 6: Islands and turtles: numerals, κατά and \"despite\""
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-06"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "foteini",
+   "name": "Φωτεινή",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "head of the turtle-protection group on Zakynthos, experienced, firm, friendly"
+  },
+  {
+   "id": "nikos",
+   "name": "Νίκος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "28",
+   "manner": "young volunteer on Zakynthos, helpful, polite, a bit eager"
+  },
+  {
+   "id": "sofia",
+   "name": "Σοφία",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "holidaymaker on the beach, friendly, curious, easily convinced"
+  },
+  {
+   "id": "deniz",
+   "name": "Ντενίζ",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "28",
+   "manner": "volunteer from Izmir, thoughtful, honest, calm"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Νίκο, να μια καινούρια φωλιά. Βάλε γύρω της τέσσερα ξύλα και τριπλή κορδέλα, για να φαίνεται από μακριά.",
+   "who": "foteini"
+  },
+  {
+   "lang": "el",
+   "say": "Έγινε. Είναι η τρίτη φωλιά αυτή την εβδομάδα, έτσι;",
+   "who": "nikos"
+  },
+  {
+   "lang": "el",
+   "say": "Η τέταρτη! Πριν από δέκα χρόνια μετρήσαμε εδώ σαράντα φωλιές. Φέτος έχουμε ήδη ογδόντα, δηλαδή διπλάσιες. Και μην ξεχνάς, απόψε έχεις διπλή βάρδια.",
+   "who": "foteini"
+  },
+  {
+   "lang": "tr",
+   "say": "Duydun mu? διπλή vardiya, διπλάσιες yuva. İkisi de «iki» kökünden ama anlamları ayrı: biri çift, öteki iki katı. Aynı sayıdan kaç kelime çıkıyor, hangisi ne zaman?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün bir adanın kıyısındayız. Kıyıyı ve iklimi betimleyeceğiz, sayı ve oran vereceğiz, bir görüşe karşı çıkarken karşı tarafı da kabul etmeyi öğreneceğiz.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Ben de sayıyla aram iyi değil. Hesapta dört işlem bile zor.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Dört işlem de var, korkma. Zakintos'tayız, temmuz ayında. Nikos deniz kaplumbağalarını koruyan bir grupta gönüllü. Bir tatilci de kumsalda şemsiyesini koyacak yer arıyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη, τι είναι αυτά τα ξύλα; Μπορώ να βάλω την ομπρέλα μου εδώ;",
+   "who": "sofia"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι εδώ, αλλά λίγο πιο πέρα, αν γίνεται. Κάτω από την άμμο υπάρχουν αυγά της καρέτα-καρέτα. Κατά μέσο όρο, μια φωλιά έχει γύρω στα εκατό.",
+   "who": "nikos"
+  },
+  {
+   "lang": "el",
+   "say": "Εκατό αυγά! Απόψε λέμε να κάνουμε μια βόλτα με φακό, μήπως δούμε καμιά χελώνα.",
+   "who": "sofia"
+  },
+  {
+   "lang": "el",
+   "say": "Σας καταλαβαίνω, αλλά μετά τη δύση του ήλιου απαγορεύεται η είσοδος στην παραλία. Ούτε με φακό ούτε χωρίς.",
+   "who": "nikos"
+  },
+  {
+   "lang": "el",
+   "say": "Ακόμα κι αν καθίσουμε ήσυχα σε μια γωνιά;",
+   "who": "sofia"
+  },
+  {
+   "lang": "el",
+   "say": "Ακόμα κι αν δεν κάνετε τον παραμικρό θόρυβο. Η χελώνα βγαίνει από τη θάλασσα για να γεννήσει τα αυγά της. Αν δει φώτα ή ανθρώπους, μπορεί να γυρίσει πίσω.",
+   "who": "nikos"
+  },
+  {
+   "lang": "el",
+   "say": "Και τα μικρά;",
+   "who": "sofia"
+  },
+  {
+   "lang": "el",
+   "say": "Βγαίνουν συνήθως τη νύχτα και πάνε προς τη θάλασσα, επειδή εκεί έχει πιο πολύ φως. Τα φώτα των μαγαζιών τα μπερδεύουν. Γι' αυτό, αν μένετε κοντά, ή σβήστε το φως του μπαλκονιού ή κλείστε τις κουρτίνες.",
+   "who": "nikos"
+  },
+  {
+   "lang": "el",
+   "say": "Με πείσατε. Αν και ήρθα για διακοπές, δεν θέλω να κάνω κακό.",
+   "who": "sofia"
+  },
+  {
+   "lang": "tr",
+   "say": "Özet: Bir yuvada ortalama yüz kadar yumurta var. Gün battıktan sonra kumsala girmek yasak, fenerle de fenersiz de. Yavrular ışığa gidiyor, o yüzden balkon ışığı kapanmalı. Sofia ikna oluyor. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ούτε με φακό ούτε χωρίς.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ακόμα κι αν δεν κάνετε τον παραμικρό θόρυβο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Αν και ήρθα για διακοπές, δεν θέλω να κάνω κακό.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Kaçıncı, kaç parçalı, kaç kat?"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, aynı sayıdan üç ayrı kelime çıkıyor. Diyelim ki iki. Δύο.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Δεύτερος, ikinci. Διπλός, çift. Ve διπλάσιος... o da çift.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yok, bu sefer ayrı. Sıra, yapı, oran. Δεύτερος, kaçıncı. Διπλός, iki parçalı ya da iki sıralı. Διπλάσιος, başka bir miktarın iki katı. Karşılaştırdığın şey από ile gelir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κλείσαμε ένα δωμάτιο με διπλό κρεβάτι. Για το ίδιο δωμάτιο πλήρωσα τα διπλάσια. Ο Αύγουστος έχει τριπλάσιους τουρίστες από τον Μάιο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Aynı kalıp üç için τρίτος, τριπλός, τριπλάσιος; dört için τέταρτος, τετραπλός, τετραπλάσιος. Bir de grup adları var: η δεκάδα, η εκατοντάδα. Çoğulu yaklaşık miktar verir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Εκατοντάδες άνθρωποι υπέγραψαν για την προστασία της ακτής. Φέτος είναι το εικοστό πρώτο καλοκαίρι της ομάδας.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Tarihte yalnız ayın birinde sıra sayısı kullanırsın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η πρώτη Μαΐου. Στις δύο Μαΐου.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Bir kelime, çok anlam: κατά"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, κατά sence ne demek?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Bence «karşı». Hani κατά του κυνηγιού, avlanmaya karşı.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "O da var, ama yalnız tamlayan hâliyle. Belirtme hâliyle κατά günlük hayatta çok daha sık: «-e göre», «sırasında», «sularında», «oranında», «ortalama». Haberlerde ise karşı.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου. Κατά τη διάρκεια της νύχτας. Θα βρεθούμε κατά τις εφτά στο λιμάνι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Οι επισκέπτες αυξήθηκαν κατά είκοσι τοις εκατό. Κατά μέσο όρο, μια φωλιά έχει γύρω στα εκατό αυγά. Πολλοί κάτοικοι είναι κατά του νέου δρόμου.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Dikkat: tam saat için στις εφτά, yaklaşık saat için κατά τις εφτά. Bir de κατά λάθος var, yanlışlıkla.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κατά λάθος πάτησα την κορδέλα.",
+   "who": "katerina"
+  },
+  {
+   "part": "Haklı olsan da: rağmen ve ne … ne"
+  },
+  {
+   "lang": "tr",
+   "say": "İyi bir argüman önce karşı tarafı kabul eder, sonra fikrini söyler. Cümle gelecekse αν και ya da παρόλο που. Mert, «Tabelalar olmasına rağmen bazıları geceleri kumsala giriyor» nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Παρά πινακίδες, mi?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yok. παρά'dan sonra yalnız ad gelir: παρά τη βροχή. Cümle varsa παρόλο που ya da αν και.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Παρόλο που υπάρχουν πινακίδες, μερικοί μπαίνουν τη νύχτα στην παραλία. Παρά τη βροχή, πήγαμε στην παραλία.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "İki ayrı cümleyi bağlarsan ωστόσο ya da παρ' όλα αυτά. Olasılık varsa έστω κι αν, ya da ακόμα κι αν.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο τουρισμός φέρνει δουλειές. Ωστόσο, χρειάζεται όρια. Θα πάω στη βάρδια, έστω κι αν κοιμηθώ μόνο δύο ώρες.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Son ikilisi: ούτε ούτε. Fiilden sonra gelirse fiil de δεν ister. Türkçede «ne kaplumbağa gördük ne yunus» olumlu fiille söylenir. Yunancada olumsuz.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες το βράδυ δεν είδαμε ούτε χελώνα ούτε δελφίνι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Aynı oda için iki katını ödedim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Για το ίδιο δωμάτιο πλήρωσα τα διπλάσια.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Για το ίδιο δωμάτιο πλήρωσα τα διπλάσια.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Bence bu doğru değil.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου, δεν είναι σωστό.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου, δεν είναι σωστό.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Tabelalar olmasına rağmen bazıları geceleri kumsala giriyor.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Παρόλο που υπάρχουν πινακίδες, μερικοί μπαίνουν τη νύχτα στην παραλία.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Dün gece ne kaplumbağa gördük ne yunus.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Είδαμε ούτε χελώνα ούτε δελφίνι.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Fiil önce geliyorsa olumsuz olmalı. Katerina'dan dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες το βράδυ δεν είδαμε ούτε χελώνα ούτε δελφίνι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Yedi gibi limanda buluşuruz.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Θα βρεθούμε κατά τις εφτά στο λιμάνι.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, «Ağustosta mayısın üç katı turist var» demek istiyorsun.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ο Αύγουστος έχει τριπλός τουρίστες από τον Μάιο.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Burada iki yanlış var. Kat için τριπλάσιος gerekir, tamlanan çoğul olduğu için τριπλάσιους. Karşılaştırdığın şey από ile gelir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Αύγουστος έχει τριπλάσιους τουρίστες από τον Μάιο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de yağmura rağmen: Παρά βρέχει, πήγαμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Fiil varsa παρά olmaz. Παρόλο που βρέχει ya da παρά τη βροχή.",
+   "who": "ada"
+  },
+  {
+   "part": "Dört işlem oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina işlemi söylüyor, Mert sonucu buluyor. Sen ondan önce hesapla.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "τρία συν δύο",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "πέντε",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "εννιά μείον ένα",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "οκτώ",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "πέντε επί τρία",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "δεκαπέντε",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "δώδεκα διά τέσσερα",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "τρία",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Konuşurken ίσον yerine sık sık κάνει denir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Σαράντα επί δύο κάνει ογδόντα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer διπλή ile διπλάσιες farkını duy.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Νίκο, να μια καινούρια φωλιά. Βάλε γύρω της τέσσερα ξύλα και τριπλή κορδέλα, για να φαίνεται από μακριά.",
+   "who": "foteini"
+  },
+  {
+   "lang": "el",
+   "say": "Έγινε. Είναι η τρίτη φωλιά αυτή την εβδομάδα, έτσι;",
+   "who": "nikos"
+  },
+  {
+   "lang": "el",
+   "say": "Η τέταρτη! Πριν από δέκα χρόνια μετρήσαμε εδώ σαράντα φωλιές. Φέτος έχουμε ήδη ογδόντα, δηλαδή διπλάσιες. Και μην ξεχνάς, απόψε έχεις διπλή βάρδια.",
+   "who": "foteini"
+  },
+  {
+   "part": "Köşe: plaj mı, kıyı mı?"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde küçük bir tuzak. Η παραλία plaj demek. Τα παράλια ise kıyı şeridi, bir bölge.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Tek fark çoğul mu?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Çoğul ve vurgu. Bu yüzden okurken ve söylerken yazıya ve vurguya bak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "η παραλία. τα παράλια.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Peki, Zakintos'taki turistler için hangisi?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Kumsalları için η παραλία, kıyı boyunca uzanan bölge için τα παράλια. Aynı kıyı, iki ayrı bakış.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Zakintos'taki bir günü anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Είναι Ιούλιος στη Ζάκυνθο. Ο Νίκος είναι εθελοντής σε μια ομάδα που προστατεύει τις χελώνες. Με τη Φωτεινή βρίσκουν μια καινούρια φωλιά και βάζουν γύρω της ξύλα και κορδέλα. Πριν από δέκα χρόνια οι φωλιές ήταν σαράντα. Φέτος είναι ογδόντα, δηλαδή διπλάσιες.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Μια κυρία που είναι σε διακοπές, η Σοφία, ρωτάει αν μπορεί να βάλει την ομπρέλα της εκεί. Ο Νίκος της λέει ότι κάτω από την άμμο υπάρχουν αυγά. Μετά τη δύση του ήλιου απαγορεύεται η είσοδος στην παραλία, ούτε με φακό ούτε χωρίς. Η Σοφία καταλαβαίνει και δεν θέλει να κάνει κακό.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Το βράδυ η ομάδα φτιάχνει μια ιστοσελίδα για την ακτή. Ο Νίκος θέλει έναν τίτλο με καλά νέα, αλλά ο Ντενίζ λέει ότι ο τίτλος πρέπει να λέει την αλήθεια. Τελικά διαλέγουν τον τίτλο «Η ακτή μας, σπίτι της καρέτα-καρέτα». Το Σάββατο η ομάδα ξεκινάει εκστρατεία κατά των απορριμμάτων.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde ekranlar var. Limasol'da bir akşam, Marina oğlu Lukas'a yeni bir kural koyuyor: hafta içi ekran başında yalnızca bir saat.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Lukas'tan yanayım. Hatta ondan da uzun oynarım.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Lukas haklı olduğunu kanıtlamaya çalışıyor: ödevi çoktan bitirmiş. Bunu söylemenin ayrı bir geçmiş biçimi var. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Φέτος έχουμε ήδη ογδόντα φωλιές, δηλαδή διπλάσιες.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου, δεν είναι σωστό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Παρόλο που υπάρχουν πινακίδες, μερικοί μπαίνουν τη νύχτα στην παραλία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ούτε με φακό ούτε χωρίς.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Είμαστε όλοι υπέρ της προστασίας της ακτής.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

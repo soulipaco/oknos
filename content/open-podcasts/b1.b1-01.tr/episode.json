@@ -1,0 +1,661 @@
+{
+ "id": "b1.b1-01.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 1: Limasol'da ilk gün: telefonda ve kahve molasında tanışmak",
+  "en": "B1 · 1: A first day in Limassol: introductions on the phone and over coffee"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-01",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T00:39:01",
+ "seconds": 775.9,
+ "script": "3d7b285ed9eb",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 28.32,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 58.36,
+   "title": "Sahne"
+  },
+  {
+   "t": 212.49,
+   "title": "Siz, ama tek kişi"
+  },
+  {
+   "t": 285.11,
+   "title": "Küçük zamir fiile yapışır"
+  },
+  {
+   "t": 362.95,
+   "title": "Üç çocuk, üç gün"
+  },
+  {
+   "t": 446.88,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 531.61,
+   "title": "Sen mi, siz mi oyunu"
+  },
+  {
+   "t": 564.96,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 600.01,
+   "title": "Köşe: Defne ve δάφνη"
+  },
+  {
+   "t": 645.45,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 707.54,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 730.93,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Καλώς ήρθατε, κυρία Γιλμάζ! Είστε κουρασμένη από το ταξίδι;",
+   "who": "savvas"
+  },
+  {
+   "t": 8.16,
+   "lang": "el",
+   "say": "Λίγο, αλλά είμαι καλά, ευχαριστώ.",
+   "who": "defne"
+  },
+  {
+   "t": 11.43,
+   "lang": "tr",
+   "say": "Mert, Savvas karşısındaki tek bir kadına konuşuyor ama είστε diyor, yani «siz». Sıfat ise κουρασμένη, tekil ve dişil. Fiil çoğul, sıfat tekil. Bu nasıl oluyor?",
+   "who": "ada"
+  },
+  {
+   "t": 28.32,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. B bir seviyesine hoş geldin! Artık kalıpların ötesine geçiyoruz, gerçek hayata giriyoruz.",
+   "who": "ada"
+  },
+  {
+   "t": 36.89,
+   "lang": "tr",
+   "say": "Ben Mert. B bir deyince içim biraz ürperiyor, ama devam.",
+   "who": "mert"
+  },
+  {
+   "t": 41.21,
+   "lang": "tr",
+   "say": "Bugün yeni bir işin ilk günündeyiz. Telefonda birini isteyeceksin, sesli mesaj bırakacaksın, kahve molasında yeni iş arkadaşlarınla tanışacaksın. Limasol'daki bir klinikteyiz: Defne adında bir fizyoterapist bugün işe başlıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 58.36,
+   "lang": "el",
+   "say": "Κλινική «Ακτή», καλημέρα σας.",
+   "who": "grammateas"
+  },
+  {
+   "t": 60.56,
+   "lang": "el",
+   "say": "Καλημέρα σας. Θα ήθελα τον κύριο Ιωάννου, από το Τμήμα Προσωπικού.",
+   "who": "defne"
+  },
+  {
+   "t": 66.49,
+   "lang": "el",
+   "say": "Εκ μέρους ποιου;",
+   "who": "grammateas"
+  },
+  {
+   "t": 68.14,
+   "lang": "el",
+   "say": "Ντεφνέ Γιλμάζ, η νέα φυσικοθεραπεύτρια. Ξεκινάω σήμερα.",
+   "who": "defne"
+  },
+  {
+   "t": 74.37,
+   "lang": "el",
+   "say": "Ένα λεπτό… Τώρα είναι ελεύθερος. Σας συνδέω.",
+   "who": "grammateas"
+  },
+  {
+   "t": 81.8,
+   "lang": "el",
+   "say": "Ιωάννου, παρακαλώ. Καλώς ήρθατε, κυρία Γιλμάζ! Είστε κουρασμένη από το ταξίδι;",
+   "who": "savvas"
+  },
+  {
+   "t": 89.56,
+   "lang": "el",
+   "say": "Λίγο, αλλά είμαι καλά, ευχαριστώ. Τηλεφωνώ για τη σύμβασή μου. Χθες ήμουν στο γραφείο σας, αλλά δεν σας βρήκα.",
+   "who": "defne"
+  },
+  {
+   "t": 98.44,
+   "lang": "el",
+   "say": "Ναι, χθες ήμουν στη Λευκωσία. Η σύμβαση είναι έτοιμη: σας τη στέλνω σήμερα με email. Σας περιμένει και η κυρία Χρυσάνθη για καφέ στις δέκα και μισή, στον δεύτερο όροφο.",
+   "who": "savvas"
+  },
+  {
+   "t": 112.03,
+   "lang": "el",
+   "say": "Ωραία! Θα διαβάσω τη σύμβαση και θα σας πάρω αργότερα.",
+   "who": "defne"
+  },
+  {
+   "t": 118.57,
+   "lang": "el",
+   "say": "Εντάξει. Χάρηκα για τη γνωριμία, κυρία Γιλμάζ. Καλή αρχή!",
+   "who": "savvas"
+  },
+  {
+   "t": 124.54,
+   "lang": "el",
+   "say": "Λοιπόν, να σας συστήσω τη νέα μας συνάδελφο, την κυρία Ντεφνέ Γιλμάζ. Είναι φυσικοθεραπεύτρια, από την Προύσα.",
+   "who": "chrysanthi"
+  },
+  {
+   "t": 133.22,
+   "lang": "el",
+   "say": "Χαίρω πολύ! Πέτρος, φυσικοθεραπευτής κι εγώ. Είστε πρώτη φορά στην Κύπρο;",
+   "who": "petros"
+  },
+  {
+   "t": 140.78,
+   "lang": "el",
+   "say": "Όχι, πριν από τρία χρόνια ήμουν στη Λευκωσία για ένα σεμινάριο. Τη Λεμεσό όμως δεν την ξέρω καθόλου.",
+   "who": "defne"
+  },
+  {
+   "t": 148.9,
+   "lang": "el",
+   "say": "Εγώ είμαι η Άντρη, εργοθεραπεύτρια. Και η οικογένειά σας είναι εδώ;",
+   "who": "antri"
+  },
+  {
+   "t": 155.15,
+   "lang": "el",
+   "say": "Όχι ακόμα. Ο σύζυγός μου και τα τρία παιδιά μας έρχονται στις είκοσι μία Μαρτίου.",
+   "who": "defne"
+  },
+  {
+   "t": 162.8,
+   "lang": "el",
+   "say": "Δεν πειράζει, έχετε χρόνο. Και… να μιλάμε στον ενικό; Εδώ είμαστε όλοι συνάδελφοι.",
+   "who": "chrysanthi"
+  },
+  {
+   "t": 172.9,
+   "lang": "el",
+   "say": "Ευχαρίστως!",
+   "who": "defne"
+  },
+  {
+   "t": 174.5,
+   "lang": "tr",
+   "say": "Defne önce telefonda kliniği, sonra Bay Ioannou'yu buluyor. Sözleşme hazır, numara yazıldı, kahve saat on buçukta. Kahvede de ekiple tanışıyor ve herkes senli benli konuşmaya karar veriyor. Şimdi üç kilit cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 191.09,
+   "lang": "el",
+   "say": "Εκ μέρους ποιου;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 195.86,
+   "lang": "el",
+   "say": "Μπορείτε να το επαναλάβετε;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 202.09,
+   "lang": "el",
+   "say": "Να σας συστήσω τη νέα μας συνάδελφο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 212.49,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Savvas, Defne'ye εσείς ile konuşuyor: είστε. Fiil çoğul. Ama karşısında tek bir kadın var. Mert, sence sıfat ne olur?",
+   "who": "ada"
+  },
+  {
+   "t": 226.39,
+   "lang": "tr",
+   "say": "Fiil çoğulsa sıfat da çoğul olsun: κουρασμένες?",
+   "who": "mert"
+  },
+  {
+   "t": 230.48,
+   "lang": "tr",
+   "say": "Mantıklı bir tahmin ama hayır. Türkçede de «yorgun musunuz?» diye tek kişiye sorarsın ve sıfat hiç değişmez. Yunancada ise sıfat karşındaki kişiye uyar: kadınsa κουρασμένη, erkekse κουρασμένος. Çoğul sıfatı yalnızca gerçekten birkaç kişiye saklarsın.",
+   "who": "ada"
+  },
+  {
+   "t": 250.36,
+   "lang": "el",
+   "say": "Είστε κουρασμένη; Είστε κουρασμένος; Παιδιά, είστε έτοιμοι;",
+   "who": "katerina"
+  },
+  {
+   "t": 266.74,
+   "lang": "tr",
+   "say": "Resmî konuşma bir kelimede kalmaz. Fiil, zamir, iyelik, hepsi εσείς olur. Samimi konuşmaya geçmek de bir teklifle olur, genellikle büyük olan teklif eder.",
+   "who": "ada"
+  },
+  {
+   "t": 278.59,
+   "lang": "el",
+   "say": "Ο αριθμός του κινητού σας είναι λάθος. Να μιλάμε στον ενικό;",
+   "who": "katerina"
+  },
+  {
+   "t": 285.11,
+   "lang": "tr",
+   "say": "İkinci nokta Savvas'ın sözleşme cümlesi: σας τη στέλνω. Türkçede «sana onu gönderiyorum» dersin ve zamirler serbesttir. Yunancada küçük zamirler fiilin hemen önüne yapışır, sırası da hep aynıdır: önce kime, sonra neyi. Mert, denesene.",
+   "who": "ada"
+  },
+  {
+   "t": 302.52,
+   "lang": "tr",
+   "say": "Ben şöyle düşünüyorum: fiil, sonra nesne. Ξέρω τον. Ya da το σας στέλνω.",
+   "who": "mert"
+  },
+  {
+   "t": 308.5,
+   "lang": "tr",
+   "say": "Türkçedeki gibi sona atıyorsun, en tipik hata bu. Doğrusu: τον ξέρω ve σας το στέλνω. Δεν, θα ve να varsa zamir onlardan sonra, fiilden hemen önce gelir.",
+   "who": "ada"
+  },
+  {
+   "t": 325.52,
+   "lang": "el",
+   "say": "Τον ξέρω. Δεν σας βρήκα. Θα σας πάρω αργότερα. Η σύμβαση; Σας τη στέλνω σήμερα.",
+   "who": "katerina"
+  },
+  {
+   "t": 351.66,
+   "lang": "tr",
+   "say": "Bir de bildiğin bir şeyi cümlenin başına alırsan, fiilden önce zamirle tekrar edersin. Defne Limasol'u böyle anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 359.06,
+   "lang": "el",
+   "say": "Τη Λεμεσό δεν την ξέρω καθόλου.",
+   "who": "katerina"
+  },
+  {
+   "t": 362.95,
+   "lang": "tr",
+   "say": "Üçüncü nokta sayılar. Türkçede üç her şeyle üç. Yunancada bir, üç ve dört ismin cinsine uyar. Defne'nin üç çocuğu var. Mert, üç fizyoterapist kadın nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "t": 376.92,
+   "lang": "tr",
+   "say": "Çocuk τρία παιδιά ise fizyoterapist kadınlar da τρία φυσικοθεραπεύτριες olur.",
+   "who": "mert"
+  },
+  {
+   "t": 383.42,
+   "lang": "tr",
+   "say": "Hayır. Çocuk nötr, o yüzden τρία παιδιά. Ama fizyoterapist kadınsa τρεις φυσικοθεραπεύτριες. Bir de sayıdan sonra isim çoğul gelir: τρεις μέρες, tekil değil.",
+   "who": "ada"
+  },
+  {
+   "t": 399.33,
+   "lang": "el",
+   "say": "Τρία παιδιά. Τρεις μέρες. Τέσσερα μηνύματα. Τέσσερις ώρες.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 424.53,
+   "lang": "tr",
+   "say": "Telefon numaraları ve oda numaraları nötr okunur. Tarihte gün dişil, ay -in hâlinde. Ayın biri istisna: sıra sayısı kullanılır.",
+   "who": "ada"
+  },
+  {
+   "t": 435.1,
+   "lang": "el",
+   "say": "Δωμάτιο διακόσια τρία. Ο σύζυγός μου έρχεται στις είκοσι μία Μαρτίου. Η σύμβαση ξεκινάει την πρώτη Δεκεμβρίου.",
+   "who": "katerina"
+  },
+  {
+   "t": 446.88,
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Sizi sonra ararım.»",
+   "who": "ada"
+  },
+  {
+   "t": 458.05,
+   "lang": "el",
+   "say": "Θα σας πάρω αργότερα.",
+   "who": "mert"
+  },
+  {
+   "t": 459.9,
+   "lang": "tr",
+   "say": "Çok güzel. Bir daha duy.",
+   "who": "ada"
+  },
+  {
+   "t": 462.66,
+   "lang": "el",
+   "say": "Θα σας πάρω αργότερα.",
+   "who": "katerina"
+  },
+  {
+   "t": 467.07,
+   "lang": "tr",
+   "say": "İkinci. Bay Ioannou'ya soruyorsun: «Bay Ioannou, emin misiniz?»",
+   "who": "ada"
+  },
+  {
+   "t": 477.15,
+   "lang": "el",
+   "say": "Κύριε Ιωάννου, είσαι σίγουρος;",
+   "who": "mert"
+  },
+  {
+   "t": 479.45,
+   "lang": "tr",
+   "say": "Mert, patronla senli benli konuştun. Resmî olacaktı.",
+   "who": "ada"
+  },
+  {
+   "t": 485.37,
+   "lang": "el",
+   "say": "Κύριε Ιωάννου, είστε σίγουρος;",
+   "who": "katerina"
+  },
+  {
+   "t": 491.74,
+   "lang": "tr",
+   "say": "Üçüncü: «Üç çocuğum var.»",
+   "who": "ada"
+  },
+  {
+   "t": 498.87,
+   "lang": "el",
+   "say": "Έχω τρία παιδιά.",
+   "who": "katerina"
+  },
+  {
+   "t": 503.08,
+   "lang": "tr",
+   "say": "Dördüncü: «Sözleşmeyi bugün size gönderiyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 511.54,
+   "lang": "el",
+   "say": "Σας τη στέλνω σήμερα.",
+   "who": "katerina"
+  },
+  {
+   "t": 516.29,
+   "lang": "tr",
+   "say": "Beşinci: «Pardon, sizi iyi duyamadım.»",
+   "who": "ada"
+  },
+  {
+   "t": 524.51,
+   "lang": "el",
+   "say": "Συγγνώμη, δεν σας άκουσα καλά.",
+   "who": "katerina"
+  },
+  {
+   "t": 531.61,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir arkadaşına konuşuyormuş gibi söylüyor. Mert aynı cümleyi Bay Ioannou'ya söylüyormuş gibi çeviriyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 541.67,
+   "lang": "el",
+   "say": "Τι κάνεις;",
+   "who": "katerina"
+  },
+  {
+   "t": 546.48,
+   "lang": "el",
+   "say": "Τι κάνετε;",
+   "who": "mert"
+  },
+  {
+   "t": 547.47,
+   "lang": "el",
+   "say": "Ξέρεις;",
+   "who": "katerina"
+  },
+  {
+   "t": 552.45,
+   "lang": "el",
+   "say": "Ξέρετε;",
+   "who": "mert"
+  },
+  {
+   "t": 553.39,
+   "lang": "el",
+   "say": "Θα σε πάρω αργότερα.",
+   "who": "katerina"
+  },
+  {
+   "t": 558.77,
+   "lang": "el",
+   "say": "Θα σας πάρω αργότερα.",
+   "who": "mert"
+  },
+  {
+   "t": 560.62,
+   "lang": "tr",
+   "say": "Üçü de doğru. Kolay gelsin, Mert.",
+   "who": "ada"
+  },
+  {
+   "t": 564.96,
+   "lang": "tr",
+   "say": "Açılış sahnesini bir daha dinle. Bu sefer είστε ile κουρασμένη'nin neden yan yana durduğunu biliyorsun.",
+   "who": "ada"
+  },
+  {
+   "t": 574.24,
+   "lang": "el",
+   "say": "Ιωάννου, παρακαλώ. Καλώς ήρθατε, κυρία Γιλμάζ! Είστε κουρασμένη από το ταξίδι;",
+   "who": "savvas"
+  },
+  {
+   "t": 582.0,
+   "lang": "el",
+   "say": "Λίγο, αλλά είμαι καλά, ευχαριστώ. Τηλεφωνώ για τη σύμβασή μου. Χθες ήμουν στο γραφείο σας, αλλά δεν σας βρήκα.",
+   "who": "defne"
+  },
+  {
+   "t": 590.88,
+   "lang": "el",
+   "say": "Ναι, χθες ήμουν στη Λευκωσία. Η σύμβαση είναι έτοιμη: σας τη στέλνω σήμερα με email.",
+   "who": "savvas"
+  },
+  {
+   "t": 600.01,
+   "lang": "tr",
+   "say": "Köşemizde sahnedeki bir isim var. Kahvede Andri soruyor: Defne adı ne demek? Defne de cevap veriyor.",
+   "who": "ada"
+  },
+  {
+   "t": 607.63,
+   "lang": "el",
+   "say": "Σημαίνει «δάφνη», όπως το ελληνικό όνομα Δάφνη.",
+   "who": "defne"
+  },
+  {
+   "t": 611.59,
+   "lang": "tr",
+   "say": "Yani Türkçedeki defne Yunancadaki δάφνη. Kelime oradan gelmiş. Mitolojide Daphne, Apollon'dan kaçarken defne ağacına dönüşen bir peridir.",
+   "who": "ada"
+  },
+  {
+   "t": 622.25,
+   "lang": "tr",
+   "say": "Demek defne aslında Yunanca bir kelime. Bir de sahnede Bay Ioannou diye seslenmek var: Κύριε Ιωάννου. Ioannou gibi ou ile biten soyadlar seslenirken değişmez, Yılmaz gibi yabancı soyadlar da.",
+   "who": "mert"
+  },
+  {
+   "t": 634.8,
+   "lang": "tr",
+   "say": "Evet. Bay Papadopulos'a ise κύριε Παπαδόπουλε dersin. Eril -os ile biten soyadında seslenme biçimi değişir.",
+   "who": "ada"
+  },
+  {
+   "t": 645.45,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina günü bir hikâye gibi anlatacak. Anlamadığın yerde takılma, sadece dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 653.91,
+   "lang": "el",
+   "say": "Η Ντεφνέ είναι φυσικοθεραπεύτρια από την Προύσα. Σήμερα ξεκινάει δουλειά σε μια κλινική στη Λεμεσό. Πρώτα τηλεφωνεί στον κύριο Ιωάννου. Εκείνος της λέει ότι η σύμβαση είναι έτοιμη.",
+   "who": "katerina"
+  },
+  {
+   "t": 668.62,
+   "lang": "el",
+   "say": "Μετά η Ντεφνέ παίρνει τον Μάριο στο κινητό, αλλά εκείνος είναι σε άδεια. Αφήνει ένα μήνυμα. Έχει δύο ερωτήσεις για τη θεραπεία ενός ασθενή και αφήνει τον αριθμό του κινητού της.",
+   "who": "katerina"
+  },
+  {
+   "t": 682.46,
+   "lang": "el",
+   "say": "Στις δέκα και μισή η Ντεφνέ είναι στον δεύτερο όροφο. Η κυρία Χρυσάνθη τη συστήνει στην ομάδα. Ο Πέτρος και η Άντρη τη ρωτούν για την οικογένειά της. Ο σύζυγός της και τα τρία παιδιά της έρχονται στις είκοσι μία Μαρτίου. Στο τέλος όλοι μιλούν στον ενικό, και η πρώτη μέρα τελειώνει καλά.",
+   "who": "katerina"
+  },
+  {
+   "t": 707.54,
+   "lang": "tr",
+   "say": "Gelecek bölümde Hanya'da küçük bir galerideyiz. Nikos, İzmirli arkadaşı Can'a portreleri gösteriyor: beyaz bıyıklı sert bir dede, ufak tefek ama güçlü bir nine.",
+   "who": "ada"
+  },
+  {
+   "t": 718.56,
+   "lang": "tr",
+   "say": "Bir yüzü Yunanca anlatmak. Benim yüzüm kolay: uykulu.",
+   "who": "mert"
+  },
+  {
+   "t": 722.97,
+   "lang": "tr",
+   "say": "O zaman ödevin hazır: bu hafta bir telefon konuşmasını Yunanca prova et. Görüşmek üzere!",
+   "who": "ada"
+  },
+  {
+   "t": 730.93,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 735.79,
+   "lang": "el",
+   "say": "Είστε κουρασμένη από το ταξίδι;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 743.59,
+   "lang": "el",
+   "say": "Θα σας πάρω αργότερα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 749.36,
+   "lang": "el",
+   "say": "Σας τη στέλνω σήμερα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 755.57,
+   "lang": "el",
+   "say": "Να σας συστήσω τη νέα μας συνάδελφο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 764.53,
+   "lang": "el",
+   "say": "Χάρηκα για τη γνωριμία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 771.23,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "savvas": {
+   "name": "Σάββας",
+   "voice": "Algenib"
+  },
+  "defne": {
+   "name": "Ντεφνέ",
+   "voice": "Despina"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "grammateas": {
+   "name": "Γραμματέας",
+   "voice": "Erinome"
+  },
+  "chrysanthi": {
+   "name": "Χρυσάνθη",
+   "voice": "Laomedeia"
+  },
+  "petros": {
+   "name": "Πέτρος",
+   "voice": "Enceladus"
+  },
+  "antri": {
+   "name": "Άντρη",
+   "voice": "Vindemiatrix"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

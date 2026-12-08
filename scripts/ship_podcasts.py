@@ -4,7 +4,8 @@
     uv run python scripts/ship_podcasts.py                            # make them with Chirp 3 HD (the default)
     uv run python scripts/ship_podcasts.py --provider gemini book.lesson-02.tr   # one, with Gemini TTS
 
-The chapter episodes of the Oknos book (`book.<stage>.<lang>`, written with the podcast skill into
+The chapter episodes of the open courses (the Oknos book `book.<stage>.<lang>`, Oknos B1 `b1.…` and
+Oknos B2 `b2.…`, written with the podcast skill into
 learner/podcasts/) are rendered again with a voice whose terms let its audio be published (Google's:
 Chirp 3 HD, no daily limit, or Gemini TTS, 100 requests a day on Tier 1; never ElevenLabs, Azure's free
 tier or edge-tts), and copied into content/open-podcasts/<id>/: the script, episode.json and
@@ -38,6 +39,8 @@ sys.path.insert(0, str(ROOT / "src"))
 from oknos import paths, podcast, voice  # noqa: E402
 
 LICENCE = "CC-BY-SA-4.0"
+# The open courses whose chapter episodes are shipped: the Oknos book, Oknos B1 and Oknos B2.
+SHIPPED_PREFIXES = ("book.", "b1.", "b2.")
 SERVICES = {"google": "Google Cloud Text-to-Speech, Chirp 3 HD", "gemini": "Google Gemini TTS"}
 
 
@@ -67,7 +70,7 @@ def text(data: dict) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("ids", nargs="*", help="episode ids (default: every book chapter episode)")
+    ap.add_argument("ids", nargs="*", help="episode ids (default: every chapter episode of the open courses)")
     ap.add_argument("--provider", choices=sorted(SERVICES), default="google")
     ap.add_argument("--bitrate", type=int, default=32, help="kb/s of the shipped mp3 (mono)")
     ap.add_argument("--secrets", type=Path, help="a secrets.env with GOOGLE_TTS_API_KEY or GEMINI_API_KEY")
@@ -95,7 +98,7 @@ def main() -> int:
     episodes = index.get("episodes", {})
 
     ids = args.ids or sorted(d.name for d in source.iterdir()
-                             if d.name.startswith("book.") and (d / "script.json").is_file())
+                             if d.name.startswith(SHIPPED_PREFIXES) and (d / "script.json").is_file())
     todo = []
     for pid in ids:
         raw = json.loads((source / pid / "script.json").read_text(encoding="utf-8-sig"))
@@ -163,7 +166,7 @@ def write_index(f: Path, episodes: dict, bitrate: int) -> None:
         counts[e["p"]] = counts.get(e["p"], 0) + 1
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(text({
-        "about": "Podcast lessons of the Oknos book, shipped with the open content (docs/PODCASTS.md). "
+        "about": "Podcast lessons of the Oknos book, Oknos B1 and Oknos B2, shipped with the open content (docs/PODCASTS.md). "
                  "Each is <id>/episode.mp3 with its script.json and episode.json; p is the service that voiced it.",
         "licence": LICENCE,
         "made_with": "; ".join(f"{SERVICES[k]}: {n} episodes" for k, n in sorted(counts.items())),

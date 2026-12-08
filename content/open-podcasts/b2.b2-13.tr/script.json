@@ -1,0 +1,674 @@
+{
+ "id": "b2.b2-13.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-13",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 13: Yeni bir iş kurmak: emir, zaman bağlaçları, dolaylı anlatım",
+  "en": "B2 · 13: Starting something new: imperative, time conjunctions, reported speech"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-13"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "marina",
+   "name": "Μαρίνα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "30",
+   "manner": "co-founder of a soap business, friendly, direct, full of advice"
+  },
+  {
+   "id": "stelios",
+   "name": "Στέλιος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "40",
+   "manner": "co-founder, calm, practical, a little dry humour"
+  },
+  {
+   "id": "andreas",
+   "name": "Ανδρέας",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "22",
+   "manner": "final-year student from Cyprus, lively, curious, a bit nervous about risk"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Καλημέρα! Έλα πιο κοντά. Πάρε ένα δείγμα και μύρισέ το.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Ευχαριστώ, μυρίζει υπέροχα! Εσείς το φτιάχνετε;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Ναι, από κυπριακό ελαιόλαδο. Κάθισε ένα λεπτό και θα σου πούμε πώς ξεκινήσαμε.",
+   "who": "stelios"
+  },
+  {
+   "lang": "tr",
+   "say": "Marina daha ilk cümlede üç emir verdi: έλα, πάρε, μύρισέ το. Peki «gelme, alma» demek istersen ne yapacaksın? Bir de, bu emirlerin neden kimi kısa, kimi sonunda ek var?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bu bölüm, kursun son bölümü. Bugün yeni bir iş kurmayı konuşuyoruz: nasıl başladık, ne yanlış gitti, kime ne öğüt verdiler.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Benim iş fikrim kısa: bir koltuk, bir çay.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bugün yaptıklarını sıralayacaksın, gelecekten söz ederken doğru bağlacı seçeceksin, birinin sana ne dediğini aktaracaksın. Lefkoşa'da bir kariyer fuarındayız. Andreas bir sabun standının önünde duruyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Πότε ιδρύσατε την επιχείρηση;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Πριν από δύο χρόνια. Αφού τελειώσαμε τις σπουδές μας, ψάχναμε δουλειά για μήνες. Μια μέρα, καθώς βοηθούσα τη γιαγιά μου να φτιάξει σαπούνι, σκέφτηκα: γιατί να μην το πουλήσουμε;",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Και ξεκινήσατε αμέσως;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι. Πριν ξοδέψουμε χρήματα, ρωτήσαμε φίλους και γείτονες, για να δούμε αν υπάρχει ζήτηση. Μόλις πήραμε θετικές απαντήσεις, νοικιάσαμε ένα μικρό εργαστήριο.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Πήγαν όλα καλά από την αρχή;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Καθόλου! Η πρώτη παραγωγή χάλασε, γιατί δεν περιμέναμε μέχρι να στεγνώσουν τα σαπούνια. Και τον πρώτο χρόνο δεν είχαμε καθόλου κέρδος.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Έχω κι εγώ μια ιδέα: μια εφαρμογή για φοιτητές που ψάχνουν σπίτι. Φοβάμαι όμως το ρίσκο.",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Μην το φοβάσαι τόσο. Γράψε πρώτα ένα σύντομο επιχειρηματικό σχέδιο και μίλησε με είκοσι φοιτητές προτού ξοδέψεις έστω κι ένα ευρώ.",
+   "who": "stelios"
+  },
+  {
+   "lang": "el",
+   "say": "Σοβαρά; Θα χρειαστεί και συνοδευτική επιστολή;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Ναι, μια σύντομη. Πες μας γιατί σε ενδιαφέρει η θέση και ετοιμάσου για ερωτήσεις στη συνέντευξη!",
+   "who": "marina"
+  },
+  {
+   "lang": "tr",
+   "say": "Marina ve Stelios iki yıl önce başlamış. Önce arkadaşlara sormuşlar, olumlu cevap alınca atölye kiralamışlar. İlk parti bozulmuş, ilk yıl kâr yokmuş. Andreas'a da bir iş planı yazmasını, bir ortak bulmasını ve stajyer olarak özgeçmişini göndermesini öğütlemişler. Şimdi üç kilit cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μόλις πήραμε θετικές απαντήσεις, νοικιάσαμε ένα μικρό εργαστήριο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Γράψε πρώτα ένα σύντομο επιχειρηματικό σχέδιο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ετοιμάσου για ερωτήσεις στη συνέντευξη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Emir: tek sefer mi, sürekli mi?"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Mert, «özgeçmişini gönder» demek için gönder fiilinin ne olduğunu düşün. Biz iş bitecek diyoruz, bir kere gönderilecek.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdiki zamandan kurarım: στέλνω, στέλνε?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır, bir kereye bir iş bitiyorsa geçmiş zamanın gövdesinden kurarsın. Έστειλα, başındaki ε- düşer: στείλε. Birden fazlaysan ya da nazik konuşuyorsan στείλτε. Aynı kural: έγραψα, γράψε; άνοιξα, άνοιξε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Γράψε το όνομά σου. Άνοιξε την πόρτα. Στείλτε μου το πρόγραμμα του συνεδρίου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Her gün tekrarlanan bir şey içinse şimdiki zaman gövdesi kalır: γράφε. Stelios'un tavsiyesi gibi: her gün masraflarını yaz.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Γράφε κάθε μέρα τα έξοδά σου.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Peki «gönderme»? Στείλε'nin başına μη koyarım: μη στείλε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İşte en tipik hata. Olumsuz emir yok. Onun yerine μη ve istek kipi gelir: μη στείλεις, μη στείλετε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μη στείλεις το βιογραφικό χωρίς να το διαβάσεις ξανά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi Marina'nın son emri: ετοιμάσου. Bu fiil ετοιμάζομαι, yani sonu -ομαι. Böyle fiillerde tekil emir -σου ile biter: ετοιμάσου, θυμήσου, σκέψου. Çoğulda ise ετοιμαστείτε, θυμηθείτε.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Θυμήσε diyorum, çünkü πάρε, στείλε hep -ε ile bitiyordu.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Sevimli ama yanlış. Θυμάμαι'nin emri θυμήσου. Zamirler de olumlu emirden sonra gelir: πείτε μου, διάβασέ το. Olumsuzda önce: μη μου πείτε, μην το διαβάσεις.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ετοιμάσου καλά. Θυμήσου με. Σκέψου το καλά και μη βιαστείς. Πείτε μου. Μη μου πείτε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Zaman cümlesinde gelecek yok"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta. Mert, «varır varmaz seni ararım» demek istiyorsun. Yunancası?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçedeki gibi gelecek anlatıyorum, o zaman θα koyarım. Μόλις θα φτάσω, θα σου τηλεφωνήσω.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İki θα olmaz. Zaman cümlesi gelecekten söz ediyorsa içinde θα yok, istek kipi var. Θα yalnız ana cümlede kalır.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μόλις φτάσω, θα σου τηλεφωνήσω. Όταν τελειώσω τις σπουδές μου, θα ιδρύσω τη δική μου επιχείρηση.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Geçmişte ise haber kipi kullanırsın: μόλις πήραμε θετικές απαντήσεις. Tek istisna, πριν, προτού ve μέχρι να. Bunlar geçmişte de istek kipiyle gider: «para harcamadan önce» sahnede ne diyordu?",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πριν ξοδέψουμε χρήματα, ρωτήσαμε φίλους και γείτονες. Δεν περιμέναμε μέχρι να στεγνώσουν τα σαπούνια.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Üç tane de küçük bağlaç. Καθώς, birlikte süren bir iş: Marina büyükannesine yardım ederken düşündü. Αφότου, o zamandan beri: konferansa gittiklerinden beri satışlar arttı. Ώσπου, ta ki: tedarikçi, başka birini bulana kadar geç kaldı.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καθώς βοηθούσα τη γιαγιά μου, σκέφτηκα μια ιδέα. Αφότου πήγαμε σε ένα συνέδριο, οι πωλήσεις έχουν διπλασιαστεί.",
+   "who": "katerina"
+  },
+  {
+   "part": "Ne dedi, ne sordu, ne öğütledi?"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta, sahnenin ikinci yarısı: Andreas akşam Sofia'ya yazıyor ve duyduklarını aktarıyor. Mert, Stelios «risk almaktan korkma» dedi. Sofia'ya nasıl anlatırsın?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede söz fiilden önce gelir: «korkma dedi». Yunancada da: μου είπε ότι μη φοβάμαι.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Fiil önce geliyor, bu doğru. Ama bağlayıcı yanlış. Öğüt ya da rica için ότι değil, να gelir. Bilgi için ότι, öğüt için να, evet hayır sorusu için αν.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μου είπαν να μη φοβάμαι το ρίσκο και να βρω έναν συνεργάτη. Ρώτησα αν θα χρειαζόταν συνοδευτική επιστολή.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Bilgi aktarırken de ότι kullanırsın. Kişiler değişir: «senin özgeçmişin» olan, aktarınca «benim özgeçmişim» olur. Söyleyen fiil geçmişteyse zaman da bir adım geri gider. Θα έρθω, θα ερχόταν olur.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μου εξήγησαν ότι οι γονείς της Μαρίνας είχαν επενδύσει τρεις χιλιάδες ευρώ. Με ρώτησαν πότε θα τελείωνα τις σπουδές μου.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Söyleyen fiil şimdiki zamandaysa hiçbir şey kaymaz: Η Μαρίνα λέει ότι θα πάει στο συνέδριο.",
+   "who": "ada"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Yeni sabunu dene ve fikrini söyle.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Δοκίμασε το καινούριο σαπούνι και πες μας τη γνώμη σου.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Δοκίμασε το καινούριο σαπούνι και πες μας τη γνώμη σου.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Özgeçmişini bir daha okumadan gönderme.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Μη στείλε το βιογραφικό σου... yok, olmaz. Μη στείλεις!",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Μη στείλεις το βιογραφικό χωρίς να το διαβάσεις ξανά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Görüşmeden önce iyi hazırlan.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Ετοιμάσου καλά πριν από τη συνέντευξη.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Kâr görene kadar başka para yatırmayacağız.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Δεν θα επενδύσουμε άλλα χρήματα μέχρι να δούμε κέρδος.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak aktarma: «Stelios acele etmememi söyledi.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Ο Στέλιος μου είπε ότι μη βιαστώ... yani öğüt, o zaman ότι değil, να. Ο Στέλιος μου είπε να μη βιαστώ.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Στέλιος μου είπε να μη βιαστώ.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Emir oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina şimdiki zaman biçimini söylüyor, Mert emri buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "μιλάω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Μίλησε!",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "κλείνω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Κλείσε!",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "βλέπω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Βλέπω, βλέπω... βλέψε?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu düzensizlerden biri. Ezberlemen gerek: λέω, πες; βλέπω, δες; βρίσκω, βρες; παίρνω, πάρε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "δες. πες. βρες. πάρε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer üç emri tanıyacaksın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καλημέρα! Έλα πιο κοντά. Πάρε ένα δείγμα και μύρισέ το.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Ευχαριστώ, μυρίζει υπέροχα! Εσείς το φτιάχνετε;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Ναι, από κυπριακό ελαιόλαδο. Κάθισε ένα λεπτό και θα σου πούμε πώς ξεκινήσαμε.",
+   "who": "stelios"
+  },
+  {
+   "part": "Köşe: söz önce mi, fiil önce mi?"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde bir sıra farkı var. Türkçede aktarılan söz fiilden önce gelir: «gel dedi», «talep var mı diye sorduk». Yunancada tersi: önce fiil, sonra bağlayıcı.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani Türkçedeki diye, Yunancada cümlenin başına geliyor.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Aynen. Zaman bağlaçları da öyle: çıkmadan önce, Yunancada πριν φύγω. Bağlaç başa gelir, ek sona gelmez.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina sabun hikâyesini kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Σε μια έκθεση στη Λευκωσία, ο Ανδρέας γνωρίζει τη Μαρίνα και τον Στέλιο. Εκείνοι φτιάχνουν σαπούνι από κυπριακό ελαιόλαδο. Πριν από δύο χρόνια δεν είχαν δουλειά. Μια μέρα η Μαρίνα βοηθούσε τη γιαγιά της να φτιάξει σαπούνι και σκέφτηκε: γιατί να μην το πουλήσουμε; Πριν ξοδέψουν χρήματα, ρώτησαν φίλους και γείτονες. Μόλις πήραν θετικές απαντήσεις, νοίκιασαν ένα μικρό εργαστήριο.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν πήγαν όλα καλά. Η πρώτη παραγωγή χάλασε, γιατί δεν περίμεναν μέχρι να στεγνώσουν τα σαπούνια. Τον πρώτο χρόνο δεν είχαν κέρδος. Τώρα δεν χρησιμοποιούν πλαστικό και γράφουν σε κάθε σαπούνι από ποιο χωριό είναι το λάδι. Αφότου πήγαν σε ένα συνέδριο στη Λεμεσό, οι πωλήσεις έχουν διπλασιαστεί.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Ανδρέας έχει κι αυτός μια ιδέα: μια εφαρμογή για φοιτητές που ψάχνουν σπίτι. Φοβάται όμως το ρίσκο. Ο Στέλιος του λέει να γράψει ένα σύντομο επιχειρηματικό σχέδιο. Η Μαρίνα του λέει να βρει έναν συνεργάτη. Του πρότειναν και να κάνει αίτηση για πρακτική άσκηση. Το βράδυ ο Ανδρέας γράφει στη Σοφία. Τώρα ετοιμάζει το βιογραφικό του και τη συνοδευτική επιστολή.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu, B2 kursunun son bölümüydü. Buraya kadar geldin: geçmişi anlattın, görüş savundun, dolaylı konuştun, şimdi de iş kurdun.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıradaki durak sınav, ondan sonra da gerçek hayat. Kahve söylerken, mektup yazarken, bir fuarda bir standın önünde durup soru sorarken.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Her gün biraz tekrar et, yüksek sesle konuş. Başarılar, görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δοκίμασε το καινούριο σαπούνι.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ετοιμάσου καλά πριν από τη συνέντευξη.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μόλις πήραμε θετικές απαντήσεις, νοικιάσαμε ένα εργαστήριο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μου είπαν να μη φοβάμαι το ρίσκο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Με ρώτησαν πότε θα τελείωνα τις σπουδές μου.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin, çok güzeldi!",
+   "who": "ada"
+  }
+ ]
+}

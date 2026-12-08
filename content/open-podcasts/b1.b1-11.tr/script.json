@@ -1,0 +1,752 @@
+{
+ "id": "b1.b1-11.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b1",
+ "stage": "b1-11",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 11: Bir kaza, doktor talimatları ve bankaya şikâyet",
+  "en": "B1 · 11: An accident, the doctor's orders and a complaint to the bank"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b1/lessons/b1-11"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "kostas",
+   "name": "Κώστας",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "35",
+   "manner": "delivery rider from Heraklion, in pain but calm, a little stubborn"
+  },
+  {
+   "id": "sifis",
+   "name": "Σήφης",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "30",
+   "manner": "fellow rider, worried, caring, quick to act"
+  },
+  {
+   "id": "diasostria",
+   "name": "Διασώστρια",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "paramedic named Rena, calm, firm, formal"
+  },
+  {
+   "id": "giatros",
+   "name": "Γιατρός",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "50",
+   "manner": "doctor, calm, clear, kind, formal"
+  },
+  {
+   "id": "ypallilos",
+   "name": "Υπάλληλος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "bank call-centre clerk, polite, formal, brisk"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Κώστα! Μη σηκωθείς! Πού πονάς;",
+   "who": "sifis"
+  },
+  {
+   "lang": "el",
+   "say": "Στο χέρι. Γλίστρησα στη στροφή με το μηχανάκι.",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Μην ανησυχείς, κάλεσα ασθενοφόρο. Έρχεται.",
+   "who": "sifis"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu adam «kalkma» diyor, «merak etme» diyor. Her ikisi de «yapma» demek. Ama dikkat ettin mi, Yunancada «yapma» için ayrı bir emir kipi yok. Peki nasıl söylüyorlar?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün bir kaza anlatıyoruz, sonra bir doktorun talimatlarını ve en sonunda bankaya yazılan bir şikâyeti.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Üçünü de bir haftada yaşamak istemezdim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu bölümün sonunda neyin gerekli, neyin mümkün, neyin yasak olduğunu söyleyebileceksin. Bir de birine bir şey yapmasını, bir şey yapmamasını doğru biçimde söyleyeceksin. Sahne Girit'te, Herakleion'da, yağmurlu bir cuma akşamı. Yemek kuryesi Kostas motosikletiyle virajda kaymış.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki konuşmadan devam ediyoruz. Şimdi sağlık görevlisi Rena da geliyor. Sifis Kostas'a «sen» diyor, Rena ise «siz».",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καλησπέρα σας, είμαι η Ρένα. Μην κουνηθείτε, παρακαλώ. Χτυπήσατε το κεφάλι σας;",
+   "who": "diasostria"
+  },
+  {
+   "lang": "el",
+   "say": "Μάλλον όχι. Φορούσα κράνος. Να το βγάλω;",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι ακόμα. Αφήστε το, θα το βγάλουμε εμείς. Πείτε μου, τι μέρα είναι σήμερα;",
+   "who": "diasostria"
+  },
+  {
+   "lang": "el",
+   "say": "Παρασκευή, δεκατρείς Νοεμβρίου.",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Ωραία. Τώρα κουνήστε σιγά τα δάχτυλά σας. Πονάει ο καρπός;",
+   "who": "diasostria"
+  },
+  {
+   "lang": "el",
+   "say": "Πολύ! Μπορεί να έσπασε;",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Μπορεί. Πρέπει να σας πάμε στο νοσοκομείο για ακτινογραφία. Μέχρι να φτάσουμε, κρατάτε το χέρι σας ακίνητο.",
+   "who": "diasostria"
+  },
+  {
+   "lang": "tr",
+   "say": "İki saat sonra hastanede doktor talimat veriyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Λοιπόν, κύριε Μαρκάκη, είδα την ακτινογραφία. Έχετε ένα μικρό κάταγμα στον καρπό.",
+   "who": "giatros"
+  },
+  {
+   "lang": "el",
+   "say": "Πρέπει να μείνω στο νοσοκομείο;",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι, μπορείτε να πάτε στο σπίτι σας. Αυτή την εβδομάδα να ξεκουράζεστε, και για έναν μήνα δεν πρέπει να οδηγείτε.",
+   "who": "giatros"
+  },
+  {
+   "lang": "el",
+   "say": "Έναν μήνα; Μα εγώ δουλεύω με το μηχανάκι!",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Το ξέρω. Μην ανησυχείτε, θα σας δώσω βεβαίωση για τη δουλειά. Τις δύο πρώτες μέρες βάζετε πάγο τρεις φορές την ημέρα και κρατάτε το χέρι ψηλά. Μη βρέξετε τον γύψο και μη σηκώνετε βαριά πράγματα.",
+   "who": "giatros"
+  },
+  {
+   "lang": "tr",
+   "say": "Özetle: Kostas'ın bileğinde küçük bir kırık var. Bir ay araç kullanamayacak. Doktor ona hem bir kerelik hem günlük talimatlar veriyor, hem de iki yasak. Şimdi üç kilit cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μην κουνηθείτε, παρακαλώ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Πείτε μου, τι μέρα είναι σήμερα;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μη βρέξετε τον γύψο και μη σηκώνετε βαριά πράγματα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Zorunlu mu, olası mı?"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir ayrıntı. Kostas «Μπορεί να έσπασε;» diye soruyor. Rena da «Μπορεί.» diyor. Mert, bu μπορεί senin bildiğin μπορώ ile aynı şey mi?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Tamam, ikisi de «yapabilmek». Sadece biri kişiye göre çekiliyor, öteki çekilmiyor.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Neredeyse. Kendi yeteneğinden söz ediyorsan fiil çekilir: μπορώ να περπατήσω, yani yürüyebiliyorum. Ama «olabilir» diyorsan μπορεί olduğu gibi kalır, kişiyi να'dan sonraki fiil gösterir. Aynısı πρέπει için de geçerli: «-meli, gerekiyor». Μπορεί και πρέπει kişiye göre değişmez.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πρέπει να μείνετε στο σπίτι τρεις μέρες. Μπορεί να αργήσει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Geçmişe gelince iki ayrı şey var. Zorunluluk için πρέπει kendisi geçmişe gider: έπρεπε. Ama tahmin için πρέπει ya da μπορεί aynı kalır, geçmişe giden να'dan sonraki fiildir. «Gecikmiş olabilir», «yağmur yağmış olmalı» gibi.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες έπρεπε να περιμένουμε μία ώρα στα επείγοντα. Ο Σήφης δεν ήρθε ακόμα. Μπορεί να άργησε να φύγει από τη δουλειά. Πρέπει να έβρεξε πολύ.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de olumsuz fark. Ben gelemiyorum ile Sifis gelmeyebilir aynı şey değil. Dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Εγώ δεν μπορώ να έρθω. Ο Σήφης μπορεί να μην έρθει.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Olumsuzu hangi fiilin önüne koyduğuna bak. Δεν μπορώ, yeteneğin yok. Μπορεί να μην έρθει, ihtimal var ama o gelmeyebilir.",
+   "who": "ada"
+  },
+  {
+   "part": "Emir: bir kez mi, hep mi, zamir nerede?"
+  },
+  {
+   "lang": "tr",
+   "say": "Bankaya dönelim. Kostas'ın kartı bloke olmuş. Memur ona ne yapması gerektiğini söylüyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Τώρα ακολουθήστε τα βήματα: ανοίξτε την εφαρμογή της τράπεζας, βρείτε την κάρτα και πατήστε «Ακύρωση». Μετά ζητήστε καινούργια.",
+   "who": "ypallilos"
+  },
+  {
+   "lang": "el",
+   "say": "Μισό λεπτό, το κάνω με το αριστερό χέρι… Εντάξει, έγινε.",
+   "who": "kostas"
+  },
+  {
+   "lang": "tr",
+   "say": "Bunlar bir kerelik, tamamlanacak işler. Önce Yunancada sen biçimini kuruyorsun: θα ανοίξω'dan gövdeyi al, ανοίγω'nun emri άνοιξε. Siz biçimi de ανοίξτε. Doktorun sözü ise başka: βάζετε πάγο τρεις φορές την ημέρα. Burada iş tekrar edecek. Mert, ne değişti?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdiki zamanın aynısı gibi? Βάζετε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Aynen. Sürecek ya da tekrar edecek iş için emir şimdiki zaman gövdesinden kurulur. Tek seferlik iş için θα'dan sonraki gövdeden.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πάρτε ένα παυσίπονο τώρα. Αυτή την εβδομάδα πίνετε πολύ νερό.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de zamir. Olumlu emirde zamir fiilden sonra gelir ve onunla tek kelime gibi okunur. Vurgu sondan üçüncü heceye düşerse ikinci bir vurgu işareti eklenir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πείτε μου πού πονάτε. Τηλεφώνησέ μου το βράδυ. Διάβασέ το στο σπίτι.",
+   "who": "katerina"
+  },
+  {
+   "part": "Yapma! Yunanca yasak nasıl söylenir?"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi açılıştaki soruya dönelim. Yunancada olumsuz bir emir kipi yok. Peki nasıl «yapma» diyorlar?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Başına μη koyuyorlar herhalde. Μη γράψτε?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yarı doğru. Μη ya da μην koyuyorsun ama fiili να'dan sonraki biçimde söylüyorsun: γράψε değil, μη γράψεις. γράψτε değil, μη γράψετε. Belli bir işi yasaklıyorsan yalın gövde gelir: μη βρέξετε. Genel bir kural ya da alışkanlık için şimdiki zaman gövdesi: μη σηκώνετε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μην κουνηθείς! Έρχεται το ασθενοφόρο. Μην ξεχάσετε τη βεβαίωση του γιατρού. Μη μιλάτε στο κινητό όταν οδηγείτε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "Zamir bu sefer fiilden önce geliyor. Bankadaki memur şöyle diyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Τον κωδικό σας όμως μη μου τον πείτε! Δεν πρέπει να τον λέτε σε κανέναν.",
+   "who": "ypallilos"
+  },
+  {
+   "lang": "tr",
+   "say": "Gördün mü, μη μου τον πείτε. Zamirler olumsuzdan sonra, fiilden önce. Ve ikinci cümlede δεν var, çünkü orada yasak değil, genel bir gereklilik.",
+   "who": "ada"
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben yine bir yanlış yaptım galiba. «Gitmem gerek» demek istedim ve «πρέπω να φύγω» dedim. Kişi ekini πρέπει'ye koymuştum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Çok tipik. Türkçede «-meliyim» diyoruz, kişi ekleniyor. Yunancada πρέπει sabit, kişiyi να'dan sonraki fiil gösteriyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πρέπει να φύγω. Πρέπει να φύγετε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "lang": "tr",
+   "say": "İkincisi: «Beni ara» demek için τηλεφώνησέ με dedim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede «beni ara» diyoruz ama Yunancada «bana telefon et» gibi kuruluyor. Zamir μου olacak, με değil. Ve vurgu: τηλεφώνησέ μου.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Τηλεφώνησέ μου το βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Hastanede kalmam gerekiyor mu?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Πρέπει να μείνω στο νοσοκομείο;",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Akşam beni ara.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Τηλεφώνησέ με το βράδυ.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yine aynı tuzak. «Bana» gibi düşün.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Τηλεφώνησέ μου το βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Alçıyı ıslatmayın.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Μη βρέξετε τον γύψο.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Μη βρέξετε τον γύψο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Şifremi kimseye söylemedim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Δεν είπα τον κωδικό μου σε κανέναν.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Sifis daha gelmedi. İşten geç çıkmış olabilir.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Ο Σήφης δεν ήρθε ακόμα. Μπορεί να άργησε να φύγει από τη δουλειά.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Siz diyelim oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir fiil söylüyor. Mert bunun bir kerelik siz emrini bulacak. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "παίρνω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Πάρτε.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "λέω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Πείτε.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "έρχομαι",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Ελάτε.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ανοίγω",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Ανοίξτε. Hepsini bildim, borcum yok.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "πάρτε, πείτε, ελάτε, ανοίξτε",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılış sahnesini bir daha dinleyelim. Bu sefer emirleri ve yasakları ayır.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κώστα! Μη σηκωθείς! Πού πονάς;",
+   "who": "sifis"
+  },
+  {
+   "lang": "el",
+   "say": "Στο χέρι. Γλίστρησα στη στροφή με το μηχανάκι.",
+   "who": "kostas"
+  },
+  {
+   "lang": "el",
+   "say": "Μην ανησυχείς, κάλεσα ασθενοφόρο. Έρχεται.",
+   "who": "sifis"
+  },
+  {
+   "part": "Köşe: Αξιότιμοι κύριοι"
+  },
+  {
+   "lang": "tr",
+   "say": "Kostas'ın şikâyet mektubu iki kalıpla başlıyor ve bitiyor: Αξιότιμοι κύριοι ve Με εκτίμηση. Birincisi «Sayın yetkililer», ikincisi «Saygılarımla».",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Kelimelerin içinde bir hikâye var mı?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Var. αξιότιμος iki kökten geliyor: αξία, yani değer, ve τιμή, yani onur. Değeri ve onuru olan, saygıyı hak eden biri. Με εκτίμηση ise kelimesi kelimesine «değer vererek». Fiil de var: εκτιμώ, «takdir ediyorum».",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Sınavda bu mektup nasıl gidiyor?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra şöyle: Θέμα, Αξιότιμοι κύριοι, sonra kim olduğun, neden yazdığın, ne olduğu, sana etkisi, ne istediğin ve sonunda Με εκτίμηση ile adın. Baştan sona σας kullan. Δώσ' μου gibi kısaltma ve sert emir yok.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Σας παρακαλώ να μου εξηγήσετε γιατί δεν πήρα μήνυμα.",
+   "who": "katerina"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Kostas'ın haftasını anlatacak. Sen sadece dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Κώστας δουλεύει με το μηχανάκι του στο Ηράκλειο. Ένα βράδυ βρέχει πολύ και ο Κώστας γλιστράει στη στροφή. Το χέρι του πονάει πολύ. Ο φίλος του ο Σήφης καλεί το ασθενοφόρο και του λέει: «Μην ανησυχείς και μη σηκωθείς.» Η διασώστρια λέει: «Μην κουνηθείτε.»",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Στο νοσοκομείο ο γιατρός λέει: «Έχετε ένα μικρό κάταγμα στον καρπό. Για έναν μήνα δεν πρέπει να οδηγείτε.» Ο Κώστας πρέπει να βάζει πάγο και να κρατάει το χέρι του ψηλά. Δεν πρέπει να βρέξει τον γύψο. Ο γιατρός του δίνει και μια βεβαίωση για τη δουλειά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Την επόμενη εβδομάδα η κάρτα του μπλοκάρεται δεύτερη φορά. Ο Κώστας τηλεφωνεί στην τράπεζα. Πατάει «Ακύρωση» και ζητάει καινούργια κάρτα. Μετά γράφει ένα γράμμα στην τράπεζα. Στο γράμμα εξηγεί ότι κανείς δεν τον ειδοποίησε και ζητάει να τον ειδοποιούν στο κινητό.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Atina maratonu yeni bitmiş. Gönüllüler Pangrati'de bir kahvehanede oturuyor. Biri geç kalmış, öteki ilk kez gönüllü çalışmış, bir de Manolis var: Almanya'ya gitseydi hayatı nasıl olurdu diye düşünüyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben olsam bileti de alırdım, kanepeden de kalkmazdım.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Ödevin kolay: bir arkadaşına bu hafta bir şey yapmasını, bir şey yapmamasını söyle. Siz biçimini de unutma. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Μην κουνηθείτε, παρακαλώ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Πείτε μου πού πονάτε.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μη βρέξετε τον γύψο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Μπορεί να έσπασε;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Τηλεφώνησέ μου το βράδυ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "id": "book.history-02.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "Tarih · 2: Bizans'tan Devrim'e, yılları söylemek",
+  "en": "History · 2: From Byzantium to the Revolution, saying years"
+ },
+ "curriculum": "oknos-book",
+ "stage": "history-02",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:49:39",
+ "seconds": 893.6,
+ "script": "62e1914b4d99",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 31.55,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 57.12,
+   "title": "Sahne: müzede"
+  },
+  {
+   "t": 120.15,
+   "title": "Sahne: yirmi beş Mart"
+  },
+  {
+   "t": 247.98,
+   "title": "Yıl: το"
+  },
+  {
+   "t": 333.45,
+   "title": "Gün ve yüzyıl: στις ve τον"
+  },
+  {
+   "t": 419.59,
+   "title": "Tuzak: το κράτος nötr"
+  },
+  {
+   "t": 473.05,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 564.46,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 620.48,
+   "title": "Kim, ne zaman? oyunu"
+  },
+  {
+   "t": 660.38,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 683.73,
+   "title": "Köşe: tanıdık sözcükler"
+  },
+  {
+   "t": 710.03,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 787.58,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 815.04,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Πότε τελείωσε η αυτοκρατορία;",
+   "who": "ayse"
+  },
+  {
+   "t": 5.22,
+   "lang": "el",
+   "say": "Το χίλια τετρακόσια πενήντα τρία. Ο σουλτάνος Μωάμεθ ο Δεύτερος και οι Οθωμανοί πήραν την Κωνσταντινούπολη. Μετά άρχισε η οθωμανική περίοδος.",
+   "who": "xenagos"
+  },
+  {
+   "t": 19.31,
+   "lang": "tr",
+   "say": "Türkçede «bin dört yüz elli üçte» deriz, sonuna bir ek getiririz. Yunanca ise hiçbir ek kullanmadı, yalnızca küçük bir kelime koydu. Hangisi?",
+   "who": "ada"
+  },
+  {
+   "t": 31.55,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün tarihin içine giriyoruz: Bizans'tan Yunan Devrimi'ne.",
+   "who": "ada"
+  },
+  {
+   "t": 36.98,
+   "lang": "tr",
+   "say": "Ben Mert. Tarihte hep tarihleri karıştırırım. Hangisi önce, hangisi sonra, bilmem.",
+   "who": "mert"
+  },
+  {
+   "t": 43.22,
+   "lang": "tr",
+   "say": "Bu bölümün sonunda tarihleri söylemeyi öğrenmiş olacaksın. Yıl, gün ve yüzyıl için üç ayrı kalıp var. Önce Atina'da bir müzeye gidiyoruz, orada bir rehber Ayşe'ye Bizans'ı anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 57.12,
+   "lang": "el",
+   "say": "Πότε άρχισε η Βυζαντινή Αυτοκρατορία;",
+   "who": "ayse"
+  },
+  {
+   "t": 59.6,
+   "lang": "el",
+   "say": "Το τριακόσια τριάντα μετά Χριστόν ο αυτοκράτορας Κωνσταντίνος έκανε το Βυζάντιο, μια παλιά πόλη, πρωτεύουσα της αυτοκρατορίας. Η πόλη πήρε το όνομά του: Κωνσταντινούπολη.",
+   "who": "xenagos"
+  },
+  {
+   "t": 73.07,
+   "lang": "el",
+   "say": "Και ποιος έχτισε την Αγία Σοφία;",
+   "who": "ayse"
+  },
+  {
+   "t": 75.81,
+   "lang": "el",
+   "say": "Ο αυτοκράτορας Ιουστινιανός, τον έκτο αιώνα. Ήταν μια πολύ μεγάλη και πολύ ωραία εκκλησία.",
+   "who": "xenagos"
+  },
+  {
+   "t": 84.43,
+   "lang": "el",
+   "say": "Βλέπω πολλές εικόνες εδώ.",
+   "who": "ayse"
+  },
+  {
+   "t": 86.44,
+   "lang": "el",
+   "say": "Ναι. Η θρησκεία της αυτοκρατορίας ήταν χριστιανική. Σήμερα οι εικόνες είναι σημαντικές για τους ορθόδοξους χριστιανούς. Υπάρχουν και παλιά μοναστήρια, στο Άγιον Όρος και στα Μετέωρα. Στα Μετέωρα τα μοναστήρια είναι πάνω σε ψηλούς βράχους.",
+   "who": "xenagos"
+  },
+  {
+   "t": 107.71,
+   "lang": "el",
+   "say": "Μπορώ να πάω στο Άγιον Όρος;",
+   "who": "ayse"
+  },
+  {
+   "t": 110.02,
+   "lang": "el",
+   "say": "Όχι, λυπάμαι. Εκεί μπορούν να πάνε μόνο άντρες. Στα Μετέωρα όμως μπορείτε να πάτε.",
+   "who": "xenagos"
+  },
+  {
+   "t": 120.15,
+   "lang": "tr",
+   "say": "Şimdi sokağa çıkıyoruz. Yirmi beş Mart, ulusal bayram. Ayşe ile Nikos geçit törenini izliyor.",
+   "who": "ada"
+  },
+  {
+   "t": 128.42,
+   "lang": "el",
+   "say": "Νίκο, γιατί υπάρχουν πολλές σημαίες σήμερα;",
+   "who": "ayse"
+  },
+  {
+   "t": 131.54,
+   "lang": "el",
+   "say": "Γιατί σήμερα είναι είκοσι πέντε Μαρτίου, εθνική γιορτή. Όλο το έθνος θυμάται την Επανάσταση του χίλια οκτακόσια είκοσι ένα. Είναι και θρησκευτική γιορτή, ο Ευαγγελισμός της Θεοτόκου.",
+   "who": "nikos"
+  },
+  {
+   "t": 147.22,
+   "lang": "el",
+   "say": "Τι έγινε το χίλια οκτακόσια είκοσι ένα;",
+   "who": "ayse"
+  },
+  {
+   "t": 150.06,
+   "lang": "el",
+   "say": "Οι Έλληνες άρχισαν την Επανάσταση. Πολέμησαν πολλά χρόνια για την ελευθερία και την ανεξαρτησία τους.",
+   "who": "nikos"
+  },
+  {
+   "t": 158.32,
+   "lang": "el",
+   "say": "Και μετά;",
+   "who": "ayse"
+  },
+  {
+   "t": 159.33,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια είκοσι οκτώ ήρθε στην Ελλάδα ο Ιωάννης Καποδίστριας, ο πρώτος κυβερνήτης. Το χίλια οκτακόσια τριάντα η Ελλάδα έγινε ανεξάρτητο κράτος.",
+   "who": "nikos"
+  },
+  {
+   "t": 171.95,
+   "lang": "el",
+   "say": "Τι ωραία παρέλαση! Τα παιδιά των σχολείων περνάνε με τις σημαίες.",
+   "who": "ayse"
+  },
+  {
+   "t": 177.24,
+   "lang": "el",
+   "say": "Ναι. Η κόρη μου είναι εκεί. Φέτος θα κρατήσει τη σημαία του σχολείου!",
+   "who": "nikos"
+  },
+  {
+   "t": 183.91,
+   "lang": "tr",
+   "say": "Özet: Konstantin eski bir şehri başkent yaptı, şehir onun adını aldı. Justinianus Ayasofya'yı yaptırdı. Bin dört yüz elli üçte Osmanlılar şehri aldı. Yunanlar da bin sekiz yüz yirmi birde Devrim'i başlattı, bin sekiz yüz otuzda bağımsız bir devlet kurdular. Şimdi üç kilit cümleyi yavaşça dinle, sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 204.38,
+   "lang": "el",
+   "say": "Πότε άρχισε η Βυζαντινή Αυτοκρατορία;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 213.68,
+   "lang": "el",
+   "say": "Ο αυτοκράτορας Ιουστινιανός έχτισε την Αγία Σοφία τον έκτο αιώνα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 228.98,
+   "lang": "el",
+   "say": "Οι Έλληνες άρχισαν την Επανάσταση το χίλια οκτακόσια είκοσι ένα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 247.98,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Yıl için hangi küçük kelime? Mert, tahmin et.",
+   "who": "ada"
+  },
+  {
+   "t": 253.4,
+   "lang": "tr",
+   "say": "Türkçede «de» diyoruz, o yüzden στο. Στο χίλια οκτακόσια είκοσι ένα.",
+   "who": "mert"
+  },
+  {
+   "t": 257.88,
+   "lang": "tr",
+   "say": "Mantıklı ama yanlış. Yunanca «de» demiyor. Yılın önüne yalnızca το koyuyor, hepsi bu. Önceki sahnede de duydun: το τριακόσια τριάντα, το χίλια τετρακόσια πενήντα τρία. Yıl da sıradan bir sayı gibi okunuyor, bin, yüz, onluk, birlik, sırayla.",
+   "who": "ada"
+  },
+  {
+   "t": 276.44,
+   "lang": "el",
+   "say": "Η Επανάσταση άρχισε το χίλια οκτακόσια είκοσι ένα. Το χίλια οκτακόσια τριάντα η Ελλάδα έγινε ανεξάρτητο κράτος.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 307.05,
+   "lang": "tr",
+   "say": "Bir de dönem bildiren iki kısaltma var. Milattan önce için π.Χ., milattan sonra için μ.Χ. Bir de ήταν, «idi», ile έγινε, «oldu», var. Bunları şimdilik hazır kalıp olarak al, olduğu gibi kullan.",
+   "who": "ada"
+  },
+  {
+   "t": 325.76,
+   "lang": "el",
+   "say": "Η Αγία Σοφία ήταν μια πολύ ωραία εκκλησία. Η πόλη έγινε πρωτεύουσα.",
+   "who": "katerina"
+  },
+  {
+   "t": 333.45,
+   "lang": "tr",
+   "say": "İkinci kalıp gün. Yirmi beş Mart'ta, Türkçede yine «ta» eki. Yunancada?",
+   "who": "ada"
+  },
+  {
+   "t": 339.28,
+   "lang": "tr",
+   "say": "Στις. Στις yirmi beş... Mart? Ay adı değişiyor mu?",
+   "who": "mert"
+  },
+  {
+   "t": 343.57,
+   "lang": "tr",
+   "say": "Evet, ay adı tamlayan hâlinde olur, genitif. Ders yirmi ikide gördün. Yani Μάρτιος değil, Μαρτίου. Ayın ilk günü ayrı: orada στις yok, την πρώτη var.",
+   "who": "ada"
+  },
+  {
+   "t": 360.07,
+   "lang": "el",
+   "say": "Στις είκοσι πέντε Μαρτίου τα σχολεία είναι κλειστά. Την πρώτη Μαΐου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 377.64,
+   "lang": "tr",
+   "say": "Üçüncü kalıp yüzyıl: τον, sonra sıra sayısı, sonra αιώνα. Altıncı yüzyıl, τον έκτο αιώνα. Yüzyılı Türkçedeki gibi sayarsın. Bin dört yüz elli üç, on beşinci yüzyıl. Bin sekiz yüz yirmi bir, on dokuzuncu yüzyıl.",
+   "who": "ada"
+  },
+  {
+   "t": 395.6,
+   "lang": "el",
+   "say": "Ο Ιουστινιανός έχτισε την Αγία Σοφία τον έκτο αιώνα. Τον δέκατο ένατο αιώνα άρχισε η Επανάσταση.",
+   "who": "katerina"
+  },
+  {
+   "t": 419.59,
+   "lang": "tr",
+   "say": "Bir tuzak daha. Sahnede το κράτος ve το έθνος geçti. Mert, durum, devlet, ulus. Erkek mi, dişi mi, nötr mü?",
+   "who": "ada"
+  },
+  {
+   "t": 432.32,
+   "lang": "tr",
+   "say": "İkisi de -ος ile bitiyor. Erkek. Ο κράτος, ο έθνος.",
+   "who": "mert"
+  },
+  {
+   "t": 437.25,
+   "lang": "tr",
+   "say": "İşte tuzak orada. -ος ile bitiyorlar ama nötr, yani το alıyorlar. Çoğulları da -η ile biter.",
+   "who": "ada"
+  },
+  {
+   "t": 448.22,
+   "lang": "el",
+   "say": "το κράτος, του κράτους, τα κράτη. το έθνος, του έθνους, τα έθνη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 473.05,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Devrim bin sekiz yüz yirmi birde başladı.»",
+   "who": "ada"
+  },
+  {
+   "t": 485.05,
+   "lang": "tr",
+   "say": "Η Επανάσταση άρχισε στο... hı, yine στο dedim.",
+   "who": "mert"
+  },
+  {
+   "t": 489.44,
+   "lang": "el",
+   "say": "Η Επανάσταση άρχισε το χίλια οκτακόσια είκοσι ένα.",
+   "who": "katerina"
+  },
+  {
+   "t": 500.37,
+   "lang": "tr",
+   "say": "İkinci: «Yirmi beş Mart'ta okullar kapalı.»",
+   "who": "ada"
+  },
+  {
+   "t": 508.42,
+   "lang": "el",
+   "say": "Στις είκοσι πέντε Μαρτίου τα σχολεία είναι κλειστά.",
+   "who": "mert"
+  },
+  {
+   "t": 511.38,
+   "lang": "el",
+   "say": "Στις είκοσι πέντε Μαρτίου τα σχολεία είναι κλειστά.",
+   "who": "katerina"
+  },
+  {
+   "t": 519.92,
+   "lang": "tr",
+   "say": "Üçüncü: «Justinianus Ayasofya'yı altıncı yüzyılda yaptırdı.»",
+   "who": "ada"
+  },
+  {
+   "t": 529.4,
+   "lang": "el",
+   "say": "Ο Ιουστινιανός έχτισε την Αγία Σοφία τον έκτο αιώνα.",
+   "who": "katerina"
+  },
+  {
+   "t": 540.21,
+   "lang": "tr",
+   "say": "Dördüncü: «Osmanlılar bin dört yüz elli üçte Konstantinopolis'i aldı.»",
+   "who": "ada"
+  },
+  {
+   "t": 549.87,
+   "lang": "el",
+   "say": "Οι Οθωμανοί πήραν την Κωνσταντινούπολη το χίλια τετρακόσια πενήντα τρία.",
+   "who": "katerina"
+  },
+  {
+   "t": 564.46,
+   "lang": "tr",
+   "say": "Mert, bir şey fark ettin mi? Her seferinde aynı hatayı yapıyorsun.",
+   "who": "ada"
+  },
+  {
+   "t": 568.44,
+   "lang": "tr",
+   "say": "Evet. Hep στο χίλια οκτακόσια είκοσι ένα diyorum. Çünkü Türkçede «de» var, ben de içime bir στο koyuyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 577.09,
+   "lang": "tr",
+   "say": "Kural kısa. Yılla στο yok. Yalnızca το. Günle ise στις. Yıl, το; gün, στις; yüzyıl, τον.",
+   "who": "ada"
+  },
+  {
+   "t": 591.68,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια είκοσι ένα. Στις είκοσι πέντε Μαρτίου. Τον έκτο αιώνα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 620.48,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir kişi ya da olay söylüyor, Mert tarihini ya da yüzyılını buluyor. Sen ondan önce söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 628.22,
+   "lang": "el",
+   "say": "Ο Ιουστινιανός.",
+   "who": "katerina"
+  },
+  {
+   "t": 633.59,
+   "lang": "el",
+   "say": "Τον έκτο αιώνα!",
+   "who": "mert"
+  },
+  {
+   "t": 635.08,
+   "lang": "el",
+   "say": "Ο Καποδίστριας, ο πρώτος κυβερνήτης.",
+   "who": "katerina"
+  },
+  {
+   "t": 641.41,
+   "lang": "tr",
+   "say": "Bin sekiz yüz yirmi sekiz. Yani, το χίλια οκτακόσια είκοσι οκτώ.",
+   "who": "mert"
+  },
+  {
+   "t": 647.09,
+   "lang": "el",
+   "say": "Η Ελλάδα, ανεξάρτητο κράτος.",
+   "who": "katerina"
+  },
+  {
+   "t": 653.3,
+   "lang": "el",
+   "say": "Το χίλια οκτακόσια τριάντα.",
+   "who": "mert"
+  },
+  {
+   "t": 655.98,
+   "lang": "tr",
+   "say": "Tarihlerde hiç şaşırmadın. Bravo.",
+   "who": "ada"
+  },
+  {
+   "t": 660.38,
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer το kelimesini yakala.",
+   "who": "ada"
+  },
+  {
+   "t": 666.12,
+   "lang": "el",
+   "say": "Πότε τελείωσε η αυτοκρατορία;",
+   "who": "ayse"
+  },
+  {
+   "t": 668.34,
+   "lang": "el",
+   "say": "Το χίλια τετρακόσια πενήντα τρία. Ο σουλτάνος Μωάμεθ ο Δεύτερος και οι Οθωμανοί πήραν την Κωνσταντινούπολη. Μετά άρχισε η οθωμανική περίοδος.",
+   "who": "xenagos"
+  },
+  {
+   "t": 683.73,
+   "lang": "tr",
+   "say": "Bu bölümde Türkçe tanıdık sözcükler çok. Αγία Σοφία, Ayasofya. Türkçedeki manastır sözcüğü Yunancadan geliyor, μοναστήρι.",
+   "who": "ada"
+  },
+  {
+   "t": 694.12,
+   "lang": "tr",
+   "say": "İkona da öyle mi?",
+   "who": "mert"
+  },
+  {
+   "t": 695.51,
+   "lang": "tr",
+   "say": "Evet, ikona da εικόνα ile aynı kökten. Bir de bugünkü İstanbul'a Yunanlar hâlâ Κωνσταντινούπολη diyor, kısaca da η Πόλη. Yani «şehir».",
+   "who": "ada"
+  },
+  {
+   "t": 710.03,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina bölümü bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 716.79,
+   "lang": "el",
+   "say": "Η Αϊσέ είναι σε ένα μουσείο στην Αθήνα. Ο ξεναγός μιλάει για τη Βυζαντινή Αυτοκρατορία. Το τριακόσια τριάντα ο αυτοκράτορας Κωνσταντίνος έκανε το Βυζάντιο πρωτεύουσα. Η πόλη πήρε το όνομά του. Τον έκτο αιώνα ο Ιουστινιανός έχτισε την Αγία Σοφία.",
+   "who": "katerina"
+  },
+  {
+   "t": 738.21,
+   "lang": "el",
+   "say": "Η θρησκεία της αυτοκρατορίας ήταν χριστιανική. Στο Άγιον Όρος και στα Μετέωρα υπάρχουν παλιά μοναστήρια. Στο Άγιον Όρος μπορούν να πάνε μόνο άντρες. Το χίλια τετρακόσια πενήντα τρία οι Οθωμανοί πήραν την Κωνσταντινούπολη, και μετά άρχισε η οθωμανική περίοδος.",
+   "who": "katerina"
+  },
+  {
+   "t": 758.27,
+   "lang": "el",
+   "say": "Στις είκοσι πέντε Μαρτίου η Αϊσέ και ο Νίκος βλέπουν μια παρέλαση. Υπάρχουν πολλές σημαίες, γιατί είναι εθνική γιορτή. Οι Έλληνες άρχισαν την Επανάσταση το χίλια οκτακόσια είκοσι ένα και πολέμησαν πολλά χρόνια για την ελευθερία τους. Το χίλια οκτακόσια τριάντα η Ελλάδα έγινε ανεξάρτητο κράτος. Φέτος η κόρη του Νίκου θα κρατήσει τη σημαία του σχολείου.",
+   "who": "katerina"
+  },
+  {
+   "t": 787.58,
+   "lang": "tr",
+   "say": "Gelecek bölüm son tarih bölümü. Yine bir tarih müzesindeyiz. Rehber yeni Yunan devletini anlatıyor: ilk başkent Nafplio, sonra Atina. Bin sekiz yüz doksan altıda ilk modern Olimpiyat Oyunları var, bir de maratonu kazanan genç.",
+   "who": "ada"
+  },
+  {
+   "t": 803.14,
+   "lang": "tr",
+   "say": "Maraton benim spor dalım. Koşarak izleyeceğim.",
+   "who": "mert"
+  },
+  {
+   "t": 806.65,
+   "lang": "tr",
+   "say": "Önce bu bölümdeki yıl, gün ve yüzyıl kalıplarını bir daha tekrar et. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 815.04,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 819.9,
+   "lang": "el",
+   "say": "Η Επανάσταση άρχισε το χίλια οκτακόσια είκοσι ένα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 834.74,
+   "lang": "el",
+   "say": "Στις είκοσι πέντε Μαρτίου έχουμε εθνική γιορτή.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 846.59,
+   "lang": "el",
+   "say": "Ο Ιουστινιανός έχτισε την Αγία Σοφία τον έκτο αιώνα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 861.26,
+   "lang": "el",
+   "say": "Οι Οθωμανοί πήραν την Κωνσταντινούπολη το χίλια τετρακόσια πενήντα τρία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 878.58,
+   "lang": "el",
+   "say": "Όλο το έθνος θυμάται την Επανάσταση.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 888.88,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "ayse": {
+   "name": "Αϊσέ",
+   "voice": "Achernar"
+  },
+  "xenagos": {
+   "name": "Ξεναγός",
+   "voice": "Achird"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "nikos": {
+   "name": "Νίκος",
+   "voice": "Rasalgethi"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

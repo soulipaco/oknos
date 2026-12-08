@@ -1,0 +1,685 @@
+{
+ "id": "b1.b1-13.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 13: Adada Paskalya: gezi planı, Korfu gelenekleri ve iyi dilekler",
+  "en": "B1 · 13: Easter on the island: planning a trip, Corfu customs and good wishes"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-13",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:15:11",
+ "seconds": 877.1,
+ "script": "cf83015ca8c2",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 27.2,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 52.94,
+   "title": "Sahne"
+  },
+  {
+   "t": 232.87,
+   "title": "Yapmış olacağız"
+  },
+  {
+   "t": 317.01,
+   "title": "Yaparak, yaparken"
+  },
+  {
+   "t": 395.05,
+   "title": "Önce isim, sonra που"
+  },
+  {
+   "t": 477.16,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 577.86,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 612.75,
+   "title": "Zarf oyunu"
+  },
+  {
+   "t": 659.69,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 684.07,
+   "title": "Köşe: Paskalya dilekleri"
+  },
+  {
+   "t": 720.35,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 782.95,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 806.97,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Στις δέκα το βράδυ ακριβώς. Αν ξεκινήσετε στις έξι το πρωί, μέχρι τότε θα έχετε φτάσει σίγουρα.",
+   "who": "stella"
+  },
+  {
+   "t": 12.47,
+   "lang": "el",
+   "say": "Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει.",
+   "who": "emre"
+  },
+  {
+   "t": 15.77,
+   "lang": "tr",
+   "say": "Emre «yarın akşama kadar karar vermiş olacağız» diyor. Yunanca bunu iki küçük kelimeyle hallediyor, üstelik işin içine «sahip olmak» fiili giriyor. Neden?",
+   "who": "ada"
+  },
+  {
+   "t": 27.2,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bu, B bir kursunun son bölümü. Bugün İstanbullu bir aileyle Paskalya için Korfu'ya gidiyoruz.",
+   "who": "ada"
+  },
+  {
+   "t": 35.24,
+   "lang": "tr",
+   "say": "Ben Mert. Son bölüm demek, sınav yok tatil var demek, değil mi?",
+   "who": "mert"
+  },
+  {
+   "t": 39.76,
+   "lang": "tr",
+   "say": "Tatil, ama biraz çalışmalı. Yarına kadar neyin bitmiş olacağını söyleyeceksin, iki cümleyi tek parçada bağlayacaksın, bayramda doğru dileği seçeceksin. Önce acenteye bağlanalım.",
+   "who": "ada"
+  },
+  {
+   "t": 52.94,
+   "lang": "el",
+   "say": "Πρακτορείο «Καντούνι», καλημέρα σας. Πώς μπορώ να σας βοηθήσω;",
+   "who": "stella"
+  },
+  {
+   "t": 58.91,
+   "lang": "el",
+   "say": "Καλημέρα σας. Θέλουμε να γιορτάσουμε το Πάσχα στην Κέρκυρα. Είμαστε τρία άτομα και θα έρθουμε από την Κωνσταντινούπολη.",
+   "who": "selin"
+  },
+  {
+   "t": 69.87,
+   "lang": "el",
+   "say": "Έχω δύο. Η πρώτη έχει πτήση και ξενοδοχείο. Η δεύτερη είναι για όσους έρχονται με το αυτοκίνητό τους: πλοίο από την Ηγουμενίτσα και ένα σπίτι κοντά στη θάλασσα.",
+   "who": "stella"
+  },
+  {
+   "t": 82.49,
+   "lang": "el",
+   "say": "Πόσες ώρες είναι το ταξίδι με το αυτοκίνητο;",
+   "who": "selin"
+  },
+  {
+   "t": 85.13,
+   "lang": "el",
+   "say": "Οδηγώντας από την Κωνσταντινούπολη, θα χρειαστείτε περίπου δώδεκα ώρες μέχρι την Ηγουμενίτσα.",
+   "who": "stella"
+  },
+  {
+   "t": 91.12,
+   "lang": "el",
+   "say": "Τι ώρα είναι η τελευταία αναχώρηση του πλοίου;",
+   "who": "emre"
+  },
+  {
+   "t": 94.04,
+   "lang": "el",
+   "say": "Στις δέκα το βράδυ ακριβώς. Αν ξεκινήσετε στις έξι το πρωί, μέχρι τότε θα έχετε φτάσει σίγουρα.",
+   "who": "stella"
+  },
+  {
+   "t": 103.51,
+   "lang": "el",
+   "say": "Και το σπίτι ποιανού είναι;",
+   "who": "selin"
+  },
+  {
+   "t": 105.15,
+   "lang": "el",
+   "say": "Της κυρίας Φωτεινής. Είναι μια κυρία που αγαπάει τους ξένους. Όποιος μένει στο σπίτι της το Πάσχα, τρώει με την οικογένειά της.",
+   "who": "stella"
+  },
+  {
+   "t": 117.94,
+   "lang": "el",
+   "say": "Αυτό ακριβώς ψάχνουμε! Μέχρι πότε πρέπει να απαντήσουμε;",
+   "who": "selin"
+  },
+  {
+   "t": 122.81,
+   "lang": "el",
+   "say": "Δυστυχώς, δεν έχετε πολύ χρόνο. Μέχρι την Παρασκευή άλλοι πελάτες θα έχουν κλείσει όλα τα σπίτια.",
+   "who": "stella"
+  },
+  {
+   "t": 131.6,
+   "lang": "el",
+   "say": "Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει.",
+   "who": "emre"
+  },
+  {
+   "t": 134.91,
+   "lang": "tr",
+   "say": "Aile arabayla gitmeye karar veriyor. Sonra Korfu'da, Fotini Hanım'ın evinde, Paskalya'dan önceki cumartesi sabahındayız.",
+   "who": "ada"
+  },
+  {
+   "t": 143.31,
+   "lang": "el",
+   "say": "Ευτυχώς σηκωθήκατε νωρίς! Σήμερα είναι Μεγάλο Σάββατο και στις έντεκα ακριβώς θα πέσουν οι μπότηδες.",
+   "who": "foteini"
+  },
+  {
+   "t": 152.06,
+   "lang": "el",
+   "say": "Χθες, μιλώντας με τους ντόπιους, άκουσα ότι εδώ η Ανάσταση γίνεται στη Σπιανάδα. Θα πάμε απόψε;",
+   "who": "selin"
+  },
+  {
+   "t": 159.56,
+   "lang": "el",
+   "say": "Βεβαίως! Θα φύγουμε στις έντεκα, γιατί μέχρι τις δώδεκα θα έχει γεμίσει όλη η πλατεία. Πάρτε και από μία λαμπάδα.",
+   "who": "lambros"
+  },
+  {
+   "t": 170.0,
+   "lang": "el",
+   "say": "Πριν από τα μεσάνυχτα ευχόμαστε «Καλή Ανάσταση». Μετά λέμε «Χριστός Ανέστη» και όποιος το ακούει απαντάει «Αληθώς Ανέστη».",
+   "who": "lambros"
+  },
+  {
+   "t": 180.67,
+   "lang": "el",
+   "say": "Για να μην ξεχάσω τίποτα, τα γράφω όλα στο κινητό.",
+   "who": "emre"
+  },
+  {
+   "t": 184.52,
+   "lang": "tr",
+   "say": "Özet: Aile arabalı teklifi seçiyor. Cumartesi sabahı Fotini Hanım'dan Korfu'nun testi geleneğini, geceyi ve dilekleri öğreniyorlar. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 197.75,
+   "lang": "el",
+   "say": "Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 208.45,
+   "lang": "el",
+   "say": "Είναι μια κυρία που αγαπάει τους ξένους.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 217.62,
+   "lang": "el",
+   "say": "Μιλώντας με τους ντόπιους, μαθαίνεις πολλά έθιμα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 232.87,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Emre cumaya kadar karar vermiş olmak istiyor. Mert, düz gelecek zamanı biliyorsun: yarın odayı ayırtacağım. Peki yarına kadar ayırtmış olacağım nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "t": 245.61,
+   "lang": "tr",
+   "say": "Düz gelecek zaman: θα κλείσω. Bir de bitmişliği eklemem lazım. Yani θα έχουμε κλείσουμε?",
+   "who": "mert"
+  },
+  {
+   "t": 251.79,
+   "lang": "tr",
+   "say": "Çok yaklaştın, ama sonuncu parça yanlış. Bu zaman iki parçadır. Birincisi θα ve έχω. Yalnızca έχω kişiye göre değişir: έχω, έχεις, έχει, έχουμε, έχετε, έχουν. İkincisi, on ikinci bölümdeki o değişmeyen biçim: κλείσει, φτάσει, αποφασίσει. Bu hiç değişmez.",
+   "who": "ada"
+  },
+  {
+   "t": 274.37,
+   "lang": "el",
+   "say": "Μέχρι την Παρασκευή θα έχουμε κλείσει δωμάτιο. Στις οχτώ το βράδυ θα έχουμε φτάσει στην Ηγουμενίτσα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 301.0,
+   "lang": "tr",
+   "say": "Yanında hep bir süre sınırı olur: μέχρι αύριο. Ama μέχρι να dersen fiilden önce θα gelmez.",
+   "who": "ada"
+  },
+  {
+   "t": 310.13,
+   "lang": "el",
+   "say": "Μέχρι να ξυπνήσεις, η κυρία Φωτεινή θα έχει βάψει τα αυγά.",
+   "who": "katerina"
+  },
+  {
+   "t": 317.01,
+   "lang": "tr",
+   "say": "İkinci nokta Stella'nın cümlesinde: «Οδηγώντας από την Κωνσταντινούπολη…» Mert, burada ne var?",
+   "who": "ada"
+  },
+  {
+   "t": 324.29,
+   "lang": "tr",
+   "say": "Bir fiil, ama sonu garip. Türkçedeki -erek gibi bir şey mi?",
+   "who": "mert"
+  },
+  {
+   "t": 328.33,
+   "lang": "tr",
+   "say": "Evet, -erek ve -ken gibi. Şimdiki zaman gövdesine -οντας ya da -ώντας gelir. Kişiye ve zamana göre hiç değişmez. Genellikle ulacı yapan kişi, asıl fiilin öznesiyle aynıdır.",
+   "who": "ada"
+  },
+  {
+   "t": 342.85,
+   "lang": "el",
+   "say": "Φτάνοντας στο λιμάνι, είδαμε το πλοίο. Βλέποντάς μας, η κυρία Φωτεινή βγήκε αμέσως στην πόρτα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 374.18,
+   "lang": "tr",
+   "say": "Zamir ulaçtan sonra gelir ve ulaç ikinci bir vurgu alır. Olumsuzu da δεν ile değil, μη ya da μην ile yaparsın.",
+   "who": "ada"
+  },
+  {
+   "t": 385.16,
+   "lang": "tr",
+   "say": "Yani δεν θέλοντας değil, μη θέλοντας.",
+   "who": "mert"
+  },
+  {
+   "t": 388.81,
+   "lang": "el",
+   "say": "Μην ξέροντας τον δρόμο, ρωτήσαμε έναν ντόπιο.",
+   "who": "katerina"
+  },
+  {
+   "t": 395.05,
+   "lang": "tr",
+   "say": "Üçüncü nokta: Stella'nın «μια κυρία που αγαπάει τους ξένους» cümlesi. Türkçede önce açıklama gelir: misafiri seven hanım. Yunancada ne gelir, Mert?",
+   "who": "ada"
+  },
+  {
+   "t": 408.16,
+   "lang": "tr",
+   "say": "Tersi herhalde. Önce hanım, sonra που ve açıklama.",
+   "who": "mert"
+  },
+  {
+   "t": 412.28,
+   "lang": "tr",
+   "say": "Aynen. που hiç değişmez, isimden sonra gelir. Önünde isim yoksa üç sözcük işe yarar: όποιος, kim istiyorsa; όσος, ne kadar istiyorsa; ό,τι, ne istiyorsa. Bunlardan sonra θα gelmez.",
+   "who": "ada"
+  },
+  {
+   "t": 431.28,
+   "lang": "el",
+   "say": "Το σπίτι που μείναμε ήταν κοντά στη θάλασσα. Η κυρία που της τηλεφωνήσαμε λέγεται Φωτεινή.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 456.62,
+   "lang": "el",
+   "say": "Όποιος θέλει, μπορεί να έρθει μαζί μας. Μείνετε όσες μέρες θέλετε.",
+   "who": "katerina"
+  },
+  {
+   "t": 463.06,
+   "lang": "tr",
+   "say": "Bir de soru sözcükleri: hangi ve kaç isimle uyum yapar, ποια προσφορά, πόσες μέρες. Kimin için ποιανού dersin, sahibi kadınsa ποιανής.",
+   "who": "ada"
+  },
+  {
+   "t": 477.16,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Cumaya kadar odayı ayırtmış olacağız.»",
+   "who": "ada"
+  },
+  {
+   "t": 489.63,
+   "lang": "tr",
+   "say": "Μέχρι την Παρασκευή θα κλείσουμε δωμάτιο. Olmadı, öyle mi?",
+   "who": "mert"
+  },
+  {
+   "t": 493.55,
+   "lang": "tr",
+   "say": "Bu, odayı ayırtacağız demek. Biz ise cumaya kadar bitmiş olmasını istiyoruz. Yani έχουμε lazım.",
+   "who": "ada"
+  },
+  {
+   "t": 502.3,
+   "lang": "el",
+   "say": "Μέχρι την Παρασκευή θα έχουμε κλείσει δωμάτιο.",
+   "who": "katerina"
+  },
+  {
+   "t": 510.61,
+   "lang": "tr",
+   "say": "İkinci: «Limana varınca vapuru gördük.»",
+   "who": "ada"
+  },
+  {
+   "t": 519.33,
+   "lang": "el",
+   "say": "Φτάνοντας στο λιμάνι, είδαμε το πλοίο.",
+   "who": "mert"
+  },
+  {
+   "t": 522.35,
+   "lang": "el",
+   "say": "Φτάνοντας στο λιμάνι, είδαμε το πλοίο.",
+   "who": "katerina"
+  },
+  {
+   "t": 529.81,
+   "lang": "tr",
+   "say": "Üçüncü: «Mum kimin, Selin'in mi, Deniz'in mi?»",
+   "who": "ada"
+  },
+  {
+   "t": 538.4,
+   "lang": "el",
+   "say": "Ποιανής είναι η λαμπάδα, της Σελίν ή της Ντενίζ;",
+   "who": "katerina"
+  },
+  {
+   "t": 547.51,
+   "lang": "tr",
+   "say": "Dördüncü: «Vapur tam onda kalkıyor.»",
+   "who": "ada"
+  },
+  {
+   "t": 555.02,
+   "lang": "tr",
+   "say": "Το πλοίο φεύγει στις δέκα ακριβά. Pahalı ya da tam, bir şey işte.",
+   "who": "mert"
+  },
+  {
+   "t": 559.49,
+   "lang": "tr",
+   "say": "Pahalıya ακριβά dersin. Tam için sonu -ως olan zarf lazım: ακριβώς.",
+   "who": "ada"
+  },
+  {
+   "t": 569.69,
+   "lang": "el",
+   "say": "Το πλοίο φεύγει στις δέκα ακριβώς.",
+   "who": "katerina"
+  },
+  {
+   "t": 577.86,
+   "lang": "tr",
+   "say": "Bir de Türkçe konuşanların hatası var. Mert, Fotini Hanım'ın evi için bir not yaz.",
+   "who": "ada"
+  },
+  {
+   "t": 583.88,
+   "lang": "tr",
+   "say": "Tamam: Κάνε ότι θέλεις. Burada ne istersen yap, demek istedim.",
+   "who": "mert"
+  },
+  {
+   "t": 588.56,
+   "lang": "tr",
+   "say": "Okunuşları aynı ama yazılışı farklı. ότι virgülsüz bir bağlaçtır: «-diğini». Sen «ne istersen» demek istiyorsun. Bunun için virgüllü ό,τι lazım. Ötekinin yerine πως koyabiliyorsan virgül yoktur.",
+   "who": "ada"
+  },
+  {
+   "t": 606.72,
+   "lang": "el",
+   "say": "Ξέρεις ότι εδώ μπορείς να φας ό,τι σου αρέσει;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 612.75,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina sıfatı söylüyor, Mert zarfını buluyor. Hepsi ω ile bitiyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 622.53,
+   "lang": "el",
+   "say": "άμεσος",
+   "who": "katerina"
+  },
+  {
+   "t": 627.32,
+   "lang": "el",
+   "say": "Αμέσως!",
+   "who": "mert"
+  },
+  {
+   "t": 628.44,
+   "lang": "el",
+   "say": "ακριβής",
+   "who": "katerina"
+  },
+  {
+   "t": 633.29,
+   "lang": "tr",
+   "say": "Ακριβά? Hayır, öyle olmaz. Ακριβώς.",
+   "who": "mert"
+  },
+  {
+   "t": 636.47,
+   "lang": "tr",
+   "say": "Hep ω ile biten, hiç değişmeyen zarflar. Ευτυχώς ve δυστυχώς bütün cümleye yorum katar ve çoğu zaman başta durur.",
+   "who": "ada"
+  },
+  {
+   "t": 648.13,
+   "lang": "el",
+   "say": "Ευτυχώς, η Στέλλα μας απάντησε αμέσως. Δυστυχώς, τα ξενοδοχεία στην παλιά πόλη είναι γεμάτα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 659.69,
+   "lang": "tr",
+   "say": "Korfu'daki cumartesi sabahına bir daha bak. Bu sefer bütün cümleleri anlayacaksın.",
+   "who": "ada"
+  },
+  {
+   "t": 665.7,
+   "lang": "el",
+   "say": "Ευτυχώς σηκωθήκατε νωρίς! Σήμερα είναι Μεγάλο Σάββατο και στις έντεκα ακριβώς θα πέσουν οι μπότηδες.",
+   "who": "foteini"
+  },
+  {
+   "t": 674.45,
+   "lang": "el",
+   "say": "Και ποιανού είναι αυτός ο μικρός με την κόκκινη κορδέλα;",
+   "who": "deniz"
+  },
+  {
+   "t": 677.92,
+   "lang": "el",
+   "say": "Δικός σου! Θα τον ρίξουμε μαζί από το μπαλκόνι.",
+   "who": "foteini"
+  },
+  {
+   "t": 684.07,
+   "lang": "tr",
+   "say": "Bölümdeki dileklerin zamanı var. Gece yarısından önce Καλή Ανάσταση dersin. Gece yarısından sonra selam başlar: Χριστός Ανέστη, yani İsa dirildi. Cevap Αληθώς Ανέστη, gerçekten dirildi.",
+   "who": "ada"
+  },
+  {
+   "t": 700.8,
+   "lang": "tr",
+   "say": "Bu selam bölüme göre kırk gün sürer. Paskalya'nın halk arasındaki adı da Λαμπρή. Adı Λάμπρος olanlar isim günlerini o gün kutlar.",
+   "who": "ada"
+  },
+  {
+   "t": 712.93,
+   "lang": "el",
+   "say": "Καλή Ανάσταση! Χριστός Ανέστη! Αληθώς Ανέστη!",
+   "who": "katerina"
+  },
+  {
+   "t": 720.35,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Korfu gezisini bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 726.4,
+   "lang": "el",
+   "say": "Η οικογένεια της Σελίν θέλει να περάσει το Πάσχα στην Κέρκυρα. Η Στέλλα τους λέει για δύο προσφορές. Η μία έχει πτήση και ξενοδοχείο. Η άλλη έχει πλοίο και ένα σπίτι κοντά στη θάλασσα. Αποφασίζουν να πάνε με το αυτοκίνητο.",
+   "who": "katerina"
+  },
+  {
+   "t": 745.15,
+   "lang": "el",
+   "say": "Οδηγώντας δώδεκα ώρες, φτάνουν στην Ηγουμενίτσα και παίρνουν το πλοίο για την Κέρκυρα. Εκεί τους περιμένει η κυρία Φωτεινή. Είναι μια κυρία που αγαπάει τους ξένους. Όποιος μένει στο σπίτι της τρώει με την οικογένειά της.",
+   "who": "katerina"
+  },
+  {
+   "t": 762.42,
+   "lang": "el",
+   "say": "Το Μεγάλο Σάββατο, στις έντεκα ακριβώς, πέφτουν οι μπότηδες. Η Ντενίζ ρίχνει έναν μικρό μπότη από το μπαλκόνι. Το βράδυ η οικογένεια πηγαίνει στη Σπιανάδα με λαμπάδες. Μετά τρώνε μαγειρίτσα και τσουγκρίζουν κόκκινα αυγά.",
+   "who": "katerina"
+  },
+  {
+   "t": 782.95,
+   "lang": "tr",
+   "say": "B bir kursunu bitirdin, tebrikler. Sıradaki B iki kursu. İlk bölümde Selanik'te bir kültür merkezindeyiz ve komşular ailelerinin buraya nasıl geldiğini anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 793.68,
+   "lang": "el",
+   "say": "Καλησπέρα σας και καλώς ήρθατε! Απόψε τρεις γείτονές μας θα μας πουν πώς έφτασαν οι οικογένειές τους εδώ.",
+   "who": "despina"
+  },
+  {
+   "t": 803.73,
+   "lang": "tr",
+   "say": "Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 806.97,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 811.83,
+   "lang": "el",
+   "say": "Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 823.15,
+   "lang": "el",
+   "say": "Μιλώντας με τους ντόπιους, μαθαίνεις πολλά έθιμα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 837.27,
+   "lang": "el",
+   "say": "Το σπίτι που μείναμε ήταν κοντά στη θάλασσα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 850.09,
+   "lang": "el",
+   "say": "Μείνετε όσες μέρες θέλετε.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 858.46,
+   "lang": "el",
+   "say": "Χριστός Ανέστη! Αληθώς Ανέστη!",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 870.68,
+   "lang": "tr",
+   "say": "Kolay gelsin, B iki'de görüşürüz!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "stella": {
+   "name": "Στέλλα",
+   "voice": "Zephyr"
+  },
+  "emre": {
+   "name": "Εμρέ",
+   "voice": "Sadaltager"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "selin": {
+   "name": "Σελίν",
+   "voice": "Kore"
+  },
+  "foteini": {
+   "name": "Φωτεινή",
+   "voice": "Erinome"
+  },
+  "lambros": {
+   "name": "Λάμπρος",
+   "voice": "Schedar"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  },
+  "deniz": {
+   "name": "Ντενίζ",
+   "voice": "Despina"
+  },
+  "despina": {
+   "name": "Δέσποινα",
+   "voice": "Vindemiatrix"
+  }
+ },
+ "sounds": true
+}

@@ -1,0 +1,608 @@
+{
+ "id": "b2.b2-02.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 2: Bir portre, bir hikâye: sergi hazırlanırken",
+  "en": "B2 · 2: A portrait, a story: preparing an exhibition"
+ },
+ "curriculum": "oknos-b2",
+ "stage": "b2-02",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:19:51",
+ "seconds": 840.7,
+ "script": "0f8a64db7500",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 28.33,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 54.92,
+   "title": "Sahne"
+  },
+  {
+   "t": 207.26,
+   "title": "Bir kök, bir aile"
+  },
+  {
+   "t": 316.89,
+   "title": "Resmî ve günlük edilgen"
+  },
+  {
+   "t": 387.5,
+   "title": "Neden, sonuç, endişe"
+  },
+  {
+   "t": 451.69,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 485.66,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 582.19,
+   "title": "Aile oyunu"
+  },
+  {
+   "t": 631.37,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 657.76,
+   "title": "Köşe: albüm ve tezgâh"
+  },
+  {
+   "t": 683.23,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 742.1,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 767.25,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Αυτόν με τη λύρα να τον βάλεις οπωσδήποτε. Έχει τόσο ζωντανό βλέμμα που νομίζεις ότι θα σου μιλήσει.",
+   "who": "stelios"
+  },
+  {
+   "t": 11.11,
+   "lang": "el",
+   "say": "Είναι ο κύριος Σήφης, εβδομήντα πέντε χρονών, γελαστός και αυθόρμητος.",
+   "who": "foteini"
+  },
+  {
+   "t": 16.11,
+   "lang": "tr",
+   "say": "Γελαστός, γέλιο, γελάω. Hepsi aynı aileden. Bir kelimeyi bilmiyorsan ailesini tanı, çoğu zaman sözlüğe bakmazsın. Bu nasıl çalışıyor?",
+   "who": "ada"
+  },
+  {
+   "t": 28.33,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bu bölümde bir portreye bakıp birinin yüzünü ve karakterini anlatıyoruz.",
+   "who": "ada"
+  },
+  {
+   "t": 35.36,
+   "lang": "tr",
+   "say": "Ben Mert. Benim portrem kısa: gülümseyen, ama yorgun.",
+   "who": "mert"
+  },
+  {
+   "t": 40.15,
+   "lang": "tr",
+   "say": "Bugün üç şey öğreneceksin: kelimeleri aileleriyle birlikte tanımak, nedeni ve sonucu birbirine bağlamak, bir de bir şeyin ters gitmesinden endişe etmek. Patras'ta bir fotoğrafçının stüdyosundayız.",
+   "who": "ada"
+  },
+  {
+   "t": 54.92,
+   "lang": "el",
+   "say": "Πόσες φωτογραφίες! Όλες αυτές θα μπουν στην έκθεση;",
+   "who": "stelios"
+  },
+  {
+   "t": 60.12,
+   "lang": "el",
+   "say": "Όχι, χωράνε μόνο δώδεκα, γι' αυτό σε φώναξα. Θέλω πορτρέτα από τα χωριά της Ηπείρου και από το πανηγύρι στην Κρήτη.",
+   "who": "foteini"
+  },
+  {
+   "t": 70.06,
+   "lang": "el",
+   "say": "Αυτόν με τη λύρα να τον βάλεις οπωσδήποτε. Έχει τόσο ζωντανό βλέμμα που νομίζεις ότι θα σου μιλήσει.",
+   "who": "stelios"
+  },
+  {
+   "t": 78.17,
+   "lang": "el",
+   "say": "Είναι ο κύριος Σήφης, εβδομήντα πέντε χρονών, γελαστός και αυθόρμητος. Με είδε με τη μηχανή και άρχισε να ποζάρει χωρίς να του πω τίποτα.",
+   "who": "foteini"
+  },
+  {
+   "t": 89.23,
+   "lang": "el",
+   "say": "Και η μικρή με την παραδοσιακή στολή;",
+   "who": "stelios"
+  },
+  {
+   "t": 91.99,
+   "lang": "el",
+   "say": "Η εγγονή του, η Αργυρώ. Αντίθετα με τον παππού της, είναι τόσο ντροπαλή που στην αρχή δεν σήκωνε τα μάτια της από το πάτωμα.",
+   "who": "foteini"
+  },
+  {
+   "t": 102.49,
+   "lang": "el",
+   "say": "Κι αυτή η γυναίκα; Τι πρόσωπο!",
+   "who": "stelios"
+  },
+  {
+   "t": 106.89,
+   "lang": "el",
+   "say": "Η κυρία Ευανθία, υφάντρα από ένα χωριό στα Τζουμέρκα. Είναι ογδόντα έξι χρονών και υφαίνει ακόμα στον αργαλειό της.",
+   "who": "foteini"
+  },
+  {
+   "t": 116.22,
+   "lang": "el",
+   "say": "Όπως φαίνεται στη φωτογραφία, είναι ντυμένη στα μαύρα και φοράει μαντίλι. Έχει αυστηρή όψη, τα μάτια της όμως γελάνε.",
+   "who": "stelios"
+  },
+  {
+   "t": 125.79,
+   "lang": "el",
+   "say": "Είναι το καλύτερο πορτρέτο μου, κι όμως φοβάμαι μήπως δεν της αρέσει. Φαίνονται όλες οι ρυτίδες της. Ανησυχώ μην πει ότι τη δείχνει πολύ γριά.",
+   "who": "foteini"
+  },
+  {
+   "t": 136.92,
+   "lang": "el",
+   "say": "Να της δείξεις τη φωτογραφία πριν από τα εγκαίνια, για να μην ανησυχείς. Εξάλλου, έχει δικαίωμα να τη δει πρώτη.",
+   "who": "stelios"
+  },
+  {
+   "t": 144.91,
+   "lang": "el",
+   "say": "Έχεις δίκιο. Θα ανέβω στο χωριό την άλλη εβδομάδα. Φοβάμαι μόνο μην κλείσει ο δρόμος από τα χιόνια.",
+   "who": "foteini"
+  },
+  {
+   "t": 154.07,
+   "lang": "tr",
+   "say": "Üç yüz: lyra çalan, güler yüzlü Sifis Bey; dedesinin tersine utangaç torunu Argiro; bir de seksen altı yaşında, hâlâ tezgâhında dokuyan Evanthia Hanım. Fotoğrafçı, bu portre ona yaşlı gösterir diye endişeli. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 172.13,
+   "lang": "el",
+   "say": "Έχει τόσο ζωντανό βλέμμα που νομίζεις ότι θα σου μιλήσει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 184.03,
+   "lang": "el",
+   "say": "Είναι τόσο ντροπαλή που στην αρχή δεν σήκωνε τα μάτια της από το πάτωμα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 198.11,
+   "lang": "el",
+   "say": "Φοβάμαι μήπως δεν της αρέσει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 207.26,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Yunancada bir fiilden çoğu zaman bir isim ve bir sıfat çıkar. Mert, γελάω'dan isim ve sıfat bul.",
+   "who": "ada"
+  },
+  {
+   "t": 217.79,
+   "lang": "tr",
+   "say": "Gülmek. Isim το γέλιο, sıfat γελαστός. Yani gülen, güler yüzlü.",
+   "who": "mert"
+  },
+  {
+   "t": 224.94,
+   "lang": "tr",
+   "say": "Tamam. Türkçede yaz, yazı, yazılı gibi. Yalnız kök bazen değişir. Γράφω, η γραφή, γραπτός. Φ ile τ yan yana gelince πτ olur. Ντρέπομαι, η ντροπή, ντροπαλός. Bir de φιλοξενώ, η φιλοξενία, φιλόξενος.",
+   "who": "ada"
+  },
+  {
+   "t": 249.06,
+   "lang": "tr",
+   "say": "Peki τολμάω? Η τολμή, τολμηρός. Doğru mu?",
+   "who": "mert"
+  },
+  {
+   "t": 254.28,
+   "lang": "tr",
+   "say": "Neredeyse. Vurgu kayar: η τόλμη, τολμηρός. Bu yüzden her yeni kelimeyi artikeli ve vurgusuyla öğrenmelisin.",
+   "who": "ada"
+  },
+  {
+   "t": 262.88,
+   "lang": "el",
+   "say": "γελάω, το γέλιο, γελαστός. τολμάω, η τόλμη, τολμηρός. φιλοξενώ, η φιλοξενία, φιλόξενος.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 297.56,
+   "lang": "tr",
+   "say": "Sıfattan özellik adı da çıkar. Έντιμος, dürüst, η εντιμότητα; καλός, η καλοσύνη; όμορφος, η ομορφιά. Serginin yazıları ise resmî bir dille yazılmış, ona hemen geliyoruz.",
+   "who": "ada"
+  },
+  {
+   "t": 316.89,
+   "lang": "tr",
+   "say": "İkinci nokta: διδάχτηκε ve διδάχθηκε. İkisi de «öğretildi» demek. Mert, hangisini haberde, hangisini mutfakta duyarsın?",
+   "who": "ada"
+  },
+  {
+   "t": 328.86,
+   "lang": "tr",
+   "say": "Haberde θ'lıyı, mutfakta τ'lıyı herhalde. Yani χθ resmî, χτ günlük.",
+   "who": "mert"
+  },
+  {
+   "t": 337.21,
+   "lang": "tr",
+   "say": "Evet, anlam aynı. Haberlerde ve resmî yazıda χθ ve σθ görürsün. Konuşurken χτ ve στ söyle. Kural şu: günlük biçimi kullan, resmî biçimi tanı. Şimdiki zaman değişmez.",
+   "who": "ada"
+  },
+  {
+   "t": 357.43,
+   "lang": "el",
+   "say": "Η γιαγιά μου δέχτηκε να ποζάρει μόνο μία φορά. Η τέχνη του αργαλειού διδάχθηκε στο σχολείο του χωριού για πολλά χρόνια.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 387.5,
+   "lang": "tr",
+   "say": "Üçüncü nokta, sahnenin kalbi: τόσο … που, yani o kadar ki. Sıfat ve zarf yanında τόσο değişmez. İsimle birlikte τόση ya da τέτοια gelir ve isimle uyum yapar.",
+   "who": "ada"
+  },
+  {
+   "t": 404.23,
+   "lang": "el",
+   "say": "Ήταν τόσο ντροπαλός που δεν μιλούσε σε κανέναν. Έχει τέτοια φωνή που όλοι σταματούν για να ακούσουν.",
+   "who": "katerina"
+  },
+  {
+   "t": 413.29,
+   "lang": "tr",
+   "say": "Mert, «o kadar iş» için ne dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 416.01,
+   "lang": "tr",
+   "say": "Τόσο δουλειά.",
+   "who": "mert"
+  },
+  {
+   "t": 417.13,
+   "lang": "tr",
+   "say": "İsimle uyum: τόση δουλειά. Şimdi endişeye geliyoruz: φοβάμαι, ανησυχώ fiillerinden sonra korktuğun şeyi μήπως ya da μην ile söylersin. Arkasına θα gelmez.",
+   "who": "ada"
+  },
+  {
+   "t": 432.67,
+   "lang": "el",
+   "say": "Φοβόμουν μην πέσει το κάδρο από τον τοίχο. Φοβάμαι μήπως είναι άρρωστη.",
+   "who": "katerina"
+  },
+  {
+   "t": 451.69,
+   "lang": "tr",
+   "say": "Bir de Türkçe konuşanların büyük tuzağı var. Mert, «gelmez diye korkuyorum» nasıl denir?",
+   "who": "ada"
+  },
+  {
+   "t": 458.44,
+   "lang": "tr",
+   "say": "μην eşittir değil. Yani Φοβάμαι μην έρθει.",
+   "who": "mert"
+  },
+  {
+   "t": 462.71,
+   "lang": "tr",
+   "say": "Tuzağa düştün. Burada μην olumsuzluk değil. Φοβάμαι μην έρθει, «gelir diye korkuyorum» demek. Gelmemesinden korkuyorsan μήπως δεν dersin.",
+   "who": "ada"
+  },
+  {
+   "t": 476.53,
+   "lang": "el",
+   "say": "Φοβάμαι μήπως δεν έρθει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 485.66,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «O kadar utangaçtı ki kimseyle konuşmuyordu.»",
+   "who": "ada"
+  },
+  {
+   "t": 497.03,
+   "lang": "tr",
+   "say": "Ήταν τόσο ντροπαλός ότι δεν μιλούσε σε κανέναν. Olmadı, ötekinin yerine bir bağlaç koydum.",
+   "who": "mert"
+  },
+  {
+   "t": 502.84,
+   "lang": "tr",
+   "say": "Sonuç bağlacı που. Ότι burada olmaz.",
+   "who": "ada"
+  },
+  {
+   "t": 509.87,
+   "lang": "el",
+   "say": "Ήταν τόσο ντροπαλός που δεν μιλούσε σε κανέναν.",
+   "who": "katerina"
+  },
+  {
+   "t": 519.0,
+   "lang": "tr",
+   "say": "İkinci: «Madem ta Patras'a kadar geldin, açılışa da kal.»",
+   "who": "ada"
+  },
+  {
+   "t": 528.23,
+   "lang": "el",
+   "say": "Αφού ήρθες ως την Πάτρα, να μείνεις και για τα εγκαίνια.",
+   "who": "katerina"
+  },
+  {
+   "t": 538.06,
+   "lang": "tr",
+   "say": "Üçüncü: «Bütün alt yazıları yetiştiremeyiz diye endişeleniyorum.»",
+   "who": "ada"
+  },
+  {
+   "t": 547.56,
+   "lang": "el",
+   "say": "Ανησυχώ μήπως δεν προλάβουμε να γράψουμε όλες τις λεζάντες.",
+   "who": "katerina"
+  },
+  {
+   "t": 558.5,
+   "lang": "tr",
+   "say": "Dördüncü: «Yüz ifadesi ciddi ama gözleri çok anlamlı.»",
+   "who": "ada"
+  },
+  {
+   "t": 567.62,
+   "lang": "el",
+   "say": "Έχει σοβαρή έκφραση, τα μάτια της όμως είναι πολύ εκφραστικά.",
+   "who": "katerina"
+  },
+  {
+   "t": 582.19,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina fiili söylüyor, Mert sıfatı buluyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 588.22,
+   "lang": "el",
+   "say": "γελάω",
+   "who": "katerina"
+  },
+  {
+   "t": 592.95,
+   "lang": "el",
+   "say": "Γελαστός!",
+   "who": "mert"
+  },
+  {
+   "t": 594.26,
+   "lang": "el",
+   "say": "ντρέπομαι",
+   "who": "katerina"
+  },
+  {
+   "t": 599.24,
+   "lang": "el",
+   "say": "Ντροπαλός.",
+   "who": "mert"
+  },
+  {
+   "t": 600.44,
+   "lang": "el",
+   "say": "υφαίνω",
+   "who": "katerina"
+  },
+  {
+   "t": 605.38,
+   "lang": "tr",
+   "say": "Υφαντός. Dokuma. Ya da το υφαντό?",
+   "who": "mert"
+  },
+  {
+   "t": 609.23,
+   "lang": "tr",
+   "say": "İkisi de doğru: υφαντός sıfat, το υφαντό dokuma parçanın adı. Kişinin adı da aynı aileden: η υφάντρα.",
+   "who": "ada"
+  },
+  {
+   "t": 619.9,
+   "lang": "el",
+   "say": "υφαίνω, το υφαντό, υφαντός, η υφάντρα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 631.37,
+   "lang": "tr",
+   "say": "Fotoğrafların başına dönelim. Bu sefer kelimelerin ailesini duy.",
+   "who": "ada"
+  },
+  {
+   "t": 636.99,
+   "lang": "el",
+   "say": "Αυτόν με τη λύρα να τον βάλεις οπωσδήποτε. Έχει τόσο ζωντανό βλέμμα που νομίζεις ότι θα σου μιλήσει.",
+   "who": "stelios"
+  },
+  {
+   "t": 645.11,
+   "lang": "el",
+   "say": "Είναι ο κύριος Σήφης, εβδομήντα πέντε χρονών, γελαστός και αυθόρμητος. Με είδε με τη μηχανή και άρχισε να ποζάρει χωρίς να του πω τίποτα.",
+   "who": "foteini"
+  },
+  {
+   "t": 657.76,
+   "lang": "tr",
+   "say": "Sahnenin bir hikâyesi daha var. Evanthia Hanım başta fotoğraf çektirmek istemiyor.",
+   "who": "ada"
+  },
+  {
+   "t": 664.34,
+   "lang": "tr",
+   "say": "Neden? Güzel bir portre.",
+   "who": "mert"
+  },
+  {
+   "t": 667.05,
+   "lang": "tr",
+   "say": "Fotoğrafların gençlere göre olduğunu söylüyor. Sonra eski bir albüm açıyor, annesini tezgâh başında gösteriyor ve kabul ediyor. Bu zanaat kültürel mirasın parçası, ama köyde onu öğrenen yok. Gençler şehre gidiyor.",
+   "who": "ada"
+  },
+  {
+   "t": 683.23,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina sergiyi bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 688.97,
+   "lang": "el",
+   "say": "Η Φωτεινή είναι φωτογράφος. Ετοιμάζει μια έκθεση με πορτρέτα από τα χωριά της Ηπείρου και από ένα πανηγύρι στην Κρήτη. Ο φίλος της, ο Στέλιος, τη βοηθάει να διαλέξει δώδεκα φωτογραφίες.",
+   "who": "katerina"
+  },
+  {
+   "t": 702.85,
+   "lang": "el",
+   "say": "Ο κύριος Σήφης παίζει λύρα. Είναι γελαστός και αυθόρμητος. Η εγγονή του, η Αργυρώ, είναι τόσο ντροπαλή που στην αρχή δεν σήκωνε τα μάτια της από το πάτωμα. Η Φωτεινή θα κρεμάσει τις δύο φωτογραφίες τη μία δίπλα στην άλλη.",
+   "who": "katerina"
+  },
+  {
+   "t": 722.31,
+   "lang": "el",
+   "say": "Η κυρία Ευανθία είναι υφάντρα. Είναι ογδόντα έξι χρονών και υφαίνει ακόμα στον αργαλειό της. Η Φωτεινή φοβάται μήπως δεν της αρέσει η φωτογραφία. Γι' αυτό θα ανέβει στο χωριό και θα της τη δείξει πριν από τα εγκαίνια.",
+   "who": "katerina"
+  },
+  {
+   "t": 742.1,
+   "lang": "tr",
+   "say": "Gelecek bölümde bir ev arayan gençlerle Selanik'in sokaklarındayız. Emlakçı Lazaros bize eski bir konağın dairesini gezdiriyor.",
+   "who": "ada"
+  },
+  {
+   "t": 751.64,
+   "lang": "el",
+   "say": "Περάστε, παρακαλώ. Το μέγαρο χτίστηκε το χίλια εννιακόσια τριάντα δύο και ανακαινίστηκε πέρσι.",
+   "who": "lazaros"
+  },
+  {
+   "t": 759.29,
+   "lang": "tr",
+   "say": "Tavan, zemin, ısıtma, kira ve bir de komşudan özür dilemek. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 767.25,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 772.11,
+   "lang": "el",
+   "say": "Είναι τόσο ντροπαλή που δεν σήκωνε τα μάτια της από το πάτωμα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 785.35,
+   "lang": "el",
+   "say": "Φοβάμαι μήπως δεν της αρέσει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 792.98,
+   "lang": "el",
+   "say": "Αφού ήρθες ως την Πάτρα, να μείνεις και για τα εγκαίνια.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 806.28,
+   "lang": "el",
+   "say": "Η γιαγιά μου δέχτηκε να ποζάρει μόνο μία φορά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 818.68,
+   "lang": "el",
+   "say": "Έχει σοβαρή έκφραση, τα μάτια της όμως είναι πολύ εκφραστικά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 835.97,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "stelios": {
+   "name": "Στέλιος",
+   "voice": "Puck"
+  },
+  "foteini": {
+   "name": "Φωτεινή",
+   "voice": "Kore"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  },
+  "lazaros": {
+   "name": "Λάζαρος",
+   "voice": "Schedar"
+  }
+ },
+ "sounds": true
+}

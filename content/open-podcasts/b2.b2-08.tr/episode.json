@@ -1,0 +1,713 @@
+{
+ "id": "b2.b2-08.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 8: Orada kimse var mı? Gelecek, varsayım ve αν cümleleri",
+  "en": "B2 · 8: Is anybody out there? The future, hypotheses and αν sentences"
+ },
+ "curriculum": "oknos-b2",
+ "stage": "b2-08",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:33:49",
+ "seconds": 870.2,
+ "script": "666def232b9d",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 26.68,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 53.41,
+   "title": "Sahne"
+  },
+  {
+   "t": 235.59,
+   "title": "Bir tarihe kadar bitmiş olacak"
+  },
+  {
+   "t": 306.4,
+   "title": "Olursa ne olur? Gerçek koşul"
+  },
+  {
+   "t": 368.27,
+   "title": "Olsaydı ne olurdu? Gerçek dışı koşul"
+  },
+  {
+   "t": 479.39,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 526.94,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 621.36,
+   "title": "Tamamla oyunu"
+  },
+  {
+   "t": 659.8,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 680.24,
+   "title": "Köşe: asteroide çarpan uzay aracı"
+  },
+  {
+   "t": 707.96,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 795.54,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 819.61,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Αν ο ουρανός μείνει καθαρός, απόψε θα δούμε τον Δία με ένα μικρό τηλεσκόπιο.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 7.87,
+   "lang": "el",
+   "say": "Κι αν έρθουν σύννεφα;",
+   "who": "myrto"
+  },
+  {
+   "t": 9.6,
+   "lang": "el",
+   "say": "Αν έχει συννεφιά, δεν βλέπουμε τίποτα. Τότε θα σας δείξω φωτογραφίες.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 15.32,
+   "lang": "tr",
+   "say": "Üç cümlede üç tane αν, hepsinde fiil başka bir biçimde. Türkçede hep aynı -se eki var. Yunancada bu kadar çeşit neden?",
+   "who": "ada"
+  },
+  {
+   "t": 26.68,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün Girit'te, İda Dağı'nın tepesindeki bir gözlemevine çıkıyoruz. Şehrin ışıklarından çok uzakta.",
+   "who": "ada"
+  },
+  {
+   "t": 34.5,
+   "lang": "tr",
+   "say": "Ben Mert. Yıldızlara bakmayı severim, yeter ki yatayım.",
+   "who": "mert"
+  },
+  {
+   "t": 38.08,
+   "lang": "tr",
+   "say": "Bu bölümün sonunda şunları söyleyebileceksin: bir tarihe kadar neyin olmuş olacağını, bir şey olursa ne yapacağını, bir şey olsaydı ne olurdu diye düşünmeyi. Bir de büyük bir soru üzerine görüşünü savunmayı.",
+   "who": "ada"
+  },
+  {
+   "t": 53.41,
+   "lang": "el",
+   "say": "Καλώς ήρθατε στο αστεροσκοπείο του Σκίνακα! Εδώ είμαστε σε υψόμετρο χιλίων επτακοσίων πενήντα μέτρων, μακριά από τα φώτα της πόλης.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 63.9,
+   "lang": "el",
+   "say": "Το μεγάλο ερώτημα: υπάρχει ζωή εκεί έξω; Εσείς τι λέτε;",
+   "who": "orestis"
+  },
+  {
+   "t": 70.23,
+   "lang": "el",
+   "say": "Δεν το ξέρουμε ακόμα. Μόνο στον γαλαξία μας υπάρχουν δισεκατομμύρια πλανήτες, άρα πιθανότητες υπάρχουν. Η ύπαρξη εξωγήινης ζωής όμως δεν έχει αποδειχτεί.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 82.72,
+   "lang": "el",
+   "say": "Διάβασα ότι η Ευρώπη, ένας δορυφόρος του Δία, έχει ωκεανό κάτω από τον πάγο.",
+   "who": "deniz"
+  },
+  {
+   "t": 88.27,
+   "lang": "el",
+   "say": "Έτσι υποθέτουμε, και οι ενδείξεις είναι σοβαρές. Ένα διαστημόπλοιο ταξιδεύει ήδη προς τα εκεί. Αν όλα πάνε καλά, θα φτάσει γύρω στο δύο χιλιάδες τριάντα.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 101.2,
+   "lang": "el",
+   "say": "Αν βρίσκατε ζωή σ' αυτόν τον ωκεανό, τι θα άλλαζε;",
+   "who": "deniz"
+  },
+  {
+   "t": 105.96,
+   "lang": "el",
+   "say": "Πάρα πολλά! Θα ξέραμε ότι η ζωή δεν εμφανίστηκε μόνο στη Γη. Κάποιες θεωρίες θα άλλαζαν, κι εγώ δεν θα κοιμόμουν για μια εβδομάδα από τη χαρά μου.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 117.47,
+   "lang": "el",
+   "say": "Δηλαδή θα είχαμε πράσινα ανθρωπάκια για γείτονες;",
+   "who": "myrto"
+  },
+  {
+   "t": 120.79,
+   "lang": "el",
+   "say": "Μάλλον όχι. Αν υπήρχε ζωή εκεί, θα ήταν πιθανότατα πολύ απλή, σαν τα βακτήρια.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 127.87,
+   "lang": "el",
+   "say": "Τι θα έχουν μάθει οι επιστήμονες ως το δύο χιλιάδες πενήντα;",
+   "who": "orestis"
+  },
+  {
+   "t": 131.7,
+   "lang": "el",
+   "say": "Δεν είμαι μάντισσα! Πιστεύω όμως ότι ως το δύο χιλιάδες πενήντα θα έχουμε μελετήσει την ατμόσφαιρα πολλών μακρινών πλανητών και θα έχουν κατασκευαστεί πολύ μεγαλύτερα τηλεσκόπια. Θα έχουν απαντηθεί όλες οι ερωτήσεις; Σίγουρα όχι.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 149.49,
+   "lang": "el",
+   "say": "Τώρα η σειρά σας, παιδιά. Αξίζει η διαστημική έρευνα τα λεφτά που κοστίζει; Μυρτώ, ποια είναι η γνώμη σου;",
+   "who": "kyrios-markakis"
+  },
+  {
+   "t": 159.29,
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου, όχι πάντα. Αν δίναμε ένα μέρος από αυτά τα χρήματα στα νοσοκομεία, θα βοηθούσαμε ανθρώπους σήμερα.",
+   "who": "myrto"
+  },
+  {
+   "t": 168.13,
+   "lang": "el",
+   "say": "Ωραία επιχειρήματα! Και τώρα στο τηλεσκόπιο. Αν τα σύννεφα δεν μας χαλάσουν τη βραδιά, σας υπόσχομαι ότι ως τις έντεκα θα έχετε δει όλοι τον Δία.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 178.7,
+   "lang": "el",
+   "say": "Το ορκίζεστε;",
+   "who": "myrto"
+  },
+  {
+   "t": 180.15,
+   "lang": "el",
+   "say": "Όρκο για τον καιρό του Ψηλορείτη δεν παίρνω!",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 183.61,
+   "lang": "tr",
+   "say": "Özetle: Iphigenia, öğrencilere dünya dışı yaşam hakkında ne bildiğimizi anlatıyor. Europa'nın buzunun altında bir okyanus olabilir. Bilim insanları iki bin elliye kadar çok şey öğrenmiş olacak. Sonra öğretmen herkese soruyor: uzay araştırmaları paraya değer mi?",
+   "who": "ada"
+  },
+  {
+   "t": 201.83,
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 205.86,
+   "lang": "el",
+   "say": "Αν έχει συννεφιά, δεν βλέπουμε τίποτα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 215.14,
+   "lang": "el",
+   "say": "Αν υπήρχε ζωή εκεί, θα ήταν πολύ απλή.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 225.2,
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου, όχι πάντα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 235.59,
+   "lang": "tr",
+   "say": "İlk nokta: Iphigenia'nın cümlesi. Bilim insanları iki bin elliye kadar neler öğrenmiş olacak? Bu zamanı Türkçede nasıl söylüyoruz, Mert?",
+   "who": "ada"
+  },
+  {
+   "t": 245.4,
+   "lang": "tr",
+   "say": "Öğrenmiş olacağız. Yani gelecekte bitmiş olacak. Yunancada θα ve sonra... έχω ve bir şey?",
+   "who": "mert"
+  },
+  {
+   "t": 252.04,
+   "lang": "tr",
+   "say": "Tam isabet. θα, έχω ve aoristin gövdesinden gelen, hiç değişmeyen bir parça. Kişiye göre yalnız έχω değişir. Edilgende ikinci parça vurgulu -εί ile biter. Ve sınırı gösteren sözler hemen yanında: ως το, μέχρι τότε, σε δέκα χρόνια.",
+   "who": "ada"
+  },
+  {
+   "t": 276.08,
+   "lang": "el",
+   "say": "Θα έχουμε μάθει πολλά. Θα έχουν κατασκευαστεί μεγαλύτερα τηλεσκόπια. Θα έχετε δει όλοι τον Δία.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 286.05,
+   "lang": "tr",
+   "say": "Bir de gizli bir kullanım var: tahmin. Türkçede «Otobüs gitmiştir» dersin. Yunancada aynı yapı.",
+   "who": "ada"
+  },
+  {
+   "t": 293.02,
+   "lang": "el",
+   "say": "Το λεωφορείο θα έχει φύγει.",
+   "who": "katerina"
+  },
+  {
+   "t": 295.4,
+   "lang": "tr",
+   "say": "Olumsuzda δεν en başa gider, zamir θα ile έχω arasında durur: δεν θα το έχω τελειώσει.",
+   "who": "ada"
+  },
+  {
+   "t": 306.4,
+   "lang": "tr",
+   "say": "İkinci nokta. Üç tane αν'ı ayıralım. İlk ikisi gerçek koşul. Bir tanesi her zaman doğru olan şey, öteki tek seferlik bir olasılık. Mert, bulutlu havada hiçbir şey göremeyiz, bu her zaman doğru mu, tek seferlik mi?",
+   "who": "ada"
+  },
+  {
+   "t": 322.84,
+   "lang": "tr",
+   "say": "Her zaman doğru. Bulut varsa görmeyiz. Her seferinde aynı.",
+   "who": "mert"
+  },
+  {
+   "t": 326.67,
+   "lang": "tr",
+   "say": "Evet. O zaman iki tarafta da şimdiki zaman. Tek seferlik olay için ise αν'dan sonra aoristin gövdesinden gelen biçim gelir, θα sonuçta durur, αν'dan sonra asla.",
+   "who": "ada"
+  },
+  {
+   "t": 342.99,
+   "lang": "el",
+   "say": "Αν έχει συννεφιά, δεν βλέπουμε τίποτα. Αν βρέξει, θα μείνω μέσα. Αν βρούμε νερό, θα ψάξουμε και για ζωή. Αν βρέξει, πάρε ταξί.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 357.25,
+   "lang": "tr",
+   "say": "Gördün mü? Sonuç kısmında θα ya da emir. Türkçedeki -irse'nin tam karşılığı. «Su bulursak» yani αν βρούμε νερό.",
+   "who": "ada"
+  },
+  {
+   "t": 368.27,
+   "lang": "tr",
+   "say": "Üçüncü αν şu: bir şey olsaydı ne olurdu? Iphigenia şunu diyor: orada yaşam olsaydı basit olurdu. Şu an gerçek olmayan bir şey. Mert, Türkçede «param olsa giderdim» der gibi.",
+   "who": "ada"
+  },
+  {
+   "t": 382.08,
+   "lang": "tr",
+   "say": "Param olsa, giderdim. Yani şimdi olmayan şey için... αν ve παρατατικός, sonra θα ve yine παρατατικός?",
+   "who": "mert"
+  },
+  {
+   "t": 394.13,
+   "lang": "el",
+   "say": "Αν είχα λεφτά, θα πήγαινα. Αν ζούσαμε στη Σελήνη, θα βλέπαμε τη Γη στον ουρανό.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 416.64,
+   "lang": "tr",
+   "say": "Mükemmel. Şimdi geçmişte olmamış bir şey: «bulmuş olsalardı öğrenirdik». İki tarafta da υπερσυντέλικος: είχα ve aynı değişmeyen parça.",
+   "who": "ada"
+  },
+  {
+   "t": 428.06,
+   "lang": "el",
+   "say": "Αν είχαν βρει ζωή, θα το είχαμε μάθει. Αν είχα σπουδάσει, θα ήξερα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 448.74,
+   "lang": "tr",
+   "say": "İkincisi karışık: geçmişteki bir şeyin sonucu bugünde. Günlük konuşmada geçmiş için de çoğu zaman παρατατικός duyarsın: Αν το ήξερα, θα ερχόμουν.",
+   "who": "ada"
+  },
+  {
+   "t": 460.86,
+   "lang": "tr",
+   "say": "Bir de θα'nın başka işleri var, değil mi? Nazik rica.",
+   "who": "mert"
+  },
+  {
+   "t": 464.89,
+   "lang": "tr",
+   "say": "Evet. θα ήθελα, θα μπορούσατε. Aynı biçim, bambaşka iş.",
+   "who": "ada"
+  },
+  {
+   "t": 470.53,
+   "lang": "el",
+   "say": "Θα ήθελα να κοιτάξω λίγο με το τηλεσκόπιο. Θα μπορούσατε να μας εξηγήσετε αυτή τη θεωρία;",
+   "who": "katerina"
+  },
+  {
+   "t": 479.39,
+   "lang": "tr",
+   "say": "Mert, Türk olarak nerede kayıyorsun?",
+   "who": "ada"
+  },
+  {
+   "t": 482.68,
+   "lang": "tr",
+   "say": "θα'yı αν'dan sonra da kullanmak istiyorum. Yarın gelirsen derken: αν θα έρθεις?",
+   "who": "mert"
+  },
+  {
+   "t": 488.88,
+   "lang": "tr",
+   "say": "Hayır. Αν'dan sonra θα yok. Αν έρθεις. Olumsuzda da αν δεν έρθεις, αν μην değil.",
+   "who": "ada"
+  },
+  {
+   "t": 499.64,
+   "lang": "el",
+   "say": "Αν έρθεις, θα σε δω. Αν δεν έρθεις, θα σου τηλεφωνήσω.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 505.44,
+   "lang": "tr",
+   "say": "Bir hata daha: gerçek dışı sonuçta aorist kullanmak. Satın alırdım, θα αγόρασα?",
+   "who": "mert"
+  },
+  {
+   "t": 511.71,
+   "lang": "tr",
+   "say": "Aorist değil, παρατατικός: θα αγόραζα. Ve bir de birbirine benzeyen iki biçim: θα έχω πάει, gitmiş olacağım; θα είχα πάει, gitmiş olurdum. Aynı şey değiller.",
+   "who": "ada"
+  },
+  {
+   "t": 526.94,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Çok daha büyük teleskoplar yapılmış olacak.»",
+   "who": "ada"
+  },
+  {
+   "t": 538.82,
+   "lang": "el",
+   "say": "Θα έχουν κατασκευαστεί πολύ μεγαλύτερα τηλεσκόπια.",
+   "who": "katerina"
+  },
+  {
+   "t": 547.67,
+   "lang": "tr",
+   "say": "İkinci: «Bulutluysa hiçbir şey göremeyiz.»",
+   "who": "ada"
+  },
+  {
+   "t": 555.4,
+   "lang": "tr",
+   "say": "Αν έχει συννεφιά, δεν θα βλέπουμε τίποτα. Böyle mi?",
+   "who": "mert"
+  },
+  {
+   "t": 559.02,
+   "lang": "tr",
+   "say": "Neredeyse. Bu genel bir doğru, yani iki tarafta da şimdiki zaman. Sonuçta θα olmaz.",
+   "who": "ada"
+  },
+  {
+   "t": 566.06,
+   "lang": "el",
+   "say": "Αν έχει συννεφιά, δεν βλέπουμε τίποτα.",
+   "who": "katerina"
+  },
+  {
+   "t": 573.38,
+   "lang": "tr",
+   "say": "Üçüncü: «Param olsaydı giderdim.»",
+   "who": "ada"
+  },
+  {
+   "t": 581.01,
+   "lang": "el",
+   "say": "Αν είχα λεφτά, θα πήγαινα.",
+   "who": "katerina"
+  },
+  {
+   "t": 586.19,
+   "lang": "tr",
+   "say": "Dördüncü: «Daha erken çıkmış olsaydık gün batımına yetişirdik.»",
+   "who": "ada"
+  },
+  {
+   "t": 596.38,
+   "lang": "el",
+   "say": "Αν είχαμε φύγει νωρίτερα, θα είχαμε προλάβει το ηλιοβασίλεμα.",
+   "who": "katerina"
+  },
+  {
+   "t": 606.92,
+   "lang": "tr",
+   "say": "Beşinci: «Otobüs gitmiştir.»",
+   "who": "ada"
+  },
+  {
+   "t": 614.01,
+   "lang": "el",
+   "say": "Το λεωφορείο θα έχει φύγει.",
+   "who": "katerina"
+  },
+  {
+   "t": 621.36,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina αν'lı yarım cümleyi söylüyor, Mert tamamlıyor. Sen de ondan önce tamamla.",
+   "who": "ada"
+  },
+  {
+   "t": 629.87,
+   "lang": "el",
+   "say": "Αν βρέξει,",
+   "who": "katerina"
+  },
+  {
+   "t": 634.8,
+   "lang": "el",
+   "say": "θα μείνω μέσα.",
+   "who": "mert"
+  },
+  {
+   "t": 636.17,
+   "lang": "el",
+   "say": "Αν είχα χρόνο,",
+   "who": "katerina"
+  },
+  {
+   "t": 641.23,
+   "lang": "el",
+   "say": "θα ερχόμουν.",
+   "who": "mert"
+  },
+  {
+   "t": 642.37,
+   "lang": "el",
+   "say": "Αν το είχα δει,",
+   "who": "katerina"
+  },
+  {
+   "t": 647.47,
+   "lang": "el",
+   "say": "θα σου το είχα πει.",
+   "who": "mert"
+  },
+  {
+   "t": 648.8,
+   "lang": "el",
+   "say": "Αν βρούμε νερό,",
+   "who": "katerina"
+  },
+  {
+   "t": 654.48,
+   "lang": "el",
+   "say": "θα ψάξουμε και για ζωή.",
+   "who": "mert"
+  },
+  {
+   "t": 656.49,
+   "lang": "tr",
+   "say": "Bunu uykumda bile yaparım.",
+   "who": "mert"
+  },
+  {
+   "t": 659.8,
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer üç ayrı αν'ı kulağınla ayırabilirsin.",
+   "who": "ada"
+  },
+  {
+   "t": 666.62,
+   "lang": "el",
+   "say": "Αν ο ουρανός μείνει καθαρός, απόψε θα δούμε τον Δία με ένα μικρό τηλεσκόπιο.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 671.49,
+   "lang": "el",
+   "say": "Κι αν έρθουν σύννεφα;",
+   "who": "myrto"
+  },
+  {
+   "t": 673.22,
+   "lang": "el",
+   "say": "Αν έχει συννεφιά, δεν βλέπουμε τίποτα. Τότε θα σας δείξω φωτογραφίες.",
+   "who": "ifigeneia"
+  },
+  {
+   "t": 680.24,
+   "lang": "tr",
+   "say": "Bölümde ilginç bir bilgi var. İki bin yirmi iki yılında bir uzay aracı küçük bir asteroide bilerek çarpmış ve onun yörüngesini biraz değiştirmiş.",
+   "who": "ada"
+  },
+  {
+   "t": 689.11,
+   "lang": "tr",
+   "say": "Yani gerçekten bir asteroidi yolundan çevirebiliyoruz.",
+   "who": "mert"
+  },
+  {
+   "t": 691.98,
+   "lang": "tr",
+   "say": "Küçük bir tanesini, biraz. Iphigenia da diyor ki: büyük bir tanesini zamanında keşfetsek yörüngesini değiştirebilirdik. Altmış altı milyon yıl önce çarpan asteroit dinozorları yok etmişti; o günlerde böyle bir araç yoktu.",
+   "who": "ada"
+  },
+  {
+   "t": 707.96,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina geceyi kısa bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 714.69,
+   "lang": "el",
+   "say": "Μια τάξη από το Ηράκλειο επισκέπτεται το αστεροσκοπείο του Σκίνακα, ψηλά στον Ψηλορείτη. Η Ιφιγένεια είναι αστροφυσικός. Λέει ότι, αν ο ουρανός μείνει καθαρός, θα δουν τον Δία με ένα μικρό τηλεσκόπιο. Αν έχει συννεφιά, δεν βλέπουν τίποτα, και τότε θα τους δείξει φωτογραφίες.",
+   "who": "katerina"
+  },
+  {
+   "t": 737.83,
+   "lang": "el",
+   "say": "Οι μαθητές ρωτούν αν υπάρχει ζωή στο διάστημα. Η Ιφιγένεια λέει ότι δεν το ξέρουμε ακόμα. Στον γαλαξία μας υπάρχουν δισεκατομμύρια πλανήτες, άρα υπάρχουν πιθανότητες. Στην Ευρώπη, έναν δορυφόρο του Δία, υπάρχει ίσως ωκεανός κάτω από τον πάγο. Αν βρούμε ζωή εκεί, θα αλλάξουν κάποιες θεωρίες. Μάλλον όμως θα είναι ζωή πολύ απλή, σαν τα βακτήρια.",
+   "who": "katerina"
+  },
+  {
+   "t": 767.39,
+   "lang": "el",
+   "say": "Στο τέλος ο δάσκαλος ρωτάει αν αξίζει η διαστημική έρευνα τα λεφτά που κοστίζει. Η Μυρτώ λέει ότι όχι πάντα. Ο Ορέστης συμφωνεί εν μέρει και η Ντενίζ λέει ότι αξίζει. Αν δεν είχαμε δορυφόρους, δεν θα είχαμε χάρτες στο κινητό. Η Ιφιγένεια υπόσχεται ότι, αν δεν χαλάσει ο καιρός, ως τις έντεκα όλοι θα έχουν δει τον Δία.",
+   "who": "katerina"
+  },
+  {
+   "t": 795.54,
+   "lang": "tr",
+   "say": "Gelecek bölümde Larnaka'dayız. Bir sabah radyo programında konuşuyorlar: eski bir fabrikanın duvarında bir gecede dev bir resim belirmiş. Mavi önlüklü bir kadın, dikiş makinesi ve flamingolar. Güzel mi, yasa dışı mı?",
+   "who": "ada"
+  },
+  {
+   "t": 809.76,
+   "lang": "tr",
+   "say": "Bence ikisi de.",
+   "who": "mert"
+  },
+  {
+   "t": 811.14,
+   "lang": "tr",
+   "say": "Gelecek haftaya kadar bir cümle hazırla: bence şöyle, çünkü şöyle. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 819.61,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 824.47,
+   "lang": "el",
+   "say": "Αν βρέξει, θα μείνω μέσα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 831.91,
+   "lang": "el",
+   "say": "Αν είχα χρόνο, θα ερχόμουν.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 840.52,
+   "lang": "el",
+   "say": "Αν το είχα δει, θα σου το είχα πει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 850.0,
+   "lang": "el",
+   "say": "Θα έχουμε μάθει πολλά μέχρι τότε.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 858.62,
+   "lang": "el",
+   "say": "Κατά τη γνώμη μου, αξίζει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 865.56,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "ifigeneia": {
+   "name": "Ιφιγένεια",
+   "voice": "Leda"
+  },
+  "myrto": {
+   "name": "Μυρτώ",
+   "voice": "Autonoe"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "orestis": {
+   "name": "Ορέστης",
+   "voice": "Iapetus"
+  },
+  "deniz": {
+   "name": "Ντενίζ",
+   "voice": "Despina"
+  },
+  "kyrios-markakis": {
+   "name": "κ. Μαρκάκης",
+   "voice": "Sadachbia"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

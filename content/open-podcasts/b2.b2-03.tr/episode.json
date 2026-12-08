@@ -1,0 +1,650 @@
+{
+ "id": "b2.b2-03.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 3: Ev bakıyoruz: binalar, daireler ve komşular",
+  "en": "B2 · 3: House hunting: buildings, flats and neighbours"
+ },
+ "curriculum": "oknos-b2",
+ "stage": "b2-03",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:22:08",
+ "seconds": 826.2,
+ "script": "924b9e2f7c26",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 34.62,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 57.65,
+   "title": "Sahne"
+  },
+  {
+   "t": 194.44,
+   "title": "Küçük, ufak, kocaman"
+  },
+  {
+   "t": 283.97,
+   "title": "Genitifte uzayan isimler"
+  },
+  {
+   "t": 360.69,
+   "title": "Sekreter ve komşu"
+  },
+  {
+   "t": 436.08,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 475.72,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 565.22,
+   "title": "Küçült-büyüt oyunu"
+  },
+  {
+   "t": 611.15,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 640.26,
+   "title": "Köşe: Türkçeden gelen ev sözcükleri"
+  },
+  {
+   "t": 666.14,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 734.05,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 760.25,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Από το κρεβάτι βλέπεις και τον νεροχύτη! Είναι είκοσι πέντε τετραγωνικά, με μια κουζινίτσα, ένα μπαλκονάκι και μια πορτούλα για το μπάνιο.",
+   "who": "giousouf"
+  },
+  {
+   "t": 13.35,
+   "lang": "el",
+   "say": "Για μένα η καλύτερη λύση είναι το διώροφο στην Καλαμαριά. Δεν είναι σπίτι, είναι σπιταρόνα!",
+   "who": "eleni"
+  },
+  {
+   "t": 21.38,
+   "lang": "tr",
+   "say": "Aynı şehirde iki ev: biri küçücük, öbürü kocaman. Yunanca bunu iki küçük ekle söylüyor. Üstelik ekler hem boyu hem de senin tavrını gösteriyor. Nasıl?",
+   "who": "ada"
+  },
+  {
+   "t": 34.62,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün ev bakıyoruz. Selanik'te bir konak, bir stüdyo ve bir komşu var.",
+   "who": "ada"
+  },
+  {
+   "t": 42.28,
+   "lang": "tr",
+   "say": "Ben Mert. Ev bakmak benim en sevdiğim spor: sadece bakıyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 46.83,
+   "lang": "tr",
+   "say": "Bu bölümde bir daireyi odalarıyla ve durumuyla anlatacaksın, doğru soruları soracaksın ve bir komşudan özür dileyeceksin. Önce konağa girelim.",
+   "who": "ada"
+  },
+  {
+   "t": 57.65,
+   "lang": "el",
+   "say": "Περάστε, παρακαλώ. Το μέγαρο χτίστηκε το χίλια εννιακόσια τριάντα δύο και ανακαινίστηκε πέρσι. Το διαμέρισμα είναι ογδόντα πέντε τετραγωνικά, με σαλόνι και δύο υπνοδωμάτια.",
+   "who": "lazaros"
+  },
+  {
+   "t": 71.3,
+   "lang": "el",
+   "say": "Τι ωραίο ταβάνι! Πόσο ψηλό είναι;",
+   "who": "eleni"
+  },
+  {
+   "t": 74.98,
+   "lang": "el",
+   "say": "Σχεδόν τέσσερα μέτρα. Με τέτοιο ύψος, το σαλόνι είναι γεμάτο φως.",
+   "who": "lazaros"
+  },
+  {
+   "t": 80.8,
+   "lang": "el",
+   "say": "Αυτός ο λεκές στη γωνία τι είναι; Υγρασία;",
+   "who": "kostas"
+  },
+  {
+   "t": 85.55,
+   "lang": "el",
+   "say": "Όχι, όχι! Ένα μικρό πραγματάκι. Θα φύγει με το βάψιμο.",
+   "who": "lazaros"
+  },
+  {
+   "t": 91.09,
+   "lang": "el",
+   "say": "Είναι επιπλωμένο;",
+   "who": "giousouf"
+  },
+  {
+   "t": 92.96,
+   "lang": "el",
+   "say": "Έχει δύο κρεβάτια, δύο γραφειάκια και ντουλάπες. Η κουζίνα είναι εξοπλισμένη με ψυγείο και πλυντήριο. Το ενοίκιο είναι εξακόσια πενήντα ευρώ.",
+   "who": "lazaros"
+  },
+  {
+   "t": 104.95,
+   "lang": "el",
+   "say": "Αυτός ο άνθρωπος έχει μεγάλη πειθώ. Παραλίγο να υπογράψω αμέσως!",
+   "who": "eleni"
+  },
+  {
+   "t": 110.98,
+   "lang": "tr",
+   "say": "Gençler konağı tutuyor. Bir hafta sonra Yusuf, alt kattaki komşunun kapısını çalıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 117.72,
+   "lang": "el",
+   "say": "Εγώ είμαι. Εσείς μένετε από πάνω; Χθες το βράδυ, μετά τα μεσάνυχτα, κάτι έπεσε και πετάχτηκα από τον ύπνο μου.",
+   "who": "argyro"
+  },
+  {
+   "t": 127.39,
+   "lang": "el",
+   "say": "Ήρθα να σας ζητήσω συγγνώμη για την ενόχληση. Στήναμε μια βιβλιοθήκη και μας έπεσε. Δεν θα ξαναγίνει.",
+   "who": "giousouf"
+  },
+  {
+   "t": 137.2,
+   "lang": "el",
+   "say": "Δεν πειράζει, παιδί μου. Μετακόμιση είναι, συμβαίνουν αυτά.",
+   "who": "argyro"
+  },
+  {
+   "t": 142.98,
+   "lang": "el",
+   "say": "Σας έφερα ένα κουτί λουκούμια από τη Σμύρνη.",
+   "who": "giousouf"
+  },
+  {
+   "t": 146.02,
+   "lang": "el",
+   "say": "Δεν χρειαζόταν! Περάστε να πιούμε ένα καφεδάκι.",
+   "who": "argyro"
+  },
+  {
+   "t": 150.64,
+   "lang": "tr",
+   "say": "Yusuf rahatsızlık için özür diliyor, Argiro Hanım da onu kahveye çağırıyor. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 158.56,
+   "lang": "el",
+   "say": "Συγγνώμη για την ενόχληση.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 165.52,
+   "lang": "el",
+   "say": "Δεν πειράζει. Μετακόμιση είναι, συμβαίνουν αυτά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 182.15,
+   "lang": "el",
+   "say": "Σας έφερα ένα κουτί λουκούμια από τη Σμύρνη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 194.44,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Mert, Türkçede ev dersin, evcik de dersin. Yunancada bir evi küçültmek ve büyütmek nasıl?",
+   "who": "ada"
+  },
+  {
+   "t": 204.15,
+   "lang": "tr",
+   "say": "Το σπίτι, το σπιτάκι. Büyük olunca da... η σπιταρόνα, Eleni'nin dediği gibi.",
+   "who": "mert"
+  },
+  {
+   "t": 210.28,
+   "lang": "tr",
+   "say": "Aynen. Küçültmede en sık ek άκι. Sözcüğü hep nötr yapar. Ούλα ve ίτσα dişildir: η πορτούλα, η κουζινίτσα. Büyütmede άρα ve αρόνα gelir, onlar da dişildir. Vurgu eklerin üstünde.",
+   "who": "ada"
+  },
+  {
+   "t": 231.7,
+   "lang": "el",
+   "say": "Έχουμε ένα μπαλκονάκι με δύο καρεκλίτσες. Το διαμέρισμά τους έχει μια μπαλκονάρα που βλέπει όλη την πόλη!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 259.55,
+   "lang": "tr",
+   "say": "Küçültme her zaman küçük demek değil. Sevgi gösterir, ricayı yumuşatır, bir şeyi önemsiz gösterir. Emlakçı lekeye ne diyor? Ένα μικρό πραγματάκι, yani «ufacık bir şey». Alay da olabilir.",
+   "who": "ada"
+  },
+  {
+   "t": 274.33,
+   "lang": "el",
+   "say": "Περιμένετε ένα λεπτάκι, να βρω τα κλειδιά. Σπίτι το λες αυτό; Ένα κουτάκι είναι.",
+   "who": "katerina"
+  },
+  {
+   "t": 283.97,
+   "lang": "tr",
+   "say": "İkinci nokta, Türkçedeki -in, -ın ekinin işini gören hâl. Nötr isimlerin bir kısmında kök değişir. Το φως, ışık. Mert, «ışığın faturası» için ne dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 297.56,
+   "lang": "tr",
+   "say": "Ο λογαριασμός του φωτού. Sonu -ου.",
+   "who": "mert"
+  },
+  {
+   "t": 300.24,
+   "lang": "tr",
+   "say": "Neredeyse. Vurgu sonda: του φωτός, araya τ girer. Çoğulda da τα φώτα. -ος ile bitenler -ους alır: το ύψος, του ύψους. -μα ve -ιμο ile bitenlerde ματ hecesi çıkar: το κτίσμα, του κτίσματος; το πλύσιμο, του πλυσίματος.",
+   "who": "ada"
+  },
+  {
+   "t": 328.37,
+   "lang": "el",
+   "say": "Αυτόν τον μήνα ο λογαριασμός του φωτός ήρθε τεράστιος. Το κόστος του βαψίματος είναι τριακόσια ευρώ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 355.43,
+   "lang": "el",
+   "say": "Τα ταβάνια των παλιών κτισμάτων έχουν μεγάλο ύψος.",
+   "who": "katerina"
+  },
+  {
+   "t": 360.69,
+   "lang": "tr",
+   "say": "Üçüncü nokta: Lazaros «η γραμματέας μου» diyor. Sonu -έας olan isimler. Mert, «iki sekreter» için ne dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 371.75,
+   "lang": "tr",
+   "say": "Δύο γραμματέες?",
+   "who": "mert"
+  },
+  {
+   "t": 373.33,
+   "lang": "tr",
+   "say": "Çoğulda -είς olur: οι γραμματείς, οι διανομείς. Çoğul genitifi -έων. Kadın için de aynı biçim kullanılır: η γραμματέας. Bir de Argiro: -ω ile biten kadın adlarının genitifi yalnızca ς alır: της κυρίας Αργυρώς.",
+   "who": "ada"
+  },
+  {
+   "t": 394.62,
+   "lang": "el",
+   "say": "Οι δύο γραμματείς του γραφείου απαντούν στα τηλέφωνα. Οι διανομείς φέρνουν σουβλάκια σε δέκα λεπτά. Το μπαλκόνι της Φρόσως είναι γεμάτο λουλούδια.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 436.08,
+   "lang": "tr",
+   "say": "Bir de Türkçe konuşanların hatası var. Mert, komşuya ne getirdin?",
+   "who": "ada"
+  },
+  {
+   "t": 440.6,
+   "lang": "tr",
+   "say": "Ένα κουτί λουκουμιών. Bir kutu lokum, kutunun genitifi, diye düşündüm.",
+   "who": "mert"
+  },
+  {
+   "t": 445.28,
+   "lang": "tr",
+   "say": "Türkçede «lokum kutusu» dersin, ama «bir kutu lokum»da ek yok. Yunancada da yok: miktarda ikinci isim genitif olmaz.",
+   "who": "ada"
+  },
+  {
+   "t": 453.7,
+   "lang": "el",
+   "say": "Ένα κουτί λουκούμια. Ένα ποτήρι νερό. Ένα κουτί σπίρτα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 475.72,
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «İki minik sandalyeli ufak bir balkonumuz var.»",
+   "who": "ada"
+  },
+  {
+   "t": 487.79,
+   "lang": "el",
+   "say": "Έχουμε ένα μπαλκονάκι με δύο καρεκλίτσες.",
+   "who": "mert"
+  },
+  {
+   "t": 490.71,
+   "lang": "el",
+   "say": "Έχουμε ένα μπαλκονάκι με δύο καρεκλίτσες.",
+   "who": "katerina"
+  },
+  {
+   "t": 500.65,
+   "lang": "tr",
+   "say": "İkinci: «Boyama işinin maliyeti üç yüz avro.»",
+   "who": "ada"
+  },
+  {
+   "t": 509.47,
+   "lang": "tr",
+   "say": "Το κόστος του βάψιμου. Vurguyu sona koyarsam?",
+   "who": "mert"
+  },
+  {
+   "t": 512.72,
+   "lang": "tr",
+   "say": "Hayır, ματ hecesi çıkıyor: βαψίματος. Genitifte βαψίματος.",
+   "who": "ada"
+  },
+  {
+   "t": 519.98,
+   "lang": "el",
+   "say": "Το κόστος του βαψίματος είναι τριακόσια ευρώ.",
+   "who": "katerina"
+  },
+  {
+   "t": 528.26,
+   "lang": "tr",
+   "say": "Üçüncü: «Bu ay elektrik faturası çok kabarık geldi.»",
+   "who": "ada"
+  },
+  {
+   "t": 536.68,
+   "lang": "el",
+   "say": "Αυτόν τον μήνα ο λογαριασμός του φωτός ήρθε τεράστιος.",
+   "who": "katerina"
+  },
+  {
+   "t": 546.77,
+   "lang": "tr",
+   "say": "Dördüncü: «Size İzmir'den bir kutu lokum getirdim.»",
+   "who": "ada"
+  },
+  {
+   "t": 555.18,
+   "lang": "el",
+   "say": "Σας έφερα ένα κουτί λουκούμια από τη Σμύρνη.",
+   "who": "katerina"
+  },
+  {
+   "t": 565.22,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina sözcüğü söylüyor, Mert küçültüyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 571.61,
+   "lang": "el",
+   "say": "το σπίτι",
+   "who": "katerina"
+  },
+  {
+   "t": 576.5,
+   "lang": "el",
+   "say": "Το σπιτάκι!",
+   "who": "mert"
+  },
+  {
+   "t": 577.66,
+   "lang": "el",
+   "say": "η πόρτα",
+   "who": "katerina"
+  },
+  {
+   "t": 582.61,
+   "lang": "el",
+   "say": "Η πορτούλα.",
+   "who": "mert"
+  },
+  {
+   "t": 583.72,
+   "lang": "el",
+   "say": "ο καφές",
+   "who": "katerina"
+  },
+  {
+   "t": 588.57,
+   "lang": "tr",
+   "say": "Το καφεκάκι?",
+   "who": "mert"
+  },
+  {
+   "t": 589.83,
+   "lang": "tr",
+   "say": "Kafenin sonunda ές var, araya εδ girer: καφεδάκι. Aynı şey -μα ile bitenlerde de olur: πράγμα, πραγματάκι.",
+   "who": "ada"
+  },
+  {
+   "t": 602.12,
+   "lang": "el",
+   "say": "ο καφές, το καφεδάκι.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 611.15,
+   "lang": "tr",
+   "say": "Konağın kapısına dönelim. Bu sefer ekleri ve genitifleri duy.",
+   "who": "ada"
+  },
+  {
+   "t": 615.51,
+   "lang": "el",
+   "say": "Περάστε, παρακαλώ. Το μέγαρο χτίστηκε το χίλια εννιακόσια τριάντα δύο και ανακαινίστηκε πέρσι. Το διαμέρισμα είναι ογδόντα πέντε τετραγωνικά, με σαλόνι και δύο υπνοδωμάτια.",
+   "who": "lazaros"
+  },
+  {
+   "t": 629.16,
+   "lang": "el",
+   "say": "Τι ωραίο ταβάνι! Πόσο ψηλό είναι;",
+   "who": "eleni"
+  },
+  {
+   "t": 632.84,
+   "lang": "el",
+   "say": "Σχεδόν τέσσερα μέτρα. Με τέτοιο ύψος, το σαλόνι είναι γεμάτο φως.",
+   "who": "lazaros"
+  },
+  {
+   "t": 640.26,
+   "lang": "tr",
+   "say": "Bölümün ipucu bize tanıdık geliyor. Το τζάμι, cam. Το ταβάνι, tavan. Το λουκούμι, lokum. Hepsi Türkçeden geliyor.",
+   "who": "ada"
+  },
+  {
+   "t": 651.37,
+   "lang": "tr",
+   "say": "Yani ev arayan bir Türk, bu kelimeleri zaten biliyor.",
+   "who": "mert"
+  },
+  {
+   "t": 655.14,
+   "lang": "tr",
+   "say": "Birkaç kelimeyi evet. Ama artikeli ve vurguyu yine de doğru öğren.",
+   "who": "ada"
+  },
+  {
+   "t": 660.52,
+   "lang": "el",
+   "say": "το τζάμι, το ταβάνι, το λουκούμι",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 666.14,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina ev arama gününü bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "t": 672.44,
+   "lang": "el",
+   "say": "Ο Γιουσούφ και ο Κώστας ψάχνουν σπίτι στη Θεσσαλονίκη. Βλέπουν τρία σπίτια σε μία μέρα. Το πρώτο είναι μια μικρή γκαρσονιέρα στην παραλία. Το δεύτερο είναι ένα διαμέρισμα σε ένα παλιό μέγαρο. Το τρίτο είναι ένα σπίτι με αυλή στην Καλαμαριά.",
+   "who": "katerina"
+  },
+  {
+   "t": 692.71,
+   "lang": "el",
+   "say": "Το διαμέρισμα στο μέγαρο έχει ψηλό ταβάνι, κεντρική θέρμανση και δύο υπνοδωμάτια. Είναι πιο ακριβό, αλλά ο Γιουσούφ το προτιμά και ο Κώστας συμφωνεί. Ο Λάζαρος μιλάει τόσο ωραία που η Ελένη παραλίγο να υπογράψει αμέσως.",
+   "who": "katerina"
+  },
+  {
+   "t": 710.64,
+   "lang": "el",
+   "say": "Μια εβδομάδα μετά, ο Γιουσούφ και ο Κώστας μετακομίζουν. Ένα βράδυ, μετά τα μεσάνυχτα, τους πέφτει μια βιβλιοθήκη. Την άλλη μέρα ο Γιουσούφ πηγαίνει στην κυρία Αργυρώ και ζητάει συγγνώμη. Της φέρνει ένα κουτί λουκούμια. Η κυρία Αργυρώ τον καλεί για καφέ.",
+   "who": "katerina"
+  },
+  {
+   "t": 734.05,
+   "lang": "tr",
+   "say": "Gelecek bölümde Patras'tayız. Birinci sınıf öğrencisi Maria, yurttan cevap bekliyor ve üniversitenin barınma ofisini arıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 742.85,
+   "lang": "el",
+   "say": "Γραφείο Στέγασης, καλημέρα σας.",
+   "who": "ypallilos"
+  },
+  {
+   "t": 745.21,
+   "lang": "el",
+   "say": "Καλημέρα σας. Λέγομαι Μαρία Αντωνίου και είμαι πρωτοετής στο Φυσικό.",
+   "who": "maria"
+  },
+  {
+   "t": 751.5,
+   "lang": "tr",
+   "say": "Gelecek zamanın iki ayrı biçimini, tek seferlik ve süren işi öğreneceksin. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 760.25,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 765.11,
+   "lang": "el",
+   "say": "Συγγνώμη για την ενόχληση.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 772.44,
+   "lang": "el",
+   "say": "Δεν πειράζει, παιδί μου. Μετακόμιση είναι, συμβαίνουν αυτά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 789.58,
+   "lang": "el",
+   "say": "Το κόστος του βαψίματος είναι τριακόσια ευρώ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 800.73,
+   "lang": "el",
+   "say": "Περιμένετε ένα λεπτάκι, να βρω τα κλειδιά.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 810.59,
+   "lang": "el",
+   "say": "Σας έφερα ένα κουτί λουκούμια από τη Σμύρνη.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 821.55,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "giousouf": {
+   "name": "Γιουσούφ",
+   "voice": "Charon"
+  },
+  "eleni": {
+   "name": "Ελένη",
+   "voice": "Callirrhoe"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "lazaros": {
+   "name": "Λάζαρος",
+   "voice": "Schedar"
+  },
+  "kostas": {
+   "name": "Κώστας",
+   "voice": "Alnilam"
+  },
+  "argyro": {
+   "name": "Αργυρώ",
+   "voice": "Kore"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  },
+  "ypallilos": {
+   "name": "Υπάλληλος",
+   "voice": "Achernar"
+  },
+  "maria": {
+   "name": "Μαρία",
+   "voice": "Erinome"
+  }
+ },
+ "sounds": true
+}

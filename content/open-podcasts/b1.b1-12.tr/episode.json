@@ -1,0 +1,690 @@
+{
+ "id": "b1.b1-12.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 12: Maratondan sonra: deneyimler, önce olanlar ve «öyle olsaydı»",
+  "en": "B1 · 12: After the marathon: experiences, what had happened before and «if only»"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-12",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T01:12:23",
+ "seconds": 882.8,
+ "script": "2491662b7291",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 29.59,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 64.21,
+   "title": "Sahne"
+  },
+  {
+   "t": 164.22,
+   "title": "Yaşadın mı? έχω δει"
+  },
+  {
+   "t": 277.95,
+   "title": "Önce olan: είχε αρχίσει"
+  },
+  {
+   "t": 355.93,
+   "title": "Öyle olsaydı: αν είχα δεχτεί"
+  },
+  {
+   "t": 471.73,
+   "title": "Mert'in hatası"
+  },
+  {
+   "t": 525.36,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 610.75,
+   "title": "Hangi geçmiş? oyunu"
+  },
+  {
+   "t": 654.94,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 691.51,
+   "title": "Köşe: μαραθώνιος"
+  },
+  {
+   "t": 733.25,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 801.09,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 828.57,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Στέλλα, πού ήσουν το πρωί; Δεν σε είδα στην αρχή.",
+   "who": "foteini"
+  },
+  {
+   "t": 7.31,
+   "lang": "el",
+   "say": "Άσε, άργησα! Το μετρό είχε πολύ κόσμο. Όταν έφτασα στο πόστο μου, ο αγώνας είχε ήδη αρχίσει.",
+   "who": "stella"
+  },
+  {
+   "t": 17.08,
+   "lang": "tr",
+   "say": "Dikkat et: Stella «vardım» diyor, tek kelime, έφτασα. «Başlamıştı» diyor, iki kelime, είχε αρχίσει. Neden birincisi tek, ikincisi iki parça?",
+   "who": "ada"
+  },
+  {
+   "t": 29.59,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün boş zaman, hobiler ve gönüllülük. Neler yaşadığını ve neleri hiç yaşamadığını anlatacaksın.",
+   "who": "ada"
+  },
+  {
+   "t": 37.62,
+   "lang": "tr",
+   "say": "Ben Mert. Ben hiç maraton koşmadım. Koşmayacağım da. Bu en tutarlı geçmiş ve gelecek cümlem.",
+   "who": "mert"
+  },
+  {
+   "t": 43.65,
+   "lang": "tr",
+   "say": "Bölümün sonunda bir şeyden önce ne olduğunu da söyleyebileceksin, bir de «öyle olsaydı ne olurdu» diye hayal kuracaksın. Sahne Atina'da, Pangrati'de bir kahvehane. Maraton yeni bitmiş. Dört gönüllü masada oturuyor: Fotini, Stella, İzmirli Emre ve Manolis.",
+   "who": "ada"
+  },
+  {
+   "t": 64.21,
+   "lang": "tr",
+   "say": "Açılıştan devam ediyoruz. Stella nasıl kurtardığını anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 70.31,
+   "lang": "el",
+   "say": "Σοβαρά; Και τι έκανες;",
+   "who": "emre"
+  },
+  {
+   "t": 73.52,
+   "lang": "el",
+   "say": "Πήρα τα μπουκάλια με το νερό κι έτρεξα. Πάλι καλά, οι πρώτοι δρομείς δεν είχαν περάσει ακόμα.",
+   "who": "stella"
+  },
+  {
+   "t": 81.39,
+   "lang": "el",
+   "say": "Εμρέ, εσύ πώς τα πήγες; Έχεις δουλέψει άλλη φορά ως εθελοντής;",
+   "who": "foteini"
+  },
+  {
+   "t": 87.0,
+   "lang": "el",
+   "say": "Δεν είχα συμμετάσχει ποτέ σε τέτοιον αγώνα. Ήταν υπέροχη εμπειρία! Αλλά κατά τη διάρκεια του αγώνα δεν κάθισα ούτε λεπτό.",
+   "who": "emre"
+  },
+  {
+   "t": 96.75,
+   "lang": "el",
+   "say": "Εξαιτίας της ζέστης όλοι ζητούσαν νερό. Έχω δουλέψει σε πέντε μαραθωνίους, αλλά τέτοια ζέστη τον Νοέμβριο δεν έχω δει ποτέ.",
+   "who": "foteini"
+  },
+  {
+   "t": 106.79,
+   "lang": "el",
+   "say": "Εγώ, μόλις τελείωσε ο αγώνας, κάθισα στο πεζοδρόμιο και δεν μπορούσα να σηκωθώ.",
+   "who": "manolis"
+  },
+  {
+   "t": 112.03,
+   "lang": "el",
+   "say": "Και τώρα; Έχεις φάει τίποτα;",
+   "who": "stella"
+  },
+  {
+   "t": 115.86,
+   "lang": "el",
+   "say": "Έχω φάει κιόλας δύο τυρόπιτες!",
+   "who": "manolis"
+  },
+  {
+   "t": 118.46,
+   "lang": "tr",
+   "say": "Özetle: Stella geç kalmış ama koşarak yetişmiş. Emre ilk kez böyle bir yarışta çalışmış ve bir dakika bile oturmamış. Fotini beş maratonda çalışmış ama kasımda böyle bir sıcak görmemiş. Manolis ise iki börek yemiş bile. Şimdi üç kilit cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 138.67,
+   "lang": "el",
+   "say": "Ο αγώνας είχε ήδη αρχίσει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 145.97,
+   "lang": "el",
+   "say": "Δεν έχω δει ποτέ τέτοια ζέστη.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 154.36,
+   "lang": "el",
+   "say": "Έχω φάει κιόλας δύο τυρόπιτες.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 164.22,
+   "lang": "tr",
+   "say": "Sohbet hobilere geliyor. Önce Stella ve Emre.",
+   "who": "ada"
+  },
+  {
+   "t": 168.55,
+   "lang": "el",
+   "say": "Πέρσι ξεκίνησα ορειβασία και έχω ανέβει δύο φορές στον Όλυμπο.",
+   "who": "stella"
+  },
+  {
+   "t": 172.84,
+   "lang": "el",
+   "say": "Εγώ δεν έχω ανέβει ποτέ σε βουνό. Όταν ήμουν μικρός, πήγαινα για ψάρεμα με τον πατέρα μου κάθε Σαββατοκύριακο. Εσύ έχεις δοκιμάσει ποτέ ψάρεμα;",
+   "who": "emre"
+  },
+  {
+   "t": 185.28,
+   "lang": "el",
+   "say": "Όχι, ποτέ. Έχω δοκιμάσει όμως κατάδυση.",
+   "who": "stella"
+  },
+  {
+   "t": 190.57,
+   "lang": "tr",
+   "say": "Bu üç cümlede üç ayrı geçmiş zaman var. Önce έχω ανέβει: yaşadığın, hâlâ geçerli olan bir deneyim. Kuruluşu çok kolay: έχω ve değişmeyen bir biçim. Yalnız έχω kişiye göre değişir. İkinci kelime her zaman -ει ile biter. Mert, nasıl buluyoruz?",
+   "who": "ada"
+  },
+  {
+   "t": 213.0,
+   "lang": "tr",
+   "say": "Gelecek zamandaki o biçimden θα'yı atıyorum herhalde. Θα δοκιμάσει, έχω δοκιμάσει.",
+   "who": "mert"
+  },
+  {
+   "t": 218.92,
+   "lang": "tr",
+   "say": "Tam bu. Gördüklerin, yediklerin, çıktığın dağlar, hep böyle. Hiç, birkaç kez, henüz değil, şimdiye kadar: παρακείμενος'un yeri bunlar. Δεν ve kısa zamirler έχω'nun önüne gelir.",
+   "who": "ada"
+  },
+  {
+   "t": 234.56,
+   "lang": "el",
+   "say": "Έχεις κάνει ποτέ κατάδυση; Όχι, δεν έχω κάνει ποτέ. Έχω δει αυτή την ταινία τρεις φορές. Δεν το έχω δει ακόμα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 246.44,
+   "lang": "tr",
+   "say": "Şimdi tuzak. Stella «πέρσι ξεκίνησα» diyor, «πέρσι έχω ξεκινήσει» demiyor. Çünkü geçen yıl belli bir zaman. Belli bir zaman söylersen παρακείμενος kullanılmaz, düz basit geçmişe gidersin. Alışkanlık içinse Emre'nin πήγαινα'sı: küçükken her hafta sonu.",
+   "who": "ada"
+  },
+  {
+   "t": 268.7,
+   "lang": "el",
+   "say": "Την περασμένη Κυριακή ανέβηκα στην Πάρνηθα. Όταν ήμουν φοιτήτρια, πήγαινα συχνά στο θέατρο.",
+   "who": "katerina"
+  },
+  {
+   "t": 277.95,
+   "lang": "tr",
+   "say": "Şimdi açılıştaki soruya gelelim. Stella iki geçmiş olay anlatıyor. Hangisi önce oldu, Mert?",
+   "who": "ada"
+  },
+  {
+   "t": 284.79,
+   "lang": "tr",
+   "say": "Önce yarış başladı. Sonra o vardı.",
+   "who": "mert"
+  },
+  {
+   "t": 287.72,
+   "lang": "tr",
+   "say": "Bravo. İşte önce olan olay için bir zaman var: είχα ve aynı değişmeyen biçim, -ει ile biten. Παρακείμενος'un geçmişteki hâli. Türkçedeki «-mişti» gibi. Sonra olan olay ise düz basit geçmiş: έφτασα. Bir farka dikkat et: «Όταν έφτασα, ο αγώνας άρχισε» başka şey demek. «Ben varınca yarış başladı», yani başlangıcı gördüm.",
+   "who": "ada"
+  },
+  {
+   "t": 316.78,
+   "lang": "el",
+   "say": "Όταν τηλεφώνησα στη Μαρίνα, είχε κιόλας φύγει από το γραφείο. Δεν πεινούσα, γιατί είχα φάει στο σπίτι. Μέχρι το μεσημέρι είχαμε μοιράσει όλο το νερό.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 332.13,
+   "lang": "tr",
+   "say": "Bir uyarı. Türkçedeki -miş bazen duyum bildirir: «gitmiş, diyorlar». Yunancadaki έχω ile ya da είχα ile kurulan biçim duyum bildirmez. Έχει φύγει, «gitmiş diyorlar» değil, «gitti, şu an yok» demek. Duyduğun bir şey için λένε ότι de.",
+   "who": "ada"
+  },
+  {
+   "t": 355.93,
+   "lang": "tr",
+   "say": "Bir saat sonra konu Manolis'in eski bir kararına geliyor.",
+   "who": "ada"
+  },
+  {
+   "t": 360.59,
+   "lang": "el",
+   "say": "Και ξέρετε κάτι; Αν είχα πάει στη Γερμανία, δεν θα είχα γνωρίσει κανέναν από εσάς.",
+   "who": "manolis"
+  },
+  {
+   "t": 367.29,
+   "lang": "el",
+   "say": "Στη Γερμανία; Πότε;",
+   "who": "emre"
+  },
+  {
+   "t": 369.86,
+   "lang": "el",
+   "say": "Πριν από οχτώ χρόνια μια εταιρεία στο Αμβούργο μου πρότεινε δουλειά. Είχα αγοράσει μέχρι και το εισιτήριο, αλλά η μητέρα μου αρρώστησε και έμεινα στην Αθήνα.",
+   "who": "manolis"
+  },
+  {
+   "t": 380.48,
+   "lang": "el",
+   "say": "Το έχεις μετανιώσει;",
+   "who": "stella"
+  },
+  {
+   "t": 382.09,
+   "lang": "el",
+   "say": "Μερικές φορές το σκέφτομαι. Αν είχα δεχτεί τη δουλειά, τώρα θα έμενα στο Αμβούργο, θα μιλούσα γερμανικά και θα είχα περισσότερα λεφτά.",
+   "who": "manolis"
+  },
+  {
+   "t": 391.76,
+   "lang": "el",
+   "say": "Και αν δεν είχες μείνει εδώ, ποιος θα μας μάθαινε σκάκι;",
+   "who": "foteini"
+  },
+  {
+   "t": 395.61,
+   "lang": "el",
+   "say": "Μεταξύ μας, δεν το μετανιώνω.",
+   "who": "manolis"
+  },
+  {
+   "t": 398.42,
+   "lang": "tr",
+   "say": "Manolis olmamış bir şeyi hayal ediyor. İşi kabul etmedi. Koşul tarafında αν ve είχα ve -ει ile biten biçim: αν είχα δεχτεί, «kabul etseydim». Sonuç da geçmişte kalıyorsa θα είχα ve aynı biçim. Ama sonuç bugünle ilgiliyse θα ve eksik geçmiş: θα έμενα, «kalıyor olurdum». Mert, αν'dan sonra θα gelir mi?",
+   "who": "ada"
+  },
+  {
+   "t": 428.18,
+   "lang": "tr",
+   "say": "Hayır, hiç gelmez. Anladım.",
+   "who": "mert"
+  },
+  {
+   "t": 430.4,
+   "lang": "el",
+   "say": "Αν είχα φύγει νωρίτερα, δεν θα είχα αργήσει. Αν είχες έρθει στη συναυλία, θα είχες διασκεδάσει πολύ. Αν το ήξερα, θα σου το είχα πει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 471.73,
+   "lang": "tr",
+   "say": "Ben bu bölümde üç şeyi karıştırıyorum. Önce: «Hiç gitmedim» demek istedim ve «δεν έχω πήγα» dedim.",
+   "who": "mert"
+  },
+  {
+   "t": 478.37,
+   "lang": "tr",
+   "say": "İkinci kelime her zaman -ει ile bitmeli. Έχω πάει, έχουμε δει, είχα γράψει.",
+   "who": "ada"
+  },
+  {
+   "t": 484.88,
+   "lang": "tr",
+   "say": "Bir de «dün gittim» için «χθες έχω πάει» dedim.",
+   "who": "mert"
+  },
+  {
+   "t": 488.21,
+   "lang": "tr",
+   "say": "Dün belli bir zaman, o yüzden düz basit geçmiş. Ve bir şey daha. Koşul cümlesinde «αν θα είχα χρόνο» dedin, değil mi?",
+   "who": "ada"
+  },
+  {
+   "t": 498.27,
+   "lang": "tr",
+   "say": "Dedim, evet. Θα'yı her yere koyuyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 502.46,
+   "lang": "el",
+   "say": "Χθες πήγα. Δεν έχω πάει ποτέ. Αν είχα χρόνο, θα ερχόμουν.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 525.36,
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Hiç dalış yaptın mı?»",
+   "who": "ada"
+  },
+  {
+   "t": 535.94,
+   "lang": "el",
+   "say": "Έχεις κάνει ποτέ κατάδυση;",
+   "who": "katerina"
+  },
+  {
+   "t": 541.09,
+   "lang": "tr",
+   "say": "İkinci: «Geçen yıl dağcılığa başladım.»",
+   "who": "ada"
+  },
+  {
+   "t": 548.93,
+   "lang": "tr",
+   "say": "Πέρσι έχω ξεκινήσει ορειβασία, diyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 551.91,
+   "lang": "tr",
+   "say": "Geçen yıl belli bir zaman. Düz basit geçmiş.",
+   "who": "ada"
+  },
+  {
+   "t": 555.84,
+   "lang": "el",
+   "say": "Πέρσι ξεκίνησα ορειβασία.",
+   "who": "katerina"
+  },
+  {
+   "t": 561.66,
+   "lang": "tr",
+   "say": "Üçüncü: «Vardığımda yarış çoktan başlamıştı.»",
+   "who": "ada"
+  },
+  {
+   "t": 570.27,
+   "lang": "el",
+   "say": "Όταν έφτασα, ο αγώνας είχε ήδη αρχίσει.",
+   "who": "katerina"
+  },
+  {
+   "t": 577.41,
+   "lang": "tr",
+   "say": "Dördüncü: «Daha erken çıksaydım geç kalmazdım.»",
+   "who": "ada"
+  },
+  {
+   "t": 586.23,
+   "lang": "el",
+   "say": "Αν είχα φύγει νωρίτερα, δεν θα είχα αργήσει.",
+   "who": "katerina"
+  },
+  {
+   "t": 594.99,
+   "lang": "tr",
+   "say": "Beşinci: «Neden hep birlikte gitmiyoruz?»",
+   "who": "ada"
+  },
+  {
+   "t": 603.1,
+   "lang": "el",
+   "say": "Γιατί να μην πάμε όλοι μαζί;",
+   "who": "katerina"
+  },
+  {
+   "t": 610.75,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir zaman ifadesi söylüyor. Mert hangi geçmişi seçeceğini söylüyor. Sen ondan önce karar ver.",
+   "who": "ada"
+  },
+  {
+   "t": 620.55,
+   "lang": "el",
+   "say": "χθες",
+   "who": "katerina"
+  },
+  {
+   "t": 625.51,
+   "lang": "tr",
+   "say": "Belli zaman, düz basit geçmiş: πήγα.",
+   "who": "mert"
+  },
+  {
+   "t": 628.49,
+   "lang": "el",
+   "say": "ποτέ",
+   "who": "katerina"
+  },
+  {
+   "t": 633.13,
+   "lang": "tr",
+   "say": "Deneyim: δεν έχω πάει ποτέ.",
+   "who": "mert"
+  },
+  {
+   "t": 635.65,
+   "lang": "el",
+   "say": "πριν από την Κυριακή",
+   "who": "katerina"
+  },
+  {
+   "t": 640.94,
+   "lang": "tr",
+   "say": "Başka bir olaydan önce: είχα πάει.",
+   "who": "mert"
+  },
+  {
+   "t": 643.6,
+   "lang": "el",
+   "say": "κάθε Σαββατοκύριακο",
+   "who": "katerina"
+  },
+  {
+   "t": 649.24,
+   "lang": "tr",
+   "say": "Alışkanlık, eksik geçmiş: πήγαινα. Kendimi tebrik ediyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 654.94,
+   "lang": "tr",
+   "say": "Açılış sahnesini bir daha dinleyelim. Sonunda da kahvehanedeki öneriyi duyacaksın.",
+   "who": "ada"
+  },
+  {
+   "t": 660.78,
+   "lang": "el",
+   "say": "Στέλλα, πού ήσουν το πρωί; Δεν σε είδα στην αρχή.",
+   "who": "foteini"
+  },
+  {
+   "t": 665.09,
+   "lang": "el",
+   "say": "Άσε, άργησα! Το μετρό είχε πολύ κόσμο. Όταν έφτασα στο πόστο μου, ο αγώνας είχε ήδη αρχίσει.",
+   "who": "stella"
+  },
+  {
+   "t": 674.56,
+   "lang": "el",
+   "say": "Ωραία! Το Σάββατο έχει μια συναυλία στο πάρκο. Γιατί να μην πάμε όλοι μαζί;",
+   "who": "foteini"
+  },
+  {
+   "t": 683.31,
+   "lang": "el",
+   "say": "Εγώ είμαι υπέρ της ιδέας! Δεν έχω πάει ακόμα σε συναυλία στην Ελλάδα.",
+   "who": "emre"
+  },
+  {
+   "t": 688.53,
+   "lang": "el",
+   "say": "Μέσα!",
+   "who": "stella"
+  },
+  {
+   "t": 691.51,
+   "lang": "tr",
+   "say": "Köşemizde bir kelime var: μαραθώνιος, yani maraton. Bu adı bir yerden alıyor.",
+   "who": "ada"
+  },
+  {
+   "t": 699.24,
+   "lang": "tr",
+   "say": "Bir yer mi? Ben bunu hep bir koşu mesafesi sanırdım.",
+   "who": "mert"
+  },
+  {
+   "t": 703.15,
+   "lang": "tr",
+   "say": "Μαραθώνας Atina'nın kuzeydoğusunda bir yer adı. Milattan önce dört yüz doksanda Atinalılar Perslere karşı orada savaşmış. Efsaneye göre, haberi Atina'ya bir haberci koşarak götürmüş. Savaş tarih, habercinin koşusu ise efsane. Ama modern maraton oradan ilham alıyor: bin sekiz yüz doksan altıda Atina'daki ilk modern Olimpiyat Oyunları'nda maraton koşulmuş ve bir Yunan kazanmış, Spiridon Luis.",
+   "who": "ada"
+  },
+  {
+   "t": 733.25,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina maraton gününü anlatacak. Sen sadece dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 739.83,
+   "lang": "el",
+   "say": "Την Κυριακή ο μαραθώνιος της Αθήνας τελείωσε. Η Φωτεινή, η Στέλλα, ο Εμρέ και ο Μανόλης δούλεψαν ως εθελοντές. Μοίρασαν νερό σε πολλούς δρομείς. Έκανε πολλή ζέστη και όλοι ήταν κουρασμένοι. Μετά κάθισαν σε ένα καφενείο στο Παγκράτι.",
+   "who": "katerina"
+  },
+  {
+   "t": 760.84,
+   "lang": "el",
+   "say": "Η Στέλλα άργησε το πρωί, γιατί το μετρό είχε πολύ κόσμο. Όταν έφτασε στο πόστο της, ο αγώνας είχε ήδη αρχίσει. Πήρε τα μπουκάλια με το νερό και έτρεξε. Ο Εμρέ δεν είχε δουλέψει ποτέ σε μαραθώνιο, αλλά η εμπειρία ήταν υπέροχη.",
+   "who": "katerina"
+  },
+  {
+   "t": 779.87,
+   "lang": "el",
+   "say": "Ο Μανόλης παίζει σκάκι και συμμετέχει σε μια ομάδα θεάτρου. Πριν από οχτώ χρόνια μια εταιρεία στο Αμβούργο του πρότεινε δουλειά, αλλά η μητέρα του αρρώστησε και έμεινε στην Αθήνα. Αν είχε πάει στη Γερμανία, δεν θα είχε γνωρίσει τους φίλους του. Γι' αυτό δεν το μετανιώνει.",
+   "who": "katerina"
+  },
+  {
+   "t": 801.09,
+   "lang": "tr",
+   "say": "Gelecek bölümde Paskalya var. İstanbullu bir aile Korfu'ya gitmek istiyor. Seyahat acentesini arıyorlar ve iki teklif geliyor: biri uçakla, öteki arabayla ve vapurla. Bir de Korfu'da testi atma geleneği.",
+   "who": "ada"
+  },
+  {
+   "t": 814.72,
+   "lang": "tr",
+   "say": "Ben hangi teklifin daha ucuz olduğunu hep sonradan anlıyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 818.68,
+   "lang": "tr",
+   "say": "Ödevin kolay: yaşadığın bir şeyi, hiç yaşamadığın bir şeyi ve «öyle olsaydı» diye bir hayalini söyle. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "t": 828.57,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 833.43,
+   "lang": "el",
+   "say": "Δεν έχω ανέβει ποτέ σε βουνό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 840.87,
+   "lang": "el",
+   "say": "Όταν έφτασα, ο αγώνας είχε ήδη αρχίσει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 850.42,
+   "lang": "el",
+   "say": "Έχω φάει κιόλας δύο τυρόπιτες.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 858.81,
+   "lang": "el",
+   "say": "Αν είχα δεχτεί τη δουλειά, τώρα θα έμενα στο Αμβούργο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 870.47,
+   "lang": "el",
+   "say": "Γιατί να μην πάμε όλοι μαζί;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 878.08,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "foteini": {
+   "name": "Φωτεινή",
+   "voice": "Kore"
+  },
+  "stella": {
+   "name": "Στέλλα",
+   "voice": "Zephyr"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "emre": {
+   "name": "Εμρέ",
+   "voice": "Sadaltager"
+  },
+  "manolis": {
+   "name": "Μανόλης",
+   "voice": "Rasalgethi"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}

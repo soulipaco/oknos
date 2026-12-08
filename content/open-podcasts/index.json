@@ -1,15 +1,189 @@
 {
  "about": "Podcast lessons of the Oknos book, shipped with the open content (docs/PODCASTS.md). Each is <id>/episode.mp3 with its script.json and episode.json; p is the service that voiced it.",
  "licence": "CC-BY-SA-4.0",
- "made_with": "Google Gemini TTS: 5 episodes; Google Cloud Text-to-Speech, Chirp 3 HD: 21 episodes",
+ "made_with": "Google Gemini TTS: 5 episodes; Google Cloud Text-to-Speech, Chirp 3 HD: 50 episodes",
  "mp3": "mono, 32 kb/s",
- "updated": "2026-11-30",
+ "updated": "2026-12-09",
  "episodes": {
+  "b1.b1-01.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 775.9,
+   "version": 1
+  },
+  "b1.b1-02.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 758.6,
+   "version": 1
+  },
+  "b1.b1-03.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 828.5,
+   "version": 1
+  },
+  "b1.b1-04.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 920.1,
+   "version": 1
+  },
+  "b1.b1-05.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 906.0,
+   "version": 1
+  },
+  "b1.b1-06.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 792.9,
+   "version": 1
+  },
+  "b1.b1-07.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 919.9,
+   "version": 1
+  },
+  "b1.b1-08.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 863.8,
+   "version": 1
+  },
+  "b1.b1-09.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 891.3,
+   "version": 1
+  },
+  "b1.b1-10.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 908.2,
+   "version": 1
+  },
+  "b1.b1-11.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 876.4,
+   "version": 1
+  },
+  "b1.b1-12.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 882.8,
+   "version": 1
+  },
+  "b1.b1-13.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 877.1,
+   "version": 1
+  },
+  "b2.b2-01.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 750.2,
+   "version": 1
+  },
+  "b2.b2-02.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 840.7,
+   "version": 1
+  },
+  "b2.b2-03.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 826.2,
+   "version": 1
+  },
+  "b2.b2-04.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 887.5,
+   "version": 1
+  },
+  "b2.b2-05.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 881.4,
+   "version": 1
+  },
+  "b2.b2-06.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 909.6,
+   "version": 1
+  },
+  "b2.b2-07.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 828.2,
+   "version": 1
+  },
+  "b2.b2-08.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 870.2,
+   "version": 1
+  },
+  "b2.b2-09.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 944.8,
+   "version": 1
+  },
+  "b2.b2-10.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 917.1,
+   "version": 1
+  },
+  "b2.b2-11.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 961.8,
+   "version": 1
+  },
+  "b2.b2-12.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 941.2,
+   "version": 1
+  },
+  "b2.b2-13.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 936.9,
+   "version": 1
+  },
   "book.b1-bridge.tr": {
    "p": "gemini",
    "rendered": "2026-11-30",
    "seconds": 835.2,
    "version": 3
+  },
+  "book.history-01.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 843.2,
+   "version": 1
+  },
+  "book.history-02.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 893.6,
+   "version": 1
+  },
+  "book.history-03.tr": {
+   "p": "google",
+   "rendered": "2026-12-09",
+   "seconds": 904.2,
+   "version": 1
   },
   "book.intro.tr": {
    "p": "google",

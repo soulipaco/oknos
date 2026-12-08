@@ -1,0 +1,724 @@
+{
+ "id": "b2.b2-07.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b2",
+ "stage": "b2-07",
+ "lang": "tr",
+ "title": {
+  "tr": "B2 · 7: Kuşaktan kuşağa ekranlar",
+  "en": "B2 · 7: Screens across generations"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b2/lessons/b2-07"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "marina",
+   "name": "Μαρίνα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "30",
+   "manner": "mother in Limassol, firm but loving, a little worried"
+  },
+  {
+   "id": "loukas",
+   "name": "Λουκάς",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "13",
+   "manner": "thirteen-year-old boy, lively, defensive, quick to argue"
+  },
+  {
+   "id": "elpida",
+   "name": "Ελπίδα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "65",
+   "manner": "Marina's mother, warm, dry humour, a good storyteller"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες έπαιζες μέχρι τις έντεκα.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Μα χθες είχα ήδη τελειώσει τα μαθήματά μου όταν άρχισα να παίζω!",
+   "who": "loukas"
+  },
+  {
+   "lang": "tr",
+   "say": "Anne «oynuyordun» diyor, oğul «bitirmiştim» diyor. İkisi de geçmiş. Peki bu kadar farklı geçmiş zamana neden ihtiyacımız var?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün ekranların bir kuşaktan ötekine nasıl değiştiğini konuşuyoruz. Limasol'da bir mutfak masasındayız.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Benim ekran kuralım yok. Bu bir sorun mu?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümün sonunda sen de söyleyebileceksin: bir şeyi bugüne kadar yaptın mı, yapmadın mı; ve bir şey olmadan önce başka bir şey bitmiş miydi. Bir de bir haberin doğru olup olmadığını soracaksın.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Λουκά, από σήμερα έχουμε καινούριο κανόνα: μία ώρα μπροστά στην οθόνη τις καθημερινές. Και η φορητή κονσόλα μένει στο σαλόνι.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Μόνο μία ώρα; Γιατί; Δεν έχω κάνει τίποτα!",
+   "who": "loukas"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες έπαιζες μέχρι τις έντεκα. Και τον σκύλο τον έχεις βγάλει βόλτα αυτή την εβδομάδα; Ούτε μία φορά.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Μα χθες είχα ήδη τελειώσει τα μαθήματά μου όταν άρχισα να παίζω! Είχα διαβάσει ιστορία και είχα λύσει όλες τις ασκήσεις.",
+   "who": "loukas"
+  },
+  {
+   "lang": "el",
+   "say": "Αλήθεια λέει, Μαρίνα. Τον είδα εγώ. Όταν άνοιξε την κονσόλα, είχε ήδη κλείσει τα βιβλία του.",
+   "who": "elpida"
+  },
+  {
+   "lang": "el",
+   "say": "Εμείς μιλούσαμε στην αυλή. Την πρώτη τηλεόραση στο χωριό μου την έφερε ο καφετζής, το χίλια εννιακόσια εξήντα πέντε. Μέχρι τότε δεν είχα δει ποτέ τηλεόραση.",
+   "who": "elpida"
+  },
+  {
+   "lang": "el",
+   "say": "Αλήθεια, γιαγιά; Και τη βλέπατε όλη μέρα;",
+   "who": "loukas"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι, χαλούσε συχνά! Όταν όμως άναβε, μαζευόταν όλο το χωριό. Μια φορά πήγα χωρίς να πω τίποτα στη μητέρα μου. Όταν με βρήκε, είχα κοιμηθεί πάνω σε μια καρέκλα.",
+   "who": "elpida"
+  },
+  {
+   "lang": "el",
+   "say": "Βλέπεις; Και τότε χρειάζονταν κανόνες.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Υπάρχει και κάτι άλλο. Είναι αλήθεια ότι το παιχνίδι σου κλέβει δεδομένα από τους χρήστες;",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Αυτό δεν σημαίνει ότι είναι αλήθεια. Ποια είναι η πηγή;",
+   "who": "loukas"
+  },
+  {
+   "lang": "el",
+   "say": "Και δεν μου είπες τίποτα; Έχω απογοητευτεί, Λουκά.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Συγγνώμη. Δεν είχα καταλάβει ότι ήταν σοβαρό.",
+   "who": "loukas"
+  },
+  {
+   "lang": "tr",
+   "say": "Özetle: Marina oğlunun ekran süresini kısıyor. Lukas ödevini çoktan bitirmişti ama kimse ona inanmıyor. Anneanne Elpida da köyüne ilk televizyonun geldiği günü anlatıyor. Sonra bir de sahte olabilecek bir haber çıkıyor ortaya.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν έχω κάνει τίποτα!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Είχα ήδη τελειώσει τα μαθήματά μου όταν άρχισα να παίζω.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Είναι αλήθεια ότι το παιχνίδι κλέβει δεδομένα;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Bugüne bağlı geçmiş"
+  },
+  {
+   "lang": "tr",
+   "say": "İlk soru Marina'nın: köpeği gezdirdin mi? Dün gezdirdiysen «dün gezdirdim» dersin. Ama o bu haftayı soruyor. Mert, bu hafta hâlâ bitmedi. Hangisi?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Dün gezdirdiysem, χθες έχω βγάλει τον σκύλο.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İşte klasik tuzak. Dün diyorsan zaman belli, o zaman olay bitmiş bir paket: αόριστος. Bu haftada ise zaman hâlâ akıyor, sonuç bugüne dokunuyor: παρακείμενος. Yapısı kolay: έχω ve değişmeyen bir parça. O parça aoristin gövdesinden gelir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες τον είδα. Τον έχω δει ήδη. Δεν το έχω δει ακόμα.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Edilgenlerde parça vurgulu -εί ile biter: συνδέθηκα, έχω συνδεθεί. Yardımcı fiil her zaman έχω, είμαι olmaz. Düzensiz aoristlerin παρακείμενος'u da düzensiz: είπα, έχω πει; έφαγα, έχω φάει.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχω κατεβάσει την εφαρμογή. Έχω συνδεθεί. Έχω πει, έχω δει, έχω φάει, έχω πάει.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede «Bu filmi gördüm» dersin; zamanı söylemediysen Yunancası şu.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Αυτή την ταινία την έχω δει.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "«Dün gördüm» ise yine aorist.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες την είδα.",
+   "who": "katerina"
+  },
+  {
+   "part": "Geçmişin geçmişi"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta: Elpida'nın cümlesi. Annesi onu bulduğunda ne olmuştu? Mert?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Uyuyakalmıştı. Yani annesi gelmeden önce uyuma bitmişti. Bu bizim -mıştı.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Aynen. Bitirmiştim, είχα τελειώσει. Önce είχα, sonra aynı değişmeyen parça. Sorarsan farkı şöyle duyarsın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Όταν έφτασα, ο Νίκος έφυγε. Όταν έφτασα, ο Νίκος είχε φύγει.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Birincisinde ben gelince o gitti. İkincisinde ben geldiğimde o çoktan gitmişti. İpucu sözcükleri: ήδη, ακόμα δεν, μέχρι τότε, ποτέ.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν το είχα σκεφτεί. Μέχρι τότε δεν είχα δει ποτέ τηλεόραση. Είχε ήδη κλείσει τα βιβλία του.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Zamir ve δεν yine yardımcı fiilden önce gelir, arada durmaz. Ve edilgen fiilde: είχα κοιμηθεί.",
+   "who": "ada"
+  },
+  {
+   "part": "Hangi geçmiş zaman?"
+  },
+  {
+   "lang": "tr",
+   "say": "Üç zamanı birleştirelim. Kendine üç soru sor. Zamanı belli, bitmiş bir olay mı? Αόριστος. Bugünle bağı olan, zamanı söylenmeyen bir şey mi? Παρακείμενος. Geçmişteki bir andan daha önce mi? Υπερσυντέλικος.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Peki olayları sırayla anlatıyorsam?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "O zaman aorist yeter. Geldim, yedim, uyudum.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Γύρισα, έφαγα και κοιμήθηκα.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de konuşma dilinde ήδη ve ακόμα ile aorist de duyarsın: Δεν έφαγα ακόμα. Buna şaşırma.",
+   "who": "ada"
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, bir Türk olarak en çok neye takılıyorsun?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Hep «bitirmişim» diyecek gibi oluyorum. Başkasından duyduğum bir şeyi aktarırken. Nikos evlenmiş, diyorlar. Yani: Ο Νίκος έχει παντρευτεί.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır, hayır. Yunancada παρακείμενος söylenti aktarmaz. Böyle bir şey için: Λένε ότι ο Νίκος παντρεύτηκε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Λένε ότι ο Νίκος παντρεύτηκε.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bir hata daha. Yazarken «biz yazdık» diyeceğim yerde, έχουμε γράψουμε?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci parça asla değişmez: έχουμε γράψει. Bir de zamir öne gelir: Το έχω δει, asla Έχω το δει.",
+   "who": "ada"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Bu hafta köpeği gezdirmedim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Δεν έχω βγάλει τον σκύλο βόλτα αυτή την εβδομάδα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Annem geldiğinde ödevimi bitirmiştim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Όταν ήρθε η μητέρα μου, τελείωσα τα μαθήματά μου.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu cümle, anne gelince sen yeni bitirmişsin diyor. Önce bitmiş olmalı.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Όταν ήρθε η μητέρα μου, είχα τελειώσει τα μαθήματά μου.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «O zamana kadar hiç televizyon görmemiştim.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Μέχρι τότε δεν είχα δει ποτέ τηλεόραση.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Bildiğim kadarıyla henüz karar verilmedi.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Απ' ό,τι ξέρω, δεν έχει αποφασιστεί ακόμα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «Hayal kırıklığına uğradım.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Απογοητεύτηκα.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Dilbilgisi olarak doğru, ama bu his hâlâ sürüyor. Bugüne bağlı olduğu için παρακείμενος.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχω απογοητευτεί.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Hangi zaman oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir ipucu sözcüğü söylüyor, Mert hangi zamanı çağırdığını bulacak. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "χθες",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Αόριστος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Χθες την είδα.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ποτέ",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Παρακείμενος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Δεν το έχω δει ποτέ.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "μέχρι τότε",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Υπερσυντέλικος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Μέχρι τότε δεν το είχα δει.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "πέρσι",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Αόριστος.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Πέρσι το είδα.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu kadar kolaydı galiba.",
+   "who": "mert"
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi anneannenin televizyon hikâyesi bir kere daha. Bu sefer hepsini anlayacaksın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Εμείς μιλούσαμε στην αυλή. Την πρώτη τηλεόραση στο χωριό μου την έφερε ο καφετζής. Μέχρι τότε δεν είχα δει ποτέ τηλεόραση.",
+   "who": "elpida"
+  },
+  {
+   "lang": "el",
+   "say": "Αλήθεια, γιαγιά; Και τη βλέπατε όλη μέρα;",
+   "who": "loukas"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι, χαλούσε συχνά! Όταν όμως άναβε, μαζευόταν όλο το χωριό. Όταν με βρήκε η μητέρα μου, είχα κοιμηθεί πάνω σε μια καρέκλα.",
+   "who": "elpida"
+  },
+  {
+   "part": "Köşe: bağlanmış insanlar"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümdeki sözcük συνδεδεμένος, yani çevrim içi, Türkçedeki «bağlı» ile aynı fikir. Fiili συνδέω, bağlamak.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani çevrim içi olmak, yazarken bile bir şeye bağlı olmak.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Elpida'nın köyünde bağlı olan tek ekran, kahvecinin getirdiği televizyondu. Bütün köy onun çevresinde toplanırdı. Yani o zamanın çevrim içi hâli, aynı odada olmaktı.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina bölümü kısa bir hikâye gibi anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Στη Λεμεσό, μια μητέρα, η Μαρίνα, έχει έναν καινούριο κανόνα για τον γιο της, τον Λουκά. Μία ώρα μπροστά στην οθόνη τις καθημερινές, και η κονσόλα μένει στο σαλόνι. Ο Λουκάς θυμώνει. Λέει ότι δεν έχει κάνει τίποτα. Χθες είχε ήδη τελειώσει τα μαθήματά του όταν άρχισε να παίζει.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Η γιαγιά, η Ελπίδα, λέει ότι ο Λουκάς λέει αλήθεια. Μετά θυμάται την παιδική της ηλικία. Την πρώτη τηλεόραση στο χωριό της την έφερε ο καφετζής. Όταν άναβε, μαζευόταν όλο το χωριό. Μια φορά πήγε χωρίς να πει τίποτα στη μητέρα της. Όταν η μητέρα της τη βρήκε, είχε κοιμηθεί πάνω σε μια καρέκλα.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Μετά η Μαρίνα δείχνει ένα μήνυμα. Λέει ότι το παιχνίδι κλέβει δεδομένα. Ο Λουκάς ρωτάει ποια είναι η πηγή. Η φωτογραφία είναι παλιά και κανείς δεν έχει επιβεβαιώσει την είδηση. Το παιχνίδι όμως ζητάει πρόσβαση στις επαφές. Ο Λουκάς θα την κλείσει, και η Μαρίνα θα ενεργοποιήσει τον γονικό έλεγχο.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Girit'te, İda Dağı'nın üzerindeki Skinakas gözlemevine çıkıyoruz. Bir lise sınıfı, genç bir astrofizikçi ve büyük bir soru: orada kimse var mı?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben hep var diyorum. En azından bir tane kahveci vardır.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek haftaya kadar aileden birine, sen küçükken hangi ekranın vardı diye sor. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχω κατεβάσει την εφαρμογή.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Δεν το έχω δει ακόμα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Είχα ήδη τελειώσει τα μαθήματά μου.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Έχω απογοητευτεί.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Απ' ό,τι ξέρω, η εταιρεία το έχει διαψεύσει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

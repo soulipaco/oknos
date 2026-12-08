@@ -1,0 +1,583 @@
+{
+ "id": "book.history-01.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-book",
+ "stage": "history-01",
+ "lang": "tr",
+ "title": {
+  "tr": "Tarih · 1: Antik Yunanistan: tanrılar, şehirler ve oyunlar",
+  "en": "History · 1: Ancient Greece: gods, cities and games"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-book-extra/lessons/history-01"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "ayse",
+   "name": "Αϊσέ",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "30",
+   "manner": "visitor at the museum, curious, asks short questions"
+  },
+  {
+   "id": "xenagos",
+   "name": "Ξεναγός",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "50",
+   "manner": "museum guide, clear, patient, tells the story at an even pace"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Και οι θεοί; Πού μένουν;",
+   "who": "ayse"
+  },
+  {
+   "lang": "el",
+   "say": "Στον Όλυμπο, ένα ψηλό βουνό. Είναι δώδεκα και είναι αθάνατοι. Ο Δίας είναι ο βασιλιάς τους και η Ήρα είναι η γυναίκα του.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "tr",
+   "say": "Tanrılar Olimpos'ta yaşıyor. Peki tarihte «ne zaman?» diye sorulunca Yunanca nasıl cevap verirsin? Bir yıl için ne dersin, bir yüzyıl için ne?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bu bölüm bir müzede geçiyor: Girit'ten Atina'ya, tanrılardan Büyük İskender'e kadar kısa bir gezi.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Tarih derslerinde hep tarihleri karıştırırdım.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bugün onu çözeceğiz. Yıl nasıl söylenir, yüzyıl nasıl söylenir, öğreneceksin. Bu bölüm A2 sınavındaki tarih ve kültür sorularına da hazırlıyor. Ayşe bir arkeoloji müzesinde, bir rehber ona antik Yunanistan'ı anlatıyor.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Ξεκινάμε από την Κρήτη. Γύρω στο δύο χιλιάδες προ Χριστού οι Μινωίτες έχτισαν εκεί μεγάλα παλάτια, όπως στην Κνωσό.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "el",
+   "say": "Ένας μύθος λέει ότι εκεί, σε έναν λαβύρινθο, μένει ο Μινώταυρος: μισός άνθρωπος και μισός ταύρος. Ο Θησέας από την Αθήνα μπήκε στον λαβύρινθο και σκότωσε τον Μινώταυρο.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "el",
+   "say": "Στους Δελφούς υπάρχει ένα μαντείο. Οι άνθρωποι ρωτάνε τον Απόλλωνα και μια γυναίκα, η Πυθία, δίνει τον χρησμό.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "el",
+   "say": "Στην Ολυμπία, σε ένα ιερό για τον Δία, έγιναν οι πρώτοι Ολυμπιακοί Αγώνες. Κάθε τέσσερα χρόνια αθλητές από πολλές πόλεις πάνε εκεί. Η νίκη είναι μεγάλη τιμή: ο ολυμπιονίκης παίρνει ένα στεφάνι από ελιά.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "el",
+   "say": "Και η Αθήνα; Τι έγινε εκεί;",
+   "who": "ayse"
+  },
+  {
+   "lang": "el",
+   "say": "Το τετρακόσια ενενήντα προ Χριστού οι Αθηναίοι νίκησαν τους Πέρσες στον Μαραθώνα. Το τετρακόσια ογδόντα προ Χριστού οι Έλληνες νίκησαν τους Πέρσες και στη θάλασσα, κοντά στη Σαλαμίνα. Μετά, η Αθήνα έγινε πολύ δυνατή.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "el",
+   "say": "Στην Αθήνα ξεκίνησε και η δημοκρατία. Οι πολίτες μιλάνε και ψηφίζουν τους νόμους. Και οι φιλόσοφοι;",
+   "who": "ayse"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Σωκράτης δεν έγραψε βιβλία: μίλησε με πολλούς ανθρώπους και έκανε πολλές ερωτήσεις. Αργότερα ο Αριστοτέλης έκανε μάθημα σε έναν νεαρό από τη Μακεδονία, τον Αλέξανδρο. Σήμερα τον λέμε Μέγα Αλέξανδρο.",
+   "who": "xenagos"
+  },
+  {
+   "lang": "tr",
+   "say": "Rehber önce Girit'i anlattı: Minoslular büyük saraylar yapmış, Minotauros efsanesi de orada geçiyor. Sonra Olimpos'un tanrıları, Delfi'deki kehanet merkezi ve Olympia'daki oyunlar. Sonra Atina: Maraton, Salamis, demokrasi, Sokrates ve İskender. Şimdi üç kilit cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Στους Δελφούς υπάρχει ένα μαντείο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Η νίκη είναι μεγάλη τιμή.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Στην Αθήνα ξεκίνησε και η δημοκρατία.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Yıl ve yüzyıl: ne zaman?"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Zamanı söylerken Yunancada ne yaparız? Rehber demişti: το τετρακόσια ενενήντα προ Χριστού. Mert, burada yıl önünde ne var?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Το. Ama şunu merak ediyorum: tarihte hep rakamla yazarlar, nasıl okurum?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Yazarken το 490 π.Χ. yazarsın. Okurken sayıyı söylersin: το τετρακόσια ενενήντα, sonra προ Χριστού. Π.Χ. demek milattan önce. Μ.Χ. de milattan sonra. Bir de milattan önceki yıllar geriye doğru sayılır: dört yüz doksan, dört yüz seksenden önce gelir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Οι Έλληνες νίκησαν στη Σαλαμίνα το τετρακόσια ογδόντα προ Χριστού.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Yaklaşık bir yıl için γύρω στο dersin: γύρω στο δύο χιλιάδες προ Χριστού. Yüzyılda ise Mert, ne olur sence? Yüzyıl dişil mi, eril mi?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Το πέμπτο αιώνα. Hepsi το zaten.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Αιώνας eril bir isim, o yüzden το değil, τον gelir. Ve sıra sayısı: τον πέμπτο αιώνα. Yazılışı τον 5ο αιώνα. Beşinci yüzyıl, beş yüzle dört yüz bir yılları arasıdır.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Περικλής έζησε τον πέμπτο αιώνα προ Χριστού. Ο Αλέξανδρος έζησε τον τέταρτο αιώνα προ Χριστού.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Şimdiki zaman mı, geçmiş mi?"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta, fiil. Bölümde iki küçük şeye dikkat et. Birincisi ήταν. O, bir şey ya da onlar, hepsi için aynı: ήταν. Şimdilik bir kalıp olarak öğren.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Περικλής ήταν σημαντικός πολιτικός. Οι Μυκήνες ήταν μια πλούσια πόλη.",
+   "who": "katerina"
+  },
+  {
+   "lang": "tr",
+   "say": "Rehber bazı şeyleri şimdiki zamanla anlatıyor. «Orada Minotauros yaşıyor» diyor, «Zeus onların kralıdır» diyor. Mert, neden?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Eski zamandı ama şimdiki zaman kullanıyor. Hata mı yaptı?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Mitler ve eskiden hep tekrarlanan şeyler şimdiki zamanla anlatılabilir: ο Δίας είναι ο βασιλιάς, ο ολυμπιονίκης παίρνει ένα στεφάνι. Bir kerelik olaylar ise geçmiş zamanla: έχτισαν, νίκησαν, έγινε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Δίας είναι ο βασιλιάς τους. Οι Αθηναίοι έχτισαν τον Παρθενώνα. Ο Αλέξανδρος έγινε βασιλιάς.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Delfi çoğuldur"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta kısa ama tuzaklı: bazı yer adları çoğuldur. Οι Δελφοί, οι Μυκήνες. Mert, Delfi'de nasıl dersin?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Στο Δελφοί. Tekil gibi söylüyorum işte.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Çoğul olunca στους Δελφούς. Dişil çoğul Miken için στις Μυκήνες. Fiil de çoğul olur: οι Μυκήνες έγιναν. Türkçede Delfi tek, ama Yunancada çoğul. Bu yüzden bu sorularda fiilin tekil mi çoğul mu olduğuna bak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Στους Δελφούς υπάρχει ένα μαντείο. Οι Μυκήνες έγιναν μια πλούσια πόλη.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Yunanlar Salamis'te milattan önce dört yüz seksen yılında kazandı.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Οι Έλληνες νίκησαν στη Σαλαμίνα το τετρακόσια ογδόντα προ Χριστού.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Perikles milattan önce beşinci yüzyılda yaşadı.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Ο Περικλής έζησε το πέμπτο αιώνα... yok, τον! Αιώνας eril.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Περικλής έζησε τον πέμπτο αιώνα προ Χριστού.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Delfi'de bir kehanet merkezi vardır.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Στους Δελφούς υπάρχει ένα μαντείο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «İskender milattan önce dördüncü yüzyılda yaşadı.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Ο Αλέξανδρος έζησε τον τέταρτο αιώνα προ Χριστού.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak: «Zafer büyük bir onurdur. Şampiyon zeytin dalından bir çelenk alır.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Η νίκη είναι μεγάλη τιμή: ο ολυμπιονίκης παίρνει ένα στεφάνι από ελιά.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Kim, ne? oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir isim söylüyor, Mert onunla ilgili bir şey söylüyor. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "ο Μινώταυρος",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Μισός άνθρωπος και μισός ταύρος!",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "η Πυθία",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "el",
+   "say": "Δίνει τον χρησμό.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ο Σωκράτης",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Ο Σωκράτης έγραψε πολλά βιβλία. Yok, olmaz. Yazmadı. Δεν έγραψε βιβλία, ama μίλησε με πολλούς ανθρώπους.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Σωκράτης δεν έγραψε βιβλία.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer hepsini anlıyorsun.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Και οι θεοί; Πού μένουν;",
+   "who": "ayse"
+  },
+  {
+   "lang": "el",
+   "say": "Στον Όλυμπο, ένα ψηλό βουνό. Είναι δώδεκα και είναι αθάνατοι. Ο Δίας είναι ο βασιλιάς τους και η Ήρα είναι η γυναίκα του. Η Αθηνά είναι θεά με μεγάλη σοφία, η θάλασσα ανήκει στον Ποσειδώνα και ο Απόλλωνας αγαπάει τη μουσική.",
+   "who": "xenagos"
+  },
+  {
+   "part": "Köşe: tanıdık kelimeler, tanıdık olmayan adlar"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde güzel bir haber var: bu bölümün birçok kelimesini zaten biliyorsun. Δημοκρατία, θέατρο, φιλόσοφος, μύθος, Μαραθώνας. Hepsi Türkçede de var.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Bedava kelime. Peki yer adları?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Onların bir kısmı farklı. Κρήτη, Girit. Πελοπόννησος, Mora. Τροία, Truva. Δελφοί, Delfi. Βαβυλώνα, Babil. Sınavda bu adları Yunanca duyunca Türkçesini hatırla.",
+   "who": "ada"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina müze gezisini kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η Αϊσέ είναι σε ένα μουσείο. Ο ξεναγός μιλάει για την Κρήτη. Γύρω στο δύο χιλιάδες προ Χριστού οι Μινωίτες έχτισαν εκεί μεγάλα παλάτια. Ένας μύθος λέει ότι στον λαβύρινθο μένει ο Μινώταυρος: μισός άνθρωπος και μισός ταύρος. Ο Θησέας από την Αθήνα μπήκε στον λαβύρινθο και σκότωσε τον Μινώταυρο. Οι θεοί μένουν στον Όλυμπο. Είναι δώδεκα και είναι αθάνατοι. Ο Δίας είναι ο βασιλιάς τους.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Στους Δελφούς υπάρχει ένα μαντείο. Οι άνθρωποι ρωτάνε τον Απόλλωνα και η Πυθία δίνει τον χρησμό. Στην Ολυμπία έγιναν οι πρώτοι Ολυμπιακοί Αγώνες. Κάθε τέσσερα χρόνια αθλητές από πολλές πόλεις πάνε εκεί. Η νίκη είναι μεγάλη τιμή: ο ολυμπιονίκης παίρνει ένα στεφάνι από ελιά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Το τετρακόσια ενενήντα προ Χριστού οι Αθηναίοι νίκησαν τους Πέρσες στον Μαραθώνα. Μετά η Αθήνα έγινε πολύ δυνατή. Οι Αθηναίοι έχτισαν τον Παρθενώνα πάνω στην Ακρόπολη, έναν ναό για τη θεά Αθηνά. Στην Αθήνα ξεκίνησε και η δημοκρατία. Ο Σωκράτης δεν έγραψε βιβλία, αλλά μίλησε με πολλούς ανθρώπους. Ο Αριστοτέλης έκανε μάθημα σε έναν νεαρό από τη Μακεδονία, τον Αλέξανδρο. Σήμερα τον λέμε Μέγα Αλέξανδρο.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Bizans'tan bin sekiz yüz yirmi bir devrimine kadar geliyoruz. Ayşe bu sefer Atina'daki Bizans ve Hristiyanlık Müzesi'nde.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Πότε άρχισε η Βυζαντινή Αυτοκρατορία;",
+   "who": "ayse"
+  },
+  {
+   "lang": "tr",
+   "say": "Soru bu. Cevabı gelecek bölümde. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Δίας είναι ο βασιλιάς τους.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Οι Αθηναίοι νίκησαν τους Πέρσες στον Μαραθώνα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ο Περικλής έζησε τον πέμπτο αιώνα προ Χριστού.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Στους Δελφούς υπάρχει ένα μαντείο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Σήμερα τον λέμε Μέγα Αλέξανδρο.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

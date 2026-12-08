@@ -1,0 +1,743 @@
+{
+ "id": "b1.b1-10.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b1",
+ "stage": "b1-10",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 10: Formda ve sağlıklı: tavsiye, öneri, yeni alışkanlıklar",
+  "en": "B1 · 10: Fit and healthy: advice, suggestions and new habits"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b1/lessons/b1-10"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "stella",
+   "name": "Στέλλα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "32",
+   "manner": "trainer at the gym, friendly, direct, energetic"
+  },
+  {
+   "id": "andreas",
+   "name": "Ανδρέας",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "45",
+   "manner": "bank employee from Larnaca, tired, a little shy, honest"
+  },
+  {
+   "id": "marina",
+   "name": "Μαρίνα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "40",
+   "manner": "dietitian, polite, formal, calm"
+  },
+  {
+   "id": "kyriakos",
+   "name": "Κυριάκος",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "m",
+   "age": "45",
+   "manner": "friend of Andreas, easy-going, enthusiastic"
+  },
+  {
+   "id": "elina",
+   "name": "Ελίνα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "40",
+   "manner": "friend of Andreas, practical, a little funny"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Γεια σου, Ανδρέα! Εδώ μιλάμε στον ενικό, εντάξει; Λοιπόν, τι θέλεις να πετύχεις;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Πρέπει να χάσω βάρος. Οι εξετάσεις μου δεν ήταν και τόσο καλές.",
+   "who": "andreas"
+  },
+  {
+   "lang": "tr",
+   "say": "Birazdan Stella ona «bugün bisikleti dene» diyecek, arkasından da «her gün yarım saat yürü». İkisi de tavsiye. Ama Yunanca ikisini bambaşka kuruyor. Aynı fiilin neden iki ayrı biçimi var?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün spor ve beslenme üzerine tavsiye vermeyi ve almayı konuşuyoruz.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Her gün spor yapmaya niyetleniyorum. Niyetim çok güçlü, kanepem ondan da güçlü.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümün sonunda bir öneri yapacaksın, kabul edeceksin ya da kibarca geri çevireceksin. Bir de «o kadar yorgunum ki» diyeceksin. Sahne Larnaka'da bir spor salonu. Antrenör Stella, Andreas'ı ilk kez karşılıyor. Andreas bankada çalışıyor ve doktoru ona kilo vermesini söylemiş.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki konuşmadan devam ediyoruz.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Γυμνάζεσαι καθόλου;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι. Κάθομαι όλη μέρα στην τράπεζα και το βράδυ έχω τέτοια κούραση που κοιμάμαι στον καναπέ.",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Τότε ας ξεκινήσουμε σιγά σιγά. Να έρχεσαι εδώ τρεις φορές την εβδομάδα και να περπατάς μισή ώρα κάθε μέρα.",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε μέρα; Δεν ξέρω αν θα τα καταφέρω.",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Γιατί να μην πηγαίνεις στη δουλειά με τα πόδια;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Καλή ιδέα. Και σήμερα τι να κάνω;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Σήμερα να δοκιμάσεις το ποδήλατο για είκοσι λεπτά. Μετά την προπόνηση να πιεις νερό και αύριο να ξεκουραστείς.",
+   "who": "stella"
+  },
+  {
+   "lang": "tr",
+   "say": "Aynı salonda bir de diyetisyen var, Marina. Andreas'la resmî konuşuyorlar, yani siz diyorlar.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κύριε Ανδρέα, τι τρώτε σε μια συνηθισμένη μέρα;",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Το πρωί μόνο καφέ, το μεσημέρι μια τυρόπιτα στο γραφείο. Το βράδυ όμως τρώω τόσο πολύ που πονάει το στομάχι μου.",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Αυτό είναι το πρώτο λάθος. Δεν πρέπει να τρώτε τόσο αργά και τόσο πολύ.",
+   "who": "marina"
+  },
+  {
+   "lang": "el",
+   "say": "Τι με συμβουλεύετε; Να ξεκινήσω δίαιτα και να τρώω μόνο σαλάτες;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι τέτοια δίαιτα! Θέλω να αλλάξετε τη διατροφή σας, όχι να πεινάτε. Να τρώτε κάθε μέρα ένα υγιεινό πρωινό.",
+   "who": "marina"
+  },
+  {
+   "lang": "tr",
+   "say": "Özetle: Andreas bütün gün oturuyor ve akşamları çok yiyor. Stella ona bugün için tek seferlik bir iş veriyor, bisiklet. Her gün için de bir alışkanlık: yürümek. Marina ise ona geç ve çok yememesini söylüyor. Şimdi üç kilit cümle, yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Να περπατάς μισή ώρα κάθε μέρα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Σήμερα να δοκιμάσεις το ποδήλατο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Δεν πρέπει να τρώτε τόσο αργά.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Bir kez mi, her zaman mı?"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Stella iki tavsiye veriyor. Biri bugün için: να δοκιμάσεις. Öteki her gün için: να περπατάς. Mert, sence fark ne?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Birincisi daha kibar, ikincisi daha çok emir gibi mi?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır, kibarlıkla ilgisi yok. Fark eylemin şeklinde. Türkçede «yürümek» tek biçim. Yunancada ise να'dan sonra her seferinde seçiyorsun: bunu bir kere mi yapacağım, yoksa tekrar tekrar mı? Bir kere ise eyleme bir bütün olarak bakıyorsun: να δοκιμάσεις. Tekrar eden ya da süren bir iş için, zaten bildiğin şimdiki zamanı kullanıyorsun: να περπατάς.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θέλω να τρέξω σήμερα το απόγευμα. Θέλω να τρέχω κάθε πρωί.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Zaman kelimesi sana ipucu verir. «Her gün», «sık sık», «sürekli», «haftada üç kez» düzenli biçimi ister. «Bugün», «bu akşam», «yarın», «bir kere» çoğunlukla basit biçimi. Bir de olumsuz var. «Yeme» demek istiyorsan δεν değil, μην ya da μη kullanıyorsun.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Προσπαθώ να κοιμάμαι πριν από τις δώδεκα, αλλά απόψε θέλω να κοιμηθώ στις δέκα. Να μην τρως αργά το βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "part": "Öneri: ας, να, γιατί να μην"
+  },
+  {
+   "lang": "tr",
+   "say": "Akşam Andreas arkadaşlarıyla buluşuyor. Birlikte yapacakları bir spor arıyorlar. Kimin ne önerdiğine kulak ver.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ανδρέα, έχεις δοκιμάσει ποδηλασία; Ας βγούμε την Κυριακή με τα ποδήλατα!",
+   "who": "kyriakos"
+  },
+  {
+   "lang": "el",
+   "say": "Με τέτοια ζέστη; Καλύτερα όχι.",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Τότε γιατί να μην πάμε για κολύμπι; Το κολύμπι είναι άθλημα για όλο το σώμα.",
+   "who": "elina"
+  },
+  {
+   "lang": "el",
+   "say": "Αυτό μ' αρέσει! Να πάμε το Σάββατο το πρωί;",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Σύμφωνοι! Μόνο μετά ας μην πάμε για τυρόπιτες!",
+   "who": "elina"
+  },
+  {
+   "lang": "tr",
+   "say": "Dört kalıp duydun. Ας βγούμε: «çıkalım». Ας ile «biz» biçimi, Türkçedeki -elim gibi. Να πάμε; ise bir soru: «gidelim mi?», yani onay istiyorsun. Γιατί να μην πάμε: «neden gitmiyoruz?», dostça bir öneri. Mert, bir de «γιατί να πάμε;» desem?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Aynı şey değil mi? Yine bir öneri?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Μην olmadan bu bir itiraz: «niye gidelim ki?» Öneri için μην şart. Kabul etmek için: «iyi fikir», «anlaştık». Geri çevirmek için de: «bence olmasın», «üzgünüm, yapamam».",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Καλή ιδέα! Σύμφωνοι! Καλύτερα όχι. Λυπάμαι, δεν μπορώ.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "O kadar ki: τόσος ve τέτοιος"
+  },
+  {
+   "lang": "tr",
+   "say": "Andreas'ın cümlesine bak: έχω τέτοια κούραση που κοιμάμαι στον καναπέ. «Öyle bir yorgunluk ki, kanepede uyuyorum.» Türkçedeki «ki» ile που aynı yerde duruyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Peki τέτοια ile τόση, ikisi de «o kadar» demek değil mi?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Neredeyse, ama ikisi ayrı iş görüyor. τόσος miktarı ya da dereceyi söyler: τόση ζέστη, yani bu kadar sıcak. τέτοιος türü söyler: τέτοια δίαιτα, yani böyle bir rejim. İkisi de isimle uyum yapar. Ama bir sıfatın, zarfın ya da fiilin yanındaysa τόσο hiç değişmez. Sonucu da που ile söylersin.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έκανε τέτοια ζέστη που δεν πήγαμε για τρέξιμο. Ήταν τόσο κουρασμένος που κοιμήθηκε. Έτρεξα τόσο πολύ που πονάνε τα πόδια μου.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben «bu kadar sıcak» demek istedim. Τόσο ζέστη. Doğru mu?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Türkçede «bu kadar» hep aynı. Yunancada isimle birlikte geliyorsa isme uyar. Ζέστη dişil, o yüzden τόση ζέστη. Ama «bu kadar güzel bir gün» derken τόση ωραία μέρα değil, τόσο ωραία μέρα, çünkü orada τόσο bir sıfatın yanında.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Έχω τόση δουλειά που τρώω στο γραφείο. Είναι τόσο ωραία μέρα!",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de «yeme» için «να δεν τρως» dedim galiba.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Evet, Türkçedeki -me ekini fiilin içine koyuyoruz. Yunancada μην ayrı bir kelime ve fiilin önünde duruyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Να μην ξεχάσεις τα παπούτσια σου.",
+   "who": "katerina"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Her sabah koşmak istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Θέλω να τρέξω κάθε πρωί, diyorum.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "«Her sabah» düzenli demek. O zaman basit biçim değil, şimdiki zamandan kurulan biçim.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Θέλω να τρέχω κάθε πρωί.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Bugün öğleden sonra yüzmeye gitmek istiyorum.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Θέλω να κολυμπήσω σήμερα το απόγευμα.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Θέλω να κολυμπήσω σήμερα το απόγευμα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Cumartesi sabahı gidelim mi?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Να πάμε το Σάββατο το πρωί;",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Neden işe yürüyerek gitmiyorsun?»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Γιατί να μην πηγαίνεις στη δουλειά με τα πόδια;",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Beşinci: «O kadar çok yedim ki midem ağrıyor.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Έφαγα τόσο πολύ που πονάει το στομάχι μου.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Basit mi, sürekli mi? oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir zaman ifadesi söylüyor. Mert hangi biçim gerektiğini bulacak. Sen ondan önce karar ver.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "κάθε μέρα",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Düzenli, yani şimdiki zamandan: να τρέχω.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "σήμερα",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Bir kere: να τρέξω.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "συχνά",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Sık sık, yani yine düzenli: να πηγαίνω.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "αύριο",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Yarın, bir kere: να ξεκουραστώ.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hepsi doğru. Hatta bir kural daha: αρχίζω, σταματάω ve συνεχίζω'dan sonra hep düzenli biçim gelir.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Σταμάτησα να τρώω αργά το βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılışı bir daha dinleyelim. Bu sefer bütün cümleler tanıdık gelecek.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Γεια σου, Ανδρέα! Εδώ μιλάμε στον ενικό, εντάξει; Λοιπόν, τι θέλεις να πετύχεις;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Πρέπει να χάσω βάρος. Οι εξετάσεις μου δεν ήταν και τόσο καλές.",
+   "who": "andreas"
+  },
+  {
+   "lang": "el",
+   "say": "Γυμνάζεσαι καθόλου;",
+   "who": "stella"
+  },
+  {
+   "lang": "el",
+   "say": "Όχι. Κάθομαι όλη μέρα στην τράπεζα και το βράδυ έχω τέτοια κούραση που κοιμάμαι στον καναπέ.",
+   "who": "andreas"
+  },
+  {
+   "part": "Köşe: γυμναστήριο ve δίαιτα"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde iki kelime var. Biri γυμναστήριο, yani spor salonu. Fiili de γυμνάζομαι, spor yapmak. Kökü γυμνός, yani çıplak.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Çıplak mı? Spor salonu çıplak mı demek?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Kökeni öyle. Eski Yunanistan'da atletler çıplak antrenman yapardı, o yer de γυμνάσιον diye anılırdı. İngilizcedeki gym ve gymnasium da oradan gelir.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Neyse ki bugün herkes üstüne bir şey giyiyor. Öteki kelime?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "δίαιτα. Bugün rejim demek ama eski Yunancada bir yaşam biçimiydi: ne yersin, ne içersin, nasıl yaşarsın. İngilizcedeki diet de buradan geliyor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "O zaman Marina haklıydı. Rejim değil, beslenme biçimi.",
+   "who": "mert"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina Andreas'ın hikâyesini anlatacak. Sen sadece dinle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο Ανδρέας είναι σαράντα πέντε χρονών και δουλεύει σε μια τράπεζα στη Λάρνακα. Κάθε μέρα κάθεται πολλές ώρες στο γραφείο και το βράδυ κοιμάται στον καναπέ. Ο γιατρός του λέει: «Πρέπει να χάσεις βάρος.» Έτσι ο Ανδρέας πηγαίνει στο γυμναστήριο.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Η Στέλλα, που δουλεύει στο γυμναστήριο, του λέει να περπατάει μισή ώρα κάθε μέρα και να πηγαίνει στη δουλειά με τα πόδια. Η Μαρίνα, η διαιτολόγος, του λέει να τρώει ένα υγιεινό πρωινό και λαχανικά κάθε μέρα. Του λέει επίσης να μην τρώει τόσο αργά το βράδυ.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Έναν μήνα αργότερα ο Ανδρέας έχασε τρία κιλά. Περπατάει σχεδόν κάθε μέρα και πηγαίνει στο γυμναστήριο δύο φορές την εβδομάδα. Το Σάββατο πήγε με τους φίλους του για κολύμπι. Κολύμπησε τόσο πολύ που την Κυριακή δεν μπορούσε να σηκώσει τα χέρια του!",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Girit'te, Herakleion'da yağmurlu bir akşamdayız. Bir kurye motosikletiyle virajda kayıyor. Yanındaki arkadaşı «Μη σηκωθείς!» diye bağırıyor: kalkma! Yani emirler ve yasaklar, bir de bankaya yazılan resmî bir şikâyet mektubu.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Umarım ben kurye değil, dinleyiciyim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Ödevin kolay: bu hafta kendine bir tavsiye ver. Düzenli mi olacak, bir kerelik mi, karar sende. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Να περπατάς μισή ώρα κάθε μέρα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Γιατί να μην πηγαίνεις στη δουλειά με τα πόδια;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Θέλω να τρέχω κάθε πρωί.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Έχω τέτοια κούραση που κοιμάμαι στον καναπέ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Να πάμε το Σάββατο το πρωί;",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

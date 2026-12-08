@@ -1,0 +1,670 @@
+{
+ "id": "b1.b1-07.tr",
+ "kind": "chapter",
+ "curriculum": "oknos-b1",
+ "stage": "b1-07",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 7: Biz küçükken: eski fotoğraflar, uzun yollar ve köye gelen asfalt",
+  "en": "B1 · 7: When we were young: old photos, long walks and the day the asphalt came"
+ },
+ "version": 1,
+ "written": "2026-12-08",
+ "sources": [
+  {
+   "what": "chapter",
+   "ref": "oknos-b1/lessons/b1-07"
+  }
+ ],
+ "cast": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "host",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "f",
+   "age": "35",
+   "manner": "warm, curious, explains with Turkish bridges"
+  },
+  {
+   "id": "mert",
+   "name": "Mert",
+   "role": "cohost",
+   "lang": [
+    "tr",
+    "el"
+   ],
+   "gender": "m",
+   "age": "32",
+   "manner": "easy-going, a bit lazy, the learner; guesses and sometimes gets it wrong"
+  },
+  {
+   "id": "katerina",
+   "name": "Κατερίνα",
+   "role": "guest",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "45",
+   "manner": "native, from Thessaloniki, warm, patient, clear"
+  },
+  {
+   "id": "ioanna",
+   "name": "Ιωάννα",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "16",
+   "manner": "schoolgirl recording her grandmother for a project, curious, lively"
+  },
+  {
+   "id": "giagia",
+   "name": "Γιαγιά",
+   "role": "character",
+   "lang": [
+    "el"
+   ],
+   "gender": "f",
+   "age": "62",
+   "manner": "grandmother from a mountain village near Ioannina, warm, a storyteller, a little nostalgic"
+  }
+ ],
+ "segments": [
+  {
+   "part": "Açılış"
+  },
+  {
+   "lang": "el",
+   "say": "Και τον χειμώνα;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Και τον χειμώνα. Χιόνιζε, φυσούσε, εμείς πηγαίναμε. Μια μέρα, την ώρα που περνούσαμε το ποτάμι, ο Λευτέρης γλίστρησε κι έπεσε στο νερό!",
+   "who": "giagia"
+  },
+  {
+   "lang": "tr",
+   "say": "Bu nine önce kar yağıyordu, rüzgâr esiyordu, biz yine giderdik diyor. Sonra bir gün Lefteris kaydı ve suya düştü. İkisi de geçmiş. Peki Yunanca neden bunları iki ayrı biçimle söylüyor?",
+   "who": "ada"
+  },
+  {
+   "part": "Hoş geldin"
+  },
+  {
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün çocukluğumuza dönüyoruz: eskiden hayat nasıldı, neler yapardın, bir gün ne oldu.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Mert. Benim çocukluğum kısa sürdü, çünkü hemen büyüdüm. Neyse, devam edelim.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Bölümün sonunda eski bir fotoğrafa bakıp onu anlatabileceksin. Yanya yakınlarında bir dağ köyündeyiz. Ioanna okul ödevi için büyükannesiyle konuşuyor ve konuşmayı kaydediyor. Masada eski bir fotoğraf kutusu var.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne"
+  },
+  {
+   "lang": "el",
+   "say": "Γιαγιά, ηχογραφώ. Πότε γεννήθηκες;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Γεννήθηκα το χίλια εννιακόσια εξήντα τρία, σε αυτό το χωριό. Κοίτα αυτή τη φωτογραφία. Εγώ είμαι το κοριτσάκι με τις κοτσίδες, και δίπλα μου είναι ο αδελφός μου ο Λευτέρης.",
+   "who": "giagia"
+  },
+  {
+   "lang": "el",
+   "say": "Ήταν κοντά στο σπίτι σας;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Καθόλου! Ήταν στο διπλανό χωριό. Κάθε πρωί περπατούσαμε μία ώρα για να φτάσουμε.",
+   "who": "giagia"
+  },
+  {
+   "lang": "el",
+   "say": "Και τον χειμώνα;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Και τον χειμώνα. Χιόνιζε, φυσούσε, εμείς πηγαίναμε. Και ο καθένας κουβαλούσε ένα ξύλο για τη σόμπα της τάξης. Μια μέρα, την ώρα που περνούσαμε το ποτάμι, ο Λευτέρης γλίστρησε κι έπεσε στο νερό!",
+   "who": "giagia"
+  },
+  {
+   "lang": "el",
+   "say": "Και τι κάνατε;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Πρώτα τον βγάλαμε έξω. Ύστερα του έδωσα τη ζακέτα μου και τρέξαμε στο σπίτι. Η μάνα μας φώναζε όλο το βράδυ.",
+   "who": "giagia"
+  },
+  {
+   "lang": "el",
+   "say": "Σ' αυτή τη φωτογραφία βλέπω πολύ κόσμο κι ένα μεγάλο μηχάνημα. Τι γίνεται εδώ;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Είναι η μέρα που έφτασε η άσφαλτος, τον Αύγουστο του εβδομήντα πέντε. Μέχρι τότε είχαμε μόνο έναν χωματόδρομο και το λεωφορείο περνούσε δύο φορές την εβδομάδα.",
+   "who": "giagia"
+  },
+  {
+   "lang": "el",
+   "say": "Η ζωή τότε ήταν καλύτερη από σήμερα;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Ήταν πολύ πιο δύσκολη. Εσείς σήμερα έχετε περισσότερες ευκαιρίες. Τότε όμως ξέραμε όλους τους γείτονες και κανείς δεν έτρωγε μόνος του. Αυτό μου λείπει.",
+   "who": "giagia"
+  },
+  {
+   "lang": "tr",
+   "say": "Nine fotoğraftaki örgülü kız. Okula her sabah bir saat yürürmüş, kışın da. Bir gün kardeşi dereye düşmüş. Sonra köye asfalt gelmiş. Ama nine en çok bir şeyi özlüyor: kimsenin yemeğini yalnız yemediği günleri.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi üç kilit cümleyi yavaşça dinle. Sen de arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε πρωί περπατούσαμε μία ώρα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Ο Λευτέρης γλίστρησε κι έπεσε στο νερό.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Στο χωριό ξέραμε όλους τους γείτονες.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Alışkanlık mı, olay mı?"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Kar yağıyordu, rüzgâr esiyordu, biz giderdik. Sonra Lefteris düştü. Mert, bunların hangisi neden farklı?",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Bence uzun süren şeyler bir yanda, kısa süren şeyler öbür yanda. Yağmur uzun sürer, düşmek bir saniye.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Çok yaklaştın ama süre asıl mesele değil. Mesele, hikâyeye nasıl baktığın. Παρατατικός sahneyi kurar: hava, alışkanlık, arka plan. Αόριστος ise hikâyeyi ileri götürür: bir şey oldu ve bitti. Düşmek hikâyeyi ileri götürüyor, kar yağması ise sadece dekor.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Yani Türkçede -erdi ya da -iyordu dediğimde παρατατικός, -di dediğimde αόριστος mu?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Çoğu zaman evet. «Her yaz köye giderdik» παρατατικός. «Bir yıl denize gittik» αόριστος. İpucu veren sözler de var. Κάθε καλοκαίρι, συνήθως, πάντα ve όλο το βράδυ παρατατικός ister. Μια μέρα, μια φορά, ξαφνικά ve τελικά αόριστος ister. Ama bunlar ipucu, kural değil.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε καλοκαίρι πηγαίναμε στο χωριό. Μια χρονιά πήγαμε στη θάλασσα.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "part": "Παρατατικός nasıl kurulur?"
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci nokta, kuruluş. Παρατατικός şimdiki zamanın gövdesinden çıkar. Mert, παίζω için tahmin et.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Έπαιζα. Biz de oynadık, yani... έπαιζαμε?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Harfler tamam, ama vurgu kaydı. Yunancada vurgu sondan üçüncü hecenin gerisine gidemez. Έπαιζα tamam, çünkü έ, vurgulu bir başlangıç ve kısa fiile gereken heceyi veriyor. Ek uzayınca vurgu gövdeye iner ve έ düşer: παίζαμε, παίζατε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "έπαιζα, έπαιζες, έπαιζε, παίζαμε, παίζατε, έπαιζαν.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Bazı fiiller araya bir γ koyar: λέω, έλεγα; τρώω, έτρωγα; ακούω, άκουγα. -άω ve -ώ fiilleri ise -ούσα ekini alır ve vurgu hep ού üzerinde kalır: μιλάω, μιλούσα; περπατάω, περπατούσα; μπορώ, μπορούσα.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Bir de ezberlenecekler var, bunlar sık geçiyor. Είμαι, ήμουν. Έχω, είχα. Θέλω, ήθελα. Ξέρω, ήξερα. Πάω, πήγαινα. Αν vurgu kayarsa baştaki ή düşer: ήθελα ama θέλαμε, ήξερα ama ξέραμε.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ήθελα να πάω. Θέλαμε να πάμε. Ήξερα τον δρόμο. Ξέραμε όλους τους γείτονες.",
+   "who": "katerina"
+  },
+  {
+   "part": "Όταν, ενώ, μέχρι να"
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü nokta, zaman bağlaçları. Türkçede zaman anlamı fiilin sonuna biner: -ken, -ince, -ene kadar. Yunancada bağlaç yan cümlenin başında durur.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "O zaman sırayla gidelim. Όταν, tamam, -dığında. Ενώ?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "-ken. İki iş yan yana sürüyorsa iki παρατατικός gelir. Ενώ η μητέρα μου μαγείρευε, εγώ διάβαζα. Tam -ken dersen, την ώρα που. Bir iş sürerken bir şey olursa παρατατικός ile αόριστος yan yana gelir. Olaylar art arda geliyorsa iki αόριστος.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ενώ η μητέρα μου μαγείρευε, εγώ διάβαζα. Την ώρα που έβγαινα από το σπίτι, χτύπησε το τηλέφωνο.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi sürpriz. Μέχρι να ve ώσπου να, yani -ene kadar, geçmişte bile hep να ile ve basit biçimle gelir. Ώσπου να νυχτώσει: hava kararana kadar. Μέχρι να έρθει το λεωφορείο: otobüs gelene kadar.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Παίζαμε κρυφτό, ώσπου να νυχτώσει. Περιμέναμε στην πλατεία μέχρι να έρθει το λεωφορείο.",
+   "who": "katerina"
+  },
+  {
+   "part": "Sıra sende"
+  },
+  {
+   "lang": "tr",
+   "say": "Sıra sende. Yunanca yüksek sesle söyle. Birinci: «Çocukken her öğleden sonra avluda oynardım.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Όταν ήμουν μικρός, έπαιζα στην αυλή κάθε απόγευμα.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Όταν ήμουν μικρός, έπαιζα στην αυλή κάθε απόγευμα.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "İkinci: «Dedem bize hikâyeler anlatırdı, biz de dinlerdik.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Ο παππούς μάς είπε ιστορίες και εμείς ακούσαμε.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Dedem her zaman anlatırdı, yani alışkanlık. Bu yüzden αόριστος değil, παρατατικός.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Ο παππούς μάς έλεγε ιστορίες και εμείς ακούγαμε.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Üçüncü: «Tam evden çıkarken telefon çaldı.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Την ώρα που έβγαινα από το σπίτι, χτύπησε το τηλέφωνο.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "Την ώρα που έβγαινα από το σπίτι, χτύπησε το τηλέφωνο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Dördüncü: «Otobüs gelene kadar meydanda bekledik.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "tr",
+   "say": "Περιμέναμε στην πλατεία μέχρι ήρθε το λεωφορείο.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Μέχρι ile hemen να gelir ve basit biçim kullanılır.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Περιμέναμε στην πλατεία μέχρι να έρθει το λεωφορείο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak: «İster yağmur yağsın ister kar, okula giderdik.»",
+   "who": "ada"
+  },
+  {
+   "pause": 5
+  },
+  {
+   "lang": "el",
+   "say": "Είτε έβρεχε είτε χιόνιζε, πηγαίναμε στο σχολείο.",
+   "who": "katerina"
+  },
+  {
+   "echo": 1.5
+  },
+  {
+   "part": "Mert'in hatası"
+  },
+  {
+   "lang": "tr",
+   "say": "Mert, Türkçe konuşanların en sık yaptığı hatayı yap, ben de düzelteyim.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Biz çocukken her yaz köye gittik. Κάθε καλοκαίρι πήγαμε στο χωριό. Doğru, değil mi? Bir de avluda oynadık: έπαιξα στην αυλή.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "İşte tuzak. Türkçede «gittik» her şeyi karşılar, ama Yunancada her yazın tekrarı alışkanlıktır, o yüzden πηγαίναμε. Ne zaman «-erdik» diyebiliyorsan, παρατατικός düşün.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε καλοκαίρι πηγαίναμε στο χωριό. Παίζαμε στην αυλή.",
+   "who": "katerina"
+  },
+  {
+   "part": "İpucu oyunu"
+  },
+  {
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina bir ipucu söylüyor, Mert hangi zamanı çağırdığını bulacak. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "κάθε καλοκαίρι",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Alışkanlık. Παρατατικός.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "ξαφνικά",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Olay. Αόριστος. Birden bir şey oluyor.",
+   "who": "mert"
+  },
+  {
+   "lang": "el",
+   "say": "όλο το βράδυ",
+   "who": "katerina"
+  },
+  {
+   "pause": 4
+  },
+  {
+   "lang": "tr",
+   "say": "Süren bir şey. Παρατατικός.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hepsi doğru. Ama unutma, bunlar ipucu, kural değil.",
+   "who": "ada"
+  },
+  {
+   "part": "Sahne yeniden"
+  },
+  {
+   "lang": "tr",
+   "say": "Açılıştaki sahne bir daha. Bu sefer hangi fiil sahneyi kuruyor, hangisi olayı anlatıyor, kulağın yakalasın.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Και τον χειμώνα;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Και τον χειμώνα. Χιόνιζε, φυσούσε, εμείς πηγαίναμε. Και ο καθένας κουβαλούσε ένα ξύλο για τη σόμπα της τάξης. Μια μέρα, την ώρα που περνούσαμε το ποτάμι, ο Λευτέρης γλίστρησε κι έπεσε στο νερό!",
+   "who": "giagia"
+  },
+  {
+   "lang": "el",
+   "say": "Και τι κάνατε;",
+   "who": "ioanna"
+  },
+  {
+   "lang": "el",
+   "say": "Πρώτα τον βγάλαμε έξω. Ύστερα του έδωσα τη ζακέτα μου και τρέξαμε στο σπίτι.",
+   "who": "giagia"
+  },
+  {
+   "part": "Köşe: eski bir fotoğrafı anlatmak"
+  },
+  {
+   "lang": "tr",
+   "say": "Köşemizde bir ipucu var. Eski bir fotoğrafı anlatırken yeri söylersin: στη μέση, ortada; αριστερά, solda; δεξιά, sağda; μπροστά, önde; πίσω, arkada.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Peki fotoğraftakini hangi zamanla anlatıyorum? O artık geçmiş, değil mi?",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Hayır. Fotoğrafta gördüğünü şimdiki zamanla söylersin: Δεξιά είναι ο παππούς. O günlerin hayatını ise παρατατικός ile anlatırsın: Τότε δούλευε στα χωράφια. Karşılaştırırken de τότε, ενώ σήμερα dersin.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Δεξιά είναι ο παππούς. Τότε δούλευε στα χωράφια, ενώ σήμερα ζει στην πόλη.",
+   "who": "katerina"
+  },
+  {
+   "part": "Yunanca dinle"
+  },
+  {
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina nenenin hikâyesini sana kolay bir dille anlatacak.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Η Ιωάννα ηχογραφεί τη γιαγιά της για μια σχολική εργασία. Η γιαγιά γεννήθηκε σε ένα μικρό χωριό. Στο σπίτι έχει ένα κουτί με παλιές φωτογραφίες. Σε μια φωτογραφία βλέπουμε ένα κοριτσάκι με κοτσίδες. Το κοριτσάκι είναι η γιαγιά.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε πρωί η γιαγιά και ο αδελφός της περπατούσαν μία ώρα για το σχολείο. Μια μέρα, την ώρα που περνούσαν το ποτάμι, ο αδελφός της γλίστρησε και έπεσε στο νερό. Εκείνη του έδωσε τη ζακέτα της και έτρεξαν στο σπίτι.",
+   "who": "katerina"
+  },
+  {
+   "lang": "el",
+   "say": "Το καλοκαίρι τα παιδιά ζούσαν έξω. Το πρωί βοηθούσαν στα χωράφια και το απόγευμα έπαιζαν. Μια μέρα ήρθε η άσφαλτος στο χωριό. Η ζωή τότε ήταν πιο δύσκολη, αλλά ο κόσμος ήταν πιο κοντά.",
+   "who": "katerina"
+  },
+  {
+   "part": "Gelecek bölüm"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek bölümde Selanik'te sıcak bir yaz var. Dört arkadaş hafta sonu planı yapıyor: Stelios Olimpos'a çıkmak istiyor, Emre ise daha dün Yukarı Şehir'in merdivenlerinde yorulmuş. Bir de hava durumu var.",
+   "who": "ada"
+  },
+  {
+   "lang": "tr",
+   "say": "Ben Emre'nin tarafındayım. Zirve beklesin.",
+   "who": "mert"
+  },
+  {
+   "lang": "tr",
+   "say": "Gelecek zamanı ve hava durumunu konuşacağız. Görüşmek üzere.",
+   "who": "ada"
+  },
+  {
+   "part": "Tekrar köşesi"
+  },
+  {
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "lang": "el",
+   "say": "Γεννήθηκα το χίλια εννιακόσια εξήντα τρία.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Κάθε πρωί περπατούσαμε μία ώρα.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Το καλοκαίρι ζούσαμε έξω.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Την ώρα που περνούσαμε το ποτάμι, ο Λευτέρης έπεσε στο νερό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "el",
+   "say": "Αυτό μου λείπει.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "echo": 1.8
+  },
+  {
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ]
+}

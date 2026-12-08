@@ -1,0 +1,691 @@
+{
+ "id": "b1.b1-03.tr",
+ "kind": "chapter",
+ "lang": "tr",
+ "title": {
+  "tr": "B1 · 3: Atina'da ocak indirimleri: bir palto, iki mağaza ve bir değişim",
+  "en": "B1 · 3: January sales in Athens: a coat, two shops and an exchange"
+ },
+ "curriculum": "oknos-b1",
+ "stage": "b1-03",
+ "version": 1,
+ "written": "2026-12-08",
+ "date": null,
+ "rendered": "2026-12-09T00:44:48",
+ "seconds": 828.5,
+ "script": "77c9c03b1c3a",
+ "parts": [
+  {
+   "t": 3.0,
+   "title": "Açılış"
+  },
+  {
+   "t": 27.2,
+   "title": "Hoş geldin"
+  },
+  {
+   "t": 52.29,
+   "title": "Sahne"
+  },
+  {
+   "t": 212.75,
+   "title": "Hoşuma giden palto"
+  },
+  {
+   "t": 284.01,
+   "title": "Daha, en ve ne kadar... o kadar"
+  },
+  {
+   "t": 384.5,
+   "title": "Çünkü ve rağmen"
+  },
+  {
+   "t": 459.85,
+   "title": "Sıra sende"
+  },
+  {
+   "t": 545.2,
+   "title": "Renk ve çoğul oyunu"
+  },
+  {
+   "t": 583.73,
+   "title": "Sahne yeniden"
+  },
+  {
+   "t": 619.74,
+   "title": "Köşe: renklerin adları"
+  },
+  {
+   "t": 683.12,
+   "title": "Yunanca dinle"
+  },
+  {
+   "t": 752.89,
+   "title": "Gelecek bölüm"
+  },
+  {
+   "t": 780.12,
+   "title": "Tekrar köşesi"
+  }
+ ],
+ "lines": [
+  {
+   "t": 3.0,
+   "lang": "el",
+   "say": "Το μπλε δεν μου πάει καθόλου. Δοκιμάζω το βυσσινί… Λοιπόν; Πώς μου πάει;",
+   "who": "selin"
+  },
+  {
+   "t": 10.47,
+   "lang": "el",
+   "say": "Το χρώμα σου πάει πολύ, αλλά το παλτό δεν σου κάνει: είναι στενό.",
+   "who": "fotis"
+  },
+  {
+   "t": 14.61,
+   "lang": "tr",
+   "say": "Mert, ikisi de aynı paltodan söz ediyor ama iki ayrı fiil var: πάει ve κάνει. Biri «yakışıyor», öteki «bana oluyor». Hangisi ne?",
+   "who": "ada"
+  },
+  {
+   "t": 27.2,
+   "lang": "tr",
+   "say": "Merhaba, ben Ada. Bugün Atina'da ocak indirimlerindeyiz: bir palto, iki mağaza ve bir de değişim hikâyesi.",
+   "who": "ada"
+  },
+  {
+   "t": 35.07,
+   "lang": "tr",
+   "say": "Ben Mert. İndirim görünce önce cüzdanıma bakarım, sonra pişman olurum.",
+   "who": "mert"
+  },
+  {
+   "t": 40.28,
+   "lang": "tr",
+   "say": "O zaman doğru yerdesin. Bugün bir şeyi denemeyi, beden ve fiyat sormayı, ürünleri karşılaştırmayı ve bir şeyi neye rağmen aldığını söylemeyi öğreneceksin.",
+   "who": "ada"
+  },
+  {
+   "t": 52.29,
+   "lang": "el",
+   "say": "Φώτη, κοίτα! Εκπτώσεις παντού! Μ' αρέσουν πολύ τα ψώνια τον Ιανουάριο!",
+   "who": "selin"
+  },
+  {
+   "t": 59.67,
+   "lang": "el",
+   "say": "Εμένα μ' αρέσουν οι χαμηλές τιμές, όχι τα ψώνια. Σήμερα ψάχνουμε μόνο παλτό.",
+   "who": "fotis"
+  },
+  {
+   "t": 67.92,
+   "lang": "el",
+   "say": "Καλημέρα σας! Μπορώ να σας βοηθήσω;",
+   "who": "politria"
+  },
+  {
+   "t": 72.09,
+   "lang": "el",
+   "say": "Καλημέρα. Μπορώ να δοκιμάσω το βυσσινί παλτό;",
+   "who": "selin"
+  },
+  {
+   "t": 76.3,
+   "lang": "el",
+   "say": "Βέβαια. Τι νούμερο φοράτε;",
+   "who": "politria"
+  },
+  {
+   "t": 79.46,
+   "lang": "el",
+   "say": "Συνήθως τριάντα οκτώ.",
+   "who": "selin"
+  },
+  {
+   "t": 81.36,
+   "lang": "el",
+   "say": "Σε βυσσινί έχω μόνο τριάντα έξι.",
+   "who": "politria"
+  },
+  {
+   "t": 83.97,
+   "lang": "el",
+   "say": "Δοκιμάζω το βυσσινί… Λοιπόν; Πώς μου πάει;",
+   "who": "selin"
+  },
+  {
+   "t": 90.04,
+   "lang": "el",
+   "say": "Το χρώμα σου πάει πολύ, αλλά το παλτό δεν σου κάνει: είναι στενό.",
+   "who": "fotis"
+  },
+  {
+   "t": 93.88,
+   "lang": "el",
+   "say": "Λίγο στενό είναι. Πόσο κάνει;",
+   "who": "selin"
+  },
+  {
+   "t": 97.17,
+   "lang": "el",
+   "say": "Από εκατόν πενήντα, τώρα ενενήντα ευρώ. Έχει έκπτωση σαράντα τοις εκατό.",
+   "who": "politria"
+  },
+  {
+   "t": 104.24,
+   "lang": "el",
+   "say": "Ενενήντα ευρώ! Παρά την έκπτωση, είναι ακριβό.",
+   "who": "fotis"
+  },
+  {
+   "t": 108.94,
+   "lang": "el",
+   "say": "Η ποιότητα όμως είναι καλύτερη. Το ύφασμα είναι πιο ζεστό και πιο ελαφρύ.",
+   "who": "politria"
+  },
+  {
+   "t": 116.12,
+   "lang": "el",
+   "say": "Εδώ οι τιμές είναι πιο λογικές. Αυτό εδώ το παλτό κάνει μόνο πενήντα πέντε ευρώ.",
+   "who": "fotis"
+  },
+  {
+   "t": 122.87,
+   "lang": "el",
+   "say": "Επειδή είναι το πιο άσχημο παλτό του μαγαζιού!",
+   "who": "selin"
+  },
+  {
+   "t": 125.75,
+   "lang": "el",
+   "say": "Όσο πιο φαρδύ, τόσο καλύτερα: φοράω από κάτω δύο πουλόβερ και δεν ανάβω καλοριφέρ.",
+   "who": "fotis"
+  },
+  {
+   "t": 131.96,
+   "lang": "el",
+   "say": "Τι τσιγκούνικο σχέδιο! Πάω πίσω και παίρνω το τριάντα έξι.",
+   "who": "selin"
+  },
+  {
+   "t": 137.9,
+   "lang": "el",
+   "say": "Παρόλο που είναι στενό;",
+   "who": "fotis"
+  },
+  {
+   "t": 139.58,
+   "lang": "el",
+   "say": "Ναι! Παρά την τιμή και παρά την γκρίνια σου.",
+   "who": "selin"
+  },
+  {
+   "t": 143.5,
+   "lang": "el",
+   "say": "Καλημέρα σας. Χθες πήρα αυτό το παλτό. Θα ήθελα να το αλλάξω. Μου είναι στενό: με πουλόβερ δεν μου κάνει.",
+   "who": "selin"
+  },
+  {
+   "t": 154.66,
+   "lang": "el",
+   "say": "Σήμερα στο τριάντα οκτώ έχω και θαλασσί.",
+   "who": "politria"
+  },
+  {
+   "t": 157.43,
+   "lang": "el",
+   "say": "Τι ωραίο χρώμα! Αυτό μου κάνει! Μου πάει;",
+   "who": "selin"
+  },
+  {
+   "t": 162.44,
+   "lang": "el",
+   "say": "Σας πάει πάρα πολύ. Και πιο φτηνό: ογδόντα ευρώ. Σας δίνω πίσω δέκα ευρώ στο ταμείο.",
+   "who": "politria"
+  },
+  {
+   "t": 172.91,
+   "lang": "tr",
+   "say": "Selin vişne rengi paltoyu deniyor, rengi çok yakışıyor ama dar. Fotis indirime rağmen pahalı buluyor, karşı mağazada bol bir palto deniyor. Sonunda Selin dar olana rağmen vişne rengini alıyor, ertesi gün de deniz mavisiyle değiştiriyor. Şimdi üç kilit cümle yavaşça. Sen de söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 192.21,
+   "lang": "el",
+   "say": "Μπορώ να δοκιμάσω το βυσσινί παλτό;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 199.75,
+   "lang": "el",
+   "say": "Τι νούμερο φοράτε;",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 205.2,
+   "lang": "el",
+   "say": "Θα ήθελα να το αλλάξω.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 212.75,
+   "lang": "tr",
+   "say": "Açılıştaki soruya dönelim. Μου αρέσει tam olarak «hoşuma gidiyor» demek. Palto özne, beğenen kişi ise fiilin önündeki küçük zamir. Mert, «ben bu paltoyu beğeniyorum» nasıl olur?",
+   "who": "ada"
+  },
+  {
+   "t": 227.26,
+   "lang": "tr",
+   "say": "Kolay: με αρέσει το παλτό.",
+   "who": "mert"
+  },
+  {
+   "t": 229.53,
+   "lang": "tr",
+   "say": "«Seviyorum» diye düşündüğün için kendini özne yaptın. Oysa özne palto. Doğrusu μου αρέσει το παλτό. Şeyler çoğulsa fiil de çoğul olur.",
+   "who": "ada"
+  },
+  {
+   "t": 239.87,
+   "lang": "el",
+   "say": "Μου αρέσει το παλτό. Μου αρέσουν τα παπούτσια. Στη Σελίν της αρέσει το βυσσινί.",
+   "who": "katerina"
+  },
+  {
+   "t": 259.29,
+   "lang": "tr",
+   "say": "Aynı kalıpla iki fiil daha var. Πάει, renk ya da model sana yakışıyor. Κάνει, beden sana oluyor. Fotis'in cümlesinde ikisi de var: rengi yakışıyor ama beden olmuyor. Fiyat sorarken de aynı fiil: πόσο κάνει.",
+   "who": "ada"
+  },
+  {
+   "t": 276.68,
+   "lang": "el",
+   "say": "Το μπλε δεν μου πάει καθόλου. Αυτό μου κάνει! Πόσο κάνει;",
+   "who": "katerina"
+  },
+  {
+   "t": 284.01,
+   "lang": "tr",
+   "say": "İkinci nokta karşılaştırma. «Daha» için sıfatın önüne πιο koyarsın. «-den» için από. Mert, ikinci mağazadaki palto birinciden daha ucuz. Nasıl dersin?",
+   "who": "ada"
+  },
+  {
+   "t": 298.71,
+   "lang": "el",
+   "say": "Είναι πιο φτηνό από το βυσσινί.",
+   "who": "mert"
+  },
+  {
+   "t": 301.13,
+   "lang": "tr",
+   "say": "Evet. Peki satıcı kalite için ne diyor? «Daha iyi.»",
+   "who": "ada"
+  },
+  {
+   "t": 306.53,
+   "lang": "tr",
+   "say": "Πιο καλύτερη, değil mi?",
+   "who": "mert"
+  },
+  {
+   "t": 308.4,
+   "lang": "tr",
+   "say": "Bu çok sık yapılan hata. Καλός'un kendi tek kelimelik biçimi var: καλύτερος. Ya πιο καλός dersin ya καλύτερος, ikisini birlikte asla.",
+   "who": "ada"
+  },
+  {
+   "t": 322.44,
+   "lang": "el",
+   "say": "Η ποιότητα είναι καλύτερη. Το ύφασμα είναι πιο ζεστό και πιο ελαφρύ. Αυτό είναι το πιο άσχημο παλτό του μαγαζιού.",
+   "who": "katerina"
+  },
+  {
+   "t": 349.82,
+   "lang": "tr",
+   "say": "Bir de Fotis'in planı: ne kadar bol olursa o kadar iyi. Όσο ve τόσο, ikisinde de bir karşılaştırma var ve ikisi hiç değişmez.",
+   "who": "ada"
+  },
+  {
+   "t": 361.55,
+   "lang": "el",
+   "say": "Όσο πιο φαρδύ, τόσο καλύτερα. Όσο πιο πολύ ψάχνεις, τόσο καλύτερα ψωνίζεις.",
+   "who": "katerina"
+  },
+  {
+   "t": 384.5,
+   "lang": "tr",
+   "say": "Üçüncü nokta sebep ve zıtlık. Çünkü için επειδή ya da γιατί. Selin'in en güzel örneği: επειδή είναι το πιο άσχημο παλτό. «Madem» için αφού. «-e rağmen» için isimden önce παρά ve -i hâli, fiilli cümleden önce αν και ya da παρόλο που.",
+   "who": "ada"
+  },
+  {
+   "t": 409.12,
+   "lang": "tr",
+   "say": "Ben şöyle derdim: αν και είναι ακριβό, αλλά το παίρνω. Türkçede «pahalı olsa da ama alıyorum» deriz ya.",
+   "who": "mert"
+  },
+  {
+   "t": 415.34,
+   "lang": "tr",
+   "say": "Türkçede de «ama» fazla, Yunancada da. Αν και kendi başına zıtlığı getirir, αλλά eklemezsin. Doğrusu αν και είναι ακριβό, το παίρνω.",
+   "who": "ada"
+  },
+  {
+   "t": 428.12,
+   "lang": "el",
+   "say": "Αν και είναι ακριβό, το παίρνω. Παρά την έκπτωση, είναι ακριβό. Παρόλο που είναι στενό, το παίρνω. Αφού κάνει κρύο τώρα!",
+   "who": "katerina"
+  },
+  {
+   "t": 459.85,
+   "lang": "tr",
+   "say": "Sıra sende. Yunancayı yüksek sesle söyle. Birinci: «Bu ayakkabılar hoşuma gidiyor.»",
+   "who": "ada"
+  },
+  {
+   "t": 471.91,
+   "lang": "tr",
+   "say": "Μου αρέσει αυτά τα παπούτσια.",
+   "who": "mert"
+  },
+  {
+   "t": 473.94,
+   "lang": "tr",
+   "say": "Ayakkabı çoğul, o yüzden fiil de çoğul olacak. Bir daha dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 478.75,
+   "lang": "el",
+   "say": "Μου αρέσουν αυτά τα παπούτσια.",
+   "who": "katerina"
+  },
+  {
+   "t": 484.61,
+   "lang": "tr",
+   "say": "İkinci: «Vişne rengi paltoyu deneyebilir miyim?»",
+   "who": "ada"
+  },
+  {
+   "t": 492.77,
+   "lang": "el",
+   "say": "Μπορώ να δοκιμάσω το βυσσινί παλτό;",
+   "who": "mert"
+  },
+  {
+   "t": 495.18,
+   "lang": "el",
+   "say": "Μπορώ να δοκιμάσω το βυσσινί παλτό;",
+   "who": "katerina"
+  },
+  {
+   "t": 501.18,
+   "lang": "tr",
+   "say": "Üçüncü: «Bana olmuyor, dar.»",
+   "who": "ada"
+  },
+  {
+   "t": 508.15,
+   "lang": "el",
+   "say": "Δεν μου κάνει: είναι στενό.",
+   "who": "katerina"
+  },
+  {
+   "t": 514.68,
+   "lang": "tr",
+   "say": "Dördüncü: «İndirime rağmen pahalı.»",
+   "who": "ada"
+  },
+  {
+   "t": 522.41,
+   "lang": "el",
+   "say": "Παρά την έκπτωση, είναι ακριβό.",
+   "who": "katerina"
+  },
+  {
+   "t": 529.4,
+   "lang": "tr",
+   "say": "Beşinci: «Ne kadar bol olursa o kadar iyi.»",
+   "who": "ada"
+  },
+  {
+   "t": 537.42,
+   "lang": "el",
+   "say": "Όσο πιο φαρδύ, τόσο καλύτερα.",
+   "who": "katerina"
+  },
+  {
+   "t": 545.2,
+   "lang": "tr",
+   "say": "Küçük bir oyun. Katerina tekil söylüyor, Mert çoğulunu buluyor. Renk adlarına dikkat. Sen ondan önce davran.",
+   "who": "ada"
+  },
+  {
+   "t": 552.7,
+   "lang": "el",
+   "say": "το μπλε παλτό",
+   "who": "katerina"
+  },
+  {
+   "t": 557.8,
+   "lang": "el",
+   "say": "τα μπλε παλτά",
+   "who": "mert"
+  },
+  {
+   "t": 559.11,
+   "lang": "el",
+   "say": "το καφέ παπούτσι",
+   "who": "katerina"
+  },
+  {
+   "t": 564.51,
+   "lang": "el",
+   "say": "τα καφέ παπούτσια",
+   "who": "mert"
+  },
+  {
+   "t": 566.0,
+   "lang": "el",
+   "say": "ο τσιγκούνης",
+   "who": "katerina"
+  },
+  {
+   "t": 571.32,
+   "lang": "el",
+   "say": "οι τσιγκούνηδες",
+   "who": "mert"
+  },
+  {
+   "t": 573.0,
+   "lang": "tr",
+   "say": "Üçü de doğru. Μπλε ve καφέ hiç değişmez, τσιγκούνης ise araya bir delta alır.",
+   "who": "ada"
+  },
+  {
+   "t": 583.73,
+   "lang": "tr",
+   "say": "Açılış sahnesini bir daha dinle. Bu sefer πάει ile κάνει ayrımını ve fiyat sorusunu duy.",
+   "who": "ada"
+  },
+  {
+   "t": 591.76,
+   "lang": "el",
+   "say": "Το μπλε δεν μου πάει καθόλου. Δοκιμάζω το βυσσινί… Λοιπόν; Πώς μου πάει;",
+   "who": "selin"
+  },
+  {
+   "t": 599.24,
+   "lang": "el",
+   "say": "Το χρώμα σου πάει πολύ, αλλά το παλτό δεν σου κάνει: είναι στενό.",
+   "who": "fotis"
+  },
+  {
+   "t": 603.08,
+   "lang": "el",
+   "say": "Λίγο στενό είναι. Πόσο κάνει;",
+   "who": "selin"
+  },
+  {
+   "t": 606.37,
+   "lang": "el",
+   "say": "Από εκατόν πενήντα, τώρα ενενήντα ευρώ. Έχει έκπτωση σαράντα τοις εκατό.",
+   "who": "politria"
+  },
+  {
+   "t": 613.43,
+   "lang": "el",
+   "say": "Ενενήντα ευρώ! Παρά την έκπτωση, είναι ακριβό.",
+   "who": "fotis"
+  },
+  {
+   "t": 619.74,
+   "lang": "tr",
+   "say": "Köşemizde renkler var. Bazı renk adları bir şeyin adından geliyor. Βυσσινί, vişne rengi, βύσσινο yani vişneden. Θαλασσί, deniz mavisi, θάλασσα yani denizden.",
+   "who": "ada"
+  },
+  {
+   "t": 634.67,
+   "lang": "tr",
+   "say": "Bunlar isme uyuyor mu?",
+   "who": "mert"
+  },
+  {
+   "t": 636.5,
+   "lang": "tr",
+   "say": "Uyuyor: μια βυσσινιά φούστα. Ama konuşmada çoğu zaman nötr biçim hiç değişmeden kalıyor, o da doğru. Yabancı kökenli μπλε, μωβ ve καφέ ise hiçbir zaman değişmiyor.",
+   "who": "ada"
+  },
+  {
+   "t": 652.63,
+   "lang": "tr",
+   "say": "Yani kahverengi ayakkabılar için sadece καφέ diyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 657.08,
+   "lang": "el",
+   "say": "Τα καφέ παπούτσια. Το μπλε παλτό. Τα μπλε παπούτσια.",
+   "who": "katerina",
+   "speed": 0.85
+  },
+  {
+   "t": 683.12,
+   "lang": "tr",
+   "say": "Şimdi iki dakika yalnız Yunanca. Katerina alışverişi bir hikâye gibi anlatacak. Anlamadığın yerde takılma, sadece dinle.",
+   "who": "ada"
+  },
+  {
+   "t": 692.38,
+   "lang": "el",
+   "say": "Η Σελίν και ο Φώτης είναι συγκάτοικοι στην Αθήνα. Τον Ιανουάριο υπάρχουν εκπτώσεις παντού. Σήμερα ψάχνουν ένα παλτό. Στη Σελίν αρέσουν πολύ τα ψώνια, ενώ ο Φώτης είναι τσιγκούνης και κοιτάζει μόνο τις τιμές.",
+   "who": "katerina"
+  },
+  {
+   "t": 708.14,
+   "lang": "el",
+   "say": "Στο πρώτο μαγαζί η Σελίν δοκιμάζει ένα βυσσινί παλτό. Το χρώμα της πάει πολύ, αλλά το παλτό είναι στενό. Κάνει ενενήντα ευρώ και ο Φώτης λέει ότι είναι ακριβό. Στο απέναντι μαγαζί ο Φώτης δοκιμάζει ένα πιο φτηνό παλτό, αλλά είναι πολύ φαρδύ και πολύ μακρύ.",
+   "who": "katerina"
+  },
+  {
+   "t": 729.61,
+   "lang": "el",
+   "say": "Η Σελίν πάει πίσω στο πρώτο μαγαζί και παίρνει το τριάντα έξι, παρόλο που είναι στενό. Την άλλη μέρα όμως δεν της κάνει με πουλόβερ και πάει πάλι στο μαγαζί. Εκεί βρίσκει ένα θαλασσί παλτό, νούμερο τριάντα οκτώ. Της πάει πολύ, είναι πιο φτηνό και η πωλήτρια της δίνει πίσω δέκα ευρώ.",
+   "who": "katerina"
+  },
+  {
+   "t": 752.89,
+   "lang": "tr",
+   "say": "Gelecek bölümde Selanik'teyiz. Selin yeni gelmiş bir öğrenci ve belediyeden bir belge alması gerekiyor. Bir büfenin önünde yol soruyor: ışıkta nereye dönecek, hangi otobüse binecek?",
+   "who": "ada"
+  },
+  {
+   "t": 766.27,
+   "lang": "tr",
+   "say": "Ben haritaya bakarken bile kayboluyorum.",
+   "who": "mert"
+  },
+  {
+   "t": 768.73,
+   "lang": "tr",
+   "say": "O zaman dinlemeye devam. Ödevin de hazır: bu hafta aldığın bir şeyi, rengini, fiyatını ve neye rağmen aldığını Yunanca söyle. Görüşmek üzere!",
+   "who": "ada"
+  },
+  {
+   "t": 780.12,
+   "lang": "tr",
+   "say": "Son olarak kısa bir tekrar. Katerina'nın arkasından söyle.",
+   "who": "ada"
+  },
+  {
+   "t": 784.98,
+   "lang": "el",
+   "say": "Μου αρέσουν τα παπούτσια.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 791.64,
+   "lang": "el",
+   "say": "Το χρώμα σου πάει πολύ.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 797.89,
+   "lang": "el",
+   "say": "Δεν μου κάνει: είναι στενό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 806.57,
+   "lang": "el",
+   "say": "Είναι πιο φτηνό από το βυσσινί.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 814.43,
+   "lang": "el",
+   "say": "Παρά την έκπτωση, είναι ακριβό.",
+   "who": "katerina",
+   "speed": 0.8
+  },
+  {
+   "t": 823.78,
+   "lang": "tr",
+   "say": "Kolay gelsin!",
+   "who": "ada"
+  }
+ ],
+ "cast": {
+  "selin": {
+   "name": "Σελίν",
+   "voice": "Kore"
+  },
+  "fotis": {
+   "name": "Φώτης",
+   "voice": "Iapetus"
+  },
+  "ada": {
+   "name": "Ada",
+   "voice": "Sulafat"
+  },
+  "mert": {
+   "name": "Mert",
+   "voice": "Umbriel"
+  },
+  "politria": {
+   "name": "Πωλήτρια",
+   "voice": "Pulcherrima"
+  },
+  "katerina": {
+   "name": "Κατερίνα",
+   "voice": "Gacrux"
+  }
+ },
+ "sounds": true
+}
