@@ -28,6 +28,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Changed
 
+- **Pictures for the new courses:** Oknos B1, Oknos B2 and the extra pack now have word pictures (53, 55 and 118; only words that can be drawn, abstract words are left without) and one scene per chapter on its dialogue (29, the history chapters included), in the house style with natural hair colours. They were made with an image model through Codex and reviewed by Claude Code, hands and arms included. The people of these scenes are in `docs/brand/CHARACTERS.md`. θεά (goddess) has no picture: pictures are found by the word without accents, and it would have replaced θέα (view) in the book.
 - **Shipped podcast episodes for the new courses:** Oknos B1 and Oknos B2 (13 episodes each) and the book's three history chapters now come with a podcast episode in Turkish (29 episodes, 12–16 minutes each, Google Chirp 3 HD, `content/open-podcasts/`). `scripts/ship_podcasts.py` ships the B1 and B2 courses' chapter episodes too.
 - **Shipped clips for the new content:** the Oknos B1, B2 and extra packs and the B2 level test now come with recorded Greek (7,828 clips, Google Chirp 3 HD, `content/open-voice/`), so they no longer fall back to the browser's voice.
 

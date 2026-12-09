@@ -151,7 +151,12 @@
               "tr": "Teşekkürler. Önce bir de karşıya gidiyoruz.",
               "en": "Thank you. We're going across the street first."
             }
-          ]
+          ],
+          "picture": "scene-b1-03-palto.webp",
+          "picture_alt": {
+            "tr": "İndirimdeki mağazada Selin aynanın önünde dar gelen bordo bir palto deniyor; Fotis kollarını kavuşturmuş bakıyor, satıcı mavi bir palto uzatıyor.",
+            "en": "In a shop during the sales, Selin tries on a tight burgundy coat in front of the mirror; Fotis watches with his arms folded and the shop assistant holds out a blue coat."
+          }
         },
         {
           "type": "prose",

@@ -109,7 +109,12 @@
               "tr": "İki peynirli börek yedim bile!",
               "en": "I've already had two cheese pies!"
             }
-          ]
+          ],
+          "picture": "scene-b1-12-marathonios.webp",
+          "picture_alt": {
+            "tr": "Maratondan sonra kafede: Manolis tiropita yiyor, Emre yorgun bacaklarını uzatıyor, Fotini kahvesini kaldırıyor. Masanın altında su şişeleri dolu bir kasa var.",
+            "en": "At the café after the marathon: Manolis eats a cheese pie, Emre stretches his tired legs and Fotini raises her coffee. A crate of water bottles sits under the table."
+          }
         },
         {
           "type": "prose",

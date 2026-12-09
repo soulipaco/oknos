@@ -97,7 +97,12 @@
               "tr": "Bir avro yirmi sent. Dikkat edin: beş numara, on beş değil!",
               "en": "One euro twenty. And careful: the five, not the fifteen!"
             }
-          ]
+          ],
+          "picture": "scene-b1-04-periptero.webp",
+          "picture_alt": {
+            "tr": "Sabah bir büfede: büfeci Selin'e iki otobüs bileti veriyor ve yolu gösteriyor. Sokağın ilerisinde trafik ışığı ve otobüs durağı var.",
+            "en": "Morning at a kiosk: the kiosk owner hands Selin two bus tickets and points the way. Further down the street are a traffic light and a bus stop."
+          }
         },
         {
           "type": "prose",

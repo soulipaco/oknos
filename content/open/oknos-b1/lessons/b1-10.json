@@ -103,7 +103,12 @@
               "tr": "Bugün yirmi dakika bisikleti dene. Antrenmandan sonra su iç, yarın da dinlen.",
               "en": "Today try the bike for twenty minutes. Have some water after the session, and rest tomorrow."
             }
-          ]
+          ],
+          "picture": "scene-b1-10-gymnastirio.webp",
+          "picture_alt": {
+            "tr": "Spor salonunda Andreas kondisyon bisikleti çeviriyor; antrenör Stella ona bir şişe su uzatıyor.",
+            "en": "At the gym Andreas pedals an exercise bike while his trainer Stella holds out a bottle of water."
+          }
         },
         {
           "type": "prose",

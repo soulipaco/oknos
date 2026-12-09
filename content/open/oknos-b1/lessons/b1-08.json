@@ -139,7 +139,12 @@
               "tr": "Güzel. Ben dağ evini arayıp dört yatak ayırtırım. Bir şey değişirse size mesaj atarım.",
               "en": "Good. I'll phone the refuge and book four beds. If anything changes, I'll send you a message."
             }
-          ]
+          ],
+          "picture": "scene-b1-08-mpalkoni.webp",
+          "picture_alt": {
+            "tr": "Yaz akşamı bir balkonda Stelios uzaktaki dağı gösteriyor; Fotini telefonundan hava durumuna bakıyor, Emre kararsız görünüyor.",
+            "en": "On a balcony on a summer evening, Stelios points at the mountain in the distance; Fotini checks the forecast on her phone and Emre looks doubtful."
+          }
         },
         {
           "type": "prose",

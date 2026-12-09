@@ -121,7 +121,12 @@
               "tr": "Beni ikna ettiniz. Tatile gelmiş olsam da zarar vermek istemem.",
               "en": "You've convinced me. Although I came on holiday, I don't want to do any harm."
             }
-          ]
+          ],
+          "picture": "scene-b2-06-folia.webp",
+          "picture_alt": {
+            "tr": "Kumsalda Nikos kaplumbağa yuvasının çevresine dördüncü sopayı çakıyor, Fotini şeridi tutuyor. Elinde şemsiyesiyle tatilci Sofia merakla yaklaşıyor.",
+            "en": "On the beach Nikos puts the fourth stick round a turtle nest while Fotini holds the tape. Sofia, a holidaymaker with a beach umbrella, comes over curiously."
+          }
         },
         {
           "type": "prose",

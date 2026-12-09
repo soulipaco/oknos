@@ -127,7 +127,12 @@
               "tr": "Elbette. Öğrenci belgesi ve anne babanızın vergi dökümü gerekecek. Gerekli belgelerin listesini size bugün göndereceğim.",
               "en": "Of course. You'll need a certificate of studies and your parents' tax statement. I'll send you the list of documents today."
             }
-          ]
+          ],
+          "picture": "scene-b2-04-tilefono.webp",
+          "picture_alt": {
+            "tr": "Küçük bir öğrenci odasında Maria telefonla üniversitenin yurt ofisini arıyor, endişeli görünüyor. Masada bir belge dosyası ve kitap var.",
+            "en": "In a small student room Maria phones the university housing office, looking worried. A folder of documents and a book lie on the desk."
+          }
         },
         {
           "type": "prose",
