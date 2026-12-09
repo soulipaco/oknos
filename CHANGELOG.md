@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-09
+
+The courses release. After the Oknos book come two new courses, Oknos B1 and Oknos B2, each with its level test, and the book gets extra A1–A2 practice and three short history chapters. All of it comes with recorded Greek, a podcast episode per chapter and pictures. Around it: agent runs at about half the cost, what your agents cost in Settings, OpenCode as a fifth agent, and fixes for phones.
+
 ### Added
 
 - **Extra A1–A2 practice for the Oknos book** (`content/open/oknos-book-extra`, CC BY-SA 4.0):
@@ -20,6 +24,9 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 - **Level tests for Oknos B1 and Oknos B2:** a new B2 level test (`exams/level-b2.json`: the B2 exam's five parts at about half length, 39 scored questions) with three forms in `content/open/level-tests/` (drafted by Sonnet, solved blind and reviewed by Opus, `review/b2-form-*.md`), and the B1 test now also closes the Oknos B1 course at b1-13 (a level blueprint may name its stage per course, `after_stages`). The Exam screen's road shows the tests of the active course, and at a course's end its test is the next step.
 - **B2 as a level and Ελληνομάθεια B2 as an exam** (`exams/b2-keg.json`): five units of 20 points, 13 tasks, pass with 12 of 20 in every unit. The split of the speaking points (4/8/8) is not published, so it is marked as an estimate. What B2 adds over B1 is written `beyond_b1` and counts like B1's `beyond_a2`. A blueprint unit may now be `grammar` (B2's use of language). The Exam screen, readiness, the plan and the official papers count B2 only for a learner who aims at it (`target_exam: b2-keg`) or studies its course; everyone else keeps A2 + history and B1 side by side.
 - **A new task type, `odd_word`:** find the extra word. Each line has one word too many, and the learner taps it; it is scored per line, and when the same word stands twice in a line, either one counts. This is B2's use-of-language task.
+- **Pictures for the new courses:** Oknos B1, Oknos B2 and the extra pack now have word pictures (53, 55 and 118; only words that can be drawn, abstract words are left without) and one scene per chapter on its dialogue (29, the history chapters included), in the house style with natural hair colours. They were made with an image model through Codex and reviewed by Claude Code, hands and arms included. The people of these scenes are in `docs/brand/CHARACTERS.md`. θεά (goddess) has no picture: pictures are found by the word without accents, and it would have replaced θέα (view) in the book.
+- **Shipped podcast episodes for the new courses:** Oknos B1 and Oknos B2 (13 episodes each) and the book's three history chapters now come with a podcast episode in Turkish (29 episodes, 12–16 minutes each, Google Chirp 3 HD, `content/open-podcasts/`). `scripts/ship_podcasts.py` ships the B1 and B2 courses' chapter episodes too.
+- **Shipped clips for the new content:** the Oknos B1, B2 and extra packs and the B2 level test now come with recorded Greek (7,828 clips, Google Chirp 3 HD, `content/open-voice/`), so they no longer fall back to the browser's voice.
 
 - **What your agents cost** (Settings → This computer, `oknos usage`, `GET /api/usage`): every agent run (scheduled, from the Coach screen, offered in the chat) and every chat turn leaves one line in `learner/usage.jsonl`: when, what, which agent and model, seconds, tokens in, out and cached, the cost and the quota meter before and after. Claude Code's dollars are its own figure at API prices (on Pro or Max nothing is billed per token), Codex's our estimate from its tokens, Copilot's its AI credits; the voice chat's own count is read in. The view sums it this week, over 30 days and per day on average, by kind of work, by agent and model, week by week and day by day. The runs already on disk are added from their logs once; those logged as plain text before 2 December get a cost estimated from their minutes, and say so. Nothing leaves the computer.
 - `docs/AGENT-PLANS.md`: what a free (and the cheapest) plan of Claude Code, Codex, Antigravity and GitHub Copilot can do for Oknos, from the measured runs and the vendors' own pages, and which work could run with no agent at all.
@@ -27,10 +34,6 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 - `oknos podcast material next`: which personal episode is due tomorrow (a daily one Monday to Friday, the weekly one on Saturday, a missed weekly one on Sunday), decided by the app from the profile and the weekday instead of by the agent.
 
 ### Changed
-
-- **Pictures for the new courses:** Oknos B1, Oknos B2 and the extra pack now have word pictures (53, 55 and 118; only words that can be drawn, abstract words are left without) and one scene per chapter on its dialogue (29, the history chapters included), in the house style with natural hair colours. They were made with an image model through Codex and reviewed by Claude Code, hands and arms included. The people of these scenes are in `docs/brand/CHARACTERS.md`. θεά (goddess) has no picture: pictures are found by the word without accents, and it would have replaced θέα (view) in the book.
-- **Shipped podcast episodes for the new courses:** Oknos B1 and Oknos B2 (13 episodes each) and the book's three history chapters now come with a podcast episode in Turkish (29 episodes, 12–16 minutes each, Google Chirp 3 HD, `content/open-podcasts/`). `scripts/ship_podcasts.py` ships the B1 and B2 courses' chapter episodes too.
-- **Shipped clips for the new content:** the Oknos B1, B2 and extra packs and the B2 level test now come with recorded Greek (7,828 clips, Google Chirp 3 HD, `content/open-voice/`), so they no longer fall back to the browser's voice.
 
 - **Agent runs cost about half and take about half as long** (`docs/AGENT-PLANS.md`, "What was changed to cut the cost"). The app now does the routine steps around every run, Claude Code's too: it gives the agent `oknos report --for <skill>` (only the sections that skill reads), decides which parts of a daily prep are due and starts no agent when none is, validates with one round of fixes in the same conversation, then reloads, builds the voice, renders a new episode within the free quotas and prunes. Runs get only the tools they use and think at medium effort, and use **Sonnet 5.5 by default** (`runs.model` in Settings → Agents; Haiku 5.5 for the exam-dates check): on the same day's record a daily prep took 1.7 minutes and $0.70 API-equivalent on Sonnet against 31 minutes and $11.88 before, and a blind review ranked its exercises above Opus's and Haiku's. Models are asked for by full name, because Claude Code's aliases still mean Sonnet 5 and Haiku 4.5. The scheduled exam-dates check starts its agent only when an official page changed, or every five weeks. Two switches give the old way back: `runs.app_steps` and `runs.watch_gate`.
 - `AGENTS.md`'s "Current state" (58 KB) moved to `docs/STATE.md`, so agent sessions and runs no longer read it on every turn; `AGENTS.md` keeps a short summary.
@@ -172,6 +175,7 @@ The first versioned release. It gathers what arrived after the repository went p
 - Exam mode (phase 5): the exam blueprints, readiness per unit against each exam's real pass rule, coverage, and timed mock exams.
 - Progression (phase 5b): a curriculum the learner moves through, and screens to see and choose what to practise.
 
-[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/soulipaco/oknos/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/soulipaco/oknos/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/soulipaco/oknos/releases/tag/v0.5.0

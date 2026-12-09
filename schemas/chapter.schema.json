@@ -478,7 +478,8 @@
       "enum": [
         "A1",
         "A2",
-        "B1"
+        "B1",
+        "B2"
       ],
       "title": "Level",
       "type": "string"

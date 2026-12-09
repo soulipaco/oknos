@@ -26,7 +26,7 @@ uv run pytest                 # run the tests
 
 **The full state of what is built is in `docs/STATE.md`** (58 KB): read the part you need there, and write what you build or change there, not here. In short:
 
-- **Version 0.6.0** (semver since 2026-12-03; `CHANGELOG.md`, `docs/DEVELOPING.md` "Making a release"). Phases 1–5, 5b, 5c, 5d, 7, 9 (pictures), 10 (the voice) and 11 (podcasts) are built; phase 6 (the friend test) is deferred by the maintainer.
+- **Version 0.7.0** (semver since 2026-12-03; `CHANGELOG.md`, `docs/DEVELOPING.md` "Making a release"). Phases 1–5, 5b, 5c, 5d, 7, 9 (pictures), 10 (the voice) and 11 (podcasts) are built; phase 6 (the friend test) is deferred by the maintainer.
 - **Stack:** uv, FastAPI and SQLite (`learner/oknos.db`), a no-build front end in `web/` (the "Defter" design system, `docs/brand/README.md`), UI in English and Turkish.
 - **The learner's path:** the Oknos book (`content/open/oknos-book/`, 26 chapters, CC BY-SA 4.0, the default course `curricula/oknos-book.json`) and the shorter open course; read a chapter, then practise (SM-2 reviews, a daily session); tap any Greek word for its meaning; pictures, shipped voice clips, podcasts and films.
 - **Exams:** Ελληνομάθεια B1 and A2 + history side by side (`exams/`), readiness per unit, level tests, timed mocks, the official papers module.

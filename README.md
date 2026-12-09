@@ -28,7 +28,7 @@
 
 **Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and the coding agent you already use (Claude Code, Codex, GitHub Copilot, OpenCode or Antigravity) installs it, runs it and **coaches you from inside the app**.
 
-<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.6.0</a></p>
+<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.7.0</a></p>
 
 > **Türkçe:** Uygulama Türkçe ve İngilizce. Bu sayfayı Türkçe okumak için ajanına "README'yi Türkçeye çevir" demen yeterli.
 
@@ -112,7 +112,7 @@ Prices are from the vendors' own pages on 2026-12-06; what fits a plan is our es
 
 You don't need an AI to use Oknos. Nothing in the daily study calls one, and you can set it up yourself in about five minutes:
 
-1. **Get the code.** On this page, click the green **Code** button → **Download ZIP** (about 150 MB: the recorded voice and podcasts are inside), and unzip it into a normal folder, for example your Documents (not a OneDrive or iCloud folder). Or take a fixed version from [Releases](https://github.com/soulipaco/oknos/releases). With git you can run `git clone https://github.com/soulipaco/oknos` instead.
+1. **Get the code.** On this page, click the green **Code** button → **Download ZIP** (about 340 MB: the recorded voice and podcasts are inside), and unzip it into a normal folder, for example your Documents (not a OneDrive or iCloud folder). Or take a fixed version from [Releases](https://github.com/soulipaco/oknos/releases). With git you can run `git clone https://github.com/soulipaco/oknos` instead.
 2. **Install uv**, a free tool that brings Python and everything else the app needs. You only do this once, and it needs no admin rights. Run the line for your system in a terminal (on Windows, PowerShell from the Start menu; on a Mac, Terminal):
    - Windows: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
    - macOS or Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
@@ -126,7 +126,7 @@ You don't need an AI to use Oknos. Nothing in the daily study calls one, and you
    The first start downloads what the app needs and takes a minute or two. Then the app opens in your browser at `http://127.0.0.1:8642`. You can choose English or Türkçe in Settings.
 4. **Optional: a desktop icon.** Run `uv run oknos shortcut` and from then on double-click **Oknos** on your desktop. `uv run oknos stop` stops the app. `uv run oknos health` checks the install and says which version you have.
 
-**What you get on your own:** the whole app. That means the 26-lesson book with its recorded Greek voice, the daily practice and its reviews, the pictures, tap-a-word meanings, the 26 podcast episodes, the films, practice in the exam formats, the "would you pass today?" screen, your Progress and the Settings.
+**What you get on your own:** the whole app. That means the 26-lesson book and the Oknos B1 and B2 courses with their recorded Greek voice, the daily practice and its reviews, the pictures, tap-a-word meanings, the 55 podcast episodes, the films, practice in the exam formats, the "would you pass today?" screen, your Progress and the Settings.
 
 **What needs an agent:** the coaching and the chat. Without one, nothing makes new exercises around your mistakes, marks the writing and speaking you hand in (they are kept until something does), makes a plan or a mock exam, turns your class or a letter into practice, or checks the exam dates. You can add an agent at any time; it reads where you are and carries on from there.
 
@@ -161,7 +161,7 @@ Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most
 
 <table>
   <tr>
-    <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-book-dark.webp"><img src="docs/img/app-book-light.webp" alt="The Oknos book: 26 lessons from the first letter to B1, the current one with its progress ring and its words with pictures."></picture></td>
+    <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-book-dark.webp"><img src="docs/img/app-book-light.webp" alt="The Oknos book: its lessons from the first letter to B1, a picker to switch to the Oknos B1 or B2 course, and the current lesson with its progress ring, its buttons to read, practise or listen, and its words with pictures."></picture></td>
     <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-scene-dark.webp"><img src="docs/img/app-scene-light.webp" alt="An exam-format task: a painted scene at a bakery, and Greek sentences to mark true or false."></picture></td>
     <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-films-dark.webp"><img src="docs/img/app-films-light.webp" alt="The films page: two short painted films of the Oknos myth, Oknos and the donkey, and The dream."></picture></td>
   </tr>
@@ -183,8 +183,9 @@ Screens from a demo learner with the open content only, made by [`scripts/readme
 </picture>
 
 - **The Oknos book**, an open course in 26 stages: reading Greek, 24 lessons and a bridge to B1. Each starts with a chapter to read, and its practice opens after it. A new word is shown and explained before it is ever tested. A shorter course of 12 chapters, with a story running through it, is there too and adds its words and scenes to the book's lessons.
-- **Pictures and a voice.** More than a thousand pictures for words, drawn for Oknos, and painted scenes of the story. Every Greek text of both books comes with a natural recorded voice, so it sounds right from the first day with no setup. With your own key for a voice service (Azure, Google, Gemini, ElevenLabs or OpenAI) the agent can voice everything else too, in the voices you like best.
-- **Podcast lessons** to listen to on the go: one for each of the book's 26 chapters ships with the app, in Greek with explanations in Turkish, and your agent can make more, including a short daily review of your own words.
+- **Then Oknos B1 and Oknos B2**, two more courses of 13 chapters each, for when the book is done, each closed by its own level test; and extra A1–A2 practice with three short history chapters inside the book. Switch between the courses on the Book screen whenever you like.
+- **Pictures and a voice.** More than a thousand pictures for words, drawn for Oknos, and painted scenes of the story. Every Greek text of every course comes with a natural recorded voice, so it sounds right from the first day with no setup. With your own key for a voice service (Azure, Google, Gemini, ElevenLabs or OpenAI) the agent can voice everything else too, in the voices you like best.
+- **Podcast lessons** to listen to on the go: one for each chapter of the courses (55) ships with the app, in Greek with explanations in Turkish, and your agent can make more, including a short daily review of your own words.
 - **The exam, from the first lesson**: its task formats in the practice, level tests, mocks and an honest "would you pass today?" ([Exam preparation](#exam-preparation)).
 - **Your own material**, if you have it. Import a coursebook you own, a word list or handouts, and they become your course. They stay private, on your computer.
 - **On your phone too**, if you want: through your own private network (Tailscale), never the open internet. See [docs/HOSTING.md](docs/HOSTING.md).
@@ -220,16 +221,17 @@ The Coach screen lists the rest: podcasts, exam dates, importing your own book.
   <img src="docs/img/a-day-light.svg" alt="A day with Oknos: 1. Read the chapter. 2. Today's session. 3. Tap any word. 4. Once a week, write or speak. 5. The donkey (your agent) marks your writing and prepares tomorrow.">
 </picture>
 
-## New in 0.6.0
+## New in 0.7.0
 
-The exam release: the next step, the level tests, the answers after each part, the A2 + history practice and the official papers above. Also:
+The courses release:
 
-- **Keys from the app.** Paste and test your voice-service keys in Settings → Keys, instead of editing a file.
-- **Four agents.** GitHub Copilot joins Claude Code, Codex and Antigravity for the chat and the coach's runs.
-- **Docker**, for a home server, a NAS or a Raspberry Pi: one file, one command ([docs/DOCKER.md](docs/DOCKER.md)).
-- **Safer by default.** The app answers only by its own names and refuses other sites' pages, so a web page cannot reach it (DNS rebinding included).
+- **Two new courses, Oknos B1 and Oknos B2**, 13 chapters each, that follow the book, with a level test at the end of each. Switch between the courses on the Book screen.
+- **More for the book:** extra A1–A2 practice in 20 lessons and three short history chapters for the A2 + history exam.
+- **All of it voiced and drawn:** recorded Greek for every text, a podcast episode for every chapter and pictures for words and scenes.
+- **Agent runs at about half the cost**, what your agents cost in Settings, and OpenCode as a fifth agent on free models.
+- **Better on phones:** no stuck highlight after a tap.
 
-[All the changes](CHANGELOG.md), and what came in 0.5.0, the first release.
+[All the changes](CHANGELOG.md), and what came in 0.6.0 (the exam release) and 0.5.0, the first release.
 
 ## Why "Oknos"?
 
@@ -322,7 +324,7 @@ One Claude Code session coordinates, often steered from the maintainer's phone; 
 - **The agent acts only when you tap.** The chat only reads; what it suggests is a button. A Coach-screen run writes only in your learner folder: Claude Code by its allowed tools, Codex by its own sandbox, GitHub Copilot by its permission rules (it is paid by AI credits, and each run is capped), OpenCode by its rules for that run only (on a free model it may stop at a limit OpenCode does not publish). Antigravity runs are experimental: its own modes did not keep a run in its folder when tested, so Oknos fences it with deny rules and fails a run that changed anything else in the repository, but it cannot stop a new file outside it, and one real run took 7% of a week's Gemini quota.
 - **Local only:** no accounts, no tracking, no cloud. A voice service, if you choose one, is sent the Greek text to read and nothing about you.
 
-Status: early, version 0.6.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
+Status: early, version 0.7.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
 
 ## The stack
 
