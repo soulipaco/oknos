@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Fixed
+
+- **No more windows flashing during a scheduled prep.** On Windows, every ffmpeg call of a podcast or voice render opened a console window for a moment, because a scheduled run has no window of its own to lend it; ffmpeg and `claude --version` now start hidden.
+
 ## [0.7.0] - 2026-12-09
 
 The courses release. After the Oknos book come two new courses, Oknos B1 and Oknos B2, each with its level test, and the book gets extra A1–A2 practice and three short history chapters. All of it comes with recorded Greek, a podcast episode per chapter and pictures. Around it: agent runs at about half the cost, what your agents cost in Settings, OpenCode as a fifth agent, and fixes for phones.

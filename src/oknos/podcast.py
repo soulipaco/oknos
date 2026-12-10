@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -445,8 +446,14 @@ def ffmpeg() -> str:
     return exe
 
 
+# On Windows a console program started from a windowless process (a scheduled run's pythonw) opens a
+# console window of its own: without this, every ffmpeg call of a render flashed one on the screen.
+_NO_WINDOW = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+
+
 def _run(args: list[str]) -> None:
-    r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       creationflags=_NO_WINDOW)
     if r.returncode != 0:
         raise PodcastError(f"ffmpeg failed: {r.stderr.strip()[-400:]}")
 

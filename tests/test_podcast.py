@@ -4,6 +4,7 @@ import base64
 import io
 import json
 import math
+import os
 import shutil
 import struct
 import wave
@@ -922,3 +923,20 @@ def test_greek_inside_turkish_goes_to_the_next_service_that_can_say_it():
     assert podcast._cast_path([plain, Actor()], {}, {}, mixed)
     assert not podcast._cast_path([plain, Actor()], {}, {}, simple)
     assert not podcast._cast_path([plain], {}, {}, mixed)
+
+
+def test_ffmpeg_opens_no_console_window(monkeypatch):
+    """A scheduled run is a windowless pythonw: every ffmpeg call it made flashed a console window on Windows."""
+    import subprocess
+
+    from oknos import podcast
+
+    seen = {}
+
+    def fake_run(args, **kwargs):
+        seen.update(kwargs)
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(podcast.subprocess, "run", fake_run)
+    podcast._run(["ffmpeg", "-version"])
+    assert seen.get("creationflags") == (subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)

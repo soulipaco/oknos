@@ -147,7 +147,8 @@ def claude_version(exe: str) -> tuple[int, ...] | None:
     """Claude Code's version as numbers (2, 1, 233), from `claude --version`; None if it cannot be read."""
     if exe not in _claude_version:
         try:
-            out = subprocess.run([exe, "--version"], capture_output=True, text=True, timeout=20).stdout
+            out = subprocess.run([exe, "--version"], capture_output=True, text=True, timeout=20,
+                                 creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0).stdout
             m = re.search(r"(\d+)\.(\d+)\.(\d+)", out or "")
             _claude_version[exe] = tuple(int(x) for x in m.groups()) if m else None
         except (OSError, subprocess.SubprocessError):

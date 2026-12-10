@@ -276,7 +276,8 @@ def to_mp3(wav: bytes, bitrate: str = "48k") -> bytes:
         src, out = Path(tmp) / "in.wav", Path(tmp) / "out.mp3"
         src.write_bytes(wav)
         done = subprocess.run([exe, "-v", "error", "-y", "-i", str(src), "-ac", "1", "-c:a", "libmp3lame",
-                               "-b:a", bitrate, str(out)], capture_output=True, timeout=120)
+                               "-b:a", bitrate, str(out)], capture_output=True, timeout=120,
+                              creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
         if done.returncode != 0 or not out.is_file():
             raise Refused("ffmpeg could not make an mp3 of the clip")
         return out.read_bytes()
