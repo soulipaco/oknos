@@ -2828,80 +2828,189 @@ async function roundEnd() {
 }
 
 async function renderWords() {
-  // Every word as a card with its picture; search, filters, and practise the ones you pick.
-  closePopover();
+  // My words (2026-12-12, the redesign's §4): one search, All / Learning / Learned / New, the rest under Filters;
+  // a row per word with its speaker; a row opens its details; "Practise 5" takes the first five shown, and
+  // "Select words" picks an exact set.
+  resetScreens();
   let data;
   try { data = await api("/api/words"); } catch { return showError(); }
-  const f = { q: "", status: "all", pics: false, stage: "", upcoming: false, shown: 60 };
+  const cur = data.current ?? -1;
+  const f = { q: "", tab: "all", stage: "", pics: false, later: false, shown: 60 };
   const selected = new Set();
-  const grid = h("section", { class: "wd-grid", "aria-label": t("nav_words") });
-  const count = h("p", { class: "small muted" });
-  const more = h("button", { class: "link-button", type: "button", onclick: () => { f.shown += 120; paint(); } }, t("w_more"));
-  const barText = h("span", {});
-  const bar = h("div", { class: "wd-bar", hidden: true }, barText,
-    h("button", { class: "primary", type: "button", onclick: () => startSession("practice", [...selected]) }, t("pr_start")));
-  const fold = (x) => x.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const open = data.words.filter(w => w.open);
-  // learned: secure or known, over every word (the same number as Progress and the home strip)
-  const learned = data.words.filter(w => w.status === "secure" || w.status === "known").length;
-  const learning = data.words.filter(w => w.status === "learning").length;
-  const withPic = data.words.filter(w => w.picture).length;
+  let selecting = false, filtersOpen = false;
+  const isLearned = (w) => w.status === "secure" || w.status === "known";
+  const TABS = { all: () => true, learning: (w) => w.status === "learning", learned: isLearned, new: (w) => w.status === "new" };
+  // the current lesson first, learning before new before learned inside a lesson, then the lessons before it
+  // (the latest first), then words of no lesson, and the later lessons last (when shown)
+  const lessonRank = (o) => o === null || o === undefined ? 5000 : o === cur ? 0 : o < cur ? 1 + (cur - o) : 2000 + o;
+  const STATUS_RANK = { learning: 0, new: 1, secure: 2, known: 3 };
+  const words = data.words.slice().sort((a, b) => lessonRank(a.stage_order) - lessonRank(b.stage_order)
+    || STATUS_RANK[a.status] - STATUS_RANK[b.status] || a.el.localeCompare(b.el, "el"));
+  const byKey = new Map(words.map(w => [w.key, w]));
+  const stageTitle = (id) => { const st = data.stages.find(x => x.id === id); return st ? tr(st.title) : id; };
 
-  function updateBar() {
-    bar.hidden = selected.size === 0;
-    barText.textContent = t("wd_bar", { n: selected.size });
+  const list = h("ul", { class: "wd-list", "aria-label": t("nav_words") });
+  const count = h("p", { class: "small muted wd-count", role: "status" });
+  const tabs = h("div", { class: "segmented wd-tabs", role: "group", "aria-label": t("wd_show") });
+  const practiseBtn = h("button", { class: "primary", type: "button" });
+  const selBar = h("div", { class: "wd-selbar", hidden: true });
+  const more = h("button", { class: "secondary wd-more", type: "button", onclick: () => { f.shown += 120; paint(true); } }, t("w_more"));
+  const echo = h("div", { class: "wd-echo" });
+  const filterBtn = h("button", { class: "secondary wd-filter-btn", type: "button", "aria-expanded": "false", "aria-controls": "wd-filters",
+    onclick: () => { filtersOpen = !filtersOpen; paintFilters(); if (filtersOpen) filterPanel.querySelector("select, input")?.focus(); } });
+  const filterPanel = h("div", { class: "wd-filter-panel inset", id: "wd-filters", hidden: true });
+  const selectBtn = h("button", { class: "tile-link wd-select-btn", type: "button", "aria-pressed": "false",
+    onclick: () => { selecting = !selecting; if (!selecting) selected.clear(); paint(); } });
+
+  const scoped = () => {  // every filter but the tab
+    const q = foldText(f.q.trim());
+    return words.filter(w => (f.later || w.open) && (!f.pics || w.picture) && (!f.stage || w.stage === f.stage)
+      && (!q || foldText(w.el).includes(q) || foldText(w.meaning).includes(q)));
+  };
+  const nFilters = () => (f.stage ? 1 : 0) + (f.pics ? 1 : 0) + (f.later ? 1 : 0);
+
+  function stateLabel(w) {
+    if (!w.open) return h("span", { class: "wd-state" }, icon("lock"), t("w_locked"));
+    if (isLearned(w)) return h("span", { class: "wd-state st-learned" }, icon("check"), t("vb_st_learned"));
+    return h("span", { class: `wd-state st-${w.status}` }, t(w.status === "learning" ? "vb_st_learning" : "vb_st_new"));
   }
 
-  function card(w) {
-    const box = h("input", { type: "checkbox", class: "wd-check", "aria-label": t("wd_select", { word: w.el }), disabled: !w.open,
-      onchange: (e) => { if (e.target.checked) selected.add(w.key); else selected.delete(w.key); updateBar(); } });
-    box.checked = selected.has(w.key);
-    const visual = w.picture
-      ? h("img", { src: w.picture, alt: w.meaning || "", width: "200", height: "200", loading: "lazy" })
-      : h("span", { class: "wd-plain", lang: "el" }, w.el.replace(/^(ο|η|το|οι|τα|ο\/η) /, ""));
-    const state = w.open ? t(STATUS_KEYS[w.status] || w.status) : t("w_locked");
-    return h("article", { class: `wd-card st-${w.open ? w.status : "locked"}` },
-      h("div", { class: "wd-visual" }, visual, box),
-      h("div", { class: "wd-body" },
-        h("div", { class: "wd-row" }, h("strong", { lang: "el" }, w.el), speakButton(w.say || w.el, true)),
-        h("span", { class: "small muted wd-meaning" }, meaningText(w.meaning, w.meaning_lang)),
-        h("span", { class: "wd-state" }, w.open ? null : icon("lock"), state)));
+  function row(w) {
+    const detail = h("div", { class: "wd-detail", hidden: true, id: `wd-d-${w.key.replace(/[^\w-]/g, "_")}` });
+    const opener = h("button", { type: "button", class: "wd-open", "aria-expanded": "false", "aria-controls": detail.id,
+      onclick: () => toggleDetail(w, opener, detail) },
+      h("span", { class: "wd-el", lang: "el" }, w.el),
+      h("span", { class: "wd-meaning small muted" }, meaningText(w.meaning, w.meaning_lang)),
+      stateLabel(w));
+    const box = selecting ? h("input", { type: "checkbox", class: "wd-check", disabled: !w.open, "aria-label": t("wd_select", { word: w.el }),
+      onchange: (e) => { if (e.target.checked) selected.add(w.key); else selected.delete(w.key); paintBar(); } }) : null;
+    if (box) box.checked = selected.has(w.key);
+    const speaker = speakButton(w.say || w.el);
+    speaker.classList.add("wd-speak");
+    speaker.setAttribute("aria-label", `${t("listen")}: ${w.el}`);
+    return h("li", { class: `wd-item${w.open ? "" : " locked"}` },
+      h("div", { class: "wd-line" }, box,
+        // an empty slot keeps the columns in line on a wide screen; a phone drops it
+        w.picture ? h("img", { class: "wd-thumb", src: w.picture, alt: "", width: "44", height: "44", loading: "lazy" }) : h("span", { class: "wd-thumb empty", "aria-hidden": "true" }),
+        opener, speaker),
+      detail);
   }
 
-  function paint() {
-    const q = fold(f.q.trim());
-    const rows = data.words.filter(w => (f.upcoming || w.open)
-      && (f.status === "all" || w.status === f.status || (f.status === "secure" && w.status === "known"))
-      && (!f.pics || w.picture)
-      && (!f.stage || w.stage === f.stage)
-      && (!q || fold(w.el).includes(q) || fold(w.meaning || "").includes(q)));
-    count.textContent = t("w_count", { n: rows.length, total: data.words.length });
-    grid.replaceChildren(...rows.slice(0, f.shown).map(card));
-    more.hidden = rows.length <= f.shown;
+  async function toggleDetail(w, opener, detail) {
+    const open = opener.getAttribute("aria-expanded") !== "true";
+    opener.setAttribute("aria-expanded", String(open));
+    detail.hidden = !open;
+    if (!open || detail.dataset.loaded) return;
+    fill(detail, h("p", { class: "small muted" }, t("loading")));
+    let d;
+    try { d = await api(`/api/word?key=${encodeURIComponent(w.key)}`); } catch {
+      fill(detail, h("p", { class: "small bad-text" }, t("error"), " ",
+        h("button", { class: "link-button", type: "button", onclick: () => { delete detail.dataset.loaded; opener.setAttribute("aria-expanded", "false"); toggleDetail(w, opener, detail); } }, t("wd_retry"))));
+      return;
+    }
+    detail.dataset.loaded = "1";
+    const other = state.lang === "tr" ? d.en : d.tr;
+    const ex = d.example;
+    fill(detail, 
+      d.picture ? h("img", { class: "wd-detail-pic", src: d.picture, alt: "", width: "120", height: "120" }) : null,
+      h("div", { class: "wd-detail-text" },
+        h("p", {}, meaningText(d.meaning, d.meaning_lang), other && other !== d.meaning ? h("span", { class: "muted" }, ` · ${other}`) : null),
+        ex ? h("div", { class: "example" }, speakButton(ex.el, true),
+          h("div", {}, greekText(ex.el, { tag: "p", cls: "el" }), tr(ex) ? h("p", { class: "translation" }, tr(ex)) : null)) : null,
+        h("p", { class: "small muted wd-detail-foot" },
+          d.stage ? navLink("lesson", [icon("book"), tr(d.stage.title)], d.stage.id, "tile-link") : null,
+          w.open ? h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("practice", [w.key]) }, t("wd_practise_one")) : null)));
   }
 
-  const chip = (label, on, onclick) => h("button", { type: "button", class: "choice", "aria-pressed": String(on), onclick }, label);
-  const filters = h("div", { class: "choice-row" });
+  function paintBar() {
+    selBar.hidden = !selecting;
+    if (!selecting) return;
+    const visible = new Set(scoped().filter(TABS[f.tab]).map(w => w.key));
+    const hidden = [...selected].filter(k => !visible.has(k));
+    fill(selBar, 
+      h("span", {}, t("wd_selected", { n: selected.size })),
+      hidden.length ? h("button", { class: "link-button", type: "button", onclick: showSelected }, t("wd_hidden_sel", { n: hidden.length })) : null,
+      selected.size ? h("button", { class: "link-button", type: "button", onclick: () => { selected.clear(); paint(); } }, t("wd_clear_sel")) : null);
+    paintPractise();
+  }
+
+  function showSelected() {
+    // the selection may sit under other filters: show exactly the selected words
+    f.q = ""; f.tab = "all"; f.stage = ""; f.pics = false; f.later = [...selected].some(k => !byKey.get(k)?.open);
+    app.querySelector(".wd-search input").value = "";
+    paint();
+  }
+
+  function paintPractise() {
+    const shownOpen = scoped().filter(TABS[f.tab]).filter(w => w.open);
+    const keys = selecting ? [...selected] : shownOpen.slice(0, 5).map(w => w.key);
+    fill(practiseBtn, selecting ? t("wd_bar", { n: keys.length }) : t("wd_practise_n", { n: keys.length }), icon("arrow"));
+    practiseBtn.disabled = !keys.length;
+    practiseBtn.hidden = !selecting && !keys.length;
+    practiseBtn.onclick = () => startSession("practice", keys);
+  }
+
   function paintFilters() {
-    filters.replaceChildren(
-      ...["all", "new", "learning", "secure"].map(v => chip(v === "all" ? t("w_all") : t(STATUS_KEYS[v]), f.status === v, () => { f.status = v; f.shown = 60; paintFilters(); paint(); })),
-      chip(t("wd_pics"), f.pics, () => { f.pics = !f.pics; f.shown = 60; paintFilters(); paint(); }));
+    filterBtn.setAttribute("aria-expanded", String(filtersOpen));
+    fill(filterBtn, icon("lines"), t("wd_filters"), nFilters() ? h("span", { class: "wd-badge" }, String(nFilters())) : null);
+    filterPanel.hidden = !filtersOpen;
+    const chip = (label, clear) => h("button", { type: "button", class: "choice wd-chip", "aria-label": t("wd_remove_filter", { f: label }),
+      onclick: () => { clear(); paint(); } }, label, h("span", { "aria-hidden": "true" }, " ×"));
+    fill(echo, ...(filtersOpen ? [] : [
+      f.stage ? chip(stageTitle(f.stage), () => { f.stage = ""; }) : null,
+      f.pics ? chip(t("wd_pics"), () => { f.pics = false; }) : null,
+      f.later ? chip(t("wd_later"), () => { f.later = false; }) : null].filter(Boolean)));
   }
-  paintFilters();
+
+  function paint(keepFocus = false) {
+    syncPanel();
+    const inScope = scoped();
+    const rows = inScope.filter(TABS[f.tab]);
+    fill(tabs, ...Object.keys(TABS).map(k => h("button", { type: "button", "aria-pressed": String(f.tab === k),
+      onclick: () => { f.tab = k; f.shown = 60; paint(); tabs.querySelector("[aria-pressed=true]")?.focus(); } },
+      t(`wd_tab_${k}`), h("span", { class: "wd-tab-n" }, intl(inScope.filter(TABS[k]).length)))));
+    count.textContent = t(rows.length === 1 ? "wd_count_one" : "wd_count", { n: intl(rows.length) });
+    const shown = rows.slice(0, f.shown);
+    if (rows.length) fill(list, ...shown.map(row));
+    else fill(list, h("li", { class: "wd-none" }, h("p", {}, t("wd_none")),
+      nFilters() || f.q || f.tab !== "all" ? h("button", { class: "secondary", type: "button", onclick: () => {
+        f.q = ""; f.tab = "all"; f.stage = ""; f.pics = false; f.later = false;
+        app.querySelector(".wd-search input").value = "";
+        paint();
+      } }, t("wd_clear_filters")) : null));
+    more.hidden = rows.length <= f.shown;
+    selectBtn.setAttribute("aria-pressed", String(selecting));
+    selectBtn.textContent = selecting ? t("wd_select_done") : t("wd_select_words");
+    if (keepFocus) list.children[f.shown - 120]?.querySelector(".wd-open")?.focus({ preventScroll: true });  // the first new row
+    paintFilters();
+    paintBar();
+    paintPractise();
+  }
+
+  filterPanel.append(
+    data.stages.length ? h("label", { class: "wd-field" }, h("span", { class: "small" }, t("pr_stage")),
+      h("select", { class: "stage-select", onchange: (e) => { f.stage = e.target.value; f.shown = 60; paint(); } },
+        h("option", { value: "" }, t("w_every_stage")), data.stages.map(st => h("option", { value: st.id }, tr(st.title))))) : null,
+    h("label", { class: "wd-toggle" }, h("input", { type: "checkbox", onchange: (e) => { f.pics = e.target.checked; f.shown = 60; paint(); } }), t("wd_pics")),
+    h("label", { class: "wd-toggle" }, h("input", { type: "checkbox", onchange: (e) => { f.later = e.target.checked; f.shown = 60; paint(); } }), t("w_upcoming")),
+    h("button", { class: "secondary small-btn", type: "button", onclick: () => { filtersOpen = false; paintFilters(); filterBtn.focus(); } }, t("wd_filters_done")));
+  filterPanel.addEventListener("keydown", (e) => { if (e.key === "Escape") { filtersOpen = false; paintFilters(); filterBtn.focus(); } });
+  // the filter panel's controls follow the state when a chip clears one
+  function syncPanel() {
+    const sel = filterPanel.querySelector("select");
+    if (sel) sel.value = f.stage;
+    const [pics, later] = filterPanel.querySelectorAll("input[type=checkbox]");
+    if (pics) { pics.checked = f.pics; later.checked = f.later; }
+  }
   const search = h("label", { class: "wd-search" }, icon("search"),
-    h("input", { type: "search", placeholder: t("w_search"), "aria-label": t("w_search"), oninput: (e) => { f.q = e.target.value; f.shown = 60; paint(); } }));
-  const stageSel = data.stages.length ? h("select", { class: "stage-select", "aria-label": t("pr_stage"), onchange: (e) => { f.stage = e.target.value; paint(); } },
-    h("option", { value: "" }, t("w_every_stage")), data.stages.map(st => h("option", { value: st.id }, tr(st.title)))) : null;
-  const upcoming = h("label", { class: "small muted convert" }, h("input", { type: "checkbox", onchange: (e) => { f.upcoming = e.target.checked; paint(); } }), t("w_upcoming"));
-  const counter = (n, label, frac) => h("div", { class: "wd-counter" }, ropeRing(frac, "", 40), h("span", {}, h("strong", {}, n.toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB")), h("br"), h("span", { class: "small muted" }, label)));
-  const total = Math.max(1, open.length);
+    h("input", { type: "search", placeholder: t("wd_search"), "aria-label": t("wd_search"), oninput: (e) => { f.q = e.target.value; f.shown = 60; paint(); } }));
   fill(app, ...appBar("words"),
-    h("section", { class: "wd-head" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("nav_words")), h("h1", {}, t("wd_title", { n: data.words.length.toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB"), p: withPic }))),
-      h("div", { class: "wd-counters" }, counter(learned, t("wd_learned"), learned / total), counter(learning, t("wd_learning"), learning / total),
-        counter(open.filter(w => w.status === "new").length, t("wd_unseen"), 0))),
-    h("section", { class: "wd-filters", "aria-label": t("wd_find") }, search, filters, stageSel, upcoming),
-    count, grid, more, bar);
+    h("section", { class: "pr-head pr-head-row" },
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_words"))), selectBtn),
+    h("section", { class: "wd-tools", "aria-label": t("wd_find") },
+      h("div", { class: "wd-searchrow" }, search, filterBtn), filterPanel, echo, tabs,
+      h("div", { class: "wd-countrow" }, count, practiseBtn)),
+    selBar, list, more);
   paint();
 }
 

@@ -892,6 +892,18 @@ def create_app() -> FastAPI:
         finally:
             conn.close()
 
+    @app.get("/api/word")
+    def get_word(key: str):
+        """One word's details for the Words screen (its keys hold a slash, so it is a query parameter)."""
+        conn = db.open_db()
+        try:
+            out = session.word_detail(conn, app.state.catalog, _lang(read_profile()), key)
+        finally:
+            conn.close()
+        if out is None:
+            raise HTTPException(404, "no such word")
+        return out
+
     @app.get("/api/verbs")
     def get_verbs():
         lang = _lang(read_profile())

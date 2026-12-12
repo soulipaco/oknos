@@ -209,3 +209,30 @@ def test_the_verb_list_gives_a_paradigm_per_tense(learner, client):
                 assert r["status"] in ("learned", "learning", "new", "reference", "locked")
                 assert (r["status"] == "locked") == (not r["open"])
                 assert not r["keys"] or r["open"]  # only open cards are ever practised
+
+
+# ---------- milestone 4: Words ----------
+
+def test_a_word_opens_with_both_meanings_and_its_lesson(learner, client):
+    words = client.get("/api/words").json()
+    assert "current" in words
+    w = next(x for x in words["words"] if x["stage"])
+    d = client.get("/api/word", params={"key": w["key"]}).json()
+    assert d["el"] == w["el"] and d["stage"]["id"] == w["stage"] and d["status"] == "new"
+    assert d["en"] or d["tr"]
+    assert set(d) >= {"example", "picture", "say", "meaning"}
+    assert client.get("/api/word", params={"key": "nope/x"}).status_code == 404
+    form = next(k for k, (p, i) in __import__("oknos.packs", fromlist=["x"]).load_all().items.items()
+                if type(i).__name__ == "FormItem")
+    assert client.get("/api/word", params={"key": form}).status_code == 404  # a verb form is not a word
+
+
+def test_a_word_example_is_one_the_content_has(open_book, client):
+    from oknos import packs
+
+    cat = packs.load_all()
+    key = next(k for k, (p, i) in cat.items.items() if type(i).__name__ == "VocabItem" and i.el == "ο/η γιατρός")
+    ex = client.get("/api/word", params={"key": key}).json()["example"]
+    lines = {line["el"] for _, ch in cat.chapters.values() for line in ch.greek_lines()}
+    item = cat.items[key][1]
+    assert ex and (ex["el"] in lines or (item.example and ex["el"] == item.example.el))

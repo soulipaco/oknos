@@ -1186,7 +1186,29 @@ def word_list(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> dict:
                      "status": status_of(states.get(k)), "picture": picture_url(i),
                      "topics": [t for t in i.topics if not t.startswith(("unit:", "stage:"))]})
     rows.sort(key=lambda r: (r["stage_order"] if r["stage_order"] is not None else 999, r["extra"], r["el"]))
-    return {"words": rows, "stages": [{"id": s.id, "title": s.title.model_dump()} for s in stages]}
+    return {"words": rows, "stages": [{"id": s.id, "title": s.title.model_dump()} for s in stages],
+            "current": prog.current if prog else None}
+
+
+def word_detail(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, key: str) -> dict | None:
+    """One word on demand (the Words screen's row, opened): both meanings, its lesson, its state, and an example
+    sentence, its own or the first chapter sentence that uses it (never one made up)."""
+    from oknos import curriculum
+
+    entry = catalog.items.get(key)
+    if entry is None or not isinstance(entry[1], VocabItem):
+        return None
+    item = entry[1]
+    prog = curriculum.progress(conn, catalog)
+    idx = prog.assigned.get(key) if prog else None
+    stage = prog.curriculum.stages[idx] if prog and idx is not None else None
+    learn = learn_part(item, ui_lang, catalog)
+    st = scheduler.all_states(conn).get(key)
+    return {"key": key, "el": item.el, "say": item.say, "en": item.en, "tr": item.tr,
+            "meaning": meaning(item, ui_lang), "meaning_lang": meaning_lang(item, ui_lang), "pos": item.pos,
+            "gender": item.gender, "picture": picture_url(item), "status": status_of(st),
+            "due": st.due_at if st else None, "example": learn["example"],
+            "stage": {"id": stage.id, "title": stage.title.model_dump()} if stage else None}
 
 
 TENSE_ORDER = ["present", "future", "aorist", "imperfect", "subjunctive", "imperative", "perfect"]
