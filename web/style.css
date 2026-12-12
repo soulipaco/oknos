@@ -1035,6 +1035,89 @@ details.bk-group[open] > summary .bk-group-head h2::after { content: " ▴"; }
 .bk-read .icon { width: 16px; height: 16px; }
 .bk-read:hover { border-color: var(--accent); color: var(--accent); }
 
+/* The course navigator, shared by Book and Podcast (2026-12-12): the lesson picked on the left (a phone: on
+   top), every course → level → lesson on the right as native <details>, each row a 44 px button. */
+main:has(.cn-layout) { max-width: 1120px; }
+.cn-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; justify-content: space-between; }
+.cn-head .cn-all { flex: 0 0 auto; }
+.cn-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); gap: 32px; align-items: start; margin-top: 8px; }
+.cn-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px;
+  display: grid; gap: 14px; align-content: start; min-width: 0; position: sticky; top: 16px; }
+.cn-panel-head { display: flex; gap: 14px; align-items: center; }
+.cn-panel-head .ring { flex: 0 0 auto; }
+.cn-panel-names { min-width: 0; }
+.cn-panel-names .eyebrow { margin: 0 0 2px; }
+.cn-panel h2 { margin: 0; font-size: var(--t-xl); line-height: 1.2; }
+.cn-panel h2:focus { outline: none; }
+.cn-panel h2:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--r-xs); }
+.cn-panel p { margin: 0; line-height: 1.55; }
+.cn-panel .word-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 520px; }
+.cn-panel .nw img, .cn-panel .nw-plain { background: var(--paper); }
+.cn-rope { display: grid; gap: 4px; }
+.cn-rope-line { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; align-items: baseline; }
+.cn-read { display: inline-flex; gap: 4px; align-items: center; font-weight: 600; color: var(--good); }
+.cn-read .icon { width: 15px; height: 15px; }
+.cn-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cn-note { border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--paper); padding: 10px 12px;
+  display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+.cn-note.ready { border-color: var(--accent); background: var(--accent-soft); }
+.cn-listen { display: flex; gap: 12px; align-items: center; min-height: 52px; padding: 10px 0 0; border-top: 1px solid var(--line);
+  color: var(--accent); text-decoration: none; }
+.cn-listen > .icon { flex: 0 0 auto; }
+.cn-listen > .icon:last-child { margin-left: auto; }
+.cn-listen-text { display: grid; gap: 2px; min-width: 0; }
+.cn-listen-title { font-weight: 600; }
+.cn-listen:hover .cn-listen-title { text-decoration: underline; text-underline-offset: 3px; }
+.cn-more { margin-top: -8px; }
+.cn-more a { display: inline-flex; align-items: center; min-height: 44px; }
+.cn-panel :is(.primary, .secondary), .cn-head .secondary { min-height: 44px; }
+
+.cn-tree { min-width: 0; }
+.cn-tree-head { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.cn-tree-head h2 { margin: 0; font-size: var(--t-lg); }
+.cn-tree-head h2:focus { outline: none; }
+.cn-collapse { min-height: 44px; color: var(--accent); text-decoration: none; font-weight: 600; }
+.cn-collapse:hover { text-decoration: underline; }
+.cn-back { margin: 6px 0 10px; min-height: 44px; }
+.cn-courses { border-top: 1px solid var(--line-strong); }
+.cn-course { border-bottom: 1px solid var(--line-strong); }
+.cn-tree summary { list-style: none; cursor: pointer; color: var(--ink); display: flex; gap: 10px; align-items: center; min-height: 44px; border-radius: var(--r-sm); }
+.cn-tree summary::-webkit-details-marker { display: none; }
+.cn-tree summary:hover { background: var(--tint); }
+.cn-tree summary:focus-visible, .cn-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cn-tree summary > .icon { flex: 0 0 auto; width: 18px; height: 18px; color: var(--accent); transform: rotate(-90deg); transition: transform .15s; }
+.cn-tree details[open] > summary > .icon { transform: none; }
+@media (prefers-reduced-motion: reduce) { .cn-tree summary > .icon { transition: none; } }
+.cn-course > summary { padding: 10px 4px; }
+.cn-course-name { display: grid; gap: 1px; min-width: 0; flex: 1; }
+.cn-course-name strong { font-family: var(--font-serif); font-weight: 500; font-size: var(--t-md); }
+.cn-count { flex: 0 0 auto; }
+.cn-course-body { padding: 0 0 10px; }
+.cn-level > summary { padding: 4px 4px 4px 16px; }
+.cn-level-name { flex: 1; font-weight: 600; font-size: var(--t-sm); }
+.cn-lessons { list-style: none; margin: 2px 0 8px; padding: 0; display: grid; gap: 2px; }
+.cn-row { display: flex; gap: 12px; align-items: center; width: 100%; min-height: 52px; padding: 5px 8px 5px 12px; text-align: left;
+  background: none; border: 0; border-left: 3px solid transparent; border-radius: var(--r-sm); color: var(--ink); }
+.cn-row:hover { background: var(--tint); }
+.cn-row[aria-current] { background: var(--accent-soft); border-left-color: var(--accent); }
+.cn-row[aria-current] .cn-row-title { color: var(--accent); }
+.cn-row .ring { flex: 0 0 auto; }
+.cn-row-text { display: grid; gap: 1px; min-width: 0; }
+.cn-row-title { font-weight: 600; font-size: var(--t-sm); line-height: 1.3; }
+.cn-row-sub { font-size: var(--t-xs); color: var(--muted); }
+.cn-row.done .cn-row-sub { color: var(--good); }
+.cn-row.current .cn-row-sub { color: var(--accent); font-weight: 600; }
+.cn-wait, .cn-failed { padding: 6px 16px; }
+.cn-failed { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.cn-failed p { margin: 0; }
+.ch-preview { margin: 0 0 14px; justify-content: flex-start; }
+.ch-preview .icon { flex: 0 0 auto; color: var(--accent); }
+@media (max-width: 900px) {
+  .cn-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .cn-panel { position: static; padding: 16px; }
+  .cn-panel h2 { font-size: var(--t-lg); }
+}
+
 /* Practise */
 .pr-layout { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start; }
 .pr-tiles { flex: 999 1 540px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 12px; }

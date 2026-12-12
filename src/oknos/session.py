@@ -1059,11 +1059,12 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
     return out
 
 
-def stage_pictures(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, per_stage: int = 4) -> dict[str, list[dict]]:
-    """For the Book: a few of each stage's words that have a picture."""
+def stage_pictures(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, per_stage: int = 4,
+                   cur=None) -> dict[str, list[dict]]:
+    """For the Book: a few of each stage's words that have a picture (of the active course, or of `cur`)."""
     from oknos import curriculum
 
-    prog = curriculum.progress(conn, catalog)
+    prog = curriculum.progress(conn, catalog, cur=cur)
     if not prog:
         return {}
     stages = prog.curriculum.stages
@@ -1186,12 +1187,13 @@ def table_say(cell, catalog: Catalog) -> str | None:
     return text if any(len(w) > 1 for w in greek.words(text)) else None
 
 
-def chapter_view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stage_id: str) -> dict | None:
+def chapter_view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stage_id: str, cur=None) -> dict | None:
     """A stage's chapter as the reader shows it: the blocks, with words resolved to their item
-    (Greek, meaning, status), and where the learner is in it."""
+    (Greek, meaning, status), and where the learner is in it. With `cur`, a chapter of that course
+    (the read-only preview of a course the learner is not studying: it writes nothing)."""
     from oknos import curriculum
 
-    prog = curriculum.progress(conn, catalog)
+    prog = curriculum.progress(conn, catalog, cur=cur)
     if prog is None or stage_id not in [s.id for s in prog.curriculum.stages]:
         return None
     ch = catalog.chapter(prog.curriculum.id, stage_id)

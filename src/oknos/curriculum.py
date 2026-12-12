@@ -454,37 +454,74 @@ def progress(conn: sqlite3.Connection, catalog: Catalog, cur: Curriculum | None 
     return Progress(curriculum=cur, current=current, stages=stages, assigned=assigned, pooled=pooled, taught=taught)
 
 
-def summary(conn: sqlite3.Connection, catalog: Catalog) -> dict | None:
-    p = progress(conn, catalog)
+def summary(conn: sqlite3.Connection, catalog: Catalog, cur: Curriculum | None = None) -> dict | None:
+    """The Book screen's view of a course: the active one, or with `cur` any other, read-only (the
+    course navigator, 2026-12-12). Nothing is written either way: record=False."""
+    p = progress(conn, catalog, cur=cur)
     if p is None:
         return None
-    cur = p.stages[p.current]
-    return {"curriculum": p.curriculum.id, "title": p.curriculum.title.model_dump(), "current": cur,
+    here = p.stages[p.current]
+    act = active(catalog)
+    return {"curriculum": p.curriculum.id, "title": p.curriculum.title.model_dump(), "current": here,
+            "active": act is not None and act.id == p.curriculum.id,
             "stages_done": p.current, "stages_total": len(p.stages), "stages": p.stages,
             "secure_days": SECURE_DAYS, "mastery": MASTERY, "next_course": next_course(p, catalog),
             "courses": course_chain(p.curriculum, catalog)}
+
+
+def usable(catalog: Catalog) -> dict[str, Curriculum]:
+    """The curricula a learner can study here: the open ones, and a book's whose pack is loaded."""
+    loaded = {pk.id for pk in catalog.packs}
+    return {k: c for k, c in available(catalog).items() if not c.for_pack or c.for_pack in loaded}
+
+
+def catalogue(catalog: Catalog) -> dict:
+    """Every course a learner can study here, for the Book and Podcast navigator (2026-12-12): each chain
+    of courses linked by `after` in order (the Oknos book, Oknos B1, Oknos B2), a book's chain before a
+    course without a pack (the shorter open course). Read-only: listing a course never makes it active."""
+    found = usable(catalog)
+    act = active(catalog)
+    roots = sorted((c for c in found.values() if c.after not in found),
+                   key=lambda c: (c.for_pack is None, act is None or c.id != act.id, c.id))
+    order: list[Curriculum] = []
+    for root in roots:
+        c: Curriculum | None = root
+        while c is not None and c.id not in {x.id for x in order}:
+            order.append(c)
+            c = next((n for n in sorted(found.values(), key=lambda n: n.id) if n.after == c.id), None)
+    order += [c for c in sorted(found.values(), key=lambda c: c.id) if c not in order]  # an `after` loop
+    out = []
+    for c in order:
+        levels: list[str] = []
+        for s in c.stages:
+            if s.level not in levels:
+                levels.append(s.level)
+        out.append({"id": c.id, "title": c.title.model_dump(), "after": c.after, "levels": levels,
+                    "stages": len(c.stages), "optional": sum(1 for s in c.stages if s.optional),
+                    "active": act is not None and c.id == act.id})
+    return {"active": act.id if act else None, "courses": out}
 
 
 def course_chain(cur: Curriculum, catalog: Catalog) -> list[dict]:
     """The courses linked by `after` around this one (the Oknos book, Oknos B1, Oknos B2), first to last,
     each whose pack is here: the Book screen's course picker, which switches back as well as forward.
     Switching changes only profile.curriculum; answers are per item and reads per curriculum, so none is lost."""
-    loaded = {pk.id for pk in catalog.packs}
-    usable = {k: c for k, c in available(catalog).items() if not c.for_pack or c.for_pack in loaded}
-    usable[cur.id] = cur
+    found = usable(catalog)
+    found[cur.id] = cur
     chain = [cur]
     seen = {cur.id}
-    while chain[0].after in usable and chain[0].after not in seen:
-        chain.insert(0, usable[chain[0].after])
+    act = active(catalog)
+    while chain[0].after in found and chain[0].after not in seen:
+        chain.insert(0, found[chain[0].after])
         seen.add(chain[0].id)
     while True:
-        nxt = next((c for c in sorted(usable.values(), key=lambda c: c.id)
+        nxt = next((c for c in sorted(found.values(), key=lambda c: c.id)
                     if c.after == chain[-1].id and c.id not in seen), None)
         if nxt is None:
             break
         chain.append(nxt)
         seen.add(nxt.id)
-    return [{"id": c.id, "title": c.title.model_dump(), "active": c.id == cur.id} for c in chain]
+    return [{"id": c.id, "title": c.title.model_dump(), "active": act is not None and c.id == act.id} for c in chain]
 
 
 def next_course(p: "Progress", catalog: Catalog) -> dict | None:

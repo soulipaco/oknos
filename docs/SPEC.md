@@ -642,7 +642,10 @@ This is the stable contract between app and agent. The coach writes only files (
 - **The daily session** serves only items of reached stages. New words and forms come from the current stage first, then what is left of earlier stages, then pool extras. Exam tasks, writing and speaking appear only in the stages that hold them. Items placed nowhere never appear in a daily session. A plan of today's that holds cards of a stage not reached is stale: it is closed and today is planned afresh; the answers already given stay.
 - **The alphabet:** `content/open/open-alphabet` has 24 letters, 13 letter pairs and the accent, and 30 syllables, as vocab cards: the sound in Turkish and English, the letter's name, an example word. Letters with the same sound are told apart by their name, so there is never a second right answer.
 - **The learner's own screens:**
-  - the **course map**, and a page per stage (its words with status, forms, tasks, "Practise this lesson", the check);
+  - the **course navigator** on the Book screen (2026-12-12): every course → level → lesson, read-only until "Study this course", and a page per stage (its words with status, forms, tasks, "Practise this lesson", the check). Its API reads and never writes:
+    - `GET /api/courses`: `{active, courses: [{id, title, after, levels, stages, optional, active}]}`, each `after` chain in order, then courses without a pack;
+    - `GET /api/courses/<id>`: that course's summary, the same shape as `GET /api/curriculum` (`stages` with state, chapter read/opened, minutes, mastery, `optional`) plus `active` and `pictures`, from `curriculum.progress(cur=…, record=False)`;
+    - `GET /api/courses/<id>/chapters/<stage>`: the chapter as the reader shows it, with `preview: true`, recording no read (the reader's `?lesson=<course>/<stage>`). Only `POST /api/settings {"curriculum": id}` changes the active course; answers stay per item and reads per course.
   - **Choose practice**: a bit of everything, words, verbs, reading, listening, writing, speaking, or my mistakes; from all reached lessons or one; 5, 10 or 20 minutes;
   - **My words**: search in Greek or the UI language, status and lesson filters, later lessons on request, "practise selected";
   - **My verbs**: per-verb tables, with forms of later lessons locked.

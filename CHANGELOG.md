@@ -13,6 +13,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
   - **Every verb form has a speaker**, from the same voice as the rest of the app.
   - **Progress → Missed most** practises exactly the items it shows (each one can be tried or heard on its own); with none of them open, it offers the current lesson.
   - **"Learned" is one number:** words learned are those secure or known (a review interval of six days or more) on Home, Words and Progress alike; before, Home and Progress counted every word answered once.
+- **The Book screen is one course navigator** (the UI redesign, §1). Every course (the Oknos book, Oknos B1, Oknos B2, the shorter open course) is on the Book screen as a tree of courses, levels and lessons that fold and unfold, the current level too, with "Collapse all" and "Back to current lesson". The lesson you pick sits beside the list (on a phone, above it) with its next step, goal, pictures and progress. Looking at another course changes nothing: its chapters open as a read-only preview, and only "Study this course" switches. `?book` and `?lesson=` links keep working.
 
 ### Fixed
 

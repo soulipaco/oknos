@@ -715,6 +715,45 @@ def create_app() -> FastAPI:
             conn.close()
         return out or {"curriculum": None}
 
+    # ---------- every course, read-only: the Book and Podcast navigator (2026-12-12) ----------
+    # Listing a course, opening its lessons or previewing a chapter never changes the active course and
+    # writes nothing; only "Study this course" does, through POST /api/settings {"curriculum": id}.
+
+    def _course_or_404(cid: str):
+        cur = curriculum.usable(app.state.catalog).get(cid)
+        if cur is None:
+            raise HTTPException(404, "no such course")
+        return cur
+
+    @app.get("/api/courses")
+    def get_courses():
+        return curriculum.catalogue(app.state.catalog)
+
+    @app.get("/api/courses/{cid}")
+    def get_course(cid: str):
+        cur = _course_or_404(cid)
+        conn = db.open_db()
+        try:
+            out = curriculum.summary(conn, app.state.catalog, cur=cur)
+            out["pictures"] = session.stage_pictures(conn, app.state.catalog, _lang(read_profile()), cur=cur)
+        finally:
+            conn.close()
+        return out
+
+    @app.get("/api/courses/{cid}/chapters/{stage_id}")
+    def preview_chapter(cid: str, stage_id: str):
+        """A chapter of any course, to read ahead: no read, check or practice is recorded."""
+        cur = _course_or_404(cid)
+        conn = db.open_db()
+        try:
+            out = session.chapter_view(conn, app.state.catalog, _lang(read_profile()), stage_id, cur=cur)
+        finally:
+            conn.close()
+        if out is None:
+            raise HTTPException(404, "this stage has no chapter")
+        act = curriculum.active(app.state.catalog)
+        return out | {"preview": True, "active": act is not None and act.id == cur.id, "course_title": cur.title.model_dump()}
+
     @app.get("/api/practise")
     def get_practise(stage: str | None = None):
         """How many cards each practice choice has waiting (the Practise screen's tiles)."""
@@ -1416,6 +1455,15 @@ def create_app() -> FastAPI:
 
         lang = learner_lang(read_profile())
         episodes = podcast.listing()
+        # A chapter episode whose script names no course belongs to the one course that has its stage;
+        # with two such courses (b1-bridge) it stays unplaced rather than guessed.
+        owners: dict[str, list[str]] = {}
+        for c in curriculum.usable(app.state.catalog).values():
+            for s in c.stages:
+                owners.setdefault(s.id, []).append(c.id)
+        for m in episodes:
+            if m.get("kind") == "chapter" and m.get("stage") and not m.get("curriculum") and len(owners.get(m["stage"], [])) == 1:
+                m["curriculum"] = owners[m["stage"]][0]
         stages: dict[str, str] = {}
         for m in reversed(episodes):  # oldest first: the newest episode in the learner's language wins
             if m.get("kind") == "chapter" and m.get("stage") and (m["lang"] == lang or m["stage"] not in stages):

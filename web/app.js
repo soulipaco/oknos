@@ -365,7 +365,7 @@ function sharedKeyboard(inputs) {
 // Screen name -> renderer. The URL is ?<name> or ?<name>=<arg>; the home screen is the bare path.
 const SCREENS = {
   home: () => renderHome(),
-  book: () => renderBook(),
+  book: (arg) => renderBook(arg),
   stage: (id) => renderStage(id),
   lesson: (id) => renderChapter(id),
   practise: () => renderPractise(),
@@ -2169,125 +2169,315 @@ function lessonTile(cur, words) {
 
 const LEVEL_NAMES = { A1: "lvl_a1", A2: "lvl_a2", B1: "lvl_b1", B2: "lvl_b2" };
 
-function picStrip(pics, n = 3, size = 44) {
-  // A few of a lesson's words, as small pictures (phase 9)
-  if (!pics?.length) return null;
-  return h("div", { class: "pic-strip" }, pics.slice(0, n).map(p =>
-    h("img", { src: p.picture, alt: p.meaning || p.el, title: p.el, width: String(size), height: String(size), loading: "lazy" })));
+// ---------- the course navigator: every course → its levels → its lessons (2026-12-12, the UI redesign §1) ----------
+// One tree shared by the Book and the Podcast screens. Every course and level is a native <details>, kept
+// open or shut per browser; a course other than the active one loads when it is opened, read-only
+// (GET /api/courses/<id>), and only "Study this course" changes which one drives the daily sessions.
+// A lesson is the pair (course, stage): the same stage id may live in two courses (b1-bridge).
+
+const NAV_OPEN_KEY = "oknos-nav-open";
+
+function navOpenStore() {
+  try { return JSON.parse(localStorage.getItem(NAV_OPEN_KEY) || "{}") || {}; } catch { return {}; }
 }
 
-function lessonStatus(st) {
-  const ch = st.chapter;
-  if (st.state === "done") return [t("bk_done", { pct: Math.round((st.share || 0) * 100) }), "done"];
-  if (st.state === "current") return [ch && !ch.read ? t("bk_now_read", { minutes: ch.minutes }) : t("bk_now_practise"), "now"];
-  if (st.state === "optional") return [ch && !ch.read ? t("bk_optional_read", { minutes: ch.minutes }) : t("bk_optional"), "later"];
-  if (ch?.read) return [t("bk_read_ahead_done"), "later"];
-  if (ch) return [t("bk_later_read", { minutes: ch.minutes }), "later"];
-  return [t("bk_later"), "later"];
+function navOpenSave(key, open) {
+  const all = navOpenStore();
+  all[key] = open;
+  try { localStorage.setItem(NAV_OPEN_KEY, JSON.stringify(all)); } catch { /* this page only */ }
 }
 
-async function renderBook() {
-  // The book: where you are (one big card), then every lesson by level, each with its ring and a few of its pictures.
-  closePopover();
-  let cur, pods;
-  try { [cur, pods] = await Promise.all([api("/api/curriculum"), podcastsByStage()]); } catch { return showError(); }
-  if (!cur.curriculum) return go("home", null, { replace: true });
-  const pics = cur.pictures || {};
-  const idx = Math.max(0, cur.stages.findIndex(s => s.id === cur.current?.id));
-  const cst = cur.stages[idx];
+function courseShort(course) {
+  // "The Oknos book: Greek from A1 to B1" → "The Oknos book"; the part after the colon is its subtitle.
+  const full = tr(course.title) || course.id;
+  const i = full.indexOf(":");
+  return i > 0 ? full.slice(0, i) : full;
+}
 
-  const actions = [];
-  if (cst.chapter) {
-    actions.push(h("button", { class: cst.chapter.read ? "secondary" : "primary", type: "button", onclick: () => go("lesson", cst.id) },
-      icon("book"), cst.chapter.read ? t("ch_reread_short") : t("ch_read_min", { minutes: cst.chapter.minutes })));
-  }
-  if (cst.state !== "locked" && (!cst.chapter || cst.chapter.read)) {
-    actions.push(h("button", { class: "primary", type: "button", onclick: () => startSession("choose", [], { what: "all", stage: cst.id, minutes: 10 }) }, t("stage_practise")));
-  }
-  if (pods[cst.id]) actions.push(podListenLink(pods[cst.id], "secondary-link"));
-  actions.push(navLink("stage", t("bk_see_lesson"), cst.id, "secondary-link"));
-  const heroPics = pics[cst.id] || [];
-  const hero = h("section", { class: "bk-hero", "aria-label": t("bk_here") },
-    h("div", { class: "bk-hero-main" },
-      h("p", { class: "eyebrow accent" }, t("bk_here")),
-      h("div", { class: "bk-hero-head" },
-        ropeRing(cst.core ? cst.learned / cst.core : 0, ringLabel(stageName(cst), idx + 1), 72),
-        h("div", { class: "bk-hero-names" },
-          h("h2", {}, cst.chapter ? tr(cst.chapter.title) : stageName(cst)),
-          h("p", { class: "muted" }, [stageName(cst), cst.core ? t("bk_words_forms", { n: cst.core }) : null].filter(Boolean).join(" · ")))),
-      cst.can_do?.length ? h("p", { class: "bk-can" }, t("bk_can", { what: cst.can_do.slice(0, 2).map(tr).join("; ") }))
-        : cst.theme ? h("p", {}, tr(cst.theme)) : null,
-      cst.core ? h("div", { class: "bk-rope" }, ropeBar(cst.learned, cst.core),
-        h("span", { class: "small muted" }, t("stage_secure", { n: cst.learned, total: cst.core }))) : null,
-      h("div", { class: "tile-actions" }, actions)),
-    heroPics.length ? h("div", { class: "bk-hero-words" }, h("p", { class: "eyebrow" }, t("home_in_lesson")), wordStrip(heroPics)) : null);
+function courseLevels(levels) {
+  return !levels?.length ? "" : levels.length === 1 ? levels[0] : `${levels[0]}–${levels[levels.length - 1]}`;
+}
 
-  const groups = [];
-  cur.stages.forEach((st, i) => {
-    let g = groups.find(x => x.level === st.level);
-    if (!g) groups.push(g = { level: st.level, items: [] });
-    g.items.push([st, i]);
-  });
-  const sections = groups.map(g => {
-    const done = g.items.filter(([s]) => s.state === "done").length;
-    const tiles = g.items.map(([st, i]) => {
-      const [line, kind] = lessonStatus(st);
-      const frac = st.state === "done" ? 1 : st.core && st.state !== "locked" ? st.share : 0;
-      return h("article", { class: `bk-tile ${st.state}${st.id === cst.id ? " here" : ""}` },
-        h("div", { class: "bk-tile-head" },
-          ropeRing(frac, st.state === "done" ? "✓" : ringLabel(stageName(st), i + 1), 48),
-          h("div", { class: "bk-tile-names" }, navLink("stage", stageName(st), st.id, "bk-title"),
-            st.chapter ? h("span", { class: "bk-chapter" }, tr(st.chapter.title)) : st.theme ? h("span", { class: "bk-chapter" }, tr(st.theme)) : null)),
-        picStrip(pics[st.id]),
-        h("div", { class: "bk-tile-foot" }, h("span", { class: `bk-state ${kind}` }, line),
-          pods[st.id] ? navLink("podcast", [icon("headphones"), t("pod_listen_short")], pods[st.id], "bk-read") : null,
-          st.chapter ? navLink("lesson", [icon("book"), st.chapter.read ? t("ch_reread_short") : t("bk_read")], st.id, "bk-read") : null));
+function levelName(level, single) {
+  // A course of one level (Oknos B1) names it as that course's level; the book's last B1 lesson is the bridge.
+  const own = single ? `lvl_${level.toLowerCase()}_course` : null;
+  return `${level} · ${own && own in state.strings ? t(own) : t(LEVEL_NAMES[level] || "lvl_other")}`;
+}
+
+function lessonArg(cid, stage) {
+  return `${cid}/${stage}`;
+}
+
+function parseLessonArg(arg) {
+  // "oknos-b1/b1-03" → {cid, stage}; a bare stage id is a lesson of the active course (older links).
+  if (!arg) return null;
+  const i = arg.indexOf("/");
+  return i > 0 ? { cid: arg.slice(0, i), stage: arg.slice(i + 1) } : { cid: null, stage: arg };
+}
+
+function lessonRing(st, i, size = 40) {
+  const frac = st.state === "done" ? 1 : st.core && st.state !== "locked" ? st.share : 0;
+  return ropeRing(frac, st.state === "done" ? "✓" : ringLabel(stageName(st), i + 1), size);
+}
+
+function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label }) {
+  // The tree. `loader(cid)` gives a course's summary (a promise); `rowLine(course, st)` the quiet line
+  // under a lesson; `levelLine(course, stages)` the count beside a level; `onSelect(cid, stage, how)`.
+  const stored = navOpenStore();
+  const bodies = new Map();  // cid -> the <details> of that course
+  const nav = h("nav", { class: "cn-tree", "aria-labelledby": "cn-tree-title" });
+  const isOpen = (key, fallback) => (key in stored ? !!stored[key] : fallback);
+  const remember = (el, key) => el.addEventListener("toggle", () => navOpenSave(key, el.open));
+
+  const fillCourse = async (c, box) => {
+    box.replaceChildren(h("p", { class: "small muted cn-wait" }, t("loading")));
+    let data;
+    try { data = await loader(c.id); } catch {
+      box.replaceChildren(h("div", { class: "cn-failed" }, h("p", { class: "small" }, t("cn_load_failed")),
+        h("button", { type: "button", class: "secondary small-btn", onclick: () => fillCourse(c, box) }, t("cn_retry"))));
+      return;
+    }
+    const groups = [];
+    data.stages.forEach((st, i) => {
+      let g = groups.find(x => x.level === st.level);
+      if (!g) groups.push(g = { level: st.level, items: [] });
+      g.items.push([st, i]);
     });
-    const head = h("div", { class: "bk-group-head" },
-      h("h2", {}, `${g.level} · ${t(LEVEL_NAMES[g.level] || "lvl_other")}`),
-      h("span", { class: "small muted" }, t("bk_group_done", { n: done, total: g.items.length })));
-    const here = g.items.some(([s]) => s.id === cst.id);
-    if (here || g.items.length <= 3) return h("section", { class: "bk-group" }, head, h("div", { class: "bk-grid" }, tiles));
-    return h("details", { class: "bk-group" }, h("summary", {}, head), h("div", { class: "bk-grid" }, tiles));
+    const single = groups.length === 1;
+    box.replaceChildren(...groups.map(g => {
+      const key = `l:${c.id}:${g.level}`;
+      const holds = selected && selected.cid === c.id && g.items.some(([s]) => s.id === selected.stage);
+      const lv = h("details", { class: "cn-level", "data-key": key },
+        h("summary", {}, icon("down"), h("span", { class: "cn-level-name" }, levelName(g.level, single)),
+          h("span", { class: "small muted" }, levelLine(c, g.items.map(([s]) => s)))),
+        h("ol", { class: "cn-lessons" }, g.items.map(([st, i]) => {
+          const here = !!selected && selected.cid === c.id && selected.stage === st.id;
+          const row = h("button", { type: "button", class: `cn-row ${st.state}`, "data-cid": c.id, "data-stage": st.id,
+            "aria-current": here ? "true" : null, onclick: () => onSelect(c.id, st.id, "row") },
+            lessonRing(st, i),
+            h("span", { class: "cn-row-text" }, h("span", { class: "cn-row-title" }, stageName(st)),
+              h("span", { class: "cn-row-sub" }, rowLine(c, st, data))));
+          return h("li", {}, row);
+        })));
+      lv.open = holds || isOpen(key, false);
+      remember(lv, key);
+      return lv;
+    }));
+  };
+
+  const courses = cat.courses.map(c => {
+    const key = `c:${c.id}`;
+    const box = h("div", { class: "cn-course-body" });
+    const sub = [courseLevels(c.levels), c.active ? t("cn_active") : null].filter(Boolean).join(" · ");
+    const el = h("details", { class: `cn-course${c.active ? " active" : ""}`, "data-key": key, "data-cid": c.id },
+      h("summary", { title: tr(c.title) }, icon("down"),
+        h("span", { class: "cn-course-name" }, h("strong", {}, courseShort(c)), h("span", { class: "small muted" }, sub)),
+        h("span", { class: "small muted cn-count" }, t("cn_lessons", { n: c.stages }))),
+      box);
+    let loaded = false;
+    const load = () => { if (el.open && !loaded) { loaded = true; fillCourse(c, box); } };
+    el.addEventListener("toggle", load);
+    el.open = (selected && selected.cid === c.id) || isOpen(key, c.active);
+    remember(el, key);
+    bodies.set(c.id, el);
+    queueMicrotask(load);
+    return el;
   });
 
-  fill(app, ...appBar("book"),
-    h("section", { class: "bk-head" },
-      h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, t("bk_eyebrow")), h("h1", {}, tr(cur.title)),
-        h("p", { class: "muted" }, t("book_line", { n: cur.stages.filter(s => s.chapter).length, total: cur.stages.length })),
-        h("p", { class: "bk-films" }, navLink("films", [icon("film"), t("films_link_book")], null, "tile-link")),
-        coursePicker(cur.courses)),
-      h("div", { class: "bk-total" }, h("span", {}, h("strong", {}, `${cur.stages_done} / ${cur.stages_total}`), " ",
-        h("span", { class: "muted" }, t("bk_lessons_done"))), ropeBar(cur.stages_done, cur.stages_total))),
-    ...(cur.next_course?.ready ? [nextCourseCard(cur.next_course), hero, ...sections] : [hero, ...sections, nextCourseCard(cur.next_course)]));
+  const collapse = h("button", { type: "button", class: "link-button cn-collapse", onclick: () => {
+    for (const d of nav.querySelectorAll("details")) { d.open = false; navOpenSave(d.dataset.key, false); }
+  } }, t("cn_collapse_all"));
+  const back = cat.active ? h("button", { type: "button", class: "secondary small-btn cn-back",
+    onclick: () => onSelect(cat.active, null, "back") }, icon("target"), t("cn_back_current")) : null;
+  nav.append(h("div", { class: "cn-tree-head" }, h("h2", { id: "cn-tree-title", tabindex: "-1" }, label || t("bk_courses")), collapse),
+    back, h("div", { class: "cn-courses" }, courses));
+  return nav;
 }
 
-async function switchCourse(id) {
+function navReveal(nav, cid, stage) {
+  // Open a lesson's course and level (they load first if need be), mark it, and return its row.
+  const course = nav.querySelector(`details.cn-course[data-cid="${CSS.escape(cid)}"]`);
+  if (!course) return Promise.resolve(null);
+  if (!course.open) course.open = true;
+  return new Promise(resolve => {
+    let tries = 0;
+    const look = () => {
+      const row = course.querySelector(`.cn-row[data-stage="${CSS.escape(stage)}"]`);
+      if (row || tries++ > 100 || course.querySelector(".cn-failed")) {
+        for (const r of nav.querySelectorAll(".cn-row[aria-current]")) r.removeAttribute("aria-current");
+        if (row) {
+          row.setAttribute("aria-current", "true");
+          const lv = row.closest("details.cn-level");
+          if (lv && !lv.open) lv.open = true;
+        }
+        return resolve(row);
+      }
+      setTimeout(look, 50);
+    };
+    look();
+  });
+}
+
+function setScreenArg(name, arg) {
+  // The screen's own URL follows what is selected, without a new history entry: Back still leaves the screen.
+  history.replaceState({ name, arg }, "", urlFor(name, arg));
+  state.route = { name, arg };
+}
+
+// ---------- the Book screen ----------
+
+async function switchCourse(id, then = null) {
   // Only profile.curriculum changes: answers are kept per item and chapter reads per course.
   try { await api("/api/settings", { changes: { curriculum: id } }); } catch { return showError(); }
-  renderBook();
+  return go("book", then, { replace: true });
 }
 
-function coursePicker(courses) {
-  // The courses linked one after another (the Oknos book, Oknos B1, Oknos B2): any of them, earlier ones too.
-  if (!courses || courses.length < 2) return null;
-  return h("nav", { class: "bk-courses", "aria-label": t("bk_courses") },
-    h("span", { class: "small muted" }, t("bk_courses")),
-    h("div", { class: "bk-course-list" }, courses.map(c => c.active
-      ? h("span", { class: "bk-course active", "aria-current": "true" }, tr(c.title))
-      : h("button", { class: "bk-course", type: "button", title: t("bk_course_switch", { course: tr(c.title) }),
-          onclick: () => switchCourse(c.id) }, tr(c.title)))));
+async function podIndex() {
+  // The chapter episodes by lesson: (course, stage) → the best episode (the learner's explanation language
+  // first, then the newest), with the other editions. The server names an episode's course when its
+  // script did not and only one course has that stage. Empty on any error.
+  let data;
+  try { data = await api("/api/podcasts"); } catch { return { lesson: () => null, data: { episodes: [], listens: {} } }; }
+  const best = new Map();
+  for (const e of data.episodes || []) {  // newest first from the server
+    if (e.kind !== "chapter" || !e.stage || !e.curriculum) continue;
+    const key = lessonArg(e.curriculum, e.stage);
+    const had = best.get(key);
+    if (!had) best.set(key, { ep: e, editions: [e] });
+    else {
+      had.editions.push(e);
+      if (had.ep.lang !== data.lang && e.lang === data.lang) had.ep = e;
+    }
+  }
+  return { data, lesson: (cid, stage) => best.get(lessonArg(cid, stage)) || null };
 }
 
-function nextCourseCard(next) {
-  // The course that continues this one (Oknos B1 after the book): offered first once every lesson is done,
-  // and at the end for a learner who wants to move on sooner. The course picker at the top goes back.
-  if (!next) return null;
-  const go_ = () => switchCourse(next.id);
-  return h("section", { class: `bk-next${next.ready ? " ready" : ""}` },
-    h("p", { class: "eyebrow" }, t(next.ready ? "bk_next_ready" : "bk_next_later")),
-    h("h2", {}, tr(next.title)),
-    h("button", { class: next.ready ? "primary" : "secondary", type: "button", onclick: go_ }, t("bk_next_go", { course: tr(next.title) })));
+async function renderBook(arg) {
+  // Left (a phone: on top), the lesson picked; right (below), every course → level → lesson.
+  closePopover();
+  let cat;
+  try { cat = await api("/api/courses"); } catch { return showError(); }
+  const podsP = podIndex();
+  if (!cat.courses.length) return go("home", null, { replace: true });
+  const cache = new Map();
+  const loader = (cid) => {
+    if (!cache.has(cid)) cache.set(cid, api(`/api/courses/${encodeURIComponent(cid)}`).catch(e => { cache.delete(cid); throw e; }));
+    return cache.get(cid);
+  };
+  const byId = new Map(cat.courses.map(c => [c.id, c]));
+  let want = parseLessonArg(arg);
+  if (want && !want.cid) want.cid = cat.active;
+  if (want && !byId.has(want.cid)) want = null;
+  const firstId = want?.cid || cat.active || cat.courses[0].id;
+  let first, pods;
+  try { [first, pods] = await Promise.all([loader(firstId), podsP]); } catch { return showError(); }
+  if (!want || !first.stages.some(s => s.id === want.stage)) want = { cid: firstId, stage: first.current.id };
+
+  const panel = h("section", { class: "cn-panel", "aria-live": "polite" });
+  const rowLine = (c, st, data) => bookRowLine(st, data.active);
+  const levelLine = (c, stages) => t("bk_group_done", { n: stages.filter(s => s.state === "done").length, total: stages.length });
+  const select = async (cid, stage, how) => {
+    const data = await loader(cid).catch(() => null);
+    if (!data) return;
+    if (!stage) stage = data.current.id;
+    want = { cid, stage };
+    setScreenArg("book", lessonArg(cid, stage));
+    drawBookPanel(panel, byId.get(cid), data, stage, pods, cat, select);
+    const row = await navReveal(nav, cid, stage);
+    if (how === "back" && row) row.scrollIntoView({ block: "nearest" });
+    // A phone shows the lesson above the list: move there, so the choice is seen (and heard).
+    if (PHONE.matches || how === "back") panel.querySelector("h2")?.focus({ preventScroll: !PHONE.matches });
+  };
+  const nav = courseNavigator({ cat, loader, selected: want, rowLine, levelLine, onSelect: select });
+  drawBookPanel(panel, byId.get(want.cid), first, want.stage, pods, cat, select);
+  setScreenArg("book", arg ? lessonArg(want.cid, want.stage) : null);
+
+  const allBtn = h("button", { type: "button", class: "secondary cn-all", onclick: () => {
+    nav.scrollIntoView({ block: "start" });
+    nav.querySelector("#cn-tree-title")?.focus({ preventScroll: true });
+  } }, icon("lines"), t("cn_all_courses"));
+  fill(app, ...appBar("book"),
+    h("section", { class: "bk-head cn-head" },
+      h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, t("nav_group_study")), h("h1", {}, t("nav_book")),
+        h("p", { class: "bk-films" }, navLink("films", [icon("film"), t("films_link_book")], null, "tile-link"))),
+      allBtn),
+    h("div", { class: "cn-layout" }, panel, nav));
+}
+
+function bookRowLine(st, active) {
+  const ch = st.chapter;
+  if (st.state === "done") return t("cn_row_done");
+  if (st.state === "current") return active ? t("cn_row_current") : t("cn_row_next");
+  if (st.state === "optional") return ch && !ch.read ? t("bk_optional_read", { minutes: ch.minutes }) : t("bk_optional");
+  if (ch?.read) return t("bk_read_ahead_done");
+  if (ch) return t("cn_row_read_min", { minutes: ch.minutes });
+  return t("bk_later");
+}
+
+function drawBookPanel(panel, course, data, stageId, pods, cat, select) {
+  // The lesson picked: its next step first, a short goal, a few pictures and its rope.
+  const i = data.stages.findIndex(s => s.id === stageId);
+  const st = data.stages[i];
+  const ch = st.chapter;
+  const active = data.active;
+  const cid = data.curriculum;
+  const actions = [];
+  const notes = [];
+  if (active) {
+    if (st.state === "locked") {
+      if (ch) actions.push(h("button", { class: "secondary", type: "button", onclick: () => go("lesson", st.id) },
+        icon("book"), ch.read ? t("ch_reread_short") : t("cn_read_ahead", { minutes: ch.minutes })));
+      notes.push(t("cn_opens_later"));
+    } else {
+      if (ch && !ch.read) actions.push(h("button", { class: "primary", type: "button", onclick: () => go("lesson", st.id) },
+        icon("book"), t("ch_read_min", { minutes: ch.minutes })));
+      if (!ch || ch.read) {
+        actions.push(h("button", { class: "primary", type: "button",
+          onclick: () => startSession("choose", [], { what: "all", stage: st.id, minutes: 10 }) }, t("stage_practise"), icon("arrow")));
+        if (ch) actions.push(h("button", { class: "secondary", type: "button", onclick: () => go("lesson", st.id) }, icon("book"), t("ch_reread_short")));
+      }
+    }
+  } else {
+    if (ch) actions.push(h("button", { class: "secondary", type: "button", onclick: () => go("lesson", lessonArg(cid, st.id)) },
+      icon("eye"), t("cn_preview_btn", { minutes: ch.minutes })));
+    actions.push(h("button", { class: "primary", type: "button", onclick: () => switchCourse(cid) }, t("cn_study")));
+    notes.push(t("cn_study_note"));
+  }
+  const pics = (data.pictures?.[st.id] || []).slice(0, 3);
+  const pod = pods.lesson(cid, st.id);
+  const listen = pod ? navLink("podcast", [icon("headphones"),
+    h("span", { class: "cn-listen-text" }, h("span", { class: "cn-listen-title" }, t("cn_listen")),
+      h("span", { class: "small muted" }, podListenLine(pod.ep))), icon("arrow")], pod.ep.id, "cn-listen") : null;
+  const nextCourse = active && data.next_course?.ready ? h("div", { class: "cn-note ready" },
+    h("p", {}, t("bk_next_ready"), " ", h("strong", {}, tr(data.next_course.title))),
+    h("button", { class: "secondary small-btn", type: "button", onclick: () => select(data.next_course.id, null, "back") },
+      t("cn_open_course", { course: courseShort(data.next_course) }))) : null;
+  const activeCourse = cat.courses.find(c => c.active);
+  panel.replaceChildren(
+    ...[nextCourse,
+      !active ? h("div", { class: "cn-note" }, h("p", { class: "small" },
+        activeCourse ? t("cn_viewing", { course: courseShort(activeCourse) }) : t("cn_viewing_none"))) : null,
+      h("div", { class: "cn-panel-head" },
+        lessonRing(st, i, 60),
+        h("div", { class: "cn-panel-names" },
+          h("p", { class: "eyebrow accent" }, `${courseShort(course || { title: data.title, id: cid })} · ${stageName(st)}`),
+          h("h2", { tabindex: "-1" }, ch ? tr(ch.title) : stageName(st)))),
+      st.can_do?.length ? h("p", { class: "cn-goal" }, t("bk_can", { what: st.can_do.slice(0, 2).map(c => tr(c).replace(/[.;]\s*$/, "")).join("; ") }))
+        : st.theme ? h("p", { class: "cn-goal" }, tr(st.theme)) : null,
+      pics.length ? wordStrip(pics) : null,
+      st.core ? h("div", { class: "cn-rope" },
+        h("div", { class: "cn-rope-line" }, h("span", { class: "small muted" }, t("stage_secure", { n: st.learned, total: st.core })),
+          ch?.read ? h("span", { class: "small cn-read" }, icon("check"), t("ch_was_read")) : null),
+        ropeBar(st.learned, st.core)) : null,
+      h("div", { class: "tile-actions cn-actions" }, actions),
+      ...notes.map(n => h("p", { class: "small muted" }, n)),
+      listen,
+      active && st.state !== "locked" ? h("p", { class: "small cn-more" }, navLink("stage", t("bk_see_lesson"), st.id, "tile-link")) : null]
+      .filter(Boolean));
+}
+
+function podListenLine(ep) {
+  return [t("pod_minutes", { n: Math.max(1, Math.round((ep.seconds || 0) / 60)) }), t(`pod_lang_${ep.lang}`)].join(" · ");
 }
 
 function statusChip(status) {
@@ -2670,6 +2860,7 @@ const CHAPTER_BLOCKS = {
   tip: (b) => h("aside", { class: `ch-tip ${b.kind}` }, h("p", { class: "tip-label" }, t(`ch_tip_${b.kind}`)), paragraphs(tr(b))),
 
   check: (b, ctx) => {
+    if (ctx.preview) return b.items.length ? h("p", { class: "ch-check muted small" }, t("cn_preview_checks", { n: b.items.length })) : null;
     const box = h("div", { class: "ch-check" });
     const idle = () => box.replaceChildren(
       h("p", { class: "check-title" }, t("ch_check_title", { n: b.items.length })),
@@ -2700,20 +2891,32 @@ function sectionFlag(stage, index) {
   return btn;
 }
 
-async function renderChapter(stageId) {
+async function renderChapter(arg) {
+  // ?lesson=<stage>: a chapter of the active course, read and recorded. ?lesson=<course>/<stage>: a chapter
+  // of any course, previewed read-only (2026-12-12): no read, check, practice or flag is recorded, and its
+  // end offers "Study this course" instead of practice. The active course's own address opens the reader.
   resetScreens();
+  const want = parseLessonArg(arg) || { cid: null, stage: "" };
+  const stageId = want.stage;
+  const preview = !!want.cid;
   let ch;
-  const podsP = podcastsByStage();
-  try { ch = await api(`/api/chapters/${encodeURIComponent(stageId)}`); } catch {
+  const podsP = podIndex();
+  try {
+    ch = await api(preview ? `/api/courses/${encodeURIComponent(want.cid)}/chapters/${encodeURIComponent(stageId)}`
+                           : `/api/chapters/${encodeURIComponent(stageId)}`);
+  } catch {
     fill(app, ...appBar("book"), h("div", { class: "center-note" }, t("ch_none")));
     return;
   }
+  if (preview && ch.active) return go("lesson", stageId, { replace: true });
+  const cid = ch.curriculum;
+  const here = (id) => (preview ? lessonArg(cid, id) : id);
   state.chapter = { stage: stageId, title: tr(ch.title) };
   const seen = new Set(ch.read?.sections || []);
   const bar = h("span", { style: `width:${Math.round((seen.size / ch.sections.length) * 100)}%` });
-  const ctx = { stage: stageId };
+  const ctx = { stage: stageId, preview };
   const sections = ch.sections.map((sec, i) => h("section", { class: `ch-sec kind-${sec.kind}`, id: `sec-${i}`, "data-i": i },
-    h("div", { class: "ch-sec-head" }, h("h2", {}, sec.title ? tr(sec.title) : t(`ch_kind_${sec.kind}`)), sectionFlag(stageId, i)),
+    h("div", { class: "ch-sec-head" }, h("h2", {}, sec.title ? tr(sec.title) : t(`ch_kind_${sec.kind}`)), preview ? null : sectionFlag(stageId, i)),
     sec.blocks.map(b => (CHAPTER_BLOCKS[b.type] || (() => null))(b, ctx))));
   const contents = h("details", { class: "ch-contents" }, h("summary", {}, t("ch_contents")),
     h("ol", {}, ch.sections.map((sec, i) => h("li", {}, h("a", { href: `#sec-${i}`, onclick: (e) => {
@@ -2725,31 +2928,39 @@ async function renderChapter(stageId) {
   };
   // A lesson not reached yet can be read ahead; its practice opens when the learner gets there.
   const ahead = ch.state === "locked";
-  const end = h("section", { class: "ch-end" },
-    h("p", { class: "muted" }, t(ahead ? "ch_end_ahead" : "ch_end_line")),
-    ahead
-      ? h("button", { class: "start", type: "button", onclick: async () => { await markRead(); go(ch.next_chapter ? "lesson" : "book", ch.next_chapter?.id ?? null); } },
-          t(ch.next_chapter ? "ch_done_next" : "ch_done_book"))
-      : h("button", { class: "start", type: "button", onclick: () => startChapterPractice(stageId) }, t("ch_done_practise")),
-    ahead ? null : h("div", { class: "actions" }, h("button", { class: "link-button", type: "button", onclick: async () => {
-      await markRead();
-      go("home");
-    } }, t("ch_later"))),
-    h("nav", { class: "ch-pager", "aria-label": t("nav_book") },
-      ch.prev_chapter ? navLink("lesson", `← ${tr(ch.prev_chapter.title)}`, ch.prev_chapter.id, "pager-prev") : h("span", {}),
-      navLink("book", t("nav_book"), null, "pager-index"),
-      ch.next_chapter ? navLink("lesson", `${tr(ch.next_chapter.title)} →`, ch.next_chapter.id, "pager-next") : h("span", {})));
-  const pods = await podsP;
-  const podLine = pods[stageId] ? h("p", { class: "ch-pod" }, podListenLink(pods[stageId])) : null;
-  fill(app, 
+  const pager = h("nav", { class: "ch-pager", "aria-label": t("nav_book") },
+    ch.prev_chapter ? navLink("lesson", `← ${tr(ch.prev_chapter.title)}`, here(ch.prev_chapter.id), "pager-prev") : h("span", {}),
+    navLink("book", t("nav_book"), lessonArg(cid, stageId), "pager-index"),
+    ch.next_chapter ? navLink("lesson", `${tr(ch.next_chapter.title)} →`, here(ch.next_chapter.id), "pager-next") : h("span", {}));
+  const end = preview
+    ? h("section", { class: "ch-end" },
+        h("p", { class: "muted" }, t("cn_preview_end", { course: tr(ch.course_title) })),
+        h("button", { class: "start", type: "button", onclick: () => switchCourse(cid, lessonArg(cid, stageId)) }, t("cn_study")),
+        pager)
+    : h("section", { class: "ch-end" },
+        h("p", { class: "muted" }, t(ahead ? "ch_end_ahead" : "ch_end_line")),
+        ahead
+          ? h("button", { class: "start", type: "button", onclick: async () => { await markRead(); go(ch.next_chapter ? "lesson" : "book", ch.next_chapter?.id ?? null); } },
+              t(ch.next_chapter ? "ch_done_next" : "ch_done_book"))
+          : h("button", { class: "start", type: "button", onclick: () => startChapterPractice(stageId) }, t("ch_done_practise")),
+        ahead ? null : h("div", { class: "actions" }, h("button", { class: "link-button", type: "button", onclick: async () => {
+          await markRead();
+          go("home");
+        } }, t("ch_later"))),
+        pager);
+  const pod = (await podsP).lesson(cid, stageId);
+  const podLine = pod ? h("p", { class: "ch-pod" }, podListenLink(pod.ep.id)) : null;
+  fill(app,
     ...appBar("book", { focus: true }),
-    h("div", { class: "reader-progress", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100 }, bar),
-    crumb("book", t("nav_book")),
+    preview ? null : h("div", { class: "reader-progress", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100 }, bar),
+    crumb("book", t("nav_book"), lessonArg(cid, stageId)),
     h("article", { class: "reader" },
+      preview ? h("p", { class: "cn-note ch-preview" }, icon("eye"), h("span", {}, t("cn_preview_banner", { course: tr(ch.course_title) }))) : null,
       h("p", { class: "kicker" }, `${tr(ch.stage_title)} · ${t("ch_meta", { level: ch.level, minutes: ch.minutes })}`),
       h("h1", { class: "ch-title" }, tr(ch.title)),
       podLine, contents, sections, end));
   window.scrollTo(0, 0);
+  if (preview) return;  // a preview records nothing
   // A section counts as seen once most of it has been on screen.
   if ("IntersectionObserver" in window) {
     const obs = new IntersectionObserver((entries) => {
@@ -3817,11 +4028,6 @@ function podStore(key, value) {
     localStorage.setItem(`oknos-pod-${key}`, JSON.stringify(value));
   } catch { /* private mode: it starts from the beginning */ }
   return null;
-}
-
-async function podcastsByStage() {
-  // stage id -> the episode to offer with that chapter; empty when there are none (or on any error).
-  try { return (await api("/api/podcasts")).by_stage || {}; } catch { return {}; }
 }
 
 function podListenLink(id, cls = "tile-link") {
