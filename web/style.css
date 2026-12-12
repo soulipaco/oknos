@@ -1142,6 +1142,65 @@ main:has(.cn-layout) { max-width: 1120px; }
 .pr-more-foot .tile-link { min-height: 44px; }
 .bad-text { color: var(--bad); }
 
+/* Verbs (2026-12-12): the verbs beside one verb, a tense at a time, a row per person */
+main:has(.vb-layout) { max-width: 1040px; }
+.vb-layout { display: grid; grid-template-columns: minmax(240px, 330px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.vb-side { display: grid; gap: 10px; min-width: 0; position: sticky; top: 16px; }
+.vb-list { display: grid; gap: 2px; max-height: calc(100vh - 220px); overflow: auto; padding: 2px; }
+.vb-lemma { all: unset; box-sizing: border-box; width: 100%; min-height: 56px; padding: 8px 12px; cursor: pointer; border-radius: var(--r-sm);
+  display: grid; grid-template-columns: 36px minmax(0, 1fr) 18px; gap: 12px; align-items: center; color: var(--ink); }
+.vb-lemma > .icon { width: 18px; height: 18px; color: var(--muted); }
+.vb-lemma[aria-current="true"] { background: var(--accent-soft); }
+.vb-lemma:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (hover: hover) { .vb-lemma:hover { background: var(--tint); } .vb-lemma[aria-current="true"]:hover { background: var(--accent-soft); } }
+.vb-lemma-text { display: grid; gap: 1px; min-width: 0; }
+.vb-lemma-text strong { font-family: var(--font-greek); font-weight: 500; font-size: var(--t-lg); }
+.vb-lemma-text .small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vb-lock { width: 36px; height: 36px; display: grid; place-items: center; color: var(--muted); }
+.vb-lock .icon { width: 16px; height: 16px; }
+.vb-later summary { min-height: 44px; display: flex; align-items: center; padding: 0 12px; cursor: pointer; font-weight: 600; font-size: var(--t-sm); }
+.vb-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px; display: grid; gap: 14px; min-width: 0; }
+.vb-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.vb-panel-head p { margin: 2px 0 0; }
+.vb-title { display: flex; align-items: center; gap: 10px; }
+.vb-title h2 { font-family: var(--font-greek); font-weight: 500; font-size: clamp(30px, 5vw, 40px); margin: 0; line-height: 1.1; }
+.vb-title h2:focus { outline: none; }
+.vb-tenses { justify-self: start; display: inline-flex; max-width: 100%; overflow-x: auto; }
+.vb-tenses button { min-height: 44px; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; padding: 0 14px; }
+.vb-tenses .icon { width: 14px; height: 14px; }
+.vb-table { width: 100%; border-collapse: collapse; }
+.vb-table th, .vb-table td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.vb-table thead th { font-size: var(--t-xs, 12px); font-weight: 600; color: var(--muted); padding-top: 0; }
+.vb-table tbody th { font-weight: 400; }
+.vb-table tbody th, .vb-table tbody td:nth-child(2) { display: table-cell; }
+.vb-pronoun { display: block; font-family: var(--font-greek); font-size: var(--t-lg); }
+.vb-form { display: block; font-family: var(--font-greek); font-size: var(--t-lg); color: var(--accent); }
+.vb-locked-row .vb-form, tr.vb-locked .vb-form { color: var(--muted); }
+.vb-state { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; color: var(--muted); }
+.vb-state .icon { width: 14px; height: 14px; }
+.vb-state.st-learned { color: var(--good); }
+.vb-state.st-learning { color: var(--accent); }
+.vb-listen-col { text-align: right !important; width: 56px; }
+.vb-speak { width: 44px; height: 44px; border-radius: var(--r-sm); }
+.vb-locked { display: inline-grid; place-items: center; width: 44px; height: 44px; }
+.vb-locked .icon { width: 16px; height: 16px; }
+.vb-note { margin: 0; }
+.vb-note .el { font-family: var(--font-greek); font-size: var(--t-md); color: var(--ink); }
+.vb-none { margin: var(--s4) auto; }
+@media (max-width: 760px) {
+  .vb-layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .vb-side { position: static; }
+  /* a phone: the verbs as one compact row above the verb */
+  .vb-list { display: flex; gap: 8px; overflow-x: auto; max-height: none; padding-bottom: 6px; scroll-snap-type: x proximity; }
+  .vb-list > [role="listitem"] { flex: none; scroll-snap-align: start; }
+  .vb-lemma { width: auto; min-width: 150px; max-width: 220px; border: 1px solid var(--line); grid-template-columns: 30px minmax(0, 1fr); }
+  .vb-lemma > .icon { display: none; }
+  .vb-later { flex: none; align-self: center; }
+  .vb-later[open] { display: contents; }
+  .vb-later[open] > summary { flex: none; }
+  .vb-panel { padding: 16px; }
+}
+
 /* Words */
 .wd-counters { display: flex; flex-wrap: wrap; gap: 18px; }
 .wd-counter { display: flex; gap: 10px; align-items: center; line-height: 1.25; }

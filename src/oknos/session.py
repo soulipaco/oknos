@@ -1189,13 +1189,21 @@ def word_list(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> dict:
     return {"words": rows, "stages": [{"id": s.id, "title": s.title.model_dump()} for s in stages]}
 
 
+TENSE_ORDER = ["present", "future", "aorist", "imperfect", "subjunctive", "imperative", "perfect"]
+PERSON_ORDER = ["1sg", "2sg", "3sg", "1pl", "2pl", "3pl"]
+
+
 def verb_table(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> dict:
-    """Every verb with its forms per tense and person, and whether each is open and known."""
-    from oknos import curriculum
+    """Every verb with its forms per tense and person, whether each is open and known, and (2026-12-12) its
+    paradigm: per tense a row per person, merging the practice forms with the book's teaching tables
+    (src/oknos/paradigms.py), so a form the book taught can be seen and heard even with no card of its own."""
+    from oknos import curriculum, greek, paradigms
 
     prog = curriculum.progress(conn, catalog)
     states = scheduler.all_states(conn)
     allowed, _ = gate(conn, catalog)
+    stages = prog.curriculum.stages if prog else []
+    stage_idx = {st.id: i for i, st in enumerate(stages)}
     verbs: dict[str, dict] = {}
     for k, p, i in servable(catalog, ui_lang):
         if not isinstance(i, FormItem) or not i.cue or not i.cue.lemma:
@@ -1206,15 +1214,63 @@ def verb_table(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> dict
             v["first_stage"] = min(v["first_stage"], idx)
         answer = next(iter(i.answer.values()))[0]
         v["forms"].append({"key": k, "tense": i.cue.tense, "person": i.cue.person, "form": answer, "text": i.text,
-                           "open": allowed(k, i), "status": status_of(states.get(k))})
+                           "open": allowed(k, i), "status": status_of(states.get(k)), "stage_order": idx,
+                           "answers": {greek.fold(a) for a in next(iter(i.answer.values()))}})
+    # the lemma's own meaning, from the word list (είμαι: "to be")
+    glosses: dict[str, str] = {}
+    for k, p, i in servable(catalog, ui_lang):
+        if isinstance(i, VocabItem) and i.pos == "verb":
+            for name in (i.lemma, i.el):
+                if name in verbs and name not in glosses:
+                    glosses[name] = meaning(i, ui_lang)
+    cells = paradigms.from_chapters(catalog, prog.curriculum, {l: v["forms"] for l, v in verbs.items()}) if prog else []
+    by_cell = {(c.lemma, c.tense, c.person): c for c in cells}
+    taught = prog.taught if prog else set()
+    current = prog.current if prog else -1
+
+    def stage_ref(idx):
+        return {"id": stages[idx].id, "index": idx, "title": stages[idx].title.model_dump()} if idx is not None and idx < len(stages) else None
+
     out = sorted(verbs.values(), key=lambda v: (v["first_stage"], v["lemma"]))
     for v in out:
         v["open"] = any(f["open"] for f in v["forms"])
         v["known"] = sum(1 for f in v["forms"] if f["status"] in ("secure", "known"))
+        v["meaning"] = glosses.get(v["lemma"])
+        tenses = {f["tense"] for f in v["forms"] if f["tense"]} | {c.tense for c in cells if c.lemma == v["lemma"]}
+        v["tenses"] = sorted(tenses, key=lambda t: (TENSE_ORDER.index(t) if t in TENSE_ORDER else 99, t))
+        paradigm = {}
+        for tense in v["tenses"]:
+            rows = []
+            for person in PERSON_ORDER:
+                forms = [f for f in v["forms"] if f["tense"] == tense and f["person"] == person]
+                cell = by_cell.get((v["lemma"], tense, person))
+                if not forms and cell is None:
+                    continue
+                open_forms = [f for f in forms if f["open"]]
+                cell_idx = stage_idx.get(cell.stage) if cell else None
+                cell_open = cell_idx is not None and cell_idx <= current and cell_idx in taught
+                statuses = {f["status"] for f in open_forms}
+                status = ("reference" if not forms else "new" if statuses <= {"new"} else
+                          "learned" if statuses <= {"secure", "known"} else "learning") if (open_forms or cell_open) else "locked"
+                if cell_open and not open_forms and forms:
+                    status = "reference"  # taught in the book, its own cards come in a later lesson
+                opens = min([f["stage_order"] for f in forms if f["stage_order"] is not None] + ([cell_idx] if cell_idx is not None else []),
+                            default=None)
+                # practice: the open cards of this slot, learning ones first (one is picked per person)
+                keys = [f["key"] for f in sorted(open_forms, key=lambda f: {"learning": 0, "new": 1, "secure": 2, "known": 3}[f["status"]])]
+                form = cell.form if cell else forms[0]["form"]
+                rows.append({"person": person, "pronoun": cell.pronoun if cell else PERSON_EL.get(person, ""),
+                             "form": form, "say": cell.say if cell else forms[0]["form"],
+                             "gloss": cell.gloss if cell else None, "status": status,
+                             "open": bool(open_forms) or cell_open, "keys": keys,
+                             "from_book": cell is not None, "opens": stage_ref(opens)})
+            paradigm[tense] = rows
+        v["paradigm"] = paradigm
+        for f in v["forms"]:
+            del f["answers"], f["stage_order"]
     # the lessons the verbs are grouped under: the screen lists them lesson by lesson
-    stages = ([{"index": i, "id": st.id, "title": st.title.model_dump()} for i, st in enumerate(prog.curriculum.stages)]
-              if prog else [])
-    return {"verbs": out, "stages": stages, "current": prog.current if prog else None}
+    stage_list = [{"index": i, "id": st.id, "title": st.title.model_dump()} for i, st in enumerate(stages)]
+    return {"verbs": out, "stages": stage_list, "current": prog.current if prog else None}
 
 
 def stage_detail(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stage_id: str) -> dict | None:

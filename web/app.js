@@ -370,7 +370,7 @@ const SCREENS = {
   lesson: (id) => renderChapter(id),
   practise: (arg) => renderPractise(arg),  // ?practise: the quick round; ?practise=choose: choose a session
   words: () => renderWords(),
-  verbs: () => renderVerbs(),
+  verbs: (lemma) => renderVerbs(lemma),  // ?verbs=<lemma>: that verb
   exam: () => renderExam(),
   progress: () => renderProgress(),
   writing: () => renderWriting(),
@@ -2907,55 +2907,167 @@ async function renderWords() {
 
 const PERSONS = ["1sg", "2sg", "3sg", "1pl", "2pl", "3pl"];
 
-async function renderVerbs() {
-  closePopover();
+// Greek and the learner's language folded for searching: no accents, ς = σ, Turkish İ/I lower-cased as Turkish.
+const foldText = (x) => String(x || "").toLocaleLowerCase(state.lang === "tr" ? "tr-TR" : "en-GB")
+  .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ς/g, "σ");
+
+const VB_STATE = { learned: "vb_st_learned", learning: "vb_st_learning", new: "vb_st_new", reference: "vb_st_reference", locked: "w_locked" };
+
+async function renderVerbs(arg) {
+  // My verbs (2026-12-12, the redesign's §5): the verbs on one side, one verb on the other, one tense at a time,
+  // a row per person with its state and a speaker; "practise these" sends the forms shown. The forms the book
+  // teaches in a table come too (src/oknos/paradigms.py), even without a card of their own ("reference").
+  resetScreens();
   let data;
   try { data = await api("/api/verbs"); } catch { return showError(); }
-  const rows = data.verbs.map(v => {
-    const ORDER = ["present", "future", "aorist", "imperfect", "subjunctive", "imperative", "perfect"];
-    const tenses = [...new Set(v.forms.map(f => f.tense))].sort((x, y) => (ORDER.indexOf(x) + 99) % 99 - (ORDER.indexOf(y) + 99) % 99);
-    const table = h("table", { class: "verb-table" },
-      h("thead", {}, h("tr", {}, h("th", {}), tenses.map(tn => h("th", {}, tenseName(tn))))),
-      h("tbody", {}, PERSONS.filter(pn => v.forms.some(f => f.person === pn)).map(pn => h("tr", {},
-        h("th", { scope: "row" }, t(`person_${pn}`)),
-        tenses.map(tn => {
-          const f = v.forms.find(x => x.person === pn && x.tense === tn);
-          if (!f) return h("td", {});
-          if (!f.open) return h("td", { class: "vf locked", title: t("w_locked") }, icon("lock"));
-          const sp = speakButton(f.form, true);
-          sp.setAttribute("aria-label", t("v_listen_form", { person: t(`person_${pn}`), form: f.form }));
-          return h("td", { class: `vf ${f.status}`, title: t(STATUS_KEYS[f.status]) },
-            h("span", { class: "vf-cell" }, h("span", { lang: "el" }, f.form), sp));
-        })))));
-    const practise = v.open ? h("button", { class: "link-button small", type: "button", onclick: () => startSession("choose", [], { what: "verbs", lemma: v.lemma, minutes: 5 }) }, t("v_practise")) : null;
-    return h("details", { class: `verb${v.open ? "" : " locked"}` },
-      h("summary", {}, h("span", { class: "el", lang: "el" }, v.lemma), " ",
-        h("span", { class: "muted small" }, v.open ? t("v_known", { n: v.known, total: v.forms.length }) : t("w_locked"))),
-      tableWrap(table), practise);
-  });
-  // Lesson by lesson: the lessons reached come first, each under its name; the verbs of later
-  // lessons wait in one folded group, so the page is not a long list of greyed-out rows.
-  const stages = data.stages || [];
-  const current = data.current ?? -1;
-  const groups = new Map();
-  data.verbs.forEach((v, i) => {
-    const key = v.first_stage < stages.length ? v.first_stage : -1;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(rows[i]);
-  });
-  const reached = [], later = [];
-  for (const [idx, list] of groups) {
-    const st = stages[idx];
-    const head = h("h2", { class: "verb-group" }, st ? t("v_lesson", { n: idx + 1, title: tr(st.title) }) : t("v_group_none"),
-      h("span", { class: "muted small" }, ` · ${list.length}`));
-    (idx >= 0 && idx > current ? later : reached).push(head, ...list);
+  const verbs = data.verbs, stages = data.stages || [];
+  const open = verbs.filter(v => v.open), later = verbs.filter(v => !v.open);
+  const byLemma = new Map(verbs.map(v => [v.lemma, v]));
+  // the verb to show: the one asked for, else one of the newest lesson reached, the one with most open forms
+  const openForms = (v) => v.forms.filter(f => f.open).length;
+  let sel = byLemma.get(arg) || [...open].sort((a, b) => b.first_stage - a.first_stage || openForms(b) - openForms(a))[0] || null;
+  const cap = (x) => x ? x.charAt(0).toLocaleUpperCase(LOCALE()) + x.slice(1) : x;
+  let tense = null;
+  const q = { text: "" };
+  const list = h("div", { class: "vb-list", role: "list", "aria-label": t("vb_list") });
+  const panel = h("section", { class: "vb-panel", "aria-live": "polite" });
+  const stageLabel = (idx) => stages[idx] ? stageName(stages[idx]) : null;
+
+  function lemmaButton(v) {
+    const n = v.forms.length;
+    const sub = [v.meaning, v.open ? t("v_known", { n: v.known, total: n }) : stageLabel(v.first_stage)].filter(Boolean).join(" · ");
+    return h("div", { role: "listitem" }, h("button", { type: "button", class: "vb-lemma", "aria-current": v === sel ? "true" : null,
+      onclick: () => choose(v) },
+      v.open ? ropeRing(n ? v.known / n : 0, "", 36) : h("span", { class: "vb-lock" }, icon("lock")),
+      h("span", { class: "vb-lemma-text" }, h("strong", { lang: "el" }, v.lemma), h("span", { class: "small muted" }, sub)),
+      icon("arrow")));
   }
-  const laterCount = data.verbs.filter(v => v.first_stage < stages.length && v.first_stage > current).length;
-  const laterFold = later.length ? h("details", { class: "verb-later" },
-    h("summary", {}, t("v_group_later", { n: laterCount })), later) : null;
+
+  function matches(v) {
+    if (!q.text) return true;
+    const f = foldText(q.text);
+    return foldText(v.lemma).includes(f) || foldText(v.meaning).includes(f)
+      || v.forms.some(x => x.open && foldText(x.form).includes(f));
+  }
+
+  function paintList() {
+    const shown = open.filter(matches), hidden = later.filter(matches);
+    fill(list,
+      ...shown.map(lemmaButton),
+      !shown.length && !hidden.length ? h("p", { class: "small muted" }, t("vb_no_match")) : null,
+      hidden.length ? h("details", { class: "vb-later", open: q.text ? true : null },
+        h("summary", {}, t("v_group_later", { n: hidden.length })), hidden.map(lemmaButton)) : null);
+  }
+
+  function choose(v) {
+    sel = v;
+    tense = null;
+    history.replaceState({ name: "verbs", arg: v.lemma }, "", urlFor("verbs", v.lemma));
+    state.route = { name: "verbs", arg: v.lemma };
+    paintList();
+    paintPanel();
+    // on a phone the verb is below the list: take the learner there
+    if (PHONE.matches) panel.querySelector("h2")?.focus();
+  }
+
+  function practiseKeys(rows) {
+    // one open card per person shown (learning ones first, as the server orders them); 3sg and 3pl stay apart
+    return [...new Set(rows.map(r => r.keys[0]).filter(Boolean))];
+  }
+
+  function paintPanel() {
+    if (!sel) return paintNone();
+    const v = sel;
+    const tenses = v.tenses.filter(tn => v.paradigm[tn]?.length);
+    const openTense = (tn) => v.paradigm[tn].some(r => r.open);
+    if (!tense || !tenses.includes(tense)) {
+      // the form searched for, else the first tense with something open
+      const f = q.text ? foldText(q.text) : null;
+      tense = (f && tenses.find(tn => v.paradigm[tn].some(r => r.open && foldText(r.form).includes(f))))
+        || tenses.find(openTense) || tenses[0];
+    }
+    const rows = v.paradigm[tense] || [];
+    const keys = practiseKeys(rows);
+    const firstOpen = rows.map(r => r.opens).filter(Boolean).sort((a, b) => a.index - b.index)[0];
+    const lessonOf = stages[v.first_stage];
+    const tabs = tenses.length > 1 ? h("div", { class: "segmented vb-tenses", role: "group", "aria-label": t("vb_tense") },
+      tenses.map(tn => h("button", { type: "button", "aria-pressed": String(tn === tense), onclick: () => { tense = tn; paintPanel(); panel.querySelector(".vb-tenses [aria-pressed=true]")?.focus(); } },
+        openTense(tn) ? null : icon("lock"), cap(tenseName(tn))))) : null;
+    const same = rows.filter(r => r.person === "3sg" || r.person === "3pl");
+    const sameForm = same.length === 2 && foldText(same[0].form) === foldText(same[1].form) ? same[0].form : null;
+    const table = h("table", { class: "vb-table" },
+      h("caption", { class: "sr-only" }, `${v.lemma} · ${tenseName(tense)}`),
+      h("thead", {}, h("tr", {}, h("th", { scope: "col" }, t("vb_person")), h("th", { scope: "col" }, cap(tenseName(tense))),
+        h("th", { scope: "col", class: "vb-listen-col" }, t("listen")))),
+      h("tbody", {}, rows.map(r => {
+        const gloss = r.gloss ? tr(r.gloss) : null;
+        let listen;
+        if (r.open) {
+          listen = speakButton(r.say, false);
+          listen.classList.add("vb-speak");
+          listen.setAttribute("aria-label", t("v_listen_form", { person: r.pronoun, form: r.form }));
+          listen.title = listen.getAttribute("aria-label");
+        } else listen = h("span", { class: "vb-locked small muted" }, icon("lock"));
+        const mark = r.status === "learned" ? icon("check") : null;
+        return h("tr", { class: `vb-${r.status}` },
+          h("th", { scope: "row" }, h("span", { class: "vb-pronoun", lang: "el" }, r.pronoun),
+            gloss ? h("span", { class: "small muted" }, gloss) : null),
+          h("td", {}, r.open ? h("span", { class: "vb-form", lang: "el" }, r.form) : h("span", { class: "vb-form muted" }, "—"),
+            h("span", { class: `vb-state small st-${r.status}` }, mark, r.open ? t(VB_STATE[r.status]) : r.opens ? t("vb_opens", { lesson: stageName(r.opens) }) : t("w_locked"))),
+          h("td", { class: "vb-listen-col" }, listen));
+      })));
+    const locked = !rows.some(r => r.open);
+    const all = v.open && v.tenses.length > 1
+      ? h("button", { class: "link-button", type: "button", onclick: () => startSession("choose", [], { what: "verbs", lemma: v.lemma, minutes: 5 }) }, t("vb_all_forms"))
+      : null;
+    fill(panel,
+      h("div", { class: "vb-panel-head" },
+        h("div", {}, h("div", { class: "vb-title" }, h("h2", { lang: "el", tabindex: "-1" }, v.lemma), speakButton(v.lemma)),
+          h("p", { class: "small muted" }, [v.meaning, lessonOf ? stageName(lessonOf) : null].filter(Boolean).join(" · "))),
+        keys.length ? h("button", { class: "primary", type: "button", onclick: () => startSession("practice", keys) },
+          t("vb_practise_n", { n: keys.length }), icon("arrow")) : null),
+      tabs,
+      locked ? h("p", { class: "inset small" }, firstOpen ? t("vb_tense_locked", { lesson: stageName(firstOpen) }) : t("w_locked")) : null,
+      tableWrap(table),
+      sameForm ? h("p", { class: "small muted vb-note" }, h("span", { lang: "el", class: "el" }, sameForm), " ", t("vb_same_form")) : null,
+      rows.some(r => r.status === "reference") ? h("p", { class: "small muted vb-note" }, t("vb_reference_line")) : null,
+      all);
+  }
+
+  function paintNone() {
+    // Before the first verb: say when forms open, and what to do until then.
+    const first = later.slice().sort((a, b) => a.first_stage - b.first_stage)[0];
+    const st = first ? stages[first.first_stage] : null;
+    fill(panel, h("div", { class: "empty-state vb-none" }, donkey("resting", 64),
+      h("p", {}, st ? t("vb_none", { lesson: stageName(st), lemma: first.lemma }) : t("vb_none_any")),
+      h("p", { class: "empty-actions" },
+        st ? navLink("lesson", [icon("book"), " ", stageName(st)], st.id, "primary") : null,
+        h("button", { class: "secondary", type: "button", onclick: () => startSession("choose", [], { what: "words", minutes: 5 }) }, t("vb_words_meanwhile")))));
+  }
+
+  const search = h("label", { class: "wd-search vb-search" }, icon("search"),
+    h("input", { type: "search", placeholder: t("vb_search"), "aria-label": t("vb_search"), oninput: (e) => {
+      q.text = e.target.value;
+      paintList();
+      const first = open.find(matches);
+      if (q.text && first && !(sel && matches(sel))) choose(first);
+      else if (q.text && sel) paintPanel();
+    } }));
+  paintList();
+  paintPanel();
+  requestAnimationFrame(() => {  // the chosen verb in view inside the list (never the page itself)
+    const el = list.querySelector('[aria-current="true"]');
+    if (!el) return;
+    const r = el.getBoundingClientRect(), lr = list.getBoundingClientRect();
+    list.scrollTop += r.top - lr.top - 8;
+    list.scrollLeft += r.left - lr.left - 8;
+  });
+  const cur = stages[data.current];
   fill(app, ...appBar("verbs"),
-    h("section", { class: "summary verbs-page" }, h("h1", {}, t("nav_verbs")), h("p", { class: "muted small" }, t("v_line")),
-      reached, laterFold));
+    h("section", { class: "pr-head pr-head-row" },
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_verbs"))),
+      cur ? navLink("lesson", [icon("book"), stageName(cur)], cur.id, "tile-link pr-switch") : null),
+    h("div", { class: "vb-layout" }, h("div", { class: "vb-side" }, search, list), panel));
 }
 
 // ---------- the chapter reader: read first, then practise (phase 5c) ----------

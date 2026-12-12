@@ -151,3 +151,61 @@ def test_a_retry_asks_exactly_the_misses(learner, client, catalog):
     wrong = _answer_words(client, catalog, 3, right=False)
     r = client.get("/api/practise/round", params={"keys": ",".join(wrong[:2] + ["nope/x"])}).json()
     assert r["reason"] == "retry" and [c["item_key"] for c in r["cards"]] == wrong[:2]
+
+
+# ---------- milestone 3: Verbs ----------
+
+def test_a_person_is_read_from_its_pronouns():
+    from oknos import paradigms
+
+    assert paradigms.person_of("εγώ") == "1sg"
+    assert paradigms.person_of("αυτός / αυτή / αυτό") == "3sg"
+    assert paradigms.person_of("αυτοί / αυτές / αυτά") == "3pl"
+    assert paradigms.person_of("αυτός / αυτοί") is None  # two persons: not a row of a paradigm
+    assert paradigms.person_of("ο Νίκος") is None
+    assert paradigms.variants("μένουν(ε)") == {"μενουν", "μενουνε"}
+    assert paradigms.spoken("μένουν(ε)") == "μένουν"
+
+
+def test_a_column_counts_only_when_the_practice_forms_agree():
+    from oknos import paradigms
+
+    column = {"1sg": "μένω", "2sg": "μένεις", "3pl": "μένουν(ε)"}
+    forms = [{"tense": "present", "person": "1sg", "answers": {"μενω"}},
+             {"tense": "present", "person": "3pl", "answers": {"μενουνε"}},
+             {"tense": "aorist", "person": "1sg", "answers": {"εμεινα"}}]
+    assert paradigms.confirmed_tense(column, forms) == "present"
+    assert paradigms.confirmed_tense(column, forms[2:]) is None  # nothing agrees: the table adds nothing
+    wrong = [*forms, {"tense": "present", "person": "2sg", "answers": {"μενετε"}}]
+    assert paradigms.confirmed_tense(column, wrong) is None  # one form against it: not trusted
+
+
+def test_the_book_teaches_all_six_persons_of_eimai(full_catalog):
+    from oknos import curriculum, greek, paradigms
+
+    cur = curriculum.load_file(Path(__file__).resolve().parents[1] / "curricula" / "oknos-book.json")
+    practice: dict[str, list[dict]] = {}
+    for k, (p, i) in full_catalog.items.items():
+        if type(i).__name__ == "FormItem" and i.cue and i.cue.lemma:
+            practice.setdefault(i.cue.lemma, []).append(
+                {"tense": i.cue.tense, "person": i.cue.person, "answers": {greek.fold(a) for a in next(iter(i.answer.values()))}})
+    cells = paradigms.from_chapters(full_catalog, cur, practice)
+    eimai = {c.person: c for c in cells if c.lemma == "είμαι" and c.tense == "present"}
+    assert set(eimai) == {"1sg", "2sg", "3sg", "1pl", "2pl", "3pl"}
+    assert eimai["2sg"].form == "είσαι" and eimai["2sg"].stage == "lesson-02" and eimai["2sg"].gloss["en"] == "you are"
+    # every cell's form is one the book wrote in that table; none is made up
+    for c in cells:
+        ch = full_catalog.chapter(cur.id, c.stage)
+        assert any(c.form in row for s in ch.sections for b in s.blocks if b.type == "table" for row in b.rows)
+
+
+def test_the_verb_list_gives_a_paradigm_per_tense(learner, client):
+    data = client.get("/api/verbs").json()
+    for v in data["verbs"]:
+        assert set(v["paradigm"]) == set(v["tenses"])
+        for rows in v["paradigm"].values():
+            assert [r["person"] for r in rows] == sorted((r["person"] for r in rows), key=["1sg", "2sg", "3sg", "1pl", "2pl", "3pl"].index)
+            for r in rows:
+                assert r["status"] in ("learned", "learning", "new", "reference", "locked")
+                assert (r["status"] == "locked") == (not r["open"])
+                assert not r["keys"] or r["open"]  # only open cards are ever practised
