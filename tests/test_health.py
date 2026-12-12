@@ -7,7 +7,7 @@ def test_health_endpoint(client):
     assert r["ok"] is True
     assert r["greek_roundtrip"] is True
     assert r["greek_sample"] == db.GREEK_SAMPLE
-    assert r["schema_version"] == 6
+    assert r["schema_version"] == 7
     assert r["items"] >= 20
     assert isinstance(r["pid"], int)
     assert r["version"] == __version__
@@ -28,8 +28,8 @@ def test_the_version_is_one_semver_everywhere():
 
 def test_migrations_are_idempotent(learner):
     conn = db.connect()
-    assert db.migrate(conn) == 6
-    assert db.migrate(conn) == 6
+    assert db.migrate(conn) == 7
+    assert db.migrate(conn) == 7
     tables = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     assert {"meta", "items", "sessions", "attempts", "review_state", "lookups", "flags"} <= tables
 

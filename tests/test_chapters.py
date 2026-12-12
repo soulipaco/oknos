@@ -267,7 +267,7 @@ def test_migration_0006_on_an_older_database(tmp_path):
         conn.executescript(f.read_text(encoding="utf-8"))
     conn.execute("INSERT OR REPLACE INTO meta(key, value) VALUES ('schema_version', '5')")
     conn.commit()
-    assert db.migrate(conn) == 6
+    assert db.migrate(conn) >= 6
     assert conn.execute("SELECT COUNT(*) FROM chapter_reads").fetchone()[0] == 0
 
 

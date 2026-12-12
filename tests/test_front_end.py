@@ -75,7 +75,7 @@ def test_a_podcast_plays_only_in_the_dock_at_the_bottom():
     js = _js()
     dock = js[js.index("function podDockLoad("):]
     assert 'h("audio", { controls: "", preload: "metadata" })' in dock[:dock.index("\n}\n")]
-    player = js[js.index("function podPlayer("):]
+    player = js[js.index("function podEpisodePanel("):]
     player = player[:player.index("\n}\n")]
     assert 'h("audio"' not in player and "podDock.audio" in player
     assert "podHandOver" not in js and "pod-audio" not in js

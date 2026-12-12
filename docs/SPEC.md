@@ -579,6 +579,7 @@ Copying the folder to another machine must keep working, so the database stores 
 | `submissions` | id, item_key, session_id, attempt_id, ts, kind (`writing`, `speaking`), text, recording_path, word_count, status (`new`, `marked`), feedback_path, feedback_seen_at | app; the coach marks by writing `feedback/<id>.json`, and the app sets `marked` when it sees the file |
 | `mock_runs` | id, blueprint, mock_id, started_at, finished_at, status (`running`, `finished`, `abandoned`), unit_scores_json | app (phase 5, migration 0004) |
 | `mock_sections` | id, run_id, unit, session_id (kind `mock`), started_at, ends_at, closed_at, closed_by (`learner`, `time`, `time_away`), answers_json (drafts), last_saved_at, result_json | app (phase 5) |
+| `podcast_listens` | episode_id PK, rendered (the rendering the place belongs to), position, listened_at, listened_rendered, updated_at, rev | app (2026-12-12, migration 0007): the Podcast screen's Listened / In progress / Unplayed; never read for mastery |
 
 Migrations are numbered SQL files applied at start-up, so an older database upgrades itself (phase 6 tests this).
 

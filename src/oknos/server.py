@@ -23,8 +23,8 @@ from oknos import jobs as jobs_mod
 from oknos import keys as keys_mod
 from oknos import settings as settings_mod
 from oknos import voicechat as voicechat_mod
-from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, levels, lookup, mock, nextstep, official, packs,
-                   paths, plan, podcast, progress, readiness, scheduler, scheduling, session, voice)
+from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, levels, listens, lookup, mock, nextstep, official,
+                   packs, paths, plan, podcast, progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -125,6 +125,13 @@ class SessionIn(BaseModel):
 class ChapterProgressIn(BaseModel):
     section: int | None = None
     finished: bool = False
+
+
+class ListenIn(BaseModel):
+    event: str
+    position: float | None = None
+    rendered: str | None = None
+    listened_at: str | None = None
 
 
 class ChapterChecksIn(BaseModel):
@@ -1482,7 +1489,29 @@ def create_app() -> FastAPI:
         for m in reversed(episodes):  # oldest first: the newest episode in the learner's language wins
             if m.get("kind") == "chapter" and m.get("stage") and (m["lang"] == lang or m["stage"] not in stages):
                 stages[m["stage"]] = m["id"]
-        return {"episodes": episodes, "lang": lang, "by_stage": stages}
+        conn = db.open_db()
+        try:
+            heard = listens.all_listens(conn)
+        finally:
+            conn.close()
+        # what was listened to, against each episode's current rendering (phone and computer agree)
+        mine = {m["id"]: listens.status(heard[m["id"]], m.get("rendered")) for m in episodes if m["id"] in heard}
+        return {"episodes": episodes, "lang": lang, "by_stage": stages, "listens": mine}
+
+    @app.post("/api/podcasts/{pid}/listen")
+    def podcast_listen(pid: str, body: ListenIn):
+        """Where the learner is in an episode, and whether they listened to it: never an answer, never mastery."""
+        meta = podcast.episode(pid) if podcast.ID.match(pid) else None
+        if meta is None:
+            raise HTTPException(404, "no such episode")
+        conn = db.open_db()
+        try:
+            row = listens.record(conn, pid, body.event, body.position, body.rendered or meta.get("rendered"), body.listened_at)
+        except ValueError as e:
+            raise HTTPException(422, str(e))
+        finally:
+            conn.close()
+        return listens.status(row, meta.get("rendered"))
 
     @app.get("/api/podcasts/{pid}")
     def podcast_one(pid: str):

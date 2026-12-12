@@ -2234,7 +2234,7 @@ function lessonRing(st, i, size = 40) {
   return ropeRing(frac, st.state === "done" ? "✓" : ringLabel(stageName(st), i + 1), size);
 }
 
-function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label }) {
+function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label, rowLead = (c, st, i) => lessonRing(st, i) }) {
   // The tree. `loader(cid)` gives a course's summary (a promise); `rowLine(course, st)` the quiet line
   // under a lesson; `levelLine(course, stages)` the count beside a level; `onSelect(cid, stage, how)`.
   const stored = navOpenStore();
@@ -2261,14 +2261,15 @@ function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, 
     box.replaceChildren(...groups.map(g => {
       const key = `l:${c.id}:${g.level}`;
       const holds = selected && selected.cid === c.id && g.items.some(([s]) => s.id === selected.stage);
+      const count = h("span", { class: "small muted cn-level-count" }, levelLine(c, g.items.map(([s]) => s)));
+      count.recount = () => { count.textContent = levelLine(c, g.items.map(([s]) => s)); };  // after a change shown in the rows
       const lv = h("details", { class: "cn-level", "data-key": key },
-        h("summary", {}, icon("down"), h("span", { class: "cn-level-name" }, levelName(g.level, single)),
-          h("span", { class: "small muted" }, levelLine(c, g.items.map(([s]) => s)))),
+        h("summary", {}, icon("down"), h("span", { class: "cn-level-name" }, levelName(g.level, single)), count),
         h("ol", { class: "cn-lessons" }, g.items.map(([st, i]) => {
           const here = !!selected && selected.cid === c.id && selected.stage === st.id;
           const row = h("button", { type: "button", class: `cn-row ${st.state}`, "data-cid": c.id, "data-stage": st.id,
             "aria-current": here ? "true" : null, onclick: () => onSelect(c.id, st.id, "row") },
-            lessonRing(st, i),
+            rowLead(c, st, i),
             h("span", { class: "cn-row-text" }, h("span", { class: "cn-row-title" }, stageName(st)),
               h("span", { class: "cn-row-sub" }, rowLine(c, st, data))));
           return h("li", {}, row);
@@ -2363,6 +2364,8 @@ async function podIndex() {
       if (had.ep.lang !== data.lang && e.lang === data.lang) had.ep = e;
     }
   }
+  podState.episodes = data.episodes || [];
+  podState.listens = data.listens || {};
   return { data, lesson: (cid, stage) => best.get(lessonArg(cid, stage)) || null };
 }
 
@@ -2459,15 +2462,17 @@ function drawBookPanel(panel, course, data, stageId, pods, cat, select) {
   }
   const pics = (data.pictures?.[st.id] || []).slice(0, 3);
   const pod = pods.lesson(cid, st.id);
+  const reviewsN = podReviewsFor(cid, st.id).length;
   const listen = pod ? navLink("podcast", [icon("headphones"),
     h("span", { class: "cn-listen-text" }, h("span", { class: "cn-listen-title" }, t("cn_listen")),
-      h("span", { class: "small muted" }, podListenLine(pod.ep))), icon("arrow")], pod.ep.id, "cn-listen") : null;
+      h("span", { class: "small muted" }, [podListenLine(pod.ep), reviewsN ? t("pod_n_reviews", { n: reviewsN }) : null]
+        .filter(Boolean).join(" · "))), icon("arrow")], pod.ep.id, "cn-listen") : null;
   const nextCourse = active && data.next_course?.ready ? h("div", { class: "cn-note ready" },
     h("p", {}, t("bk_next_ready"), " ", h("strong", {}, tr(data.next_course.title))),
     h("button", { class: "secondary small-btn", type: "button", onclick: () => select(data.next_course.id, null, "back") },
       t("cn_open_course", { course: courseShort(data.next_course) }))) : null;
   const activeCourse = cat.courses.find(c => c.active);
-  panel.replaceChildren(
+  fill(panel,
     ...[nextCourse,
       !active ? h("div", { class: "cn-note" }, h("p", { class: "small" },
         activeCourse ? t("cn_viewing", { course: courseShort(activeCourse) }) : t("cn_viewing_none"))) : null,
@@ -2490,9 +2495,6 @@ function drawBookPanel(panel, course, data, stageId, pods, cat, select) {
       .filter(Boolean));
 }
 
-function podListenLine(ep) {
-  return [t("pod_minutes", { n: Math.max(1, Math.round((ep.seconds || 0) / 60)) }), t(`pod_lang_${ep.lang}`)].join(" · ");
-}
 
 function statusChip(status) {
   return h("span", { class: `chip st-${status}` }, t(STATUS_KEYS[status] || status));
@@ -4210,8 +4212,13 @@ document.addEventListener("keydown", (e) => {
 });
 
 // ---------- podcast lessons (learner/podcasts/, served by src/oknos/podcast.py; docs/PODCASTS.md) ----------
+// The Podcast screen is the Book's course navigator with the lesson's episode in its panel (2026-12-12, the
+// UI redesign §3): each lesson's episode by (course, stage), the learner's explanation language first; what
+// was listened to, kept on this computer's database (POST /api/podcasts/<id>/listen), so the phone and the
+// computer agree; the personal reviews under the lessons they cover and by date. Listening is never an answer.
 
 const POD_RATES = [0.8, 1, 1.25];
+const podState = { listens: {}, episodes: [] };  // the last /api/podcasts: what was heard, and every episode
 
 function podTime(s) {
   s = Math.max(0, Math.round(s || 0));
@@ -4223,7 +4230,7 @@ function podTitle(ep) {
 }
 
 function podStore(key, value) {
-  // Where the learner stopped and the speed: a convenience of this device only.
+  // Where the learner stopped and the speed, on this device: the place to fall back on without the server.
   try {
     if (value === undefined) return JSON.parse(localStorage.getItem(`oknos-pod-${key}`) || "null");
     localStorage.setItem(`oknos-pod-${key}`, JSON.stringify(value));
@@ -4235,59 +4242,95 @@ function podListenLink(id, cls = "tile-link") {
   return navLink("podcast", [icon("headphones"), t("pod_listen")], id, cls);
 }
 
-function podCard(ep, current, stage = null) {
-  // A chapter's episode says which lesson it belongs to; a personal one says its day. The card opens
-  // the episode's page; its buttons play it right here (in the dock) and unfold its text.
-  const kind = stage ? stageName(stage) : ep.kind === "chapter" ? t("pod_kind_chapter") : t(`pod_kind_${ep.kind}`);
-  const minutes = t("pod_minutes", { n: Math.max(1, Math.round((ep.seconds || 0) / 60)) });
-  const line = stage ? [minutes, stage.id === state.podHere ? t("bk_here") : null]
-    : [minutes, t(`pod_lang_${ep.lang}`), fmtDate(ep.date || ep.rendered?.slice(0, 10))];
-  const inner = [
-    h("span", { class: "eyebrow" }, icon("headphones"), kind),
-    h("strong", {}, podTitle(ep)),
-    h("span", { class: "small muted" }, line.filter(Boolean).join(" · "))];
-  const here = stage && stage.id === state.podHere;
-  const link = navLink("podcast", inner, ep.id, "pod-card-link");
-  if (current) link.setAttribute("aria-current", "page");
-  const play = h("button", { type: "button", class: "pod-act pod-play", "data-pod": ep.id, "aria-pressed": "false",
-    onclick: () => podPlay(ep) }, icon("play"), t("pod_play"));
-  const panel = h("div", { class: "pod-text", "data-pod": ep.id });
-  panel.hidden = true;
-  const card = h("div", { class: `pod-card${current ? " here" : ""}${here ? " pod-now" : ""}` });
-  const show = h("button", { type: "button", class: "pod-act", "aria-expanded": "false",
-    onclick: () => podToggleText(ep, card, panel, show) }, icon("lines"), t("pod_show_text"));
-  card.append(link, h("div", { class: "pod-card-actions" }, play, show), panel);
-  return card;
+function podHeard(ep) {
+  // {status: listened | in_progress | unplayed, position, earlier}
+  return podState.listens[ep.id] || { status: "unplayed", position: 0 };
+}
+
+function podStatusText(ep) {
+  const l = podHeard(ep);
+  return l.status === "listened" && l.earlier ? t("pod_st_earlier") : t(`pod_st_${l.status}`);
+}
+
+function podListenLine(ep) {
+  return [t("pod_minutes", { n: Math.max(1, Math.round((ep.seconds || 0) / 60)) }), podStatusText(ep)].join(" · ");
+}
+
+function podStatusIcon(ep) {
+  const s = ep ? podHeard(ep).status : "none";
+  const el = icon(s === "listened" ? "check" : "headphones");
+  el.classList.add("pod-st-icon", `pod-st-${s}`);
+  if (ep) el.dataset.podIcon = ep.id;
+  return el;
+}
+
+function podRefresh(id) {
+  // A listen saved: every status shown for this episode follows (the tree's row, the panel, the reviews).
+  const ep = podState.episodes.find(e => e.id === id);
+  if (!ep) return;
+  for (const el of document.querySelectorAll(`[data-pod-status="${CSS.escape(id)}"]`)) {
+    el.textContent = podStatusText(ep);
+    el.className = el.className.replace(/\bpod-st-\w+/g, "").trim() + ` pod-st-${podHeard(ep).status}`;
+  }
+  for (const el of document.querySelectorAll(`[data-pod-icon="${CSS.escape(id)}"]`)) el.replaceWith(podStatusIcon(ep));
+  for (const el of document.querySelectorAll(`[data-pod-mark="${CSS.escape(id)}"]`)) el.dispatchEvent(new Event("pod-refresh"));
+  for (const el of document.querySelectorAll(".cn-level-count")) el.recount?.();
+  podSyncButtons();
+}
+
+async function podSaveListen(ep, event, position = null, extra = {}) {
+  try {
+    const row = await api(`/api/podcasts/${encodeURIComponent(ep.id)}/listen`, { event, position, rendered: ep.rendered, ...extra });
+    podState.listens[ep.id] = row;
+    podRefresh(ep.id);
+    return row;
+  } catch { return null; /* offline: the place is still kept on this device */ }
+}
+
+function podStatusSpan(ep, cls = "") {
+  const s = h("span", { class: `pod-status ${cls} pod-st-${podHeard(ep).status}`, "data-pod-status": ep.id }, podStatusText(ep));
+  return s;
 }
 
 // ---------- the one podcast player: a dock fixed to the bottom of the window ----------
-// Every episode plays in the dock, on every screen, its own page included: the page's parts, speed and
-// script drive the dock's <audio>, so the player never scrolls out of view and nothing is handed over
-// when the screen changes (2026-12-06: a second player on the episode's page scrolled away, and the
-// dock came and went as the learner moved between screens). The dock stays until it is closed.
+// Every episode plays in the dock, on every screen, its own panel included: the panel's Play, skips, speed,
+// parts and text drive the dock's <audio>, so the player never scrolls out of view and nothing is handed over
+// when the screen changes (2026-12-06). The dock stays until it is closed. It keeps the place (every 15 s of
+// play, on pause, on leaving) in the database and on the device, and an episode played to its end is listened.
 
 const podDock = { el: null, audio: null, title: null, ep: null, startAt: null };
-const podTexts = new Map();  // episode id -> its lines, fetched once
+const podDetails = new Map();  // episode id -> its episode.json (parts, lines), fetched once
 
 function podAudioFor(id) {
   return [...document.querySelectorAll("audio[data-pod]")].find(a => a.dataset.pod === id) || null;
+}
+
+function podPlayLabel(id) {
+  const ep = podState.episodes.find(e => e.id === id);
+  const l = ep ? podHeard(ep) : null;
+  return t(l?.status === "listened" ? "pod_play_again" : l?.status === "in_progress" ? "pod_resume" : "pod_play");
 }
 
 function podSyncButtons() {
   for (const b of document.querySelectorAll(".pod-play[data-pod]")) {
     const a = podAudioFor(b.dataset.pod);
     const on = !!a && !a.paused;
-    if (b.getAttribute("aria-pressed") === String(on) && b.firstChild) continue;
     b.classList.toggle("on", on);
     b.setAttribute("aria-pressed", String(on));
-    b.replaceChildren(icon(on ? "pause" : "play"), t(on ? "pod_pause" : "pod_play"));
+    b.replaceChildren(icon(on ? "pause" : "play"), on ? t("pod_pause") : podPlayLabel(b.dataset.pod));
   }
 }
 
 function podFollowText(audio) {
-  // Mark the line being spoken in an open text of this episode, and keep it in view inside the text.
+  // Mark the part and the line being spoken in an open text of this episode, and keep the line in view.
+  for (const list of document.querySelectorAll(".pod-parts[data-pod]")) {
+    if (list.dataset.pod !== audio.dataset.pod) continue;
+    let cur = null;
+    for (const li of list.querySelectorAll("li[data-t]")) if (Number(li.dataset.t) <= audio.currentTime + 0.2) cur = li;
+    for (const li of list.querySelectorAll("li[data-t]")) li.classList.toggle("now", li === cur);
+  }
   for (const panel of document.querySelectorAll(".pod-text[data-pod]")) {
-    if (panel.dataset.pod !== audio.dataset.pod || panel.hidden) continue;
+    if (panel.dataset.pod !== audio.dataset.pod || !panel.closest("details")?.open) continue;
     const rows = panel.querySelectorAll("li[data-t]");
     let cur = null;
     for (const li of rows) if (Number(li.dataset.t) <= audio.currentTime + 0.1) cur = li;
@@ -4295,6 +4338,9 @@ function podFollowText(audio) {
       for (const li of rows) li.classList.toggle("now", li === cur);
       if (!audio.paused) panel.scrollTo({ top: Math.max(0, cur.offsetTop - panel.clientHeight / 3), behavior: "smooth" });
     }
+  }
+  for (const el of document.querySelectorAll(`[data-pod-pos="${CSS.escape(audio.dataset.pod)}"]`)) {
+    if (audio.duration) el.textContent = t("pod_at", { at: podTime(audio.currentTime), total: podTime(audio.duration) });
   }
 }
 
@@ -4309,10 +4355,21 @@ for (const type of ["play", "pause", "ended", "timeupdate"]) {
   }, true);
 }
 
+function podPlayedTheEnd(audio) {
+  // Seeking to the end is not listening: the last 15 seconds must have been played.
+  const end = audio.duration;
+  if (!end) return false;
+  for (let i = 0; i < audio.played.length; i++) {
+    if (audio.played.start(i) <= Math.max(0, end - 15) && audio.played.end(i) >= end - 1) return true;
+  }
+  return false;
+}
+
 function podDockClose() {
   if (!podDock.el) return;
   if (podDock.ep && podDock.audio.currentTime > 0) {
-    podStore(podDock.ep.id, { t: podDock.audio.currentTime, rendered: podDock.ep.rendered });  // its page carries on from here
+    podStore(podDock.ep.id, { t: podDock.audio.currentTime, rendered: podDock.ep.rendered });
+    podSaveListen(podDock.ep, "progress", podDock.audio.currentTime);
   }
   podDock.audio.pause();
   podDock.audio.removeAttribute("src");
@@ -4329,24 +4386,45 @@ function podDockLoad(ep) {
   if (!podDock.el) {
     const audio = h("audio", { controls: "", preload: "metadata" });
     let lastSave = 0;
-    const save = () => podDock.ep && podStore(podDock.ep.id, { t: audio.currentTime, rendered: podDock.ep.rendered });
+    const save = (toServer = true) => {
+      const ep = podDock.ep;
+      if (!ep || audio.currentTime < 1) return;
+      podStore(ep.id, { t: audio.currentTime, rendered: ep.rendered });
+      if (toServer) podSaveListen(ep, "progress", audio.currentTime);
+    };
     audio.addEventListener("loadedmetadata", () => {
       const ep = podDock.ep;
       const rate = Number(podStore("rate")) || 1;
       audio.playbackRate = POD_RATES.includes(rate) ? rate : 1;
-      // Start where the episode's page left off, or where the learner stopped, unless a line of the
-      // text asked for another place.
-      const saved = ep && podStore(ep.id);
+      // Start where the panel asked, else where the learner stopped (the database first, then this device).
+      const heard = ep && podState.listens[ep.id];
+      const local = ep && podStore(ep.id);
+      const at = heard && heard.status !== "listened" && heard.position > 5 ? heard.position
+        : local && local.rendered === ep?.rendered && local.t > 5 && !(heard?.status === "listened") ? local.t : 0;
       if (podDock.startAt !== null) { audio.currentTime = podDock.startAt; podDock.startAt = null; }
-      else if (audio.currentTime < 1 && saved && saved.rendered === ep.rendered && saved.t > 5 && saved.t < audio.duration - 10) {
-        audio.currentTime = saved.t;
-      }
+      else if (audio.currentTime < 1 && at > 5 && at < audio.duration - 10) audio.currentTime = at;
     });
     audio.addEventListener("timeupdate", () => {
-      if (Math.abs(audio.currentTime - lastSave) > 5) { lastSave = audio.currentTime; save(); }
+      if (Math.abs(audio.currentTime - lastSave) > 15) { lastSave = audio.currentTime; save(); }
     });
-    audio.addEventListener("pause", save);
-    audio.addEventListener("ended", () => podDock.ep && podStore(podDock.ep.id, { t: 0, rendered: podDock.ep.rendered }));
+    audio.addEventListener("pause", () => { if (!audio.ended) save(); });
+    audio.addEventListener("ended", () => {
+      const ep = podDock.ep;
+      if (!ep) return;
+      podStore(ep.id, { t: 0, rendered: ep.rendered });
+      if (podPlayedTheEnd(audio)) podSaveListen(ep, "ended");
+      else podSaveListen(ep, "progress", audio.currentTime);
+    });
+    // Leaving the page (a phone locks, a tab closes): the place goes to the server once more.
+    window.addEventListener("pagehide", () => {
+      const ep = podDock.ep;
+      if (!ep || audio.currentTime < 1 || audio.ended) return;
+      podStore(ep.id, { t: audio.currentTime, rendered: ep.rendered });
+      try {
+        navigator.sendBeacon(`/api/podcasts/${encodeURIComponent(ep.id)}/listen`, new Blob([JSON.stringify(
+          { event: "progress", position: audio.currentTime, rendered: ep.rendered })], { type: "application/json" }));
+      } catch { /* the device keeps it */ }
+    });
     podDock.title = h("div", { class: "pod-dock-title" });
     podDock.el = h("div", { class: "pod-dock", role: "region", "aria-label": t("pod_title") },
       h("div", { class: "pod-dock-in" }, podDock.title,
@@ -4380,7 +4458,7 @@ function podDockLoad(ep) {
 
 function podPlay(ep, at = null) {
   // Play or pause this episode in the dock (loading it there if another one is in it); with `at`, play
-  // from that second.
+  // from that second. Nothing plays until the learner asks.
   const a = podDockLoad(ep);
   if (at !== null) {
     at = Math.max(0, at);
@@ -4409,113 +4487,34 @@ function podLineItems(lines, jump) {
   });
 }
 
-async function podToggleText(ep, card, panel, btn) {
-  // Unfold the episode's text under its card (the card takes the full width); a line's time plays from there.
-  const open = panel.hidden;
-  panel.hidden = !open;
-  card.classList.toggle("open", open);
-  btn.setAttribute("aria-expanded", String(open));
-  btn.replaceChildren(icon("lines"), t(open ? "pod_hide_text" : "pod_show_text"));
-  if (!open || panel.dataset.loaded) return;
-  panel.replaceChildren(h("p", { class: "small muted" }, "…"));
-  try {
-    if (!podTexts.has(ep.id)) podTexts.set(ep.id, (await api(`/api/podcasts/${encodeURIComponent(ep.id)}`)).lines || []);
-  } catch {
-    panel.replaceChildren(h("p", { class: "small warn" }, t("pod_text_error")));
-    return;
-  }
-  panel.dataset.loaded = "1";
-  panel.replaceChildren(h("ol", {}, podLineItems(podTexts.get(ep.id), (secs) => podPlay(ep, secs))));
-  const a = podAudioFor(ep.id);
-  if (a) podFollowText(a);
+async function podDetail(ep) {
+  if (!podDetails.has(ep.id)) podDetails.set(ep.id, api(`/api/podcasts/${encodeURIComponent(ep.id)}`).catch(e => { podDetails.delete(ep.id); throw e; }));
+  return podDetails.get(ep.id);
 }
 
-function podSections(all, cur, playing) {
-  // The chapters' episodes in the book's order, grouped by level like the Book; then the personal ones.
-  const stages = cur?.stages || [];
-  const order = new Map(stages.map((s, i) => [s.id, i]));
-  const chapters = all.filter(e => e.kind === "chapter" && order.has(e.stage)
-                                   && (!e.curriculum || !cur?.curriculum?.id || e.curriculum === cur.curriculum.id));
-  const byStage = new Map();
-  for (const e of chapters) if (!byStage.has(e.stage)) byStage.set(e.stage, e);  // newest first from the server
-  const shown = new Set([...byStage.values()].map(e => e.id));
-  const groups = [];
-  stages.forEach(st => {
-    const e = byStage.get(st.id);
-    if (!e) return;
-    let g = groups.find(x => x.level === st.level);
-    if (!g) groups.push(g = { level: st.level, cards: [], n: 0 });
-    g.n += 1;
-    g.cards.push(podCard(e, playing && e.id === playing.id, st));
+function podLazy(ep, label, fill_) {
+  // A disclosure whose content (the parts, the text) is fetched the first time it opens.
+  const body = h("div", {});
+  const box = h("details", { class: "pod-more" }, h("summary", {}, icon("down"), label), body);
+  box.addEventListener("toggle", async () => {
+    if (!box.open || body.dataset.loaded) return;
+    body.replaceChildren(h("p", { class: "small muted" }, t("loading")));
+    try { fill_(body, await podDetail(ep)); body.dataset.loaded = "1"; } catch {
+      body.replaceChildren(h("p", { class: "small warn" }, t("pod_text_error")));
+    }
+    const a = podAudioFor(ep.id);
+    if (a) podFollowText(a);
   });
-  const out = groups.map(g => h("section", { class: "bk-group" },
-    h("div", { class: "bk-group-head" }, h("h2", {}, `${g.level} · ${t(LEVEL_NAMES[g.level] || "lvl_other")}`),
-      h("span", { class: "small muted" }, t("pod_n_episodes", { n: g.n }))),
-    h("div", { class: "pod-grid" }, g.cards)));
-  const personal = all.filter(e => !shown.has(e.id) && e.kind !== "chapter");
-  const rest = all.filter(e => !shown.has(e.id) && e.kind === "chapter");
-  if (personal.length) out.push(h("section", { class: "bk-group" },
-    h("div", { class: "bk-group-head" }, h("h2", {}, t("pod_personal"))),
-    h("div", { class: "pod-grid" }, personal.map(e => podCard(e, playing && e.id === playing.id)))));
-  if (rest.length) out.push(h("section", { class: "bk-group" },
-    h("div", { class: "bk-group-head" }, h("h2", {}, t("pod_other"))),
-    h("div", { class: "pod-grid" }, rest.map(e => podCard(e, playing && e.id === playing.id)))));
-  return { sections: out, next: nextEpisode(stages, byStage, playing) };
+  return box;
 }
 
-function nextEpisode(stages, byStage, playing) {
-  // After a chapter's episode, the next lesson's (if there is one).
-  if (!playing || playing.kind !== "chapter") return null;
-  const i = stages.findIndex(s => s.id === playing.stage);
-  for (const st of stages.slice(i + 1)) if (byStage.has(st.id)) return [st, byStage.get(st.id)];
-  return null;
-}
-
-async function renderPodcast(id) {
-  // ?podcast: the episodes; ?podcast=<id>: one playing (parts, speed, the script), the others below.
-  resetScreens();
-  let data, cur;
-  try {
-    [data, cur] = await Promise.all([api("/api/podcasts"), api("/api/curriculum").catch(() => null)]);
-  } catch { return showError(); }
-  const all = data.episodes || [];
-  state.podHere = cur?.current?.id || null;
-  if (!all.length) {
-    return fill(app, ...appBar("podcast"), crumb("home", t("nav_home")),
-      h("section", { class: "empty-state" }, donkey("resting", 72), h("p", {}, t("pod_none")),
-        h("p", { class: "small muted" }, t("pod_none_how")), h("p", {}, navLink("home", t("nothing_back_home"), null, "secondary"))));
-  }
-  let ep = null;
-  if (id) {
-    try { ep = await api(`/api/podcasts/${encodeURIComponent(id)}`); } catch { ep = null; }
-  }
-  const epStage = ep?.kind === "chapter" ? (cur?.stages || []).find(s => s.id === ep.stage) : null;
-  const head = h("section", { class: "bk-head pod-head" },
-    h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, icon("headphones"), epStage ? stageName(epStage) : t("pod_eyebrow")),
-      h("h1", {}, ep ? podTitle(ep) : t("pod_title")),
-      h("p", { class: "muted" }, ep ? [t("pod_minutes", { n: Math.max(1, Math.round(ep.seconds / 60)) }), t(`pod_lang_${ep.lang}`)].join(" · ")
-        : t("pod_lede"))));
-  // The episode goes into the dock (paused, where the learner stopped), unless another one is playing
-  // there: that one carries on until this page's Play is pressed.
-  if (ep && (!podDock.ep || podDock.audio.paused)) podDockLoad(ep);
-  const player = ep ? podPlayer(ep) : null;
-  const { sections, next } = podSections(all, cur, ep);
-  const after = ep ? h("div", { class: "tile-actions pod-after" },
-    epStage?.chapter ? navLink("lesson", [icon("book"), t("pod_read_chapter")], epStage.id, "secondary-link") : null,
-    next ? navLink("podcast", [icon("headphones"), t("pod_next", { lesson: stageName(next[0]) })], next[1].id, "secondary-link") : null) : null;
-  fill(app, ...[...appBar("podcast"), crumb(ep ? "podcast" : "home", ep ? t("pod_title") : t("nav_home")), head, player, after,
-    ep ? h("h2", { class: "films-more" }, t("pod_all")) : null, ...sections].filter(Boolean));
-  podSyncButtons();
-}
-
-function podPlayer(ep) {
-  // The episode's page: Play, skips, speed, its parts and its script. The sound itself is the dock's
-  // (podDockLoad), which also keeps the place and starts where the learner stopped.
+function podEpisodePanel(ep, { eyebrow, bookArg = null, editions = [], covers = null, note = null }) {
+  // The episode: its state, Play / Resume, skips, speed, Mark listened, its parts and text; where it belongs.
   let rate = Number(podStore("rate")) || 1;
   if (!POD_RATES.includes(rate)) rate = 1;
   const jump = (secs) => podPlay(ep, secs);
   const play = h("button", { type: "button", class: "primary pod-play", "data-pod": ep.id, "aria-pressed": "false",
-    onclick: () => podPlay(ep) }, icon("play"), t("pod_play"));
+    onclick: () => podPlay(ep) }, icon("play"), podPlayLabel(ep.id));
   const rates = h("div", { class: "pod-rates", role: "group", "aria-label": t("pod_speed") },
     POD_RATES.map(r => h("button", { type: "button", class: `chip-btn${r === rate ? " on" : ""}`, "aria-pressed": String(r === rate),
       onclick: (e) => {
@@ -4528,56 +4527,259 @@ function podPlayer(ep) {
           b.setAttribute("aria-pressed", String(on));
         }
       } }, `${String(r).replace(".", state.lang === "tr" ? "," : ".")}×`)));
-  const skips = h("div", { class: "pod-skips" }, play,
-    h("button", { type: "button", class: "secondary small-btn", onclick: () => podSkip(ep, -10) }, t("pod_back10")),
-    h("button", { type: "button", class: "secondary small-btn", onclick: () => podSkip(ep, 10) }, t("pod_fwd10")));
-
-  const parts = (ep.parts || []).map((p, i) => {
-    const li = h("li", {}, h("button", { type: "button", class: "pod-part", onclick: () => jump(p.t) },
-      h("span", { class: "pod-time" }, podTime(p.t)), h("span", {}, p.title)));
-    li.dataset.t = p.t;
-    li.dataset.i = i;
-    return li;
-  });
-  const partList = h("ol", { class: "pod-parts" }, parts);
-
-  const lines = podLineItems(ep.lines, jump);
-  const script = h("details", { class: "pod-script" }, h("summary", {}, t("pod_script")), h("ol", {}, lines));
-
-  // Follow the dock while it plays this episode: the current part and line are marked. The listener
-  // goes once this page is left.
-  let curPart = -1;
-  let curLine = -1;
-  const audio = podDock.audio;
-  const follow = new AbortController();
-  let drawn = false;
-  const mark = () => {
-    if (!script.isConnected) return drawn ? follow.abort() : undefined;
-    drawn = true;
-    if (audio.dataset.pod !== ep.id) return;
-    const now = audio.currentTime;
-    let p = -1;
-    (ep.parts || []).forEach((x, i) => { if (x.t <= now + 0.2) p = i; });
-    if (p !== curPart) {
-      parts.forEach((li, i) => li.classList.toggle("now", i === p));
-      curPart = p;
-    }
-    let l = -1;
-    (ep.lines || []).forEach((x, i) => { if (x.t <= now + 0.1) l = i; });
-    if (l !== curLine) {
-      lines.forEach((li, i) => li.classList.toggle("now", i === l));
-      curLine = l;
-    }
+  // Mark listened / Mark unplayed, with an Undo for the second (it forgets a completion).
+  const said = h("p", { class: "small muted pod-said", role: "status" });
+  const mark = h("button", { type: "button", class: "secondary pod-mark", "data-pod-mark": ep.id });
+  const paintMark = () => {
+    const done = podHeard(ep).status === "listened";
+    mark.replaceChildren(icon(done ? "close" : "check"), t(done ? "pod_mark_unplayed" : "pod_mark_listened"));
   };
-  audio.addEventListener("timeupdate", mark, { signal: follow.signal });
-  queueMicrotask(mark);  // once the page is drawn: mark where the dock already is
+  mark.addEventListener("pod-refresh", paintMark);
+  mark.addEventListener("click", async () => {
+    const before = { ...podHeard(ep) };
+    if (before.status === "listened") {
+      if (!await podSaveListen(ep, "unplayed")) return said.replaceChildren(t("pod_save_failed"));
+      const undo = h("button", { type: "button", class: "link-button", onclick: async () => {
+        const ok = await podSaveListen(ep, "restore", before.position || 0, { listened_at: before.listened_at });
+        said.replaceChildren(t(ok ? "pod_restored" : "pod_save_failed"));
+      } }, t("pod_undo"));
+      said.replaceChildren(t("pod_marked_unplayed"), " ", undo);
+    } else {
+      said.replaceChildren(t(await podSaveListen(ep, "listened") ? "pod_marked_listened" : "pod_save_failed"));
+    }
+  });
+  paintMark();
+  const heard = podHeard(ep);
+  const pos = h("p", { class: "small muted", "data-pod-pos": ep.id },
+    heard.status === "in_progress" && heard.position ? t("pod_at", { at: podTime(heard.position), total: podTime(ep.seconds) }) : "");
 
-  return h("section", { class: "pod-player" },
+  const parts = podLazy(ep, t("pod_parts"), (body, meta) => {
+    body.replaceChildren(h("ol", { class: "pod-parts", "data-pod": ep.id }, (meta.parts || []).map(p => {
+      const li = h("li", {}, h("button", { type: "button", class: "pod-part", onclick: () => jump(p.t) },
+        h("span", { class: "pod-time" }, podTime(p.t)), h("span", {}, p.title)));
+      li.dataset.t = p.t;
+      return li;
+    })));
+  });
+  const text = podLazy(ep, t("pod_show_text"), (body, meta) => {
+    body.replaceChildren(h("div", { class: "pod-text", "data-pod": ep.id }, h("ol", {}, podLineItems(meta.lines, jump))));
+  });
+  const others = editions.filter(e => e.id !== ep.id);
+  return [
+    h("div", { class: "pod-panel-top" }, h("p", { class: "eyebrow accent" }, eyebrow), podStatusSpan(ep, "small")),
+    h("h2", { tabindex: "-1" }, podTitle(ep)),
+    h("p", { class: "small muted" }, [t("pod_minutes", { n: Math.max(1, Math.round((ep.seconds || 0) / 60)) }), t(`pod_lang_${ep.lang}`)].join(" · ")),
     ep.stale ? h("p", { class: "small warn" }, t("pod_stale")) : null,
-    h("div", { class: "pod-controls" }, skips, rates),
-    parts.length ? h("div", { class: "pod-parts-wrap" }, h("h2", {}, t("pod_parts")), partList) : null,
-    script,
-    h("p", { class: "small" }, h("a", { href: `/podcasts/${encodeURIComponent(ep.id)}.mp3`, download: `${ep.id}.mp3` }, t("pod_download"))));
+    podHeard(ep).earlier ? h("p", { class: "small muted" }, t("pod_new_version")) : null,
+    pos,
+    h("div", { class: "pod-controls" },
+      h("div", { class: "pod-skips" }, play,
+        h("button", { type: "button", class: "secondary", "aria-label": t("pod_back10_label"), onclick: () => podSkip(ep, -10) }, t("pod_back10")),
+        h("button", { type: "button", class: "secondary", "aria-label": t("pod_fwd10_label"), onclick: () => podSkip(ep, 10) }, t("pod_fwd10"))),
+      rates),
+    h("div", { class: "pod-marks" }, mark, said),
+    note,
+    covers,
+    parts, text,
+    others.length ? h("details", { class: "pod-more" }, h("summary", {}, icon("down"), t("pod_editions", { n: others.length })),
+      h("ul", { class: "pod-editions" }, others.map(e => h("li", {},
+        navLink("podcast", `${podTitle(e)} · ${t(`pod_lang_${e.lang}`)}`, e.id, "tile-link"))))) : null,
+    h("div", { class: "pod-links" },
+      bookArg ? navLink("book", [icon("book"), t("pod_open_book"), icon("arrow")], bookArg, "tile-link") : null,
+      h("a", { class: "tile-link", href: `/podcasts/${encodeURIComponent(ep.id)}.mp3`, download: `${ep.id}.mp3` }, t("pod_download"))),
+  ];
+}
+
+function podReviewsFor(cid, stage) {
+  // The personal reviews (daily and weekly) that cover this lesson, newest first.
+  return podState.episodes.filter(e => e.kind !== "chapter"
+    && (e.covers || []).some(c => c.curriculum_id === cid && c.stage_id === stage));
+}
+
+function podPersonalName(ep) {
+  return `${t(`pod_review_${ep.kind}`)} · ${fmtDate(ep.date || ep.rendered?.slice(0, 10))}`;
+}
+
+function podCoverLinks(ep, names) {
+  // A review's lessons, each opening that lesson's panel.
+  const covers = ep.covers || [];
+  if (!covers.length) return null;
+  return h("p", { class: "pod-covers small" }, covers.map(c => navLink("podcast",
+    names(c.curriculum_id, c.stage_id) || c.stage_id, lessonArg(c.curriculum_id, c.stage_id), "tile-link")));
+}
+
+function podReviewRow(ep, names, onPick) {
+  return h("li", { class: "pod-review" },
+    h("div", { class: "pod-review-top" }, h("span", { class: "small muted" }, podPersonalName(ep)), podStatusSpan(ep, "small")),
+    h("button", { type: "button", class: "pod-review-title", onclick: () => onPick(ep) }, podTitle(ep)),
+    h("div", { class: "pod-review-foot" }, podCoverLinks(ep, names),
+      h("button", { type: "button", class: "secondary small-btn pod-play", "data-pod": ep.id, "aria-pressed": "false",
+        onclick: () => podPlay(ep) }, icon("play"), podPlayLabel(ep.id))));
+}
+
+async function renderPodcast(arg) {
+  // ?podcast: the current lesson's episode; ?podcast=<course>/<stage>: a lesson's; ?podcast=<episode id>:
+  // that episode (a personal review, or a lesson's in another language). The tree is the Book's.
+  resetScreens();
+  let cat, pi;
+  try {
+    [cat, pi] = await Promise.all([api("/api/courses").catch(() => ({ active: null, courses: [] })), podIndex()]);
+  } catch { return showError(); }
+  const all = pi.data.episodes || [];
+  podState.episodes = all;
+  podState.listens = pi.data.listens || {};
+  if (!all.length) {
+    return fill(app, ...appBar("podcast"), crumb("home", t("nav_home")),
+      h("section", { class: "empty-state" }, donkey("resting", 72), h("p", {}, t("pod_none")),
+        h("p", { class: "small muted" }, t("pod_none_how")), h("p", {}, navLink("home", t("nothing_back_home"), null, "secondary"))));
+  }
+  // A place kept on this device before the database kept it seeds "in progress" (a zero proves nothing).
+  for (const e of all) {
+    const local = podStore(e.id);
+    if (!podState.listens[e.id] && local && local.rendered === e.rendered && local.t > 5) podSaveListen(e, "progress", local.t);
+  }
+  const cache = new Map();
+  const loader = (cid) => {
+    if (!cache.has(cid)) cache.set(cid, api(`/api/courses/${encodeURIComponent(cid)}`).catch(e => { cache.delete(cid); throw e; }));
+    return cache.get(cid);
+  };
+  const byId = new Map(cat.courses.map(c => [c.id, c]));
+  const stageTitles = new Map();  // "course/stage" -> its name, as each course loads
+  const names = (cid, sid) => stageTitles.get(lessonArg(cid, sid))
+    || (byId.has(cid) ? `${courseShort(byId.get(cid))} · ${sid}` : sid);
+  const remember = (data) => { for (const s of data.stages) stageTitles.set(lessonArg(data.curriculum, s.id), stageName(s)); return data; };
+
+  // What to show: a lesson (course, stage, maybe one edition), or one personal episode.
+  let want = null;
+  let picked = null;
+  const fromEpisode = (e) => (e.kind === "chapter" && e.curriculum && byId.has(e.curriculum) && e.stage
+    ? { cid: e.curriculum, stage: e.stage, ep: e.id } : null);
+  const named = arg && !arg.includes("/") ? all.find(e => e.id === arg) : null;
+  if (arg && arg.includes("/")) want = parseLessonArg(arg);
+  else if (named) { want = fromEpisode(named); if (!want) picked = named; }
+  else if (podDock.ep) want = fromEpisode(podDock.ep);
+  if (!want && !picked) want = { cid: cat.active || cat.courses[0]?.id, stage: null };
+  if (want && !byId.has(want.cid)) want = cat.active ? { cid: cat.active, stage: null } : null;
+  let first = null;
+  if (want) {
+    try { first = remember(await loader(want.cid)); } catch { return showError(); }
+    if (!want.stage || !first.stages.some(s => s.id === want.stage)) want.stage = first.current.id;
+  }
+  // the course of every personal review's lessons: loaded quietly, so their links read as lesson names
+  const coverCourses = new Set(all.flatMap(e => (e.covers || []).map(c => c.curriculum_id)).filter(c => byId.has(c)));
+  const namesReady = Promise.all([...coverCourses].map(c => loader(c).then(remember).catch(() => null)));
+
+  const panel = h("section", { class: "cn-panel pod-panel", "aria-live": "polite" });
+  const reviews = h("section", { class: "pod-reviews" });
+  const byDate = h("section", { class: "pod-bydate", hidden: true });
+  const left = h("div", { class: "cn-main" }, panel, reviews, byDate);
+
+  const pickEpisode = (e) => {
+    want = null;
+    picked = e;
+    setScreenArg("podcast", e.id);
+    for (const r of nav.querySelectorAll(".cn-row[aria-current]")) r.removeAttribute("aria-current");
+    drawPersonal(e);
+    panel.querySelector("h2")?.focus({ preventScroll: false });
+  };
+  const drawPersonal = (e) => {
+    fill(panel, ...podEpisodePanel(e, { eyebrow: podPersonalName(e),
+      covers: (e.covers || []).length ? h("div", { class: "pod-covers-block" }, h("p", { class: "small muted" }, t("pod_covers")), podCoverLinks(e, names)) : null })
+      .filter(Boolean));
+    drawReviews(null);
+  };
+  const drawLesson = (data, stageId, epId = null) => {
+    const course = byId.get(data.curriculum);
+    const st = data.stages.find(s => s.id === stageId);
+    const pod = pi.lesson(data.curriculum, stageId);
+    const ep = pod ? (pod.editions.find(e => e.id === epId) || pod.ep) : null;
+    const eyebrow = `${courseShort(course || { title: data.title, id: data.curriculum })} · ${stageName(st)}`;
+    const bookArg = lessonArg(data.curriculum, stageId);
+    if (ep) fill(panel, ...podEpisodePanel(ep, { eyebrow, bookArg, editions: pod.editions }).filter(Boolean));
+    else {
+      fill(panel,
+        h("p", { class: "eyebrow accent" }, eyebrow),
+        h("h2", { tabindex: "-1" }, st.chapter ? tr(st.chapter.title) : stageName(st)),
+        h("p", { class: "muted" }, t("pod_no_episode")),
+        h("div", { class: "pod-links" }, navLink("book", [icon("book"), t("pod_open_book"), icon("arrow")], bookArg, "tile-link")));
+    }
+    drawReviews({ cid: data.curriculum, stage: stageId });
+  };
+  const drawReviews = (lesson) => {
+    const list = lesson ? podReviewsFor(lesson.cid, lesson.stage) : [];
+    fill(reviews,
+      h("div", { class: "pod-sec-head" }, h("h2", { id: "pod-reviews-title" }, t("pod_personal")), dateBtn),
+      lesson ? h("p", { class: "small muted" }, t(list.length ? "pod_reviews_lede" : "pod_reviews_none")) : null,
+      list.length ? h("ul", { class: "pod-review-list" }, list.map(e => podReviewRow(e, names, pickEpisode))) : null);
+    podSyncButtons();
+  };
+  const dateBtn = h("button", { type: "button", class: "secondary small-btn", "aria-expanded": "false", "aria-controls": "pod-bydate",
+    onclick: () => {
+      byDate.hidden = !byDate.hidden;
+      dateBtn.setAttribute("aria-expanded", String(!byDate.hidden));
+      if (!byDate.hidden) { drawByDate(); byDate.querySelector("h2")?.focus({ preventScroll: false }); }
+    } }, icon("calendar"), t("pod_by_date"));
+  byDate.id = "pod-bydate";
+  const drawByDate = () => {
+    const personal = all.filter(e => e.kind !== "chapter")
+      .sort((a, b) => (b.date || b.rendered || "").localeCompare(a.date || a.rendered || ""));
+    const known = new Set(cat.courses.map(c => c.id));
+    const orphans = all.filter(e => e.kind === "chapter" && !(e.curriculum && known.has(e.curriculum) && e.stage));
+    fill(byDate,
+      h("h2", { id: "pod-bydate-title", tabindex: "-1" }, t("pod_by_date_title")),
+      personal.length ? h("ul", { class: "pod-review-list" }, personal.map(e => podReviewRow(e, names, pickEpisode)))
+        : h("p", { class: "small muted" }, t("pod_personal_none")),
+      orphans.length ? [h("h3", { class: "pod-sub" }, t("pod_other")),
+        h("ul", { class: "pod-review-list" }, orphans.map(e => podReviewRow(e, names, pickEpisode)))] : null);
+    podSyncButtons();
+  };
+
+  const select = async (cid, stage, how) => {
+    const data = await loader(cid).then(remember).catch(() => null);
+    if (!data) return;
+    if (!stage) stage = data.current.id;
+    want = { cid, stage };
+    picked = null;
+    setScreenArg("podcast", lessonArg(cid, stage));
+    drawLesson(data, stage);
+    const row = await navReveal(nav, cid, stage);
+    if (how === "back" && row) row.scrollIntoView({ block: "nearest" });
+    if (PHONE.matches || how === "back") panel.querySelector("h2")?.focus({ preventScroll: !PHONE.matches });
+  };
+  const rowLine = (c, st) => {
+    const pod = pi.lesson(c.id, st.id);
+    const n = podReviewsFor(c.id, st.id).length;
+    return [pod ? podStatusSpan(pod.ep) : h("span", {}, t("pod_no_episode_short")),
+      n ? ` · ${t("pod_n_reviews", { n })}` : ""];
+  };
+  const rowLead = (c, st) => podStatusIcon(pi.lesson(c.id, st.id)?.ep || null);
+  const levelLine = (c, stages) => {
+    const eps = stages.map(s => pi.lesson(c.id, s.id)).filter(Boolean);
+    return eps.length ? t("pod_listened_of", { n: eps.filter(p => podHeard(p.ep).status === "listened").length, total: eps.length })
+      : t("pod_no_episodes");
+  };
+  const nav = courseNavigator({ cat, loader: (cid) => loader(cid).then(remember), selected: want, rowLine, rowLead, levelLine, onSelect: select });
+  if (want) drawLesson(first, want.stage, want.ep);
+  else drawPersonal(picked);
+  setScreenArg("podcast", arg ?? null);
+
+  const allBtn = h("button", { type: "button", class: "secondary cn-all", onclick: () => {
+    nav.scrollIntoView({ block: "start" });
+    nav.querySelector("#cn-tree-title")?.focus({ preventScroll: true });
+  } }, icon("lines"), t("cn_all_courses"));
+  fill(app, ...appBar("podcast"),
+    h("section", { class: "bk-head cn-head" },
+      h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, t("nav_group_study")), h("h1", {}, t("pod_title"))),
+      allBtn),
+    h("div", { class: "cn-layout pod-layout" }, left, nav));
+  podSyncButtons();
+  namesReady.then(() => {
+    // the review links read as lesson names once their courses are in
+    for (const a of app.querySelectorAll(".pod-covers a")) {
+      const p = parseLessonArg(new URLSearchParams(a.search).get("podcast"));
+      if (p?.cid) a.textContent = names(p.cid, p.stage);
+    }
+  });
 }
 
 // ---------- the films of the Oknos myth (docs/brand/animations/, served at /films/ by src/oknos/films.py) ----------
