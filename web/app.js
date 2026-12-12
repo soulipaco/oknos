@@ -4128,63 +4128,187 @@ function pgWeak(p) {
         t("pg_weak_lesson")) : null];
 }
 
+const PG_VIEWS = ["minutes", "answers", "accuracy"];
+const isoAdd = (iso, days) => { const d = dayOf(iso); d.setDate(d.getDate() + days); return d.toISOString().slice(0, 10); };
+const dayLong = (iso) => dayOf(iso).toLocaleDateString(LOCALE(), { weekday: "short", day: "numeric", month: "short" });
+const dayRange = (a, b) => `${dayOf(a).toLocaleDateString(LOCALE(), { day: "numeric", month: "short" })} – ${dayOf(b).toLocaleDateString(LOCALE(), { day: "numeric", month: "short" })}`;
+const rightPct = (d) => (d.checked ? Math.round((100 * d.right) / d.checked) : null);  // right of checked; none checked: no number
+
+function pgArea(a) {
+  // One area of the last 30 days: its answers, its share right (only with enough evidence), the 30 days before,
+  // and the practice that trains it.
+  const route = a.area === "vocab" ? "words" : a.area.startsWith("verbs.") ? "verbs"
+    : ({ "skill.reading": "reading", "skill.listening": "listening", "skill.writing": "writing", "skill.speaking": "speaking" }[a.area] || "tasks");
+  const detail = h("div", { class: "pg-area-detail small", hidden: true },
+    h("p", {}, a.enough ? t("pg_area_detail", { n: a.n, pct: pct(a.accuracy) }) : t("pg_area_few", { n: a.n })),
+    a.before !== null ? h("p", { class: "muted" }, t("pg_delta_tip", { pct: pct(a.before) })) : null,
+    h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("choose", [], { what: route, minutes: 5 }) },
+      t("pg_area_practise", { area: areaName(a.area) })));
+  const delta = a.enough && a.before !== null ? pct(a.accuracy) - pct(a.before) : null;
+  const btn = h("button", { type: "button", class: "pg-area-row pg-area-btn", "aria-expanded": "false",
+    onclick: () => { const open = detail.hidden; detail.hidden = !open; btn.setAttribute("aria-expanded", String(open)); } },
+    h("span", { class: "area-name" }, areaName(a.area)),
+    a.enough ? h("span", { class: "area-bar" }, h("span", { style: `width:${a.accuracy * 100}%` })) : h("span", { class: "area-bar thin" }),
+    h("span", { class: "small pg-area-num" }, a.enough ? t("pct", { pct: pct(a.accuracy) }) : t("pg_few", { n: a.n })),
+    h("span", { class: `small pg-delta ${delta > 0 ? "up" : delta < 0 ? "down" : ""}` },
+      delta === null ? "" : delta === 0 ? "±0" : `${delta > 0 ? "+" : "−"}${Math.abs(delta)}`));
+  return h("div", { class: "pg-area-item" }, btn, detail);
+}
+
+function pgFold(title, sub, ...body) {
+  // A folded row of supporting evidence: its title and one line say what it holds, the rest opens.
+  return h("details", { class: "pg-fold" },
+    h("summary", {}, h("span", { class: "pg-fold-title" }, h("strong", {}, title), sub ? h("span", { class: "small muted" }, sub) : null)),
+    h("div", { class: "pg-fold-body" }, ...body));
+}
+
 async function renderProgress() {
+  // Progress (2026-12-12, the redesign's §6): a week and its days to explore, the mistakes to retry beside them,
+  // the current lesson, then the evidence folded into rows. The full calendar and trend are under "Compare weeks".
   resetScreens();
   let p;
   try { p = await api("/api/progress"); } catch { return showError(); }
-  const week = p.weeks[p.weeks.length - 1], lastWeek = p.weeks[p.weeks.length - 2];
-  const s = p.streak;
-  const stats = h("section", { class: "pg-stats", "aria-label": t("pg_summary") },
-    pgStat(t("pg_days_n", { n: s.current }), t("pg_streak"),
-      s.current ? (s.today ? t("pg_best", { n: s.best }) : t("pg_streak_open")) : s.best ? t("pg_best", { n: s.best }) : t("pg_streak_none"),
-      null, "streak"),
-    pgStat(t("minutes_n", { n: week.minutes }), t("pg_this_week"),
-      p.budget_minutes_week ? t("pg_of_goal", { n: p.budget_minutes_week }) : t("pg_last_week", { n: lastWeek?.minutes || 0 }),
-      null, "", p.budget_minutes_week ? ropeBar(week.minutes, p.budget_minutes_week, "pg-stat-rope") : null),
-    pgStat(intl(p.words.learned), t("pg_words_learned"), t("pg_of_words", { n: intl(p.words.total) }),
-      ropeRing(p.words.total ? p.words.learned / p.words.total : 0, "", 44)),
-    pgStat(intl(p.totals.answers), t("pg_answers"),
-      p.totals.accuracy === null ? t("pg_no_answers") : t("pg_right_pct", { pct: pct(p.totals.accuracy) })),
-    pgStat(intl(p.totals.days), t("pg_days"), p.since ? t("pg_since", { date: fmtDate(p.since) }) : t("pg_not_yet")));
+  const today = p.today;
+  const byDate = new Map(p.days.map(d => [d.date, d]));
+  const weeks = p.weeks;  // Monday to Sunday, the last one this week
+  let wi = weeks.length - 1, view = "minutes", day = today;
 
-  const panels = [];
-  panels.push(pgPanel(t("pg_calendar"), "pg-cal",
-    pgHeatmap(p.days, p.today),
-    h("div", { class: "pg-cal-foot" }, h("p", { class: "small muted" }, p.first ? t("pg_cal_empty") : t("pg_cal_line")), pgLegend())));
-  panels.push(pgPanel(t("pg_weeks"), "pg-weeks-panel", p.first ? pgEmpty(t("pg_weeks_empty")) : pgWeeks(p)));
-  if (p.course) {
-    panels.push(pgPanel(tr(p.course.title) || t("nav_book"), "wide pg-course",
-      h("p", { class: "small muted" }, t("pg_course_line", { done: p.course.stages_done, total: p.course.stages_total,
-        read: p.course.chapters_read, chapters: p.course.chapters_total })),
-      pgCourse(p.course)));
+  const head = h("div", { class: "segmented pg-weekpick", role: "group", "aria-label": t("pg_week_pick") });
+  const strip = h("section", { class: "pg-strip", "aria-live": "polite" });
+  const weekBox = h("section", { class: "pg-panel pg-week" });
+
+  function weekDays() {
+    const start = weeks[wi].start;
+    return [0, 1, 2, 3, 4, 5, 6].map(i => {
+      const iso = isoAdd(start, i);
+      return { date: iso, future: iso > today, ...(byDate.get(iso) || { answers: 0, minutes: 0, checked: 0, right: 0, read: false }) };
+    });
   }
-  panels.push(pgPanel(t("pg_words"), "pg-words",
-    pgStatusBar(p.words),
-    p.weeks.some(w => w.words_met) ? [pgWordsChart(p.weeks), h("div", { class: "pg-keys small" },
-      h("span", {}, h("i", { class: "met" }), t("pg_words_met")), h("span", {}, h("i", { class: "right" }), t("pg_words_right")))]
-      : pgEmpty(t("pg_words_empty")),
-    p.verbs.total ? h("p", { class: "small muted" }, t("pg_verbs_line", { learned: intl(p.verbs.learned), total: intl(p.verbs.total), known: intl(p.verbs.known) })) : null));
-  const dueTotal = p.due.reduce((a, d) => a + d.words + d.other, 0);
-  panels.push(pgPanel(t("pg_due"), "pg-due-panel",
-    dueTotal ? [pgDue(p), h("p", { class: "small muted" }, t("pg_due_line", { n: p.due[0].words + p.due[0].other, week: p.due.slice(0, 7).reduce((a, d) => a + d.words + d.other, 0) }))]
-      : pgEmpty(t("pg_due_empty"))));
-  const areaRows = pgAreas(p);
-  const st = p.stats;
-  panels.push(pgPanel(t("pg_areas"), "pg-areas",
-    areaRows.length ? h("div", { class: "pg-area-list" }, areaRows) : pgEmpty(t("pg_areas_empty")),
-    st?.retention?.n >= 10 ? h("p", { class: "muted small" }, t("retention_line", { pct: pct(st.retention.rate), n: st.retention.n })) : null,
-    st?.lookups_30 ? h("p", { class: "muted small" }, t("lookups_line", { n: st.lookups_30 })) : null));
-  panels.push(pgPanel(t("pg_weak"), "pg-weak-panel", ...pgWeak(p)));
-  const ready = pgReadiness(p);
-  if (ready) panels.push(pgPanel(t("pg_readiness"), "wide pg-ready", ready));
 
+  function paintStrip() {
+    const w = weeks[wi], days = weekDays();
+    const checked = days.reduce((a, d) => a + d.checked, 0), right = days.reduce((a, d) => a + d.right, 0);
+    const minutes = Math.round(days.reduce((a, d) => a + d.minutes, 0));
+    const cell = (n, label) => h("div", { class: "pg-strip-cell" }, h("strong", {}, n), h("span", { class: "small muted" }, label));
+    fill(strip,
+      cell(t("minutes_n", { n: intl(minutes) }), p.budget_minutes_week ? t("pg_of_planned", { n: p.budget_minutes_week }) : t("pg_minutes_label")),
+      cell(intl(w.answers), t("pg_answers")),
+      cell(checked ? t("pct", { pct: Math.round((100 * right) / checked) }) : "–", t("pg_correct")));
+  }
+
+  function paintHead() {
+    const pick = (i, label) => h("button", { type: "button", "aria-pressed": String(wi === i), onclick: () => { wi = i; day = null; paint(); } }, label);
+    fill(head, weeks.length > 1 ? pick(weeks.length - 2, t("pg_last_week_btn")) : null, pick(weeks.length - 1, t("pg_this_week_btn")));
+  }
+
+  function dayLine(d) {
+    if (!d) return t("pg_choose_day");
+    if (d.future) return t("pg_day_future");
+    if (!d.answers) return d.read ? t("pg_day_read_only") : t("pg_day_none");
+    const pctRight = rightPct(d);
+    return [t("minutes_n", { n: intl(d.minutes) }), d.checked ? t("pg_day_right", { right: d.right, checked: d.checked, pct: pctRight }) : t("pg_day_unchecked")]
+      .join(" · ") + (d.read ? ` · ${t("pg_day_also_read")}` : "");
+  }
+
+  function paintWeek() {
+    const days = weekDays();
+    if (day && !days.some(d => d.date === day)) day = null;
+    if (!day) day = [...days].reverse().find(d => !d.future && (d.answers || d.read))?.date || null;
+    const value = (d) => d.future ? null : view === "accuracy" ? rightPct(d) : view === "answers" ? d.answers : Math.round(d.minutes);
+    const peak = view === "accuracy" ? 100 : Math.max(1, ...days.map(d => value(d) || 0));
+    const fmtV = (v) => v === null ? "–" : view === "accuracy" ? t("pct", { pct: v }) : intl(v);
+    const bars = h("div", { class: "pg-days", role: "group", "aria-label": t("pg_choose_day") }, days.map(d => {
+      const v = value(d);
+      const label = `${dayLong(d.date)}: ${d.future ? t("pg_day_future") : dayLine(d)}`;
+      return h("button", { type: "button", class: `pg-day${d.date === today ? " today" : ""}${d.future ? " future" : ""}`, "aria-pressed": String(d.date === day),
+        "aria-label": label, disabled: d.future, onclick: () => { day = d.date; paintWeek(); weekBox.querySelector(".pg-day[aria-pressed=true]")?.focus(); } },
+        h("span", { class: "pg-day-val", "aria-hidden": "true" }, d.future ? "" : view === "accuracy" && v === null && d.answers ? "–" : v === null ? (d.read ? "·" : "–") : fmtV(v)),
+        h("span", { class: "pg-day-bar", "aria-hidden": "true" }, h("i", { style: `height:${v ? Math.max(4, (100 * v) / peak) : 0}%` })),
+        h("span", { class: "pg-day-name", "aria-hidden": "true" }, dayOf(d.date).toLocaleDateString(LOCALE(), { weekday: "short" })),
+        h("span", { class: "pg-day-num small muted", "aria-hidden": "true" }, String(Number(d.date.slice(8)))));
+    }));
+    const chosen = days.find(d => d.date === day);
+    const views = h("div", { class: "segmented pg-views", role: "group", "aria-label": t("pg_weeks") },
+      PG_VIEWS.map(v => h("button", { type: "button", "aria-pressed": String(v === view), onclick: () => { view = v; paintWeek(); weekBox.querySelector(".pg-views [aria-pressed=true]")?.focus(); } },
+        t(`pg_view_${v}`))));
+    fill(weekBox,
+      h("div", { class: "pg-week-head" }, h("h2", {}, dayRange(days[0].date, days[6].date)), views),
+      bars,
+      h("div", { class: "pg-day-detail inset", role: "status" },
+        chosen ? h("strong", {}, dayLong(chosen.date)) : null, h("span", { class: "small muted" }, dayLine(chosen))),
+      compare);
+  }
+
+  // Compare weeks: the six-month calendar, the twelve weeks as a chart whose bars choose a week, and the same as a list
+  const compare = h("details", { class: "pg-compare" }, h("summary", {}, t("pg_compare")),
+    h("div", { class: "pg-compare-body" },
+      pgHeatmap(p.days, today), h("div", { class: "pg-cal-foot" }, h("p", { class: "small muted" }, t("pg_cal_line")), pgLegend()),
+      p.first ? pgEmpty(t("pg_weeks_empty")) : pgWeeks(p),
+      h("table", { class: "pg-weeklist small" },
+        h("caption", { class: "sr-only" }, t("pg_weeks")),
+        h("thead", {}, h("tr", {}, h("th", { scope: "col" }, t("pg_week_col")), h("th", { scope: "col" }, t("pg_view_minutes")),
+          h("th", { scope: "col" }, t("pg_view_answers")), h("th", { scope: "col" }, t("pg_correct")))),
+        h("tbody", {}, weeks.map((w, i) => h("tr", {},
+          h("th", { scope: "row" }, h("button", { type: "button", class: "link-button", onclick: () => { wi = i; day = null; paint(); weekBox.scrollIntoView({ block: "nearest" }); } },
+            dayRange(w.start, isoAdd(w.start, 6)))),
+          h("td", {}, intl(w.minutes)), h("td", {}, intl(w.answers)), h("td", {}, w.accuracy === null ? "–" : t("pct", { pct: pct(w.accuracy) })))).reverse()))));
+
+  function paint() { paintHead(); paintStrip(); paintWeek(); }
+
+  // the current lesson and its next step
+  const curSt = p.course?.stages.find(st => st.id === p.course.current);
+  const book = curSt ? h("section", { class: "pg-book" },
+    h("div", { class: "pg-book-head" }, h("h2", {}, t("pg_in_book")), navLink("book", [t("pg_all_lessons"), icon("arrow")], null, "tile-link")),
+    h("div", { class: "pg-book-row" },
+      ropeRing(curSt.core ? curSt.learned / curSt.core : 0, (stageName(curSt).match(/\d+/) || [""])[0], 46),
+      h("div", { class: "pg-book-text" }, h("strong", {}, stageName(curSt)),
+        h("span", { class: "small muted" }, [curSt.chapter_read ? t("pg_chapter_read") : t("pg_chapter_unread"),
+          t("stage_secure", { n: curSt.learned, total: curSt.core })].join(" · "))),
+      curSt.chapter_read
+        ? h("button", { class: "secondary", type: "button", onclick: () => startChapterPractice(curSt.id) }, t("nav_practise_short"))
+        : navLink("lesson", t("pg_read"), curSt.id, "secondary"))) : null;
+
+  // the evidence, folded
+  const dueToday = p.due[0].words + p.due[0].other, dueWeek = p.due.slice(0, 7).reduce((a, d) => a + d.words + d.other, 0);
+  const areas = p.areas.filter(a => a.n);
+  const ready = pgReadiness(p);
+  const s = p.streak;
+  const folds = [
+    pgFold(t("pg_due"), dueWeek ? t("pg_due_short", { n: dueToday, week: dueWeek }) : t("pg_due_none_short"),
+      dueWeek ? [pgDue(p), h("p", { class: "small muted" }, t("pg_due_line", { n: dueToday, week: dueWeek })),
+        dueToday ? h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("choose", [], { what: "review", minutes: 10 }) }, t("pg_review_now")) : null]
+        : pgEmpty(t("pg_due_empty"))),
+    pgFold(t("pg_words_verbs"), t("pg_words_short", { learning: intl(p.words.learning), learned: intl(p.words.learned) }),
+      pgStatusBar(p.words),
+      h("p", { class: "small muted" }, t("pg_learned_scope", { n: intl(p.words.learned), total: intl(p.words.total) })),
+      p.weeks.some(w => w.words_met) ? [pgWordsChart(p.weeks), h("div", { class: "pg-keys small" },
+        h("span", {}, h("i", { class: "met" }), t("pg_words_met")), h("span", {}, h("i", { class: "right" }), t("pg_words_right")))] : null,
+      p.verbs.total ? h("p", { class: "small muted" }, t("pg_verbs_line", { learned: intl(p.verbs.learned), total: intl(p.verbs.total), known: intl(p.verbs.known) })) : null,
+      h("p", { class: "pg-links" }, navLink("words", [t("pg_open_words"), icon("arrow")], null, "tile-link"), navLink("verbs", [t("pg_open_verbs"), icon("arrow")], null, "tile-link"))),
+    pgFold(t("pg_areas"), t("pg_last_30"),
+      areas.length ? h("div", { class: "pg-area-list" }, areas.map(pgArea)) : pgEmpty(t("pg_areas_empty")),
+      p.stats?.retention?.n >= 10 ? h("p", { class: "muted small" }, t("retention_line", { pct: pct(p.stats.retention.rate), n: p.stats.retention.n })) : null,
+      p.stats?.lookups_30 ? h("p", { class: "muted small" }, t("lookups_line", { n: p.stats.lookups_30 })) : null),
+    ready ? pgFold(t("pg_readiness"), null, ready) : null,
+    pgFold(t("pg_all_time"), t("pg_all_time_short", { days: intl(p.totals.days), answers: intl(p.totals.answers) }),
+      h("div", { class: "pg-stats" },
+        pgStat(t("pg_days_n", { n: s.current }), t("pg_streak"), s.best ? t("pg_best", { n: s.best }) : t("pg_streak_none")),
+        pgStat(intl(p.totals.answers), t("pg_answers"), p.totals.accuracy === null ? t("pg_no_answers") : t("pg_right_pct", { pct: pct(p.totals.accuracy) })),
+        pgStat(intl(p.totals.days), t("pg_days"), p.since ? t("pg_since", { date: fmtDate(p.since) }) : t("pg_not_yet"))),
+      p.course ? [h("p", { class: "small muted" }, t("pg_course_line", { done: p.course.stages_done, total: p.course.stages_total,
+        read: p.course.chapters_read, chapters: p.course.chapters_total })), pgCourse(p.course)] : null),
+  ];
+
+  paint();
   fill(app, ...appBar("progress"),
-    h("section", { class: "pg-head" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("pg_eyebrow")), h("h1", {}, t("pg_title")),
-        h("p", { class: "muted" }, p.first ? t("pg_sub_first") : t("pg_sub"))),
-      p.first ? donkey("resting", 64) : null),
-    stats,
-    h("div", { class: "pg-grid" }, panels));
+    h("section", { class: "pr-head pr-head-row pg-head2" },
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_progress"))), head),
+    p.first ? h("p", { class: "muted pg-first" }, t("pg_sub_first")) : null,
+    strip,
+    h("div", { class: "pg-top" }, weekBox,
+      h("section", { class: "pg-missed", "aria-labelledby": "pg-missed-title" }, h("h2", { id: "pg-missed-title" }, t("pg_weak")), ...pgWeak(p))),
+    book,
+    h("div", { class: "pg-folds" }, folds));
 }
 
 // ---------- mock exams ----------

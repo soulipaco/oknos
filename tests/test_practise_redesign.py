@@ -236,3 +236,29 @@ def test_a_word_example_is_one_the_content_has(open_book, client):
     lines = {line["el"] for _, ch in cat.chapters.values() for line in ch.greek_lines()}
     item = cat.items[key][1]
     assert ex and (ex["el"] in lines or (item.example and ex["el"] == item.example.el))
+
+
+# ---------- milestone 5: Progress ----------
+
+def test_a_week_adds_up_from_its_days(learner, client, catalog):
+    _answer_words(client, catalog, 3, right=True)
+    _answer_words(client, catalog, 2, right=False)
+    p = client.get("/api/progress").json()
+    week = p["weeks"][-1]
+    days = [d for d in p["days"] if d["date"] >= week["start"]]
+    assert len(days) <= 7 and sum(d["answers"] for d in days) == week["answers"]
+    checked, right = sum(d["checked"] for d in days), sum(d["right"] for d in days)
+    assert checked == week["checked"] and round(right / checked, 3) == week["accuracy"]  # right % = right / checked
+
+
+def test_a_reading_day_is_a_day_without_answers(open_book, client):
+    client.post("/api/chapters/intro/progress", json={"finished": True})
+    today = client.get("/api/progress").json()["days"][-1]
+    assert today["read"] is True and today["answers"] == 0 and today["checked"] == 0  # "reading only", no dash-as-zero
+
+
+def test_progress_explores_days_with_buttons():
+    js = APP_JS.read_text(encoding="utf-8")
+    prog = js.split("async function renderProgress", 1)[1].split("\n}\n", 1)[0]
+    assert 'class: `pg-day' in prog and '"aria-pressed"' in prog and "pg_day_read_only" in prog and "pg_day_future" in prog
+    assert "rightPct" in js and "d.checked ? Math.round((100 * d.right) / d.checked) : null" in js
