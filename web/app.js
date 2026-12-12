@@ -382,7 +382,7 @@ const SCREENS = {
   podcast: (id) => renderPodcast(id),
   coach: () => import("./coach.js").then(m => m.renderCoach(window.oknos)),  // what the coach can do (2026-12-02)
 };
-const SCREEN_ALIASES = { map: "book" };  // older links
+const SCREEN_ALIASES = { map: "book", practice: "practise" };  // older links, and the other spelling
 
 function urlFor(name, arg = null) {
   if (name === "home") return location.pathname;
@@ -935,10 +935,12 @@ async function startSession(kind, items = [], extra = {}) {
   try {
     const s = await api("/api/session", { kind, items, ui_lang: state.lang, has_voice: canSpeak(), ...extra });
     if (!s.cards.length) {
+      // Never a dead end (2026-12-12): the next chapter to read, or another choice.
       const back = kind === "choose" ? "practise" : "home";
       fill(app, ...appBar(back), h("section", { class: "empty-state" }, donkey("resting", 72),
         h("p", {}, t(kind === "choose" ? "nothing_choose" : "nothing")),
-        h("p", {}, navLink(back, t(kind === "choose" ? "nothing_back_practise" : "nothing_back_home"), null, "secondary"))));
+        h("p", { class: "empty-actions" }, navLink("book", t("pr_go_book"), null, "primary"),
+          navLink(back, t(kind === "choose" ? "nothing_back_practise" : "nothing_back_home"), null, "secondary"))));
       return;
     }
     state.session = { ...s, index: 0 };
@@ -2353,14 +2355,20 @@ async function renderPractise() {
   const tiles = h("section", { class: "pr-tiles", "aria-label": t("pr_what") });
   const aside = h("aside", { class: "pr-aside", "aria-label": t("pr_session") });
 
+  const familiar = () => !counts.review.due && !counts.review.mistakes;  // nothing due or missed: seen items instead
   const line = (what) => {
-    if (what === "all") return t("pr_all_line");
-    if (what === "review") return t("pr_review_line", { due: counts.review.due, mistakes: counts.review.mistakes });
+    if (what === "all") return counts.all?.total === 0 ? t("pr_none_yet") : t("pr_all_line");
+    if (what === "review") return familiar()
+      ? (counts.review.seen ? t("pr_review_familiar", { n: counts.review.seen }) : t("pr_none_yet"))
+      : t("pr_review_line", { due: counts.review.due, mistakes: counts.review.mistakes });
     const c = counts[what];
     if (!c || !c.total) return t("pr_none_yet");
     return c.new ? t("pr_count", { due: c.due, new: c.new }) : t("pr_count_due", { due: c.due });
   };
-  const empty = (what) => what !== "all" && what !== "review" && !counts[what]?.total;
+  // How many cards a choice can give at most: a time-based estimate never promises more than this.
+  const pool = (what) => what === "review" ? (familiar() ? counts.review.seen || 0 : (counts.review.seen ?? Infinity))
+    : what === "all" ? (counts.all?.total ?? Infinity) : counts[what]?.total || 0;
+  const empty = (what) => !pool(what);
 
   function tile(what, iconName, tint, wide = false) {
     const visual = what === "words" && wordPic
@@ -2377,7 +2385,7 @@ async function renderPractise() {
       tile("all", "target", "accent", true),
       tile("review", "flag", "bad", true));
     const c = pick.what === "review" ? { due: counts.review.due, new: 0 } : pick.what === "all" ? null : counts[pick.what];
-    const n = Math.max(1, Math.round((pick.minutes * 60) / (PR_SECONDS[pick.what] || 30)));
+    const n = Math.max(1, Math.min(pool(pick.what), Math.round((pick.minutes * 60) / (PR_SECONDS[pick.what] || 30))));
     const chip = (value, label) => h("button", { type: "button", class: "choice", "aria-pressed": String(pick.stage === value),
       onclick: async () => { pick.stage = value; await refresh(); } }, label);
     const recent = reached.slice(-2).reverse();
@@ -2393,18 +2401,33 @@ async function renderPractise() {
           h("button", { type: "button", "aria-pressed": String(pick.minutes === m), onclick: () => { pick.minutes = m; paint(); } }, t("minutes_n", { n: m }))))),
       h("div", { class: "pr-estimate" },
         h("p", {}, t("pr_about", { n })),
-        c ? h("ul", { class: "small muted" },
-          c.due ? h("li", {}, t("pr_due_first", { n: Math.min(c.due, n) })) : null,
-          c.new && c.due < n ? h("li", {}, t("pr_new_then")) : null) : h("p", { class: "small muted" }, t("pr_line"))),
+        pick.what === "review" && familiar() ? h("p", { class: "small muted" }, t("pr_familiar_line"))
+          : c ? h("ul", { class: "small muted" },
+            c.due ? h("li", {}, t("pr_due_first", { n: Math.min(c.due, n) })) : null,
+            c.new && c.due < n ? h("li", {}, t("pr_new_then")) : null) : h("p", { class: "small muted" }, t("pr_line"))),
       h("button", { class: "start", type: "button", onclick: () => startSession("choose", [], { what: pick.what, stage: pick.stage || null, minutes: pick.minutes }) }, t("pr_start")));
   }
 
   async function refresh() {
     try { counts = await api(`/api/practise${pick.stage ? `?stage=${encodeURIComponent(pick.stage)}` : ""}`); } catch { /* keep the old counts */ }
-    if (empty(pick.what)) pick.what = "all";
+    if (empty(pick.what)) pick.what = firstChoice();
     paint();
   }
 
+  const firstChoice = () => ["words", "verbs", "review", "all", "reading", "listening", "writing", "speaking"].find(w => !empty(w)) || "all";
+  pick.what = firstChoice();
+  if (empty(pick.what)) {
+    // Nothing at all to practise yet: say why and where to go (the chapter that opens the first exercises).
+    const st = cur.current;
+    fill(app, ...appBar("practise"),
+      h("section", { class: "pr-head" }, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title"))),
+      h("section", { class: "empty-state" }, donkey("resting", 72),
+        h("p", {}, t(st ? "pr_empty_read" : "nothing")),
+        st ? h("p", { class: "empty-actions" },
+          st.chapter ? navLink("lesson", [icon("book"), " ", t("pr_read_chapter", { title: stageName(st) })], st.id, "primary") : null,
+          navLink("book", t("pr_go_book"), null, "secondary")) : null));
+    return;
+  }
   paint();
   fill(app, ...appBar("practise"),
     h("section", { class: "pr-head" }, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title")), h("p", { class: "muted" }, t("pr_sub"))),
@@ -2426,8 +2449,9 @@ async function renderWords() {
     h("button", { class: "primary", type: "button", onclick: () => startSession("practice", [...selected]) }, t("pr_start")));
   const fold = (x) => x.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   const open = data.words.filter(w => w.open);
-  const learned = open.filter(w => w.status === "secure" || w.status === "known").length;
-  const learning = open.filter(w => w.status === "learning").length;
+  // learned: secure or known, over every word (the same number as Progress and the home strip)
+  const learned = data.words.filter(w => w.status === "secure" || w.status === "known").length;
+  const learning = data.words.filter(w => w.status === "learning").length;
   const withPic = data.words.filter(w => w.picture).length;
 
   function updateBar() {
@@ -2482,7 +2506,7 @@ async function renderWords() {
     h("section", { class: "wd-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_words")), h("h1", {}, t("wd_title", { n: data.words.length.toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB"), p: withPic }))),
       h("div", { class: "wd-counters" }, counter(learned, t("wd_learned"), learned / total), counter(learning, t("wd_learning"), learning / total),
-        counter(open.length - learned - learning, t("wd_unseen"), 0))),
+        counter(open.filter(w => w.status === "new").length, t("wd_unseen"), 0))),
     h("section", { class: "wd-filters", "aria-label": t("wd_find") }, search, filters, stageSel, upcoming),
     count, grid, more, bar);
   paint();
@@ -2504,8 +2528,11 @@ async function renderVerbs() {
         tenses.map(tn => {
           const f = v.forms.find(x => x.person === pn && x.tense === tn);
           if (!f) return h("td", {});
-          return h("td", { class: `vf ${f.open ? f.status : "locked"}`, lang: "el", title: f.open ? t(STATUS_KEYS[f.status]) : t("w_locked") },
-            f.open ? f.form : icon("lock"));
+          if (!f.open) return h("td", { class: "vf locked", title: t("w_locked") }, icon("lock"));
+          const sp = speakButton(f.form, true);
+          sp.setAttribute("aria-label", t("v_listen_form", { person: t(`person_${pn}`), form: f.form }));
+          return h("td", { class: `vf ${f.status}`, title: t(STATUS_KEYS[f.status]) },
+            h("span", { class: "vf-cell" }, h("span", { lang: "el" }, f.form), sp));
         })))));
     const practise = v.open ? h("button", { class: "link-button small", type: "button", onclick: () => startSession("choose", [], { what: "verbs", lemma: v.lemma, minutes: 5 }) }, t("v_practise")) : null;
     return h("details", { class: `verb${v.open ? "" : " locked"}` },
@@ -3444,13 +3471,26 @@ function pgReadiness(p) {
 }
 
 function pgWeak(p) {
+  // The items missed most, each to hear or try again; "practise these" sends exactly the open ones shown
+  // (2026-12-12), and the current lesson when none of them is open.
   if (!p.weak.length) return [pgEmpty(t("pg_weak_none"))];
-  return [h("ul", { class: "pg-weak" }, p.weak.map(w => h("li", {},
-      h("span", { class: "pg-weak-el", lang: "el" }, w.el),
-      h("span", { class: "muted small" }, w.meaning || ""),
-      stateMark(w.last_right ? "unclear" : "below", t("pg_wrong_n", { n: w.wrong, tries: w.tries }))))),
-    h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("choose", [], { what: "review", minutes: 10 }) },
-      t("pg_weak_practise"))];
+  const keys = p.weak.filter(w => w.open !== false).map(w => w.item_key);
+  const lesson = p.course?.current;
+  return [h("p", { class: "small muted" }, t("pg_weak_window")),
+    h("ul", { class: "pg-weak" }, p.weak.map(w => {
+      const label = h("span", { class: "pg-weak-word" }, h("span", { class: "pg-weak-el", lang: "el" }, w.el),
+        h("span", { class: "muted small" }, w.meaning || ""));
+      return h("li", {},
+        w.open !== false ? h("button", { type: "button", class: "pg-weak-try", title: t("pg_weak_try"),
+          "aria-label": `${t("pg_weak_try")}: ${w.el}`, onclick: () => startSession("practice", [w.item_key]) }, label) : label,
+        stateMark(w.last_right ? "unclear" : "below", t("pg_wrong_n", { n: w.wrong, tries: w.tries })),
+        speakButton(w.say || w.el, true));
+    })),
+    keys.length
+      ? h("button", { class: "primary small-btn", type: "button", onclick: () => startSession("practice", keys) },
+        t("pg_weak_these", { n: keys.length }))
+      : lesson ? h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("choose", [], { what: "all", stage: lesson, minutes: 10 }) },
+        t("pg_weak_lesson")) : null];
 }
 
 async function renderProgress() {

@@ -259,6 +259,8 @@ button:disabled { cursor: default; }
 .empty-state { display: grid; justify-items: center; gap: var(--s1); text-align: center; margin: var(--s7) auto 0; max-width: 440px; color: var(--muted); }
 .empty-state .donkey { margin-bottom: var(--s2); }
 .empty-state a.secondary { margin-top: var(--s3); }
+.empty-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s2); }
+.empty-actions a.secondary, .empty-actions a.primary { margin-top: var(--s3); min-height: 44px; }
 
 /* the table: rows on hairlines, numbers right-aligned in figures of one width (Progress, Exam, a chapter's tables) */
 .tbl, .criteria, .ch-table table { width: 100%; border-collapse: collapse; font-size: var(--t-sm); }
@@ -689,6 +691,7 @@ details.verb summary .el { font-size: var(--t-lg); }
 .verb-table td.vf.secure, .verb-table td.vf.known { background: var(--good-soft); }
 .verb-table td.vf.learning { background: var(--accent-soft); }
 .verb-table td.vf.locked { color: var(--muted); }
+.vf-cell { display: inline-flex; align-items: center; gap: 6px; }
 .good-line { color: var(--good); font-weight: 600; }
 
 /* ---------- phase 5c: top actions, theme, home ---------- */
@@ -1451,10 +1454,15 @@ main:has(.pg-grid) { max-width: 1040px; }
 .pg-unit .chip { justify-self: start; white-space: nowrap; }
 .pg-spark { width: 160px; }
 .pg-weak { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-.pg-weak li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.pg-weak li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .pg-weak li:last-child { border-bottom: 0; }
+.pg-weak-word { display: grid; min-width: 0; }
+.pg-weak-try { all: unset; box-sizing: border-box; display: block; min-height: 44px; min-width: 0; cursor: pointer; border-radius: var(--r-sm); padding: 2px 4px; margin: 0 -4px; }
+.pg-weak-try:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (hover: hover) { .pg-weak-try:hover .pg-weak-el { color: var(--accent); } }
 .pg-weak-el { font-family: var(--font-greek); font-size: var(--t-lg); }
-.pg-weak li > .muted { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pg-weak-word > .muted { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pg-weak .speak, .vf-cell .speak { width: 44px; height: 44px; }
 @media (max-width: 820px) {
   .pg-grid { grid-template-columns: minmax(0, 1fr); }
   .pg-unit { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; }

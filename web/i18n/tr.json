@@ -1249,5 +1249,15 @@
   "cf_plan_opencode": "OpenCode'un kendi servisindeki ücretsiz bir model olan {model} kullanılır: ödeme yok. Yayımlanmayan bir kullanım sınırı vardır; sınıra gelinirse çalıştırma durur ve bunu söyler.",
   "cf_plan_opencode_paid": "{model} OpenCode üzerinden, OpenCode'un içinde oturum açtığın hesapla kullanılır: o hesabın fiyatı ya da planı geçerlidir.",
   "usage_basis_opencode": "OpenCode'un rakamı",
-  "usage_basis_free": "ücretsiz model"
+  "usage_basis_free": "ücretsiz model",
+  "pr_review_familiar": "Tekrarı gelen yok · daha önce gördüğün {n} şey",
+  "pr_familiar_line": "Tekrarı gelen ya da geçen sefer yanlış olan bir şey yok; bu yüzden daha önce gördüklerinin üzerinden geçer. Cevapların her zamanki gibi sayılır.",
+  "pr_empty_read": "Henüz çalışılacak bir şey yok: bir dersin alıştırmaları, bölümünü okuyunca açılır.",
+  "pr_read_chapter": "Oku: {title}",
+  "pr_go_book": "Kitaba git",
+  "v_listen_form": "Dinle: {person}, {form}",
+  "pg_weak_window": "Son 60 gün. Yeniden denemek için birine dokun.",
+  "pg_weak_try": "Yeniden dene",
+  "pg_weak_these": "Bu {n} tanesini çalış",
+  "pg_weak_lesson": "Şimdiki dersi çalış"
 }

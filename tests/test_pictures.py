@@ -121,7 +121,7 @@ def test_the_practise_screen_counts_what_is_waiting(learner, client):
     counts = client.get("/api/practise").json()
     assert {"words", "verbs", "reading", "listening", "writing", "speaking", "review"} <= set(counts)
     assert counts["words"]["total"] > 0 and counts["words"]["new"] >= 0
-    assert set(counts["review"]) == {"due", "mistakes"}
+    assert set(counts["review"]) == {"due", "mistakes", "seen"} and counts["all"]["total"] > 0
 
 
 def test_the_book_and_the_word_list_carry_pictures(learner, client):

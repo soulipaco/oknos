@@ -956,6 +956,14 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
             if allowed(k, i) and k not in reserved and wanted(k, i)]
     if what == "review":  # an official paper's questions, once its mock is taken (never as new practice)
         pool += [(k, p, i) for k, p, i in mock_reviews(conn, catalog, ui_lang) if wanted(k, i)]
+    fallback = None
+    if what == "review" and not pool:
+        # Nothing due and nothing missed: practise what was seen before instead of ending empty (Practise
+        # never ends empty, 2026-12-12). The soonest-due first; answers count as in any session.
+        pool = [(k, p, i) for k, p, i in servable(catalog, ui_lang)
+                if k in states and allowed(k, i) and k not in reserved and not isinstance(i, OPEN_TASKS)
+                and (stage_idx is None or prog.assigned.get(k) == stage_idx)]
+        fallback = "familiar" if pool else None
     pool.sort(key=lambda e: (0 if e[0] in states and states[e[0]].due_at <= today else 1 if e[0] not in last else 2,
                              stage_rank(e[0]), last.get(e[0], ("", None))[0], rng.random()))
     budget = max(1, minutes) * 60
@@ -980,7 +988,7 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
             "INSERT INTO sessions(started_at, kind, planned_minutes, items_planned, plan_json) VALUES (?, 'practice', ?, ?, ?)",
             (db.now(), minutes, len(cards), json.dumps(cards, ensure_ascii=False)))
     return {"session_id": cur.lastrowid, "kind": "practice", "minutes": minutes, "cards": cards, "resumed": False,
-            "total": len(cards), "done": 0, "available": len(pool)}
+            "total": len(cards), "done": 0, "available": len(pool), "fallback": fallback}
 
 
 def status_of(state: scheduler.State | None) -> str:
@@ -1009,7 +1017,7 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
     today = db.today().isoformat()
     reserved = reserved_for_mocks(conn)
     out = {c: {"due": 0, "new": 0, "total": 0} for c in ("words", "verbs", "reading", "listening", "writing", "speaking")}
-    mistakes = due_all = 0
+    mistakes = due_all = seen = mixed = 0
     for k, _, item in servable(catalog, ui_lang):
         if not allowed(k, item) or k in reserved:
             continue
@@ -1032,6 +1040,9 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
         wrong = st is not None and last.get(k, ("", 1))[1] == 0
         due_all += due
         mistakes += wrong
+        if not isinstance(item, OPEN_TASKS):
+            mixed += 1
+            seen += st is not None
         if kind:
             c = out[kind]
             c["total"] += 1
@@ -1042,7 +1053,9 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
             st = states.get(k)
             due_all += st is not None and st.due_at <= today
             mistakes += st is not None and last.get(k, ("", 1))[1] == 0
-    out["review"] = {"due": due_all, "mistakes": mistakes}
+    # seen: what a review falls back to when nothing is due or missed; all: the pool of "a bit of everything"
+    out["review"] = {"due": due_all, "mistakes": mistakes, "seen": seen}
+    out["all"] = {"total": mixed}
     return out
 
 

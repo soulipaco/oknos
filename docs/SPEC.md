@@ -601,6 +601,7 @@ Phase 3, as built (`src/oknos/scheduler.py`). SM-2 was kept; nothing seen so far
   New words come from coach-generated packs first. After that, open packs and the learner's own book take turns: A1 first, then words that appear in the earliest unit of the book.
 - **Stopping and resuming.** A daily session left early is resumed by the same button. Once it is finished, the button offers five more minutes.
 - **Practice sessions.** `?practice=<pack/item>,…` (or `POST /api/session` with `kind: "practice"`) opens a session with chosen items, for the coach and for checking content.
+- **Practise never ends empty** (2026-12-12). A chosen session of `what: "review"` with nothing due and nothing wrong last time serves items seen before (soonest due first) and says `fallback: "familiar"`; answers count as in any session. `GET /api/practise` gives `review: {due, mistakes, seen}` and `all: {total}` besides each kind's `{due, new, total}`. Bare `?practise` and `?practice` open the Practise screen.
 
 ### 5.2 How the coach reads the data
 

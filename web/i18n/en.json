@@ -1249,5 +1249,15 @@
   "cf_plan_opencode": "Uses {model}, a free model of OpenCode's own service: no payment. It has a usage limit it does not publish; if it is reached the run stops and says so.",
   "cf_plan_opencode_paid": "Uses {model} through OpenCode, on the account you signed in to inside OpenCode: its own price or plan applies.",
   "usage_basis_opencode": "OpenCode's figure",
-  "usage_basis_free": "free model"
+  "usage_basis_free": "free model",
+  "pr_review_familiar": "Nothing due · {n} you have seen before",
+  "pr_familiar_line": "Nothing is due and nothing was wrong last time, so this goes over things you have seen before. Your answers count as usual.",
+  "pr_empty_read": "Nothing to practise yet: the exercises of a lesson open once you have read its chapter.",
+  "pr_read_chapter": "Read {title}",
+  "pr_go_book": "Go to the book",
+  "v_listen_form": "Listen: {person}, {form}",
+  "pg_weak_window": "The last 60 days. Tap one to try it again.",
+  "pg_weak_try": "Try again",
+  "pg_weak_these": "Practise these {n}",
+  "pg_weak_lesson": "Practise the current lesson"
 }

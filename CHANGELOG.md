@@ -6,6 +6,14 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Changed
+
+- **Practise, Verbs, Words and Progress redesign** (stream 2 of the 2026-12 UI redesign):
+  - **Practise never ends empty.** With nothing due and nothing missed, "My mistakes and reviews" goes over what you have seen before; an empty choice is never offered, the card count never promises more than there is, and with nothing at all to practise the screen says which chapter opens the first exercises. `?practice` opens Practise too.
+  - **Every verb form has a speaker**, from the same voice as the rest of the app.
+  - **Progress → Missed most** practises exactly the items it shows (each one can be tried or heard on its own); with none of them open, it offers the current lesson.
+  - **"Learned" is one number:** words learned are those secure or known (a review interval of six days or more) on Home, Words and Progress alike; before, Home and Progress counted every word answered once.
+
 ### Fixed
 
 - **No more windows flashing during a scheduled prep.** On Windows, every ffmpeg call of a podcast or voice render opened a console window for a moment, because a scheduled run has no window of its own to lend it; ffmpeg and `claude --version` now start hidden.

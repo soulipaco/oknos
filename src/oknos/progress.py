@@ -29,7 +29,7 @@ from typing import Any
 from oknos import db, exams, plan, readiness, scheduler
 from oknos.checking import meaning
 from oknos.packs import Catalog, FormItem, VocabItem, servable
-from oknos.session import EVIDENCE_MIN, PERSON_EL, _area, status_of
+from oknos.session import EVIDENCE_MIN, PERSON_EL, _area, gate, status_of
 
 HEATMAP_WEEKS = 26
 WEEKS = 12
@@ -37,6 +37,7 @@ DUE_DAYS = 14
 TREND_WEEKS = 8
 WEAK_DAYS = 60
 WEAK_MAX = 8
+LEARNED = ("secure", "known")
 
 MINUTES_SQL = ("SUM(CASE WHEN correct IS NULL THEN MIN(COALESCE(latency_ms, 20000), 600000) "
                "ELSE MIN(COALESCE(latency_ms, 20000), 120000) END)")
@@ -95,7 +96,8 @@ def strip(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> dict:
     studied = {d for d, v in per.items() if v["answers"]} | _reading_days(conn)
     all_days = {r[0] for r in conn.execute("SELECT DISTINCT substr(ts, 1, 10) FROM attempts")} | studied
     vocab = {k for k, _, i in servable(catalog, ui_lang) if isinstance(i, VocabItem)}
-    learned = sum(1 for k, st in scheduler.all_states(conn).items() if k in vocab and st.reps >= 1)
+    # learned: secure or known (an interval of 6+ days), the same count as the Words and Progress screens
+    learned = sum(1 for k, st in scheduler.all_states(conn).items() if k in vocab and status_of(st) in LEARNED)
     week = sum(v["minutes"] for d, v in per.items() if d >= monday.isoformat())
     last = sum(v["minutes"] for d, v in per.items() if d < monday.isoformat())
     return {"streak": streaks(all_days, today), "words_learned": learned, "words_total": len(vocab),
@@ -174,7 +176,10 @@ def view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, profile: dict
             if isinstance(i, cls):
                 out[status_of(states.get(k))] += 1
         out["total"] = sum(out.values())
-        out["learned"] = sum(1 for k, i in items.items() if isinstance(i, cls) and k in states and states[k].reps >= 1)
+        # learned = secure + known, as on the Words screen and the home strip (one number everywhere, 2026-12-12);
+        # seen = answered at least once
+        out["learned"] = out["secure"] + out["known"]
+        out["seen"] = sum(1 for k, i in items.items() if isinstance(i, cls) and k in states and states[k].reps >= 1)
         return out
 
     # --- the course ---
@@ -243,14 +248,18 @@ def view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, profile: dict
     for r in conn.execute("SELECT item_key, correct FROM attempts WHERE ts >= ? AND correct IS NOT NULL ORDER BY id", (since,)):
         if isinstance(items.get(r["item_key"]), (VocabItem, FormItem)):
             tally[r["item_key"]].append(r["correct"])
+    allowed, _ = gate(conn, catalog)
     weak = []
     for k, v in tally.items():
         wrong = v.count(0)
         if wrong >= 2 or (wrong and v[-1] == 0):
             label = _item_label(items[k], ui_lang)
             st = states.get(k)
+            # open: the item can be practised now (Progress's "practise these" sends exactly the open ones)
             weak.append({"item_key": k, **label, "tries": len(v), "wrong": wrong, "last_right": bool(v[-1]),
-                         "status": status_of(st)})
+                         "status": status_of(st), "open": bool(allowed(k, items[k])),
+                         "say": (items[k].say or items[k].el) if isinstance(items[k], VocabItem)
+                         else next(iter(items[k].answer.values()))[0]})
     weak.sort(key=lambda x: (x["last_right"], -x["wrong"], -x["tries"]))
 
     submissions = conn.execute("SELECT kind, COUNT(*) AS n, SUM(status='marked') AS marked FROM submissions GROUP BY kind").fetchall()
