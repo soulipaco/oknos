@@ -2465,7 +2465,7 @@ function drawBookPanel(panel, course, data, stageId, pods, cat, select) {
   const reviewsN = podReviewsFor(cid, st.id).length;
   const listen = pod ? navLink("podcast", [icon("headphones"),
     h("span", { class: "cn-listen-text" }, h("span", { class: "cn-listen-title" }, t("cn_listen")),
-      h("span", { class: "small muted" }, [podListenLine(pod.ep), reviewsN ? t("pod_n_reviews", { n: reviewsN }) : null]
+      h("span", { class: "small muted" }, [podListenLine(pod.ep), reviewsN ? t(reviewsN === 1 ? "pod_one_review" : "pod_n_reviews", { n: reviewsN }) : null]
         .filter(Boolean).join(" · "))), icon("arrow")], pod.ep.id, "cn-listen") : null;
   const nextCourse = active && data.next_course?.ready ? h("div", { class: "cn-note ready" },
     h("p", {}, t("bk_next_ready"), " ", h("strong", {}, tr(data.next_course.title))),
@@ -4687,6 +4687,10 @@ async function renderPodcast(arg) {
       covers: (e.covers || []).length ? h("div", { class: "pod-covers-block" }, h("p", { class: "small muted" }, t("pod_covers")), podCoverLinks(e, names)) : null })
       .filter(Boolean));
     drawReviews(null);
+    // a review was asked for: the others are beside it, by date
+    byDate.hidden = false;
+    dateBtn.setAttribute("aria-expanded", "true");
+    drawByDate();
   };
   const drawLesson = (data, stageId, epId = null) => {
     const course = byId.get(data.curriculum);
@@ -4750,7 +4754,7 @@ async function renderPodcast(arg) {
     const pod = pi.lesson(c.id, st.id);
     const n = podReviewsFor(c.id, st.id).length;
     return [pod ? podStatusSpan(pod.ep) : h("span", {}, t("pod_no_episode_short")),
-      n ? ` · ${t("pod_n_reviews", { n })}` : ""];
+      n ? ` · ${t(n === 1 ? "pod_one_review" : "pod_n_reviews", { n })}` : ""];
   };
   const rowLead = (c, st) => podStatusIcon(pi.lesson(c.id, st.id)?.ep || null);
   const levelLine = (c, stages) => {

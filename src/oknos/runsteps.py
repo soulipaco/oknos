@@ -202,6 +202,8 @@ def check(skill: str, since: float, log, *, expect_items: bool = False) -> str:
     if code != 0:
         problems.append("`oknos validate` of the learner folder:\n" + text.strip()[-3000:])
     for pid in new_scripts(since):
+        if pid.split(".")[0] in ("daily", "weekly"):  # its lessons, from the items it uses (2026-12-12)
+            oknos(["podcast", "covers", pid, "--write"], log)
         code, text = oknos(["podcast", "check", pid], log)
         if code != 0:
             problems.append(f"`oknos podcast check {pid}`:\n" + text.strip()[-3000:])

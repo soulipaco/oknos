@@ -111,6 +111,12 @@ class Title(Strict):
     en: str = Field(min_length=1)
 
 
+class Cover(Strict):
+    """A lesson a personal episode covers: the pair, as the Book and the Podcast screens name a lesson."""
+    curriculum_id: str = Field(min_length=1)
+    stage_id: str = Field(min_length=1)
+
+
 class Script(Strict):
     id: str
     kind: Literal["chapter", "daily", "weekly"]
@@ -124,6 +130,11 @@ class Script(Strict):
     # week), and what it drilled (Greek words and points), so the next episode does not repeat them.
     date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$")
     focus: list[str] = []
+    # Personal episodes (2026-12-12): the item keys of `oknos podcast material` the episode rehearses, and the
+    # lessons it covers (`oknos podcast covers <id> --write` makes them from `items`), so the Podcast screen
+    # shows it under each of those lessons.
+    items: list[str] = []
+    covers: list[Cover] = []
     cast: list[CastMember] = []
     sources: list[Source] = []
     segments: list[Segment] = Field(min_length=3)
@@ -427,10 +438,54 @@ def cost(script: Script) -> dict:
             "by_lang": by_lang, "by_provider": providers, "no_service": nobody}
 
 
+def cover_problems(script: Script, catalog=None) -> list[str]:
+    """A cover must name a course a learner can study here and a lesson of it."""
+    if not script.covers:
+        return []
+    from oknos import curriculum, packs
+
+    found = curriculum.usable(catalog or packs.load_all())
+    bad = []
+    for c in script.covers:
+        cur = found.get(c.curriculum_id)
+        if cur is None:
+            bad.append(f"covers: no course {c.curriculum_id!r} here")
+        elif c.stage_id not in [s.id for s in cur.stages]:
+            bad.append(f"covers: {c.curriculum_id} has no lesson {c.stage_id!r}")
+    if len({(c.curriculum_id, c.stage_id) for c in script.covers}) != len(script.covers):
+        bad.append("covers: a lesson is named twice")
+    return bad
+
+
+def set_covers(pid: str, covers: list[dict]) -> None:
+    """Write a script's `covers`, and its rendered episode's: only the links change, so an episode that was
+    up to date with its script stays so (its fingerprint follows), and nothing is voiced again."""
+    d = episode_dir(pid)
+    f = d / "script.json"
+    raw = json.loads(f.read_text(encoding="utf-8-sig"))
+    meta_file = d / "episode.json"
+    meta = None
+    if meta_file.is_file():
+        try:
+            meta = json.loads(meta_file.read_text(encoding="utf-8"))
+        except ValueError:
+            meta = None
+    fresh = meta is not None and same_script(meta.get("script"), pid)
+    raw["covers"] = covers
+    parse(raw, pid)  # still a valid script
+    f.write_text(json.dumps(raw, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if meta is not None:
+        meta["covers"] = covers
+        if fresh:
+            meta["script"] = script_hash(pid)
+        meta_file.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def check(pid: str) -> dict:
     """Everything `oknos podcast check` prints: problems, notes, length and cost."""
     script = load(pid)
     bad, notes = problems(script)
+    bad += cover_problems(script)
     return {"id": script.id, "problems": bad, "notes": notes, "segments": len(script.segments),
             "parts": [s.part for s in script.segments if isinstance(s, Part)],
             "minutes": round(estimate_seconds(script) / 60, 1), "cost": cost(script)}
@@ -594,7 +649,7 @@ def render(pid: str, *, wait: bool = False, progress: Callable[[str, int, int], 
             "curriculum": script.curriculum, "stage": script.stage, "version": script.version,
             "written": script.written, "date": script.date, "rendered": datetime.now().isoformat(timespec="seconds"),
             "seconds": round(t, 1), "script": script_hash(pid), "parts": timeline_parts, "lines": timeline_lines,
-            "made": made, "chars": spent}
+            "made": made, "chars": spent, "covers": [c.model_dump() for c in script.covers]}
     (out_dir / "episode.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return meta
 
@@ -947,7 +1002,7 @@ def _render_cast(pid: str, script: Script, exe: str, chain, profile, keys, progr
             "curriculum": script.curriculum, "stage": script.stage, "version": script.version,
             "written": script.written, "date": script.date, "rendered": datetime.now().isoformat(timespec="seconds"),
             "seconds": round(t, 1), "script": script_hash(pid), "parts": parts, "lines": timeline,
-            "made": made, "chars": spent,
+            "made": made, "chars": spent, "covers": [c.model_dump() for c in script.covers],
             "cast": {mid: {"name": members[mid].name, "voice": v} for mid, v in voices_used.items()},
             "clips": sorted(set(used_keys)), "sounds": True}
     if tokens:
@@ -1041,6 +1096,7 @@ def listing() -> list[dict]:
         if meta:
             out.append({k: meta.get(k) for k in ("id", "kind", "lang", "title", "curriculum", "stage",
                                                  "written", "date", "rendered", "seconds", "stale", "shipped")}
+                       | {"covers": meta.get("covers") or []}
                        | {"parts": len(meta.get("parts", []))})
     out.sort(key=lambda m: m.get("rendered") or "", reverse=True)
     return out

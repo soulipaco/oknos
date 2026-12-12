@@ -1485,6 +1485,9 @@ def create_app() -> FastAPI:
         for m in episodes:
             if m.get("kind") == "chapter" and m.get("stage") and not m.get("curriculum") and len(owners.get(m["stage"], [])) == 1:
                 m["curriculum"] = owners[m["stage"]][0]
+            # a review's lessons: only those a course here still has (a course gone, a lesson renamed: no link)
+            m["covers"] = [c for c in m.get("covers") or [] if isinstance(c, dict)
+                           and c.get("curriculum_id") in owners.get(c.get("stage_id"), [])]
         stages: dict[str, str] = {}
         for m in reversed(episodes):  # oldest first: the newest episode in the learner's language wins
             if m.get("kind") == "chapter" and m.get("stage") and (m["lang"] == lang or m["stage"] not in stages):

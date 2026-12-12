@@ -691,6 +691,8 @@ def cmd_podcast(args) -> int:
             data["why"] = why
         print(json.dumps(data, ensure_ascii=False, indent=1))
         return 0
+    if args.action == "covers":
+        return _podcast_covers(podcast, args)
     if not args.id:
         print("Which episode? e.g. oknos podcast check book.lesson-01.tr")
         return 1
@@ -742,6 +744,43 @@ def cmd_podcast(args) -> int:
     except podcast.PodcastError as e:
         print(str(e))
         return 1
+
+
+def _podcast_covers(podcast, args) -> int:
+    """oknos podcast covers <id> | all [--write] [--backfill]: the lessons a personal episode covers (2026-12-12)."""
+    from oknos import packs, podcast_material
+
+    if not args.id:
+        print("Which episode? e.g. oknos podcast covers daily.2026-12-10.tr (or all)")
+        return 1
+    ids = [r["id"] for r in podcast.scripts() if r.get("kind") in podcast.PERSONAL] if args.id == "all" else [args.id]
+    if not ids:
+        print("No personal episodes here.")
+        return 0
+    paths.ensure_learner_dir()
+    conn = db.open_db()
+    try:
+        catalog = packs.load_all()
+        packs.sync_items(conn, catalog)
+        for pid in ids:
+            try:
+                out = podcast_material.link(conn, catalog, pid, write=args.write, backfill=args.backfill)
+            except podcast.PodcastError as e:
+                print(f"{pid}: {str(e).splitlines()[0]}")
+                continue
+            lessons = ", ".join(f"{c['curriculum_id']}/{c['stage_id']}" for c in out["covers"]) or "none"
+            how = []
+            if out["from_items"]:
+                how.append(f"{len(out['from_items'])} from its items")
+            if out["from_focus"]:
+                how.append(f"{len(out['from_focus'])} from its focus words")
+            if out["unplaced_items"]:
+                how.append(f"{len(out['unplaced_items'])} items in no lesson")
+            done = " (written)" if out["written"] else "" if out["covers"] == out["named"] else " (not written: add --write)"
+            print(f"{pid}: covers {lessons}{done}" + (f"; {', '.join(how)}" if how else ""))
+    finally:
+        conn.close()
+    return 0
 
 
 def _podcast_queue(podcast, what: str, pid: str | None) -> int:
@@ -1033,13 +1072,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--redo", default=None, help="build: remake the clips this provider made, with the others")
     p.set_defaults(func=cmd_voice)
 
-    p = sub.add_parser("podcast", help="podcast lessons: list, check, render, material, prune, queue (docs/PODCASTS.md)")
-    p.add_argument("action", choices=["list", "check", "render", "material", "prune", "queue"])
+    p = sub.add_parser("podcast", help="podcast lessons: list, check, render, material, prune, queue, covers (docs/PODCASTS.md)")
+    p.add_argument("action", choices=["list", "check", "render", "material", "prune", "queue", "covers"])
     p.add_argument("id", nargs="?", help="for check and render: the episode id (its folder in learner/podcasts/); "
                                         "for material: next (the one due, from the profile), daily or weekly; for queue: list, add, first, drop or run")
     p.add_argument("episode", nargs="?", help="queue add/first/drop: the episode id")
     p.add_argument("--date", default=None, help="material: the day the episode is for (default: tomorrow)")
     p.add_argument("--wait", action="store_true", help="render: wait for a busy voice service instead of using the next one")
+    p.add_argument("--write", action="store_true", help="covers: write the lessons into the script (and its episode)")
+    p.add_argument("--backfill", action="store_true",
+                   help="covers: for an older script without items, link the lessons its focus words name for certain")
     p.set_defaults(func=cmd_podcast)
 
     p = sub.add_parser("usage", help="what the agent runs and chats cost (learner/usage.jsonl); adds the runs already on disk")

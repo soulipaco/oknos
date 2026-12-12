@@ -13,7 +13,7 @@ import json
 import sqlite3
 from datetime import date, timedelta
 
-from oknos import curriculum, db, paths, report, scheduler
+from oknos import curriculum, db, greek, paths, podcast, report, scheduler
 from oknos.checking import meaning
 from oknos.packs import Catalog, FormItem, VocabItem
 
@@ -160,6 +160,11 @@ def material(conn: sqlite3.Connection, catalog: Catalog, kind: str, day: date, p
     recent = [{"stage": f["stage"], "title": titles.get(f["stage"]), "finished_at": f["finished_at"]}
               for f in report.pace(conn, catalog, today)["finished"]]
 
+    # Each word's and mistake's lesson: the episode's `covers` are the lessons of the items it really uses.
+    prog = _progress(conn, catalog)
+    for w in due + weak + new + mistakes:
+        w["lesson"] = lesson_of(prog, w["key"])
+
     pid = episode_id(kind, day, lang)
     script = paths.learner_dir() / "podcasts" / pid / "script.json"
     return {
@@ -171,6 +176,93 @@ def material(conn: sqlite3.Connection, catalog: Catalog, kind: str, day: date, p
         "rules": ["Listening is not answering: the episode is never exam evidence and moves no review.",
                   "Teach the right form of a mistake; never quote the learner's answer as theirs, never say "
                   "scores, counts, dates of study or anything personal (the text goes to a voice service).",
-                  "The story uses met_words and this lesson's words; new words only if explained."],
+                  "The story uses met_words and this lesson's words; new words only if explained.",
+                  "Put the keys of the words and mistakes the script really uses in its `items`; then "
+                  "`oknos podcast covers <id> --write` sets its `covers` (the lessons those items are taught in), "
+                  "so the app shows the episode under those lessons. Never link a lesson by date or title."],
     }
 
+
+# ---------- which lessons a personal episode covers (2026-12-12, the UI redesign §3.5–3.6) ----------
+# A daily or weekly review is shown under every lesson it covers. The link comes from what the episode
+# actually rehearses: the item keys of the material it used (`items` in its script) map to the lessons
+# those items are taught in, in the active course. Never from its date, the current lesson or a word in
+# its title. A pool word (an extra, placed by level) has no lesson of its own and links nothing.
+
+def _progress(conn: sqlite3.Connection, catalog: Catalog):
+    return curriculum.progress(conn, catalog)
+
+
+def lesson_of(prog, key: str) -> dict | None:
+    """{curriculum_id, stage_id} of the lesson an item is taught in, or None (unplaced, or a pool extra)."""
+    if prog is None:
+        return None
+    idx = prog.assigned.get(key)
+    if idx is None or key in prog.pooled:
+        return None
+    return {"curriculum_id": prog.curriculum.id, "stage_id": prog.curriculum.stages[idx].id}
+
+
+def _dedupe(covers: list[dict]) -> list[dict]:
+    out: list[dict] = []
+    for c in covers:
+        if c and c not in out:
+            out.append(c)
+    return out
+
+
+def covers_from_items(conn: sqlite3.Connection, catalog: Catalog, keys: list[str]) -> tuple[list[dict], list[str]]:
+    """(the lessons, in course order and once each; the keys that are no lesson's)."""
+    prog = _progress(conn, catalog)
+    found, unplaced = [], []
+    for k in keys:
+        c = lesson_of(prog, k)
+        if c is None:
+            if k not in unplaced:
+                unplaced.append(k)
+        else:
+            found.append(c)
+    if prog is not None:
+        order = {s.id: i for i, s in enumerate(prog.curriculum.stages)}
+        found.sort(key=lambda c: order.get(c["stage_id"], 0))
+    return _dedupe(found), unplaced
+
+
+def covers_from_focus(conn: sqlite3.Connection, catalog: Catalog, focus: list[str]) -> list[dict]:
+    """For an older episode with no `items`: a `focus` entry that is exactly a word of the material, and
+    whose every matching item is taught in one and the same lesson, links that lesson. Anything else
+    (a grammar point in words, a word of two lessons, a word not in the course) links nothing."""
+    prog = _progress(conn, catalog)
+    if prog is None:
+        return []
+    by_word: dict[str, set[tuple[str, str] | None]] = {}
+    for k, (pack, item) in catalog.items.items():
+        if isinstance(item, VocabItem) and item.status == "ok" and k.split("/", 1)[0] not in NOT_WORDS:
+            c = lesson_of(prog, k)
+            by_word.setdefault(greek.fold(item.el), set()).add((c["curriculum_id"], c["stage_id"]) if c else None)
+    found = []
+    for f in focus:
+        lessons = by_word.get(greek.fold(f or ""))
+        if lessons and len(lessons) == 1 and None not in lessons:
+            cid, sid = next(iter(lessons))
+            found.append({"curriculum_id": cid, "stage_id": sid})
+    order = {s.id: i for i, s in enumerate(prog.curriculum.stages)}
+    found.sort(key=lambda c: order.get(c["stage_id"], 0))
+    return _dedupe(found)
+
+
+def link(conn: sqlite3.Connection, catalog: Catalog, pid: str, *, write: bool = False, backfill: bool = False) -> dict:
+    """`oknos podcast covers <id>`: the lessons a personal episode covers: those its script names, and those of
+    its `items`; with backfill, for a script with neither, those its `focus` names for certain. With write,
+    they go into the script (and its rendered episode, which stays fresh: only the links changed)."""
+    script = podcast.load(pid)
+    named = [c.model_dump() for c in script.covers]
+    derived, unplaced = covers_from_items(conn, catalog, script.items) if script.items else ([], [])
+    guessed = covers_from_focus(conn, catalog, script.focus) if backfill and not named and not script.items else []
+    covers = _dedupe(named + derived + guessed)
+    out = {"id": pid, "kind": script.kind, "covers": covers, "named": named, "from_items": derived,
+           "from_focus": guessed, "unplaced_items": unplaced, "written": False}
+    if write and covers != named:
+        podcast.set_covers(pid, covers)
+        out["written"] = True
+    return out
