@@ -368,7 +368,7 @@ const SCREENS = {
   book: (arg) => renderBook(arg),
   stage: (id) => renderStage(id),
   lesson: (id) => renderChapter(id),
-  practise: () => renderPractise(),
+  practise: (arg) => renderPractise(arg),  // ?practise: the quick round; ?practise=choose: choose a session
   words: () => renderWords(),
   verbs: () => renderVerbs(),
   exam: () => renderExam(),
@@ -819,6 +819,7 @@ function resetScreens() {
   state.card = null;
   state.cardRoot = null;
   state.inline = null;
+  state.round = null;
   state.chapter = null;
   state.pickedLine = null;
   if ("speechSynthesis" in window) speechSynthesis.cancel();
@@ -1827,6 +1828,14 @@ async function submit(response, ui = {}) {
   closePopover();
   cardRoot().querySelectorAll(".option, .tf button, .check-row button, .typed, .keyboard .k, .speak-card .actions button")
     .forEach(b => { b.disabled = true; });
+  if (state.round && !state.session.session_id) {
+    try { await roundOpen(); } catch {
+      c.answered = false;
+      renderRoundCard({ focus: false });
+      state.round.box.append(h("p", { class: "small bad-text", role: "alert" }, t("pr_round_failed")));
+      return;
+    }
+  }
   let result;
   try {
     result = await api("/api/attempt", {
@@ -1840,6 +1849,7 @@ async function submit(response, ui = {}) {
     });
   } catch { return showError(); }
   state.lastAnswer = { item_key: c.data.item_key, given: response, correct: result.correct, expected: result.answer };
+  if (state.round) state.round.results.push({ card: c.data, correct: result.correct, answer: result.answer, revealed: !!ui.revealed });
   showFeedback(result, ui);
   screenChanged();
 }
@@ -1851,6 +1861,7 @@ function showFeedback(result, ui) {
   if (state.card.revealTranscript) state.card.revealTranscript();
   // Once answered, the on-screen keys have nothing left to type into.
   cardRoot().querySelectorAll(".keyboard").forEach(k => k.remove());
+  cardRoot().querySelectorAll(".pr-reveal").forEach(k => k.remove());  // Practise's "Show answer" is spent
 
   if (card.type === "write" || card.type === "speak") {
     cardRoot().querySelector(".check-row")?.remove();
@@ -1887,10 +1898,10 @@ function showFeedback(result, ui) {
   } else if (card.type === "form") {
     // Each gap by its own result, in the server's gap order (flags 23-24: with one gap right and one
     // wrong, both were drawn wrong).
-    const order = gapOrder(Object.keys(ui.formInputs || {}));
+    const order = gapOrder(Object.keys(ui.formInputs || result.answer || {}));
     order.forEach((g, i) => {
-      const input = ui.formInputs[g];
-      (input.el || input).classList.add(result.parts[i] ? "right" : "wrong");
+      const input = ui.formInputs?.[g];  // none when the answer was shown ("Show answer")
+      if (input) (input.el || input).classList.add(result.parts[i] ? "right" : "wrong");
     });
     cardRoot().querySelectorAll(".option").forEach((b, i) => {
       const text = b.lastChild.textContent;
@@ -1942,13 +1953,16 @@ function showFeedback(result, ui) {
   const next = nextButton(last);
   slot.replaceChildren(
     h("div", { class: `feedback ${result.correct ? "good" : "bad"}`, role: "status" },
-      h("p", { class: "verdict" }, result.correct ? (result.accent_note ? t("right_accent") : t("right")) : t("wrong")), ...parts),
+      h("p", { class: "verdict" }, result.correct ? (result.accent_note ? t("right_accent") : t("right")) : ui.revealed ? t("pr_revealed") : t("wrong")), ...parts),
     h("div", { class: "actions" }, next));
   next.focus();
 }
 
 function nextButton(last) {
-  // In a chapter's "try it" block the button stays inside the chapter.
+  // In a chapter's "try it" block the button stays inside the chapter; in Practise's quick round, inside the round.
+  if (state.round) {
+    return h("button", { class: "primary", type: "button", id: "next", onclick: roundNext }, last ? t("pr_see_score") : t("next"));
+  }
   if (state.inline) {
     return h("button", { class: "primary", type: "button", id: "next", onclick: inlineNext }, last ? t("ch_check_back") : t("next"));
   }
@@ -2531,8 +2545,9 @@ const PR_KINDS = [  // the tiles: the choice, its icon and its tint; words show 
 ];
 const PR_SECONDS = { words: 20, verbs: 30, reading: 90, listening: 90, writing: 360, speaking: 120, all: 30, review: 25 };
 
-async function renderPractise() {
-  // Choose one thing to practise: tiles that say how much is waiting, and a summary of the session you are about to start.
+async function renderChooser() {
+  // Choose a session (?practise=choose): tiles that say how much is waiting, and a summary of the session you are
+  // about to start. Since 2026-12-12 the deliberate alternative to Practise's quick round.
   closePopover();
   let cur, counts;
   try {
@@ -2620,8 +2635,194 @@ async function renderPractise() {
   }
   paint();
   fill(app, ...appBar("practise"),
-    h("section", { class: "pr-head" }, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title")), h("p", { class: "muted" }, t("pr_sub"))),
+    h("section", { class: "pr-head pr-head-row" },
+      h("div", {}, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title")), h("p", { class: "muted" }, t("pr_sub"))),
+      navLink("practise", [icon("cards"), t("pr_back_round")], null, "tile-link pr-switch")),
     h("div", { class: "pr-layout" }, tiles, aside));
+}
+
+// ---------- Practise: answer before configuring (2026-12-12, the redesign's §2) ----------
+// On arrival a quick round of up to five questions, from a read-only shortlist (GET /api/practise/round): no session
+// exists until the first answer, which opens it with the cards shown (POST /api/session, kind "round"). Feedback in
+// place, then the score and a retry of exactly the misses. "Choose a session" is the deliberate alternative.
+
+async function renderPractise(arg) {
+  resetScreens();
+  if (arg === "choose") return renderChooser();
+  let cur, counts, round;
+  try {
+    [cur, counts, round] = await Promise.all([
+      api("/api/curriculum").catch(() => ({ curriculum: null })),
+      api("/api/practise"),
+      api(`/api/practise/round?has_voice=${canSpeak() ? "true" : "false"}`)]);
+  } catch { return showError(); }
+  const box = h("section", { class: "pr-round", "aria-label": t("pr_round_label") });
+  fill(app, ...appBar("practise"),
+    h("section", { class: "pr-head pr-head-row" },
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_study")), h("h1", {}, t("nav_practise_short"))),
+      navLink("practise", [icon("cards"), t("pr_choose")], "choose", "tile-link pr-switch")),
+    h("div", { class: "pr-layout pr-round-layout" }, box, prMore(cur, counts)));
+  startRound(round, box, cur);
+}
+
+function prMore(cur, counts) {
+  // "More to practise": the kinds that have something, each a short session of its own; empty ones are left out.
+  const row = (ic, title, sub, onclick) => h("li", {}, h("button", { type: "button", class: "pr-more-row", onclick },
+    icon(ic), h("span", { class: "pr-more-text" }, h("strong", {}, title), h("span", { class: "small muted" }, sub)), icon("arrow")));
+  const choose = (what) => () => startSession("choose", [], { what, minutes: 5 });
+  const c = counts;
+  const rows = [
+    c.words?.total ? row("letters", t("pr_words"), c.words.due ? t("pr_count_due", { due: c.words.due }) : t("pr_more_n", { n: c.words.total }), choose("words")) : null,
+    c.verbs?.total ? row("verb", t("pr_verbs"), c.verbs.due ? t("pr_count_due", { due: c.verbs.due }) : t("pr_more_n", { n: c.verbs.total }), choose("verbs")) : null,
+    c.listening?.total ? row("headphones", t("pr_listening"), t("pr_more_n", { n: c.listening.total }), choose("listening")) : null,
+    c.reading?.total ? row("book", t("pr_reading"), t("pr_more_n", { n: c.reading.total }), choose("reading")) : null,
+    c.review?.mistakes ? row("history", t("pg_weak"), t("pr_more_mistakes", { n: c.review.mistakes }), choose("review")) : null,
+  ].filter(Boolean);
+  const st = cur.current;
+  return h("aside", { class: "pr-more", "aria-labelledby": "pr-more-title" },
+    h("h2", { id: "pr-more-title" }, t("pr_more")),
+    h("p", { class: "small muted" }, t("pr_more_line")),
+    rows.length ? h("ul", { class: "pr-more-list" }, rows) : h("p", { class: "small muted" }, t("pr_none_yet")),
+    h("div", { class: "pr-more-foot" },
+      st?.chapter ? navLink("lesson", [icon("book"), stageName(st)], st.id, "tile-link") : navLink("book", [icon("book"), t("pr_go_book")], null, "tile-link")));
+}
+
+function startRound(round, box, cur) {
+  if (!round.cards.length) {
+    // Nothing seen and nothing new open: the chapter that opens the first exercises.
+    const st = cur?.current;
+    box.replaceChildren(h("div", { class: "empty-state pr-empty" }, donkey("resting", 64),
+      h("p", {}, t(st ? "pr_empty_read" : "nothing")),
+      h("p", { class: "empty-actions" },
+        st?.chapter ? navLink("lesson", [icon("book"), " ", t("pr_read_chapter", { title: stageName(st) })], st.id, "primary") : null,
+        navLink("book", t("pr_go_book"), null, "secondary"))));
+    return;
+  }
+  state.session = { session_id: null, kind: "round", cards: round.cards, index: 0, total: round.cards.length, learned: new Set() };
+  state.round = { box, reason: round.reason, results: [], cur };
+  state.cardRoot = box;
+  renderRoundCard();
+}
+
+function roundHead() {
+  const s = state.session, r = state.round;
+  return [h("div", { class: "pr-round-head" },
+    h("span", { class: "eyebrow accent" }, t(`pr_reason_${r.reason}`)),
+    h("span", { class: "small muted" }, t("pr_n_of", { n: s.index + 1, total: s.cards.length }))),
+    ropeBar(s.index, s.cards.length, "pr-round-rope")];
+}
+
+function roundRevealResponse(card) {
+  // "Show answer": an empty answer, so the attempt counts as needing another try, never as right.
+  if (card.type === "form") return { answers: Object.fromEntries([...card.text.matchAll(/\{(\w+)\}/g)].map(m => [m[1], ""])), revealed: true };
+  if (card.direction === "meaning_el_typed") return { text: "", revealed: true };
+  return { choice: "", revealed: true };
+}
+
+function renderRoundCard({ focus = true } = {}) {
+  closePopover();
+  const s = state.session, r = state.round, card = s.cards[s.index];
+  if (card.learn && !s.learned.has(card.item_key)) return roundLearn(card, focus);
+  state.card = { data: card, answered: false, started: performance.now(), audioPlays: 0, lookups: 0, tf: [], picks: {} };
+  state.learning = null;
+  const body = (RENDERERS[card.type] || RENDERERS.mcq)(card);
+  body.prepend(flagButton());
+  const reveal = h("button", { class: "link-button", type: "button", onclick: () => submit(roundRevealResponse(card), { revealed: true }) }, t("pr_show_answer"));
+  r.box.replaceChildren(...roundHead(), body,
+    h("div", { class: "pr-round-foot pr-reveal" }, h("span", { class: "small muted" }, roundWhere(card)), reveal));
+  queueMicrotask(screenChanged);
+  if (!focus) return;
+  const first = r.box.querySelector("input.typed") || body;
+  if (first === body) body.setAttribute("tabindex", "-1");
+  first.focus({ preventScroll: true });
+}
+
+function roundWhere(card) {
+  // Where a question comes from: the kind, and its lesson when it has one.
+  return card.type === "form" ? t("pr_verbs") : t("pr_words");
+}
+
+function roundLearn(card, focus) {
+  // A word never seen: shown first, ungraded, inside the round (teach before testing).
+  const L = card.learn, s = state.session;
+  state.card = null;
+  state.learning = card.item_key;
+  const next = h("button", { class: "primary", type: "button", id: "next", onclick: () => { s.learned.add(card.item_key); renderRoundCard(); } }, t("learn_go"));
+  const example = L.example ? h("div", { class: "example" }, speakButton(L.example.el, true),
+    h("div", {}, greekText(L.example.el, { tag: "p", cls: "el" }), tr(L.example) ? h("p", { class: "translation" }, tr(L.example)) : null)) : null;
+  state.round.box.replaceChildren(...roundHead(), h("article", { class: "card learn-card" },
+    h("div", { class: "question" }, h("div", { class: "ask" }, t("learn_title")),
+      h("div", { class: "prompt-row" }, greekText(L.el, { tag: "p", cls: "big-greek", tappable: false }), speakButton(L.say || L.el))),
+    L.picture || card.picture ? h("img", { class: "word-picture", src: L.picture || card.picture, alt: "", width: "200", height: "200" }) : null,
+    h("p", { class: "learn-meaning" }, meaningText(L.meaning, L.meaning_lang)),
+    example ? h("div", { class: "learn-example" }, h("p", { class: "muted small" }, t("learn_example")), example) : null,
+    h("div", { class: "actions" }, next)));
+  queueMicrotask(screenChanged);
+  if (focus) next.focus({ preventScroll: true });
+}
+
+async function roundOpen() {
+  // The first answer opens the session, with the cards shown; a card no longer open is dropped.
+  const s = state.session;
+  const opened = await api("/api/session", { kind: "round", cards: s.cards, ui_lang: state.lang, has_voice: canSpeak() });
+  const current = s.cards[s.index].item_key;
+  const kept = new Set(opened.cards.map(c => c.item_key));
+  if (!kept.has(current)) throw new Error("this question is no longer open");
+  s.cards = s.cards.filter(c => kept.has(c.item_key));
+  s.index = s.cards.findIndex(c => c.item_key === current);
+  s.session_id = opened.session_id;
+}
+
+function roundNext() {
+  const s = state.session;
+  if (!s || !state.round) return;
+  if (s.index < s.cards.length - 1) {
+    s.index += 1;
+    renderRoundCard();
+    return;
+  }
+  roundEnd();
+}
+
+function roundMissedLine(x) {
+  // A missed question as the learner will want to see it again: the Greek, what it means, a speaker.
+  const c = x.card;
+  let el, sub;
+  if (c.type === "form") {
+    el = c.text.replace(/\{(\w+)\}/g, (_, g) => (x.answer || {})[g] || "…");
+    sub = c.cue?.lemma || "";
+  } else {
+    el = c.el || c.speak;
+    sub = c.direction === "el_picture" ? c.meaning : c.direction?.startsWith("meaning_el") ? c.prompt : x.answer;
+  }
+  return h("li", {}, h("span", { class: "pr-missed-word" }, h("span", { class: "el", lang: "el" }, el), h("span", { class: "small muted" }, sub || "")),
+    speakButton(c.type === "form" ? el : (c.speak || el), true));
+}
+
+async function roundEnd() {
+  const s = state.session, r = state.round;
+  state.session = null;
+  state.card = null;
+  if (s.session_id) api(`/api/session/${s.session_id}/end`, {}).catch(() => {});
+  const graded = r.results.filter(x => x.correct !== null);
+  const right = graded.filter(x => x.correct).length;
+  const missed = r.results.filter(x => x.correct === false);
+  const again = h("button", { class: missed.length ? "secondary" : "primary", type: "button", onclick: () => go("practise", null, { replace: true }) }, t("pr_another"));
+  const retry = missed.length ? h("button", { class: "primary", type: "button", onclick: async () => {
+    let round;
+    try { round = await api(`/api/practise/round?keys=${encodeURIComponent(missed.map(x => x.card.item_key).join(","))}&has_voice=${canSpeak()}`); }
+    catch { return r.box.append(h("p", { class: "small bad-text", role: "alert" }, t("error"))); }
+    startRound(round, r.box, r.cur);
+  } }, t("pr_retry", { n: missed.length })) : null;
+  r.box.replaceChildren(
+    h("div", { class: "pr-round-head" }, h("span", { class: "eyebrow accent" }, t(`pr_reason_${r.reason}`))),
+    ropeBar(1, 1, "pr-round-rope"),
+    h("div", { class: "pr-result", role: "status" },
+      h("p", { class: "pr-score" }, graded.length ? t("pr_score", { right, total: graded.length }) : t("pr_score_none")),
+      h("p", { class: "small muted" }, missed.length ? t("pr_missed_line") : t("pr_all_right"))),
+    missed.length ? h("ul", { class: "pr-missed" }, missed.map(roundMissedLine)) : null,
+    h("div", { class: "pr-end-actions" }, retry, again, navLink("practise", t("pr_choose"), "choose", "tile-link")));
+  (retry || again).focus({ preventScroll: true });
 }
 
 async function renderWords() {

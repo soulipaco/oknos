@@ -1145,6 +1145,44 @@ main:has(.cn-layout) { max-width: 1120px; }
 .pr-estimate ul { margin: 0; padding-left: 18px; line-height: 1.6; }
 .pr-aside .start { width: 100%; margin: 0; }
 
+/* Practise: the quick round (2026-12-12) beside "More to practise" */
+.pr-head-row { align-items: flex-start; }
+.pr-switch { min-height: 44px; }
+.pr-round { flex: 999 1 520px; min-width: 0; display: grid; gap: 14px; padding: 20px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); }
+.pr-round > .card { border: 0; padding: 0; background: transparent; margin: 0; }
+.pr-round-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.pr-round-head .eyebrow { margin: 0; }
+.pr-round-rope { width: 100%; height: auto; display: block; }
+.pr-round-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.pr-round-foot .link-button { color: var(--accent); font-weight: 600; text-decoration: none; min-height: 44px; padding: 0 4px; }
+.pr-round-foot .link-button:hover { text-decoration: underline; }
+.pr-result { display: grid; gap: 4px; }
+.pr-score { font-family: var(--font-serif); font-size: var(--t-xl); margin: 0; }
+.pr-result .small { margin: 0; }
+.pr-missed { list-style: none; padding: 0; margin: 0; }
+.pr-missed li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.pr-missed li:last-child { border-bottom: 0; }
+.pr-missed-word { display: grid; min-width: 0; }
+.pr-missed-word .el { font-family: var(--font-greek); font-size: var(--t-lg); }
+.pr-missed .speak { width: 44px; height: 44px; }
+.pr-end-actions { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+.pr-empty { margin: var(--s4) auto; }
+.pr-more { flex: 1 1 280px; min-width: 0; display: grid; gap: 6px; }
+.pr-more h2 { font-family: var(--font-serif); font-weight: 500; font-size: var(--t-xl); margin: 0; }
+.pr-more > p { margin: 0 0 6px; }
+.pr-more-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.pr-more-list li { border-bottom: 1px solid var(--line); }
+.pr-more-row { all: unset; box-sizing: border-box; width: 100%; min-height: 60px; padding: 8px 4px; cursor: pointer;
+  display: grid; grid-template-columns: 22px minmax(0, 1fr) 20px; gap: 12px; align-items: center; color: var(--ink); }
+.pr-more-row .icon { width: 20px; height: 20px; color: var(--muted); }
+.pr-more-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--r-sm); }
+@media (hover: hover) { .pr-more-row:hover { background: var(--tint); } .pr-more-row:hover strong { color: var(--accent); } }
+.pr-more-text { display: grid; gap: 2px; min-width: 0; }
+.pr-more-foot { padding-top: 10px; }
+.pr-more-foot .tile-link { min-height: 44px; }
+.bad-text { color: var(--bad); }
+
 /* Words */
 .wd-counters { display: flex; flex-wrap: wrap; gap: 18px; }
 .wd-counter { display: flex; gap: 10px; align-items: center; line-height: 1.25; }

@@ -108,8 +108,9 @@ class WelcomeIn(BaseModel):
 
 
 class SessionIn(BaseModel):
-    kind: Literal["daily", "extra", "practice", "choose", "exam"] = "daily"
+    kind: Literal["daily", "extra", "practice", "choose", "exam", "round"] = "daily"
     items: list[str] = []  # practice sessions: these item keys, in this order
+    cards: list[dict] = []  # round: the cards of GET /api/practise/round the learner was shown
     what: str | None = None    # choose: words, verbs, reading, listening, tasks, writing, speaking, review
     stage: str | None = None
     lemma: str | None = None
@@ -500,6 +501,8 @@ def create_app() -> FastAPI:
                     raise HTTPException(422, "exam and unit must name a unit of an exam")
                 return nextstep.practice(conn, app.state.catalog, lang, bp.id, body.unit,
                                          max(2, min(60, body.minutes or nextstep.PRACTICE_MINUTES)))
+            if body.kind == "round":  # Practise's quick round, opened by its first answer
+                return session.open_round(conn, app.state.catalog, lang, body.cards)
             if body.kind == "practice":
                 missing = [k for k in body.items if k not in app.state.catalog.items]
                 if missing or not body.items:
@@ -760,6 +763,17 @@ def create_app() -> FastAPI:
         conn = db.open_db()
         try:
             return session.choice_counts(conn, app.state.catalog, _lang(read_profile()), stage)
+        finally:
+            conn.close()
+
+    @app.get("/api/practise/round")
+    def get_round(keys: str | None = None, has_voice: bool = False):
+        """Practise's quick round: up to five questions to answer at once. Read-only: the session is
+        opened by the first answer (POST /api/session, kind "round"). keys=a,b: a retry of exactly those."""
+        conn = db.open_db()
+        try:
+            return session.round_preview(conn, app.state.catalog, _lang(read_profile()), has_voice,
+                                         [k for k in keys.split(",") if k] if keys is not None else None)
         finally:
             conn.close()
 

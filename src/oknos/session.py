@@ -381,14 +381,14 @@ def at_level(item, level: str) -> bool:
     return LEVEL_RANK.get(item.level, 0) <= LEVEL_RANK[level]
 
 
-def gate(conn: sqlite3.Connection, catalog: Catalog):
+def gate(conn: sqlite3.Connection, catalog: Catalog, record: bool = True):
     """What daily sessions may serve: the stages of the curriculum reached so far (docs/SPEC.md
     §5.4). Returns (allowed(key, item) -> bool, rank(key) -> sort key). Without a curriculum,
-    the learner's level is the limit."""
+    the learner's level is the limit. record=False writes nothing (a read-only preview)."""
     from oknos import curriculum  # curriculum imports this module's neighbours
 
     try:
-        prog = curriculum.progress(conn, catalog, record=True)
+        prog = curriculum.progress(conn, catalog, record=record)
     except Exception:  # a broken curriculum file must never stop the daily session
         prog = None
     if prog is None:
@@ -989,6 +989,90 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
             (db.now(), minutes, len(cards), json.dumps(cards, ensure_ascii=False)))
     return {"session_id": cur.lastrowid, "kind": "practice", "minutes": minutes, "cards": cards, "resumed": False,
             "total": len(cards), "done": 0, "available": len(pool), "fallback": fallback}
+
+
+ROUND_SIZE = 5       # Practise's quick round: at most this many questions
+ROUND_NEW = 3        # a first visit with only new words: this many, each taught before it is tested
+ROUND_MAX_CARDS = 10
+
+
+def _round_pool(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, record: bool = False):
+    """The words and verb forms a quick round may ask: reached, not flagged, not kept for a mock."""
+    allowed, rank = gate(conn, catalog, record=record)
+    hold = flagged_keys(conn) | reserved_for_mocks(conn)
+    return [(k, p, i) for k, p, i in servable(catalog, ui_lang)
+            if isinstance(i, (VocabItem, FormItem)) and k not in hold and allowed(k, i)], rank
+
+
+def round_preview(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, has_voice: bool = False,
+                  keys: list[str] | None = None, rng: random.Random | None = None) -> dict:
+    """Practise's quick round (2026-12-12): up to ROUND_SIZE questions to answer at once, read-only.
+
+    Nothing is written: no session exists until the first answer (`open_round`). Seen items only: what
+    is due (most overdue first), then what was wrong last time, then the familiar ones (soonest due
+    first), one card per Greek text. With nothing seen yet, a few new words, each with its learn card.
+    With `keys`, exactly those that are still open (a retry of the misses). The cards are the session's
+    own cards and carry no answer key (the learn card of a new word shows its meaning, ungraded)."""
+    rng = rng or random.Random()
+    pool, rank = _round_pool(conn, catalog, ui_lang)
+    states = scheduler.all_states(conn)
+    last = _last_attempts(conn)
+    today = db.today().isoformat()
+    by_key = {k: (p, i) for k, p, i in pool}
+    if keys is not None:
+        picked = [k for k in dict.fromkeys(keys) if k in by_key][:ROUND_MAX_CARDS]
+        reason = "retry"
+    else:
+        seen = [k for k in by_key if k in states]
+        due = sorted((k for k in seen if states[k].due_at <= today), key=lambda k: (states[k].due_at, rng.random()))
+        missed = [k for k in seen if k not in due and last.get(k, ("", 1))[1] == 0]
+        rng.shuffle(missed)
+        familiar = sorted((k for k in seen if k not in due and k not in missed),
+                          key=lambda k: (states[k].due_at, rng.random()))
+        picked, texts = [], set()
+        for k in due + missed + familiar:
+            text = getattr(by_key[k][1], "el", None) or k  # one card per Greek word: two packs may share one
+            if text in texts:
+                continue
+            texts.add(text)
+            picked.append(k)
+            if len(picked) >= ROUND_SIZE:
+                break
+        reason = "review" if any(k in due or k in missed for k in picked) else "extra" if picked else None
+        if not picked:
+            new = new_word_order([(k, p, i) for k, p, i in pool if isinstance(i, VocabItem) and k not in states])
+            new.sort(key=lambda w: (rank(w[0]), _gen_first(w)))
+            picked = [k for k, _, _ in new[:ROUND_NEW]]
+            reason = "learn" if picked else None
+    words = [(k, p, i) for k, p, i in servable(catalog, ui_lang) if isinstance(i, VocabItem)]
+    distract = Distractors(words)
+    cards = []
+    for k in picked:
+        pack, item = by_key[k]
+        st = states.get(k)
+        if isinstance(item, VocabItem):
+            card = vocab_card(k, pack, item, ui_lang, vocab_direction(st, has_voice and listenable(item), rng),
+                              distract, rng, st, catalog)
+        else:
+            card = form_card(k, item, st, rng)
+        cards.append({**card, "segment": _segment(item, st)})
+    return {"reason": reason, "cards": cards, "count": len(cards)}
+
+
+def open_round(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, cards: list[dict]) -> dict:
+    """Open the session of a quick round on its first answer, with the cards the learner was shown (so
+    the question they are answering stays the same). Each is checked again: still a word or form, still
+    open, not flagged; the others are dropped. A practice session: answers count as in any session."""
+    pool, _ = _round_pool(conn, catalog, ui_lang, record=True)
+    ok = {k for k, _, _ in pool}
+    kept = [c for c in cards[:ROUND_MAX_CARDS]
+            if isinstance(c, dict) and c.get("item_key") in ok and c.get("type") in ("vocab", "form")]
+    with conn:
+        cur = conn.execute(
+            "INSERT INTO sessions(started_at, kind, planned_minutes, items_planned, plan_json) VALUES (?, 'practice', NULL, ?, ?)",
+            (db.now(), len(kept), json.dumps(kept, ensure_ascii=False)))
+    return {"session_id": cur.lastrowid, "kind": "practice", "minutes": None, "cards": kept, "resumed": False,
+            "total": len(kept), "done": 0}
 
 
 def status_of(state: scheduler.State | None) -> str:

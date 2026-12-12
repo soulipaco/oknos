@@ -602,6 +602,7 @@ Phase 3, as built (`src/oknos/scheduler.py`). SM-2 was kept; nothing seen so far
 - **Stopping and resuming.** A daily session left early is resumed by the same button. Once it is finished, the button offers five more minutes.
 - **Practice sessions.** `?practice=<pack/item>,…` (or `POST /api/session` with `kind: "practice"`) opens a session with chosen items, for the coach and for checking content.
 - **Practise never ends empty** (2026-12-12). A chosen session of `what: "review"` with nothing due and nothing wrong last time serves items seen before (soonest due first) and says `fallback: "familiar"`; answers count as in any session. `GET /api/practise` gives `review: {due, mistakes, seen}` and `all: {total}` besides each kind's `{due, new, total}`. Bare `?practise` and `?practice` open the Practise screen.
+- **Practise's quick round** (2026-12-12). `GET /api/practise/round` gives up to five cards to answer at once, `{reason: review|extra|learn|retry|null, cards, count}`, and writes nothing: seen words and verb forms only (due, then wrong last time, then familiar), or with nothing seen three new words with their learn cards; `?keys=a,b` asks exactly those still open. The first answer opens the session: `POST /api/session` with `kind: "round"` and the `cards` shown, each checked again (still a word or form, open, not flagged). It is a `practice` session: grading and scheduling as in any session. "Show answer" sends an empty answer and is graded wrong. `?practise=choose` is the full chooser.
 
 ### 5.2 How the coach reads the data
 

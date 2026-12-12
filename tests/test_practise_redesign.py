@@ -83,3 +83,71 @@ def test_learned_is_one_number_everywhere(learner, client, catalog):
     words = client.get("/api/words").json()["words"]
     assert sum(w["status"] in ("secure", "known") for w in words) == 2
     assert scheduler.all_states(db.open_db())  # the states are untouched by reading them
+
+
+# ---------- milestone 2: answer before configuring ----------
+
+def _count(table):
+    conn = db.open_db()
+    try:
+        return conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+    finally:
+        conn.close()
+
+
+def test_a_first_round_teaches_new_words_and_writes_nothing(learner, client):
+    before = (_count("sessions"), _count("attempts"))
+    r = client.get("/api/practise/round").json()
+    assert r["reason"] == "learn" and 0 < r["count"] == len(r["cards"]) <= 3
+    assert all(c["type"] == "vocab" and c["learn"] for c in r["cards"])  # each shown before it is tested
+    assert (_count("sessions"), _count("attempts")) == before  # opening Practise starts nothing
+
+
+def test_a_round_reviews_due_and_missed_first(learner, client, catalog):
+    wrong = _answer_words(client, catalog, 2, right=False)
+    _answer_words(client, catalog, 3, right=True)
+    r = client.get("/api/practise/round").json()
+    keys = [c["item_key"] for c in r["cards"]]
+    assert r["reason"] == "review" and len(keys) <= 5 and len(set(keys)) == len(keys)
+    assert set(keys[:len(wrong)]) == set(wrong)  # the misses come before the familiar
+    assert all(c["type"] in ("vocab", "form") and not c.get("learn") for c in r["cards"])
+    # no answer key in what is shown: the right meaning sits among the options, unmarked
+    assert not any(k in c for c in r["cards"] for k in ("answer", "correct"))
+
+
+def test_a_round_with_nothing_due_is_extra_practice(learner, client, catalog):
+    _answer_words(client, catalog, 3, right=True)
+    r = client.get("/api/practise/round").json()
+    assert r["reason"] == "extra" and r["count"] == 3
+
+
+def test_the_first_answer_opens_the_round(learner, client, catalog):
+    _answer_words(client, catalog, 3, right=False)
+    r = client.get("/api/practise/round").json()
+    shown = r["cards"] + [{"item_key": "nope/x", "type": "vocab"}, {"item_key": r["cards"][0]["item_key"], "type": "write"}]
+    before = _count("sessions")
+    s = client.post("/api/session", json={"kind": "round", "cards": shown}).json()
+    assert _count("sessions") == before + 1
+    assert s["cards"] == r["cards"]  # the same questions, unknown or wrong-kind ones dropped
+    card = s["cards"][0]
+    item = catalog.items[card["item_key"]][1]
+    res = client.post("/api/attempt", json={"session_id": s["session_id"], "item_key": card["item_key"], "card": card,
+                                            "response": _answer(card, item, True)}).json()
+    assert res["correct"] is True
+
+
+def test_show_answer_is_never_right(learner, client, catalog):
+    _answer_words(client, catalog, 3, right=False)
+    r = client.get("/api/practise/round").json()
+    s = client.post("/api/session", json={"kind": "round", "cards": r["cards"]}).json()
+    card = next(c for c in s["cards"] if c["type"] == "vocab")
+    reveal = {"text": "", "revealed": True} if card["direction"] == "meaning_el_typed" else {"choice": "", "revealed": True}
+    res = client.post("/api/attempt", json={"session_id": s["session_id"], "item_key": card["item_key"], "card": card,
+                                            "response": reveal}).json()
+    assert res["correct"] is False and res["answer"]
+
+
+def test_a_retry_asks_exactly_the_misses(learner, client, catalog):
+    wrong = _answer_words(client, catalog, 3, right=False)
+    r = client.get("/api/practise/round", params={"keys": ",".join(wrong[:2] + ["nope/x"])}).json()
+    assert r["reason"] == "retry" and [c["item_key"] for c in r["cards"]] == wrong[:2]

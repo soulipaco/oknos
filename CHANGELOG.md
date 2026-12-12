@@ -9,6 +9,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 ### Changed
 
 - **Practise, Verbs, Words and Progress redesign** (stream 2 of the 2026-12 UI redesign):
+  - **Practise starts with a question.** Opening Practise shows a quick round of up to five questions at once: what is due, then what you got wrong, then words you know (a first visit: a few new words, each shown before it is asked). Feedback stays in place, "Show answer" counts as needing another try (never as right), and the round ends with your score and a retry of exactly the ones you missed. Beside it, "More to practise" starts a five-minute session of words, verbs, reading, listening or your mistakes; "Choose a session" keeps the full chooser.
   - **Practise never ends empty.** With nothing due and nothing missed, "My mistakes and reviews" goes over what you have seen before; an empty choice is never offered, the card count never promises more than there is, and with nothing at all to practise the screen says which chapter opens the first exercises. `?practice` opens Practise too.
   - **Every verb form has a speaker**, from the same voice as the rest of the app.
   - **Progress → Missed most** practises exactly the items it shows (each one can be tried or heard on its own); with none of them open, it offers the current lesson.
