@@ -28,7 +28,7 @@
 
 **Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and the coding agent you already use (Claude Code, Codex, GitHub Copilot, OpenCode or Antigravity) installs it, runs it and **coaches you from inside the app**.
 
-<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.8.0</a></p>
+<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.9.0</a></p>
 
 > **Türkçe:** Uygulama Türkçe ve İngilizce. Bu sayfayı Türkçe okumak için ajanına "README'yi Türkçeye çevir" demen yeterli.
 
@@ -147,7 +147,7 @@ Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most
   </tr>
   <tr>
     <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-coach-dark.webp"><img src="docs/img/app-coach-light.webp" alt="The Coach screen, titled What your coach can do for you: your coach, Claude Code on this computer, does the work; nothing starts until you tap. A suggestion, Make my plan, with its time and a button, then the list: check in with your coach, mark my writing and speaking, and more, each with its time."></picture></td>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-progress-dark.webp"><img src="docs/img/app-progress-light.webp" alt="The Progress screen of a demo learner: this week's minutes against the plan, answers and share right, a bar for each day of the week with the chosen day's numbers under it, and the words missed most."></picture></td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-progress-dark.webp"><img src="docs/img/app-progress-light.webp" alt="The Progress screen of a demo learner: a card to open Quest mode, then this week's minutes against the plan, answers and share right, a bar for each day of the week with the chosen day's numbers under it, and the words missed most."></picture></td>
   </tr>
   <tr>
     <td align="center"><b>Your coach, one tap away.</b> <sub>Everything your agent can do for you, each with its time and cost. Nothing starts until you tap.</sub></td>
@@ -221,17 +221,15 @@ The Coach screen lists the rest: podcasts, exam dates, importing your own book.
   <img src="docs/img/a-day-light.svg" alt="A day with Oknos: 1. Read the chapter. 2. Today's session. 3. Tap any word. 4. Once a week, write or speak. 5. The donkey (your agent) marks your writing and prepares tomorrow.">
 </picture>
 
-## New in 0.8.0
+## New in 0.9.0
 
-The redesign release:
+The quest release:
 
-- **One tree of courses, levels and lessons** on the Book, Podcast, Words and Verbs screens, folding and unfolding; on the Book screen you can look into any course without switching to it.
-- **Podcasts you can keep track of:** Listened, In progress or Unplayed, the same on your phone and your computer, and your own reviews under the lessons they rehearse.
-- **Practise asks first:** pick a level or lesson and a quick round or a timed activity; nothing starts until you press Start, and a round ends with a retry of exactly what you missed.
-- **Verbs with a speaker on every form**, one tense at a time, and the book's full tables.
-- **Words by lesson**, with a search that ignores accents; **Progress** to explore, week by week and day by day.
+- **Quest mode:** the book as a sea map, each level an island, each lesson a quest of eight activities (the chapter, its dialogues, practice, the lesson podcast and more), so you see what is left for 100%. Open it from the menu under Progress, or from the card at the top of Progress.
+- **Lesson rings count what you have learned**, not what you answered right once; the next lesson still opens as before.
+- **Podcast keeps one course panel on both tabs**, and Your own reviews lists your recordings with the lessons each one covers.
 
-[All the changes](CHANGELOG.md), and what came in 0.7.0 (the courses release), 0.6.0 (the exam release) and 0.5.0, the first release.
+[All the changes](CHANGELOG.md), and what came in 0.8.0 (the redesign release), 0.7.0 (the courses release), 0.6.0 (the exam release) and 0.5.0, the first release.
 
 ## Why "Oknos"?
 
@@ -324,7 +322,7 @@ One Claude Code session coordinates, often steered from the maintainer's phone; 
 - **The agent acts only when you tap.** The chat only reads; what it suggests is a button. A Coach-screen run writes only in your learner folder: Claude Code by its allowed tools, Codex by its own sandbox, GitHub Copilot by its permission rules (it is paid by AI credits, and each run is capped), OpenCode by its rules for that run only (on a free model it may stop at a limit OpenCode does not publish). Antigravity runs are experimental: its own modes did not keep a run in its folder when tested, so Oknos fences it with deny rules and fails a run that changed anything else in the repository, but it cannot stop a new file outside it, and one real run took 7% of a week's Gemini quota.
 - **Local only:** no accounts, no tracking, no cloud. A voice service, if you choose one, is sent the Greek text to read and nothing about you.
 
-Status: early, version 0.8.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
+Status: early, version 0.9.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
 
 ## The stack
 

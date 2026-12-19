@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-20
+
+The quest release. Quest mode is new: the book as a sea map, each level an island, each lesson a quest of eight activities, so you can see what is left for 100% and what you have already finished. Lesson rings now count what you have learned rather than what you answered right once, and the Podcast screen keeps one course panel on both its tabs, with your own reviews listed and mapped to the lessons they cover.
+
 ### Added
 
 - **Quest mode** opens from the menu (under Progress; on a phone, under More beside Progress) and from a card at the top of Progress. Choose a course and an island to see its lessons, inspect the eight activities and find what remains for 100%. Finish the chapter, its dialogues, practice and the lesson podcast wherever available. Finished quests stay finished. The rope tracks longer-term recall separately. Play a whole dialogue in Quest or the chapter reader, or mark earlier listens yourself. The verb panel counts answers at each study level.
@@ -211,7 +215,8 @@ The first versioned release. It gathers what arrived after the repository went p
 - Exam mode (phase 5): the exam blueprints, readiness per unit against each exam's real pass rule, coverage, and timed mock exams.
 - Progression (phase 5b): a curriculum the learner moves through, and screens to see and choose what to practise.
 
-[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/soulipaco/oknos/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/soulipaco/oknos/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/soulipaco/oknos/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/soulipaco/oknos/compare/v0.5.0...v0.6.0
